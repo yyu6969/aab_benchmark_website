@@ -13,7 +13,6 @@ from pathlib import Path
 
 from agent_runs import load_agent_runs, render_agent_runs
 from rubric_clips import CONTEXT_SECONDS, clip_file, playback_interval
-from guidance import render_guidance
 from materials import build_material_page, download_url, file_size, load_materials, sha256
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -228,7 +227,6 @@ def page(title: str, description: str, content: str, prefix: str = "./", home: b
       <a class="wordmark" href="{prefix}index.html" aria-label="AAB Benchmark home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>AAB<span class="wordmark-tail"> BENCHMARK</span></a>
       <div class="header-links">
         <a class="nav-link active" href="{prefix}index.html#tasks" {'aria-current="page"' if home else ''}>Tasks <span class="nav-count">10</span></a>
-        <a class="nav-link about-link" href="{prefix}index.html#about">About</a>
         <a class="nav-link source-link" href="{prefix}data/new_10_tasks.md" download>Source</a>
         <span class="nav-divider" aria-hidden="true"></span>
         <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme" hidden>{icon("sun", "sun-icon")}{icon("moon", "moon-icon")}</button>
@@ -236,10 +234,6 @@ def page(title: str, description: str, content: str, prefix: str = "./", home: b
     </nav>
   </header>
   {content}
-  <footer class="site-footer"><div class="footer-inner">
-    <div><a class="footer-brand" href="{prefix}index.html">AAB BENCHMARK</a><p>Ten tasks. Real workflows. Explicit outcomes.</p></div>
-    <nav aria-label="Footer navigation"><a href="{prefix}index.html#tasks">Browse tasks</a><a href="{prefix}data/tasks.json" download>Download JSON</a><a href="{prefix}data/new_10_tasks.md" download>Source Markdown</a></nav>
-  </div></footer>
   <div class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
@@ -261,28 +255,21 @@ def build_catalog(tasks: list[dict]) -> str:
         rows.append(f'''<li class="task-row" data-category="{esc(task['category'])}" data-search="{esc(search.lower())}">
           <a class="task-card" href="./tasks/{task['slug']}/index.html">
             <span class="task-id">TASK {task['id']:02d}</span>
-            <div class="task-card-body"><span class="category-label">{esc(task['category'])}</span><h3>{esc(task['title'])}</h3><p>{esc(task['summary'])}</p></div>
+            <div class="task-card-body"><span class="category-label">{esc(task['category'])}</span><h2>{esc(task['title'])}</h2></div>
             <div class="task-card-meta"><span><strong>{len(task['rubrics'])}</strong> criteria</span><span>{len(task['materials'])} support {'file' if len(task['materials']) == 1 else 'files'}</span><span class="view-task">View task</span></div>
           </a>
         </li>''')
     options = "".join(f'<option value="{esc(t["category"])}">{esc(t["category"])}</option>' for t in tasks)
     content = f'''<main id="main" class="container catalog-page" tabindex="-1">
-      <section class="catalog-hero" aria-labelledby="catalog-title">
-        <p class="eyebrow"><span class="accent-line" aria-hidden="true"></span> THE TASK COLLECTION</p>
-        <div class="hero-grid"><h1 id="catalog-title">Real work.<br><span>Ten tasks.</span></h1><div class="hero-description"><p>A collection of practical tasks across everyday professional workflows.</p><p>Explore the instructions, inspect every outcome criterion, and find the materials behind each task.</p><a class="text-link" href="./data/new_10_tasks.md" download>{icon('download')} Download the collection</a></div></div>
-        {stats(tasks)}
-      </section>
+      {stats(tasks)}
       <section id="tasks" class="task-collection" aria-labelledby="tasks-heading">
-        <div class="section-heading"><h2 id="tasks-heading">Explore tasks</h2><span class="section-meta" id="result-count" role="status" aria-live="polite">10 tasks</span></div>
+        <div class="section-heading"><h1 id="tasks-heading">Explore tasks</h1><span class="section-meta" id="result-count" role="status" aria-live="polite">10 tasks</span></div>
         <form class="catalog-controls" role="search" hidden>
           <div class="search-field">{icon('search')}<label class="sr-only" for="task-search">Search task titles, instructions, rubrics, and materials</label><input type="search" id="task-search" placeholder="Search tasks, instructions, or rubrics…" autocomplete="off"><kbd aria-hidden="true">/</kbd></div>
           <div class="filter-field"><label class="sr-only" for="category-filter">Filter by work domain</label><select id="category-filter"><option value="">All domains</option>{options}</select></div>
         </form>
         <ol class="task-list">{''.join(rows)}</ol>
-        <div class="empty-state" hidden><h3>No matching tasks</h3><p>Try another keyword or work domain.</p><button type="button" class="button reset-filters">Clear filters</button></div>
-      </section>
-      <section id="about" class="about-section" aria-labelledby="about-heading"><div class="section-heading"><h2 id="about-heading">About this collection</h2><span class="section-meta">From brief to outcome</span></div>
-        <div class="about-grid"><p>Each task presents a professional scenario with a concrete goal. Its outcome rubric records the individual criteria used to assess the completed work.</p><div><h3>What's included</h3><p>The complete task instructions, all original rubric criteria and their sources, and the support materials listed in the source document. Open files from each task page to preview documents, play media, or download the originals.</p><a class="text-link" href="./data/tasks.json" download>{icon('download')} Download structured task data</a></div></div>
+        <div class="empty-state" hidden><h2>No matching tasks</h2><p>Try another keyword or work domain.</p><button type="button" class="button reset-filters">Clear filters</button></div>
       </section>
     </main>'''
     return page("Tasks | AAB Benchmark", "Explore 10 professional tasks with complete instructions, reviewed outcome criteria and support-material references.", content, home=True)
@@ -308,7 +295,6 @@ def tutorial_player(task: dict) -> str:
     duration = f"{hours}:{minutes:02}:{seconds:02}" if hours else f"{minutes}:{seconds:02}"
     title = esc(video["title"])
     url = esc(video["url"])
-    guidance = (ROOT / video["guidance_path"]).read_text(encoding="utf-8")
     return f'''<div class="tutorial-block">
       <figure class="tutorial">
         <video controls playsinline preload="none" poster="../../assets/tutorial-posters/{esc(task['slug'])}.jpg" aria-labelledby="tutorial-title">
@@ -324,13 +310,6 @@ def tutorial_player(task: dict) -> str:
           <a class="text-link" href="{url}" download>{icon("download")} Download video</a>
         </figcaption>
       </figure>
-      <details class="tutorial-guidance" id="reference-guidance">
-        <summary>Reference guidance</summary>
-        <div class="guidance-body prose">
-          <a class="text-link" href="../../{esc(video['guidance_path'])}" download>{icon("download")} Download guidance (.md)</a>
-          {render_guidance(guidance)}
-        </div>
-      </details>
     </div>'''
 
 
@@ -442,7 +421,6 @@ def build_task(task: dict, tasks: list[dict]) -> str:
         <p class="eyebrow"><span class="accent-line" aria-hidden="true"></span> TASK {task['id']:02d} / 10</p>
         <h1>{esc(task['title'])}</h1>
         {tutorial_player(task)}
-        <p class="task-summary">{esc(task['summary'])}</p>
         <div class="task-badges"><span class="badge category-badge">{esc(task['category'])}</span><a class="badge" href="#rubrics">{len(task['rubrics'])} outcome criteria</a><a class="badge" href="#support-materials">{len(task['materials'])} support {'file' if len(task['materials']) == 1 else 'files'}</a></div>
       </header>
       <div class="detail-layout">

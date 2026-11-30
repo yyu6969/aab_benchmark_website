@@ -196,7 +196,7 @@ def check():
         assert compact("".join(page.instruction)) == compact(instruction), f"Instruction changed in task {task['id']}"
         assert page.materials == task["materials"], f"Material paths changed in task {task['id']}"
         guide = task["tutorial"]["guidance_path"]
-        assert "reference-guidance" in page.ids and f"../../{guide}" in page.links
+        assert "reference-guidance" not in page.ids and f"../../{guide}" not in page.links
         assert sha256(OUTPUT / guide) == sha256(ROOT / guide), f"Guidance download differs: {guide}"
         assert (OUTPUT / "data" / f"{task['slug']}.md").read_text(encoding="utf-8") == task["markdown"]
         ordered = page.section_ids
