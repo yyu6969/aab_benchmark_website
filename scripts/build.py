@@ -366,8 +366,6 @@ def build_task(task: dict, tasks: list[dict]) -> str:
     popovers = []
     reviewed = "clips" in task["rubrics"][0]
     clip_heading = '<th scope="col">Video clip</th>' if reviewed else ""
-    clip_note = (f" Clip timestamps mark the evidence. Playback includes up to {CONTEXT_SECONDS} seconds "
-                 "before and after it." if reviewed else "")
     sources = {material["name"]: material for material in task["material_files"]}
     for rubric in task["rubrics"]:
         source = inline(rubric["source"])
@@ -395,7 +393,7 @@ def build_task(task: dict, tasks: list[dict]) -> str:
         preview = esc(prefix + material["page"])
         download = esc(download_url(material, prefix))
         materials.append(f'''<li class="material-row">{icon('file')}<div><div class="material-title"><a class="material-name" href="{preview}">{esc(name)}</a><span class="file-type">{esc(extension)}</span><span class="material-size">{file_size(material['bytes'])}</span></div><code class="material-path">{esc(path)}</code><div class="material-actions"><a href="{preview}" aria-label="Open {esc(name)}">Open</a><a href="{download}" download aria-label="Download {esc(name)}">Download original</a></div></div><button type="button" class="icon-button copy-button" data-copy="{esc(path)}" aria-label="Copy path for {esc(name)}" title="Copy file path" hidden>{icon('copy')}</button></li>''')
-    materials_html = ('<p class="section-description">Open a file to preview it or download the original. The paths below identify where each file belongs in the task environment.</p><ul class="material-list">' + "".join(materials) + '</ul>') if materials else '<div class="no-materials"><span class="empty-symbol" aria-hidden="true">—</span><div><strong>No support materials</strong><p>This task does not list any support materials.</p></div></div>'
+    materials_html = ('<ul class="material-list">' + "".join(materials) + '</ul>') if materials else '<div class="no-materials"><span class="empty-symbol" aria-hidden="true">—</span><div><strong>No support materials</strong><p>This task does not list any support materials.</p></div></div>'
     prev_task = tasks[task["id"] - 2] if task["id"] > 1 else None
     next_task = tasks[task["id"]] if task["id"] < len(tasks) else None
     pagination = []
@@ -420,11 +418,10 @@ def build_task(task: dict, tasks: list[dict]) -> str:
         <div class="task-content">
           <section id="instruction" class="task-section" aria-labelledby="instruction-title">
             <div class="section-heading"><h2 id="instruction-title">Task instruction</h2><button type="button" class="text-button copy-button" data-copy="{esc(plain_text(task['instruction']))}" hidden>{icon('copy')} Copy instruction</button></div>
-            <div class="instruction-panel prose">{prose(task['instruction'])}</div><p class="source-note">Task instruction from the source collection. Formatting has been normalized for reading.</p>
+            <div class="instruction-panel prose">{prose(task['instruction'])}</div>
           </section>
           <section id="rubrics" class="task-section" aria-labelledby="rubrics-title">
             <div class="section-heading"><h2 id="rubrics-title">Outcome rubric</h2><span class="section-meta">{len(task['rubrics'])} criteria</span></div>
-            <p class="section-description">The expected outcomes for this task, with the source for each criterion.{clip_note}</p>
             <div class="rubric-table-wrapper" role="region" aria-label="Outcome rubric table" tabindex="0"><table class="rubric-table"><caption class="sr-only">Outcome rubric for {esc(task['title'])}</caption><thead><tr><th scope="col">#</th><th scope="col">Outcome criterion</th><th scope="col">Source</th>{clip_heading}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>{evidence_ui}
           </section>
           <section id="support-materials" class="task-section" aria-labelledby="materials-title">
