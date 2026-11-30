@@ -203,6 +203,7 @@ def icon(name: str, cls: str = "") -> str:
 
 def page(title: str, description: str, content: str, prefix: str = "./", home: bool = False) -> str:
     app_version = sha256(ROOT / "assets/app.js")[:16]
+    style_version = sha256(ROOT / "assets/styles.css")[:16]
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -216,7 +217,7 @@ def page(title: str, description: str, content: str, prefix: str = "./", home: b
   <title>{esc(title)}</title>
   <link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="{prefix}assets/fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="{prefix}assets/styles.css">
+  <link rel="stylesheet" href="{prefix}assets/styles.css?v={style_version}">
   <script src="{prefix}assets/theme.js"></script>
   <script src="{prefix}assets/app.js?v={app_version}" defer></script>
 </head>
