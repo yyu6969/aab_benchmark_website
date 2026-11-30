@@ -240,13 +240,6 @@ def page(title: str, description: str, content: str, prefix: str = "./", home: b
 '''
 
 
-def stats(tasks: list[dict]) -> str:
-    values = [(len(tasks), "Tasks"), (sum(len(t["rubrics"]) for t in tasks), "Outcome criteria"),
-              (len({t["category"] for t in tasks}), "Work domains"),
-              (sum(len(t["materials"]) for t in tasks), "Support materials")]
-    return '<dl class="collection-stats">' + "".join(f'<div><dt>{label}</dt><dd>{value:02d}</dd></div>' for value, label in values) + '</dl>'
-
-
 def build_catalog(tasks: list[dict]) -> str:
     rows = []
     for task in tasks:
@@ -261,8 +254,7 @@ def build_catalog(tasks: list[dict]) -> str:
         </li>''')
     options = "".join(f'<option value="{esc(t["category"])}">{esc(t["category"])}</option>' for t in tasks)
     content = f'''<main id="main" class="container catalog-page" tabindex="-1">
-      {stats(tasks)}
-      <section id="tasks" class="task-collection" aria-labelledby="tasks-heading">
+      <section id="tasks" aria-labelledby="tasks-heading">
         <div class="section-heading"><h1 id="tasks-heading">Explore tasks</h1><span class="section-meta" id="result-count" role="status" aria-live="polite">10 tasks</span></div>
         <form class="catalog-controls" role="search" hidden>
           <div class="search-field">{icon('search')}<label class="sr-only" for="task-search">Search task titles, instructions, rubrics, and materials</label><input type="search" id="task-search" placeholder="Search tasks, instructions, or rubrics…" autocomplete="off"><kbd aria-hidden="true">/</kbd></div>
