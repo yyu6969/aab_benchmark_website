@@ -110,7 +110,6 @@ code{font-family:var(--mono);font-size:.85em;border:1px solid var(--border);padd
 .rubric-table td:nth-child(2){min-width:240px}
 .rubric-table td.rubric-source{font-family:var(--mono);font-size:.75rem;color:var(--muted);width:155px;overflow-wrap:anywhere;line-height:1.75}
 .rubric-table tbody tr:nth-child(even){background:var(--subtle)}
-.rubric-table tbody tr:target{background:var(--wash)}
 .rubric-table tr[id]{scroll-margin-top:0}
 #requirements-coverage summary{cursor:pointer;padding-bottom:12px;border-bottom:1px solid var(--border)}
 #requirements-coverage summary::marker{color:var(--accent)}
