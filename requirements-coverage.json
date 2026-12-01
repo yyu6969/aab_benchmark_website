@@ -1,4 +1,2214 @@
 {
+  "finalize-document-tracked-changes": [
+    {
+      "id": "requirement_01",
+      "requirement": "All tracked revisions throughout the document must be accepted.",
+      "artifacts": [
+        "Widgets, Inc. Statement of Work",
+        "Approved tracked revisions"
+      ],
+      "rubric_ids": [
+        "outcome_9830af1ead7fad8f473c"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "Every proposed change must be incorporated as written into the finalized document text.",
+      "artifacts": [
+        "Widgets, Inc. Statement of Work",
+        "Approved tracked revisions"
+      ],
+      "rubric_ids": [
+        "outcome_9830af1ead7fad8f473c"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "The document must contain clean, finalized text with no pending revisions or markup remaining.",
+      "artifacts": [
+        "Widgets, Inc. Statement of Work",
+        "Approved tracked revisions"
+      ],
+      "rubric_ids": [
+        "outcome_9830af1ead7fad8f473c"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "Change tracking must be turned off in the finalized document.",
+      "artifacts": [
+        "Widgets, Inc. Statement of Work",
+        "Statement of Work change-tracking configuration"
+      ],
+      "rubric_ids": [
+        "outcome_a2ecfb7eaa1695ada96e"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "The finalized document must be saved in place at /home/ga/Documents/SOW-Revision 1.docx.",
+      "artifacts": [
+        "Widgets, Inc. Statement of Work"
+      ],
+      "rubric_ids": [
+        "outcome_a46b5a43609bcfc5dac1"
+      ]
+    }
+  ],
+  "schedule-calendar-events": [
+    {
+      "id": "requirement_01",
+      "requirement": "Both requested events are recorded on the existing calendar.",
+      "artifacts": [
+        "Existing calendar",
+        "SBS Study Session",
+        "National Dessert Day"
+      ],
+      "rubric_ids": [
+        "outcome_262e6b6e99a56a816fb7",
+        "outcome_434df6b71bf66ece1f8d"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "The study-session event has the title SBS Study Session.",
+      "artifacts": [
+        "SBS Study Session"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "The SBS Study Session occurs once, on September 19, 2019.",
+      "artifacts": [
+        "SBS Study Session"
+      ],
+      "rubric_ids": [
+        "outcome_6b48e3054c57294d084e",
+        "outcome_382226b2b0cd97f4dc43"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "The study-session event starts at 11:30 AM.",
+      "artifacts": [
+        "SBS Study Session"
+      ],
+      "rubric_ids": [
+        "outcome_7b8553d3b3b103f0f292"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "The study-session event ends at 12:30 PM.",
+      "artifacts": [
+        "SBS Study Session"
+      ],
+      "rubric_ids": [
+        "outcome_97e53d4408d9adc10ac2"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "The study-session event has the location Library Meeting Room.",
+      "artifacts": [
+        "SBS Study Session"
+      ],
+      "rubric_ids": [
+        "outcome_7ab45f3b81373f1d39e5"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "The dessert-day event has the title National Dessert Day.",
+      "artifacts": [
+        "National Dessert Day"
+      ],
+      "rubric_ids": [
+        "outcome_f123d18d5278575917d3"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "The dessert-day event initially occurs on October 14, 2019.",
+      "artifacts": [
+        "National Dessert Day"
+      ],
+      "rubric_ids": [
+        "outcome_71cfbecccbf035259a94"
+      ]
+    },
+    {
+      "id": "requirement_09",
+      "requirement": "The dessert-day event is an all-day event.",
+      "artifacts": [
+        "National Dessert Day"
+      ],
+      "rubric_ids": [
+        "outcome_0361cdd163e26eaab559"
+      ]
+    },
+    {
+      "id": "requirement_10",
+      "requirement": "The dessert-day event recurs yearly, every October 14, starting 10/14/2019.",
+      "artifacts": [
+        "National Dessert Day"
+      ],
+      "rubric_ids": [
+        "outcome_71cfbecccbf035259a94",
+        "outcome_08b9402e8a0b5e39266e"
+      ]
+    }
+  ],
+  "reconcile-business-bank-account": [
+    {
+      "id": "requirement_01",
+      "requirement": "The reconciliation of Chase Bank 8145 covers the period ending 01/31/2024.",
+      "artifacts": [
+        "Chase Bank 8145 account",
+        "Chase Bank 8145 reconciliation record"
+      ],
+      "rubric_ids": [
+        "outcome_7ab45f3b81373f1d39e5"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "The reconciliation uses the January 2024 bank statement at /home/ga/Documents/Reconciliation/Chase_8145_January_2024_statement.pdf.",
+      "artifacts": [
+        "January 2024 Chase Bank 8145 statement",
+        "Chase Bank 8145 reconciliation record"
+      ],
+      "rubric_ids": [
+        "outcome_7ab45f3b81373f1d39e5",
+        "outcome_97884da3da28b028da7e",
+        "outcome_b8ac6ff3fd2f7f7f6ac1",
+        "outcome_70ee0e0a4dbf5f2aa9e7",
+        "outcome_057743dde5cbe9d3fafd"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "Ledger transactions reflected on the supplied bank statement are cleared.",
+      "artifacts": [
+        "January 2024 Chase Bank 8145 statement",
+        "Chase Bank 8145 ledger transactions"
+      ],
+      "rubric_ids": [
+        "outcome_97884da3da28b028da7e",
+        "outcome_b8ac6ff3fd2f7f7f6ac1"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "Ledger entries unmatched to the supplied bank statement remain uncleared.",
+      "artifacts": [
+        "January 2024 Chase Bank 8145 statement",
+        "Chase Bank 8145 ledger transactions"
+      ],
+      "rubric_ids": [
+        "outcome_70ee0e0a4dbf5f2aa9e7"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "The reconciliation's cleared balance for Chase Bank 8145 matches the January 2024 statement's ending balance, with a $0.00 difference.",
+      "artifacts": [
+        "Chase Bank 8145 account",
+        "January 2024 Chase Bank 8145 statement",
+        "Chase Bank 8145 reconciliation record",
+        "Chase Bank 8145 cleared balance",
+        "January 2024 statement ending balance",
+        "Chase Bank 8145 reconciliation difference"
+      ],
+      "rubric_ids": [
+        "outcome_057743dde5cbe9d3fafd"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "The reconciliation is finalized.",
+      "artifacts": [
+        "Chase Bank 8145 reconciliation record"
+      ],
+      "rubric_ids": [
+        "outcome_0f3f8e90115655d5eb96"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "The updated reconciliation record is saved in the HECTOR 2024 LLC company ledger.",
+      "artifacts": [
+        "HECTOR 2024 LLC company ledger",
+        "Chase Bank 8145 reconciliation record"
+      ],
+      "rubric_ids": [
+        "outcome_50b5884cf0fd9cbfb991"
+      ]
+    }
+  ],
+  "complete-sign-clinical-note": [
+    {
+      "id": "requirement_01",
+      "requirement": "The clinical note records gastrointestinal abdominal pain in the Review of Systems.",
+      "artifacts": [
+        "Gandalf Greyhame Wiz encounter clinical note"
+      ],
+      "rubric_ids": [
+        "outcome_f123d18d5278575917d3"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "The clinical note's physical exam documents right lower quadrant (RLQ) abdominal tenderness.",
+      "artifacts": [
+        "Gandalf Greyhame Wiz encounter clinical note"
+      ],
+      "rubric_ids": [
+        "outcome_0375f9f95947b3e2f72b"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "The clinical note includes a comment on the abdominal exam noting possible appendicitis.",
+      "artifacts": [
+        "Gandalf Greyhame Wiz encounter clinical note"
+      ],
+      "rubric_ids": [
+        "outcome_049d7b76276babc466c0"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "The assessment summarizes the patient's presentation with abdominal pain.",
+      "artifacts": [
+        "Gandalf Greyhame Wiz encounter clinical note"
+      ],
+      "rubric_ids": [
+        "outcome_4b5778c19a6daae9b844"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "The assessment documents the impression of possible appendicitis.",
+      "artifacts": [
+        "Gandalf Greyhame Wiz encounter clinical note"
+      ],
+      "rubric_ids": [
+        "outcome_641eab3d048bb37d1324"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "A CBC with differential is ordered as part of the encounter's plan.",
+      "artifacts": [
+        "Gandalf Greyhame Wiz encounter clinical note",
+        "Gandalf Greyhame Wiz encounter laboratory order"
+      ],
+      "rubric_ids": [
+        "outcome_9830af1ead7fad8f473c"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "The clinical note's plan notes possible appendicitis.",
+      "artifacts": [
+        "Gandalf Greyhame Wiz encounter clinical note"
+      ],
+      "rubric_ids": [
+        "outcome_017ca97ec323077cf044"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "The plan documents a consultation with Dr. Mayfield to determine whether an appendectomy is the appropriate course of action.",
+      "artifacts": [
+        "Gandalf Greyhame Wiz encounter clinical note"
+      ],
+      "rubric_ids": [
+        "outcome_27cac5cf7fb6df36e418"
+      ]
+    },
+    {
+      "id": "requirement_09",
+      "requirement": "Once the requested documentation is complete, the clinical note is signed as the rendering provider.",
+      "artifacts": [
+        "Gandalf Greyhame Wiz encounter clinical note"
+      ],
+      "rubric_ids": [
+        "outcome_a2ecfb7eaa1695ada96e"
+      ]
+    },
+    {
+      "id": "requirement_10",
+      "requirement": "Once the requested documentation is complete, the clinical note is locked as the rendering provider.",
+      "artifacts": [
+        "Gandalf Greyhame Wiz encounter clinical note"
+      ],
+      "rubric_ids": [
+        "outcome_a46b5a43609bcfc5dac1"
+      ]
+    }
+  ],
+  "update-class-gradebook": [
+    {
+      "id": "requirement_01",
+      "requirement": "Assess Casey Boehm's turned-in Week 1: Writing submission using the attached Writing Rubric.",
+      "artifacts": [
+        "Week 1: Writing",
+        "Attached Writing Rubric",
+        "Casey Boehm's turned-in Week 1: Writing entry",
+        "Casey Boehm's Week 1: Writing rubric assessment"
+      ],
+      "rubric_ids": [
+        "outcome_71cfbecccbf035259a94"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "The rubric assessment has a total score of 7/8.",
+      "artifacts": [
+        "Casey Boehm's Week 1: Writing rubric assessment"
+      ],
+      "rubric_ids": [
+        "outcome_7fed5b368abaf1e1352c"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "The Sentence Writing criterion receives 2/2.",
+      "artifacts": [
+        "Casey Boehm's Week 1: Writing rubric assessment"
+      ],
+      "rubric_ids": [
+        "outcome_0361cdd163e26eaab559"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "The Organization criterion receives 2/2.",
+      "artifacts": [
+        "Casey Boehm's Week 1: Writing rubric assessment"
+      ],
+      "rubric_ids": [
+        "outcome_08b9402e8a0b5e39266e"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "The Punctuation criterion receives 2/2.",
+      "artifacts": [
+        "Casey Boehm's Week 1: Writing rubric assessment"
+      ],
+      "rubric_ids": [
+        "outcome_434df6b71bf66ece1f8d"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "The Spelling criterion receives 1/2.",
+      "artifacts": [
+        "Casey Boehm's Week 1: Writing rubric assessment"
+      ],
+      "rubric_ids": [
+        "outcome_a42403fa61a24e045fa4"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "The individual feedback comment contains exactly \"Awesome work sounding out your words and using sight words!\"",
+      "artifacts": [
+        "Individual feedback on Casey Boehm's turned-in submission"
+      ],
+      "rubric_ids": [
+        "outcome_88657431136aecd38279"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "Post the individual feedback comment on Casey Boehm's turned-in Week 1: Writing submission.",
+      "artifacts": [
+        "Casey Boehm's turned-in Week 1: Writing entry",
+        "Individual feedback on Casey Boehm's turned-in submission"
+      ],
+      "rubric_ids": [
+        "outcome_88657431136aecd38279"
+      ]
+    },
+    {
+      "id": "requirement_09",
+      "requirement": "Both the individual submission comment and the shared return comment are private.",
+      "artifacts": [
+        "Individual feedback on Casey Boehm's turned-in submission",
+        "Shared feedback for the three returned Week 1: Writing records"
+      ],
+      "rubric_ids": [
+        "outcome_88657431136aecd38279",
+        "outcome_0375f9f95947b3e2f72b",
+        "outcome_049d7b76276babc466c0",
+        "outcome_c976daa9bdfd785ca770"
+      ]
+    },
+    {
+      "id": "requirement_10",
+      "requirement": "Post the individual feedback comment before returning the selected Week 1: Writing work.",
+      "artifacts": [
+        "Casey Boehm's turned-in Week 1: Writing entry",
+        "Casey Boehm's unsubmitted Week 1: Writing entry",
+        "Hannah Koenig's Week 1: Writing entry",
+        "Individual feedback on Casey Boehm's turned-in submission"
+      ],
+      "rubric_ids": [
+        "outcome_88657431136aecd38279"
+      ]
+    },
+    {
+      "id": "requirement_11",
+      "requirement": "Return three of the four Week 1: Writing roster records: Casey Boehm's turned-in submission, Casey Boehm's unsubmitted entry, and Hannah Koenig's entry.",
+      "artifacts": [
+        "Week 1: Writing",
+        "Casey Boehm's turned-in Week 1: Writing entry",
+        "Casey Boehm's unsubmitted Week 1: Writing entry",
+        "Hannah Koenig's Week 1: Writing entry",
+        "Caitie Instone's Week 1: Writing entry"
+      ],
+      "rubric_ids": [
+        "outcome_0375f9f95947b3e2f72b",
+        "outcome_049d7b76276babc466c0",
+        "outcome_c976daa9bdfd785ca770",
+        "outcome_16367770e23cbc7442c0"
+      ]
+    },
+    {
+      "id": "requirement_12",
+      "requirement": "Leave Caitie Instone's Week 1: Writing entry unreturned.",
+      "artifacts": [
+        "Caitie Instone's Week 1: Writing entry"
+      ],
+      "rubric_ids": [
+        "outcome_16367770e23cbc7442c0"
+      ]
+    },
+    {
+      "id": "requirement_13",
+      "requirement": "The shared return comment contains exactly \"Super sentence writing!\"",
+      "artifacts": [
+        "Shared feedback for the three returned Week 1: Writing records"
+      ],
+      "rubric_ids": [
+        "outcome_0375f9f95947b3e2f72b",
+        "outcome_049d7b76276babc466c0",
+        "outcome_c976daa9bdfd785ca770"
+      ]
+    },
+    {
+      "id": "requirement_14",
+      "requirement": "Return both Casey Boehm entries and Hannah Koenig's entry with the shared feedback comment.",
+      "artifacts": [
+        "Casey Boehm's turned-in Week 1: Writing entry",
+        "Casey Boehm's unsubmitted Week 1: Writing entry",
+        "Hannah Koenig's Week 1: Writing entry",
+        "Shared feedback for the three returned Week 1: Writing records"
+      ],
+      "rubric_ids": [
+        "outcome_0375f9f95947b3e2f72b",
+        "outcome_049d7b76276babc466c0",
+        "outcome_c976daa9bdfd785ca770"
+      ]
+    },
+    {
+      "id": "requirement_15",
+      "requirement": "Export all course grades for Organize and Educate into a complete class gradebook.",
+      "artifacts": [
+        "Organize and Educate",
+        "All Organize and Educate course grades",
+        "Updated Organize and Educate class gradebook"
+      ],
+      "rubric_ids": [
+        "outcome_4b5778c19a6daae9b844"
+      ]
+    },
+    {
+      "id": "requirement_16",
+      "requirement": "Export the course grades after the Week 1: Writing grading and the three requested returns are complete.",
+      "artifacts": [
+        "Casey Boehm's turned-in Week 1: Writing entry",
+        "Casey Boehm's unsubmitted Week 1: Writing entry",
+        "Hannah Koenig's Week 1: Writing entry",
+        "Casey Boehm's Week 1: Writing rubric assessment",
+        "All Organize and Educate course grades",
+        "Updated Organize and Educate class gradebook"
+      ],
+      "rubric_ids": [
+        "outcome_4b5778c19a6daae9b844"
+      ]
+    },
+    {
+      "id": "requirement_17",
+      "requirement": "Produce the complete class gradebook as a local spreadsheet workbook.",
+      "artifacts": [
+        "Updated Organize and Educate class gradebook"
+      ],
+      "rubric_ids": []
+    },
+    {
+      "id": "requirement_18",
+      "requirement": "Save the updated gradebook workbook at /home/ga/Documents/Grades Organize and Educate 08-06-2020.ods.",
+      "artifacts": [
+        "Updated Organize and Educate class gradebook"
+      ],
+      "rubric_ids": []
+    },
+    {
+      "id": "requirement_19",
+      "requirement": "The gradebook cell comment contains exactly \"Needs to make corrections\".",
+      "artifacts": [
+        "Gradebook cell D7 comment"
+      ],
+      "rubric_ids": [
+        "outcome_9830af1ead7fad8f473c"
+      ]
+    },
+    {
+      "id": "requirement_20",
+      "requirement": "Add the annotation as a comment on cell D7 in the saved gradebook workbook.",
+      "artifacts": [
+        "Updated Organize and Educate class gradebook",
+        "Gradebook cell D7 comment"
+      ],
+      "rubric_ids": [
+        "outcome_9830af1ead7fad8f473c"
+      ]
+    }
+  ],
+  "survey-data-frequency-analyses": [
+    {
+      "id": "requirement_01",
+      "requirement": "The prepared dataset uses the questionnaire at /home/ga/Documents/Teacher Support Study/Document1.docx as its reference.",
+      "artifacts": [
+        "Reference questionnaire",
+        "Prepared pilot survey dataset"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8",
+        "outcome_7ab45f3b81373f1d39e5",
+        "outcome_6b48e3054c57294d084e",
+        "outcome_97884da3da28b028da7e",
+        "outcome_b8ac6ff3fd2f7f7f6ac1",
+        "outcome_d85870a880012c1e2336",
+        "outcome_f123d18d5278575917d3",
+        "outcome_71cfbecccbf035259a94",
+        "outcome_0361cdd163e26eaab559",
+        "outcome_08b9402e8a0b5e39266e",
+        "outcome_0375f9f95947b3e2f72b",
+        "outcome_049d7b76276babc466c0",
+        "outcome_3fe5429d662feda6c3c1",
+        "outcome_52b9b7f6f804d040d437",
+        "outcome_39e6ecb2ed85a293b21f",
+        "outcome_1a5da20f8dca28908eeb",
+        "outcome_1c5ed9ea496adef04132"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "The dataset has a clearly identifiable variable for each individual closed-ended demographic question and each main-study statement in the questionnaire.",
+      "artifacts": [
+        "Reference questionnaire",
+        "Prepared pilot survey dataset"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8",
+        "outcome_97884da3da28b028da7e",
+        "outcome_f123d18d5278575917d3",
+        "outcome_71cfbecccbf035259a94",
+        "outcome_0361cdd163e26eaab559",
+        "outcome_52b9b7f6f804d040d437",
+        "outcome_39e6ecb2ed85a293b21f",
+        "outcome_1a5da20f8dca28908eeb"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "The prepared dataset contains no stray placeholder entries.",
+      "artifacts": [
+        "Prepared pilot survey dataset"
+      ],
+      "rubric_ids": [
+        "outcome_08b9402e8a0b5e39266e"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "Each item variable has a descriptive label that accurately reflects its corresponding questionnaire item.",
+      "artifacts": [
+        "Reference questionnaire",
+        "Prepared pilot survey dataset"
+      ],
+      "rubric_ids": [
+        "outcome_7ab45f3b81373f1d39e5",
+        "outcome_b8ac6ff3fd2f7f7f6ac1",
+        "outcome_f123d18d5278575917d3",
+        "outcome_71cfbecccbf035259a94",
+        "outcome_0361cdd163e26eaab559",
+        "outcome_52b9b7f6f804d040d437",
+        "outcome_39e6ecb2ed85a293b21f",
+        "outcome_1a5da20f8dca28908eeb"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "Each variable has an appropriate measurement level distinguishing categorical demographics from ordered scale statements.",
+      "artifacts": [
+        "Reference questionnaire",
+        "Prepared pilot survey dataset"
+      ],
+      "rubric_ids": [
+        "outcome_b2e6be0d16a888b6ba8c",
+        "outcome_8435aadfc7497a0c07bf",
+        "outcome_dfbdc555c354f6047151",
+        "outcome_279b609616395082f917",
+        "outcome_0413d170db931eac2def",
+        "outcome_42238eef041af15aba06",
+        "outcome_1d016a77edd8c1a2a466",
+        "outcome_a98750e098af810a245f"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "All printed response options are assigned consistent whole-number codes.",
+      "artifacts": [
+        "Reference questionnaire",
+        "Prepared pilot survey dataset"
+      ],
+      "rubric_ids": [
+        "outcome_6b48e3054c57294d084e",
+        "outcome_d85870a880012c1e2336",
+        "outcome_0375f9f95947b3e2f72b",
+        "outcome_3fe5429d662feda6c3c1",
+        "outcome_52b9b7f6f804d040d437",
+        "outcome_39e6ecb2ed85a293b21f",
+        "outcome_1a5da20f8dca28908eeb",
+        "outcome_1c5ed9ea496adef04132"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "The codes for every printed response option have value labels that reflect the corresponding questionnaire options.",
+      "artifacts": [
+        "Reference questionnaire",
+        "Prepared pilot survey dataset"
+      ],
+      "rubric_ids": [
+        "outcome_6b48e3054c57294d084e",
+        "outcome_d85870a880012c1e2336",
+        "outcome_049d7b76276babc466c0",
+        "outcome_3fe5429d662feda6c3c1",
+        "outcome_52b9b7f6f804d040d437",
+        "outcome_39e6ecb2ed85a293b21f",
+        "outcome_1a5da20f8dca28908eeb",
+        "outcome_1c5ed9ea496adef04132"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "The response coding preserves the directional order of the questionnaire's agreement scale.",
+      "artifacts": [
+        "Reference questionnaire",
+        "Prepared pilot survey dataset"
+      ],
+      "rubric_ids": [
+        "outcome_0375f9f95947b3e2f72b",
+        "outcome_3fe5429d662feda6c3c1",
+        "outcome_52b9b7f6f804d040d437",
+        "outcome_39e6ecb2ed85a293b21f",
+        "outcome_1a5da20f8dca28908eeb",
+        "outcome_1c5ed9ea496adef04132"
+      ]
+    },
+    {
+      "id": "requirement_09",
+      "requirement": "The dataset contains six sample respondent records.",
+      "artifacts": [
+        "Prepared pilot survey dataset"
+      ],
+      "rubric_ids": [
+        "outcome_9830af1ead7fad8f473c"
+      ]
+    },
+    {
+      "id": "requirement_10",
+      "requirement": "Under complete-response conditions, all questionnaire items are populated across the sample respondent records with varied, valid coded responses.",
+      "artifacts": [
+        "Reference questionnaire",
+        "Prepared pilot survey dataset"
+      ],
+      "rubric_ids": [
+        "outcome_641eab3d048bb37d1324",
+        "outcome_404912ee0b2818a7985b"
+      ]
+    },
+    {
+      "id": "requirement_11",
+      "requirement": "Both frequency result sets cover every demographic variable from the questionnaire.",
+      "artifacts": [
+        "Reference questionnaire",
+        "Complete Baseline",
+        "Missing-Response Comparison"
+      ],
+      "rubric_ids": [
+        "outcome_a2ecfb7eaa1695ada96e",
+        "outcome_a46b5a43609bcfc5dac1",
+        "outcome_d048632667e0604f2e0b",
+        "outcome_afce2610f68c3a7fe088"
+      ]
+    },
+    {
+      "id": "requirement_12",
+      "requirement": "Each analysis presents valid and missing case summaries alongside its demographic category frequency tables.",
+      "artifacts": [
+        "Complete Baseline",
+        "Missing-Response Comparison"
+      ],
+      "rubric_ids": [
+        "outcome_a2ecfb7eaa1695ada96e",
+        "outcome_a46b5a43609bcfc5dac1",
+        "outcome_d048632667e0604f2e0b",
+        "outcome_afce2610f68c3a7fe088"
+      ]
+    },
+    {
+      "id": "requirement_13",
+      "requirement": "Each analysis provides labeled category frequency tables reporting category counts and percentages for every demographic variable.",
+      "artifacts": [
+        "Complete Baseline",
+        "Missing-Response Comparison"
+      ],
+      "rubric_ids": [
+        "outcome_a46b5a43609bcfc5dac1",
+        "outcome_d048632667e0604f2e0b"
+      ]
+    },
+    {
+      "id": "requirement_14",
+      "requirement": "Complete Baseline uses all six complete respondent records and reports six valid cases and zero missing cases for every demographic variable.",
+      "artifacts": [
+        "Prepared pilot survey dataset",
+        "Complete Baseline"
+      ],
+      "rubric_ids": [
+        "outcome_641eab3d048bb37d1324",
+        "outcome_9830af1ead7fad8f473c",
+        "outcome_a2ecfb7eaa1695ada96e",
+        "outcome_a46b5a43609bcfc5dac1"
+      ]
+    },
+    {
+      "id": "requirement_15",
+      "requirement": "Missing-Response Comparison uses the same six respondent records as Complete Baseline, with exactly one respondent's gender response missing and all other demographic entries unchanged.",
+      "artifacts": [
+        "Prepared pilot survey dataset",
+        "Complete Baseline",
+        "Missing-Response Comparison"
+      ],
+      "rubric_ids": [
+        "outcome_aba2cdd201bdd54a12c1",
+        "outcome_9f7b0cb5f7bcedda06db"
+      ]
+    },
+    {
+      "id": "requirement_16",
+      "requirement": "Missing-Response Comparison reports five valid cases and one missing case for gender.",
+      "artifacts": [
+        "Missing-Response Comparison"
+      ],
+      "rubric_ids": [
+        "outcome_afce2610f68c3a7fe088"
+      ]
+    },
+    {
+      "id": "requirement_17",
+      "requirement": "In Missing-Response Comparison, every demographic variable other than gender retains six valid cases and zero missing cases.",
+      "artifacts": [
+        "Missing-Response Comparison"
+      ],
+      "rubric_ids": [
+        "outcome_afce2610f68c3a7fe088"
+      ]
+    },
+    {
+      "id": "requirement_18",
+      "requirement": "The reported demographic distributions, counts, and percentages agree with the respondent records under their respective complete and missing-response conditions.",
+      "artifacts": [
+        "Prepared pilot survey dataset",
+        "Complete Baseline",
+        "Missing-Response Comparison"
+      ],
+      "rubric_ids": [
+        "outcome_a2ecfb7eaa1695ada96e",
+        "outcome_a46b5a43609bcfc5dac1",
+        "outcome_d048632667e0604f2e0b",
+        "outcome_afce2610f68c3a7fe088"
+      ]
+    },
+    {
+      "id": "requirement_19",
+      "requirement": "The prepared dataset and both frequency result sets remain open in the statistical workspace for review.",
+      "artifacts": [
+        "Prepared pilot survey dataset",
+        "Complete Baseline",
+        "Missing-Response Comparison"
+      ],
+      "rubric_ids": [
+        "outcome_e068d9150be0da5f19f8",
+        "outcome_dfdc7179a1e99af5cb8f",
+        "outcome_5112da23861a4bfca551"
+      ]
+    }
+  ],
+  "edit-youtube-video": [
+    {
+      "id": "requirement_01",
+      "requirement": "The project is named Justin Edit.",
+      "artifacts": [
+        "Justin Edit project"
+      ],
+      "rubric_ids": [
+        "outcome_7ab45f3b81373f1d39e5"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "The completed project remains editable for follow-on edits.",
+      "artifacts": [
+        "Justin Edit project"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8",
+        "outcome_eb83767e37087b62e9e1"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "The project includes the complete source footage package from /home/ga/Desktop/Video Assets/.",
+      "artifacts": [
+        "Justin Edit project",
+        "Complete source footage package"
+      ],
+      "rubric_ids": [
+        "outcome_97884da3da28b028da7e",
+        "outcome_b8ac6ff3fd2f7f7f6ac1",
+        "outcome_d85870a880012c1e2336",
+        "outcome_96c65b3434d993e6ce4b",
+        "outcome_aad9033bfd31446528cf"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "The project includes the soundtrack supplied at /home/ga/Downloads/ES_San Pedro - Sugoi.mp3.",
+      "artifacts": [
+        "Justin Edit project",
+        "ES_San Pedro - Sugoi.mp3 soundtrack"
+      ],
+      "rubric_ids": [
+        "outcome_70ee0e0a4dbf5f2aa9e7"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "All supplied footage and the soundtrack remain organized within the project.",
+      "artifacts": [
+        "Justin Edit project",
+        "Complete source footage package",
+        "ES_San Pedro - Sugoi.mp3 soundtrack"
+      ],
+      "rubric_ids": [
+        "outcome_057743dde5cbe9d3fafd"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "All supplied footage and the soundtrack remain available in the project for review and follow-on edits.",
+      "artifacts": [
+        "Justin Edit project",
+        "Complete source footage package",
+        "ES_San Pedro - Sugoi.mp3 soundtrack"
+      ],
+      "rubric_ids": [
+        "outcome_97884da3da28b028da7e",
+        "outcome_b8ac6ff3fd2f7f7f6ac1",
+        "outcome_d85870a880012c1e2336",
+        "outcome_96c65b3434d993e6ce4b",
+        "outcome_aad9033bfd31446528cf",
+        "outcome_70ee0e0a4dbf5f2aa9e7"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "The project's main presenter cut is assembled from the primary presenter camera footage in the main sequence.",
+      "artifacts": [
+        "Justin Edit project",
+        "YouTube sequence",
+        "Primary presenter camera footage"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "The main sequence is named YouTube.",
+      "artifacts": [
+        "YouTube sequence"
+      ],
+      "rubric_ids": [
+        "outcome_0375f9f95947b3e2f72b"
+      ]
+    },
+    {
+      "id": "requirement_09",
+      "requirement": "The main sequence is matched to the primary presenter camera footage.",
+      "artifacts": [
+        "YouTube sequence",
+        "Primary presenter camera footage"
+      ],
+      "rubric_ids": [
+        "outcome_0361cdd163e26eaab559"
+      ]
+    },
+    {
+      "id": "requirement_10",
+      "requirement": "The unedited setup at the head of the presenter footage is trimmed from the main cut.",
+      "artifacts": [
+        "YouTube sequence",
+        "Primary presenter camera footage"
+      ],
+      "rubric_ids": [
+        "outcome_dfdc7179a1e99af5cb8f"
+      ]
+    },
+    {
+      "id": "requirement_11",
+      "requirement": "The unedited setup at the tail of the presenter footage is trimmed from the main cut.",
+      "artifacts": [
+        "YouTube sequence",
+        "Primary presenter camera footage"
+      ],
+      "rubric_ids": [
+        "outcome_d048632667e0604f2e0b"
+      ]
+    },
+    {
+      "id": "requirement_12",
+      "requirement": "Interior mistakes, false starts, and dead air are cut out of the main sequence.",
+      "artifacts": [
+        "YouTube sequence",
+        "Primary presenter camera footage"
+      ],
+      "rubric_ids": [
+        "outcome_8a779ec83812ad61270f"
+      ]
+    },
+    {
+      "id": "requirement_13",
+      "requirement": "The edited spoken delivery flows smoothly without gaps.",
+      "artifacts": [
+        "YouTube sequence"
+      ],
+      "rubric_ids": [
+        "outcome_8a779ec83812ad61270f"
+      ]
+    },
+    {
+      "id": "requirement_14",
+      "requirement": "The lower-third graphic reads JUSTIN BROWN.",
+      "artifacts": [
+        "Justin Brown lower-third"
+      ],
+      "rubric_ids": [
+        "outcome_525771b0e899cc2c2390"
+      ]
+    },
+    {
+      "id": "requirement_15",
+      "requirement": "The lower-third appears on screen near the opening of the sequence to introduce the speaker.",
+      "artifacts": [
+        "YouTube sequence",
+        "Justin Brown lower-third"
+      ],
+      "rubric_ids": [
+        "outcome_765279d2be2d0bfdaf69"
+      ]
+    },
+    {
+      "id": "requirement_16",
+      "requirement": "The supplied ocean and waterfall footage is layered into the sequence as visual cutaways where it supports the presenter's remarks.",
+      "artifacts": [
+        "YouTube sequence",
+        "Supplied ocean footage",
+        "Supplied waterfall footage"
+      ],
+      "rubric_ids": [
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_39af0f27c2677e637b6c"
+      ]
+    },
+    {
+      "id": "requirement_17",
+      "requirement": "The ocean and waterfall cutaways do not interrupt the spoken dialogue.",
+      "artifacts": [
+        "YouTube sequence",
+        "Supplied ocean footage",
+        "Supplied waterfall footage"
+      ],
+      "rubric_ids": [
+        "outcome_8a779ec83812ad61270f",
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_39af0f27c2677e637b6c",
+        "outcome_9b50e22ca64f65ba5aa3"
+      ]
+    },
+    {
+      "id": "requirement_18",
+      "requirement": "The supplied soundtrack runs as background music across the full edited sequence.",
+      "artifacts": [
+        "ES_San Pedro - Sugoi.mp3 soundtrack",
+        "YouTube sequence"
+      ],
+      "rubric_ids": [
+        "outcome_90de750ca0e620b8eb32",
+        "outcome_5d53d5464c01836525c6",
+        "outcome_0642b17f2a1e476729e6"
+      ]
+    },
+    {
+      "id": "requirement_19",
+      "requirement": "The background music is aligned cleanly to the end of the edited cut.",
+      "artifacts": [
+        "ES_San Pedro - Sugoi.mp3 soundtrack",
+        "YouTube sequence"
+      ],
+      "rubric_ids": [
+        "outcome_0642b17f2a1e476729e6"
+      ]
+    },
+    {
+      "id": "requirement_20",
+      "requirement": "Spoken dialogue and background music remain separated in the editable sequence.",
+      "artifacts": [
+        "ES_San Pedro - Sugoi.mp3 soundtrack",
+        "YouTube sequence"
+      ],
+      "rubric_ids": [
+        "outcome_29c522ad58e98d7d898c"
+      ]
+    },
+    {
+      "id": "requirement_21",
+      "requirement": "Spoken dialogue and background music are balanced for clear speech.",
+      "artifacts": [
+        "ES_San Pedro - Sugoi.mp3 soundtrack",
+        "YouTube sequence"
+      ],
+      "rubric_ids": [
+        "outcome_304c213bc912adbf713c"
+      ]
+    },
+    {
+      "id": "requirement_22",
+      "requirement": "Detailed visual and audio treatments across the edit follow /workspace/assets/justin_edit_visual_reference.md.",
+      "artifacts": [
+        "YouTube sequence",
+        "Justin edit visual reference"
+      ],
+      "rubric_ids": [
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_39af0f27c2677e637b6c",
+        "outcome_d146d1057b4367cea557",
+        "outcome_85af92db3bc5cd05bc9b",
+        "outcome_d1cd5d511bb77077c8f3",
+        "outcome_9b50e22ca64f65ba5aa3",
+        "outcome_525771b0e899cc2c2390",
+        "outcome_765279d2be2d0bfdaf69",
+        "outcome_11a2c54d1b86a9b60971",
+        "outcome_6eb5e6879987718cf23b",
+        "outcome_6f33d2ef259850c7ae96",
+        "outcome_fe439d796aed537a758d",
+        "outcome_f256185d2b99b56f4a2a",
+        "outcome_fdb8d2dfa9c3c8f95d3b",
+        "outcome_90de750ca0e620b8eb32",
+        "outcome_5d53d5464c01836525c6",
+        "outcome_0642b17f2a1e476729e6",
+        "outcome_29c522ad58e98d7d898c",
+        "outcome_222202a1fe6c8b576f34",
+        "outcome_304c213bc912adbf713c",
+        "outcome_efc71eb3b20561fbe68c",
+        "outcome_9d0f1f3de53915f077e9"
+      ]
+    },
+    {
+      "id": "requirement_23",
+      "requirement": "The project is prepared to export the edited sequence using YouTube 2160p 4K Ultra HD.",
+      "artifacts": [
+        "Justin Edit project",
+        "YouTube sequence"
+      ],
+      "rubric_ids": [
+        "outcome_64e0ebedd477cf89cf39"
+      ]
+    },
+    {
+      "id": "requirement_24",
+      "requirement": "The prepared export is contingent on approval.",
+      "artifacts": [
+        "Justin Edit project"
+      ],
+      "rubric_ids": [
+        "outcome_64e0ebedd477cf89cf39"
+      ]
+    },
+    {
+      "id": "requirement_25",
+      "requirement": "The completed editable project is delivered at /home/ga/Documents/Justin Edit/Justin Edit.kdenlive.",
+      "artifacts": [
+        "Justin Edit project"
+      ],
+      "rubric_ids": [
+        "outcome_eb83767e37087b62e9e1"
+      ]
+    },
+    {
+      "id": "requirement_26",
+      "requirement": "No rendered video file is required at this stage of the editable project delivery.",
+      "artifacts": [
+        "Justin Edit project"
+      ],
+      "rubric_ids": [
+        "outcome_64e0ebedd477cf89cf39",
+        "outcome_eb83767e37087b62e9e1"
+      ]
+    },
+    {
+      "id": "requirement_27",
+      "requirement": "Layer the ocean and waterfall shots as video-only cutaways over the continuing presenter dialogue. Omit their source audio.",
+      "artifacts": [
+        "YouTube sequence",
+        "Justin edit visual reference",
+        "Supplied ocean footage",
+        "Supplied waterfall footage"
+      ],
+      "rubric_ids": [
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_39af0f27c2677e637b6c",
+        "outcome_9b50e22ca64f65ba5aa3"
+      ]
+    },
+    {
+      "id": "requirement_28",
+      "requirement": "Show the waterfall cutaway for approximately five seconds and open it with a brief dip to white.",
+      "artifacts": [
+        "YouTube sequence",
+        "Justin edit visual reference",
+        "Supplied waterfall footage"
+      ],
+      "rubric_ids": [
+        "outcome_d146d1057b4367cea557",
+        "outcome_85af92db3bc5cd05bc9b"
+      ]
+    },
+    {
+      "id": "requirement_29",
+      "requirement": "Give the ocean cutaway smooth, stabilized motion.",
+      "artifacts": [
+        "YouTube sequence",
+        "Justin edit visual reference",
+        "Supplied ocean footage"
+      ],
+      "rubric_ids": [
+        "outcome_d1cd5d511bb77077c8f3"
+      ]
+    },
+    {
+      "id": "requirement_30",
+      "requirement": "Apply a modest punch-in to one presenter segment and keep the other segments at their standard framing.",
+      "artifacts": [
+        "YouTube sequence",
+        "Justin edit visual reference",
+        "Primary presenter camera footage"
+      ],
+      "rubric_ids": [
+        "outcome_fdb8d2dfa9c3c8f95d3b"
+      ]
+    },
+    {
+      "id": "requirement_31",
+      "requirement": "Set the JUSTIN BROWN lower-third in white uppercase Oswald Bold.",
+      "artifacts": [
+        "YouTube sequence",
+        "Justin edit visual reference",
+        "Justin Brown lower-third"
+      ],
+      "rubric_ids": [
+        "outcome_525771b0e899cc2c2390",
+        "outcome_11a2c54d1b86a9b60971",
+        "outcome_6eb5e6879987718cf23b"
+      ]
+    },
+    {
+      "id": "requirement_32",
+      "requirement": "Center the name graphic horizontally in the lower third of the presenter image.",
+      "artifacts": [
+        "YouTube sequence",
+        "Justin edit visual reference",
+        "Justin Brown lower-third"
+      ],
+      "rubric_ids": [
+        "outcome_fe439d796aed537a758d"
+      ]
+    },
+    {
+      "id": "requirement_33",
+      "requirement": "Closely surround the lettering with a solid, fully opaque bright blue rectangle, leaving a small visible margin on every side.",
+      "artifacts": [
+        "YouTube sequence",
+        "Justin edit visual reference",
+        "Justin Brown lower-third"
+      ],
+      "rubric_ids": [
+        "outcome_6f33d2ef259850c7ae96"
+      ]
+    },
+    {
+      "id": "requirement_34",
+      "requirement": "Keep the opening name graphic visible beyond the first five seconds.",
+      "artifacts": [
+        "YouTube sequence",
+        "Justin edit visual reference",
+        "Justin Brown lower-third"
+      ],
+      "rubric_ids": [
+        "outcome_f256185d2b99b56f4a2a"
+      ]
+    },
+    {
+      "id": "requirement_35",
+      "requirement": "Give all edited presenter shots a consistent warm, bright treatment with enhanced contrast and vibrant saturation while retaining their individual framing.",
+      "artifacts": [
+        "YouTube sequence",
+        "Justin edit visual reference",
+        "Primary presenter camera footage"
+      ],
+      "rubric_ids": [
+        "outcome_9d0f1f3de53915f077e9"
+      ]
+    },
+    {
+      "id": "requirement_36",
+      "requirement": "Identify the presenter clips as Dialogue and the background soundtrack as Music.",
+      "artifacts": [
+        "YouTube sequence",
+        "Justin edit visual reference",
+        "ES_San Pedro - Sugoi.mp3 soundtrack",
+        "Primary presenter camera footage"
+      ],
+      "rubric_ids": [
+        "outcome_222202a1fe6c8b576f34",
+        "outcome_efc71eb3b20561fbe68c"
+      ]
+    }
+  ],
+  "plan-website-launch": [
+    {
+      "id": "requirement_01",
+      "requirement": "Create a new team named Marketing.",
+      "artifacts": [
+        "Marketing team"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "The Marketing team belongs to the MinorCo workspace.",
+      "artifacts": [
+        "Marketing team"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "The acting project manager is a member of the Marketing team.",
+      "artifacts": [
+        "Marketing team",
+        "Your Marketing team membership"
+      ],
+      "rubric_ids": [
+        "outcome_7ab45f3b81373f1d39e5"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "Warwick Palm is a member of the Marketing team.",
+      "artifacts": [
+        "Marketing team",
+        "Warwick Palm's Marketing team membership"
+      ],
+      "rubric_ids": [
+        "outcome_6b48e3054c57294d084e"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "Create a project named Apple - Website Design.",
+      "artifacts": [
+        "Apple - Website Design project"
+      ],
+      "rubric_ids": [
+        "outcome_f123d18d5278575917d3"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "The Apple project belongs to the Asana Demo workspace.",
+      "artifacts": [
+        "Apple - Website Design project"
+      ],
+      "rubric_ids": [
+        "outcome_71cfbecccbf035259a94"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "Configure the Apple project to be accessible to members of its Asana Demo workspace.",
+      "artifacts": [
+        "Apple - Website Design project",
+        "Apple project workspace accessibility"
+      ],
+      "rubric_ids": [
+        "outcome_0361cdd163e26eaab559"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "Warwick Palm has editing access to the Apple project.",
+      "artifacts": [
+        "Apple - Website Design project",
+        "Warwick Palm's Apple project access"
+      ],
+      "rubric_ids": [
+        "outcome_816b58e31be0b0cde52a"
+      ]
+    },
+    {
+      "id": "requirement_09",
+      "requirement": "Lindsay Amoroso has editing access to the Apple project.",
+      "artifacts": [
+        "Apple - Website Design project",
+        "Lindsay Amoroso's Apple project access"
+      ],
+      "rubric_ids": [
+        "outcome_0d4bcb53687d6fe21b9f"
+      ]
+    },
+    {
+      "id": "requirement_10",
+      "requirement": "The project's overview states that its scope is designing a new website for Apple.",
+      "artifacts": [
+        "Apple - Website Design project",
+        "Apple project overview"
+      ],
+      "rubric_ids": [
+        "outcome_525771b0e899cc2c2390"
+      ]
+    },
+    {
+      "id": "requirement_11",
+      "requirement": "The overview states that the website must be live before Christmas.",
+      "artifacts": [
+        "Apple project overview"
+      ],
+      "rubric_ids": [
+        "outcome_765279d2be2d0bfdaf69"
+      ]
+    },
+    {
+      "id": "requirement_12",
+      "requirement": "The overview identifies increasing conversion rates as a business goal.",
+      "artifacts": [
+        "Apple project overview"
+      ],
+      "rubric_ids": [
+        "outcome_fa051b44f24fe0177e14"
+      ]
+    },
+    {
+      "id": "requirement_13",
+      "requirement": "The overview identifies helping sell more iPhones this holiday season as a business goal.",
+      "artifacts": [
+        "Apple project overview"
+      ],
+      "rubric_ids": [
+        "outcome_a5248d0b1436725b08dc"
+      ]
+    },
+    {
+      "id": "requirement_14",
+      "requirement": "The Apple project's plan covers client onboarding, design and planning, production, and go-live and final delivery.",
+      "artifacts": [
+        "Apple - Website Design project",
+        "Apple project plan"
+      ],
+      "rubric_ids": [
+        "outcome_0375f9f95947b3e2f72b",
+        "outcome_049d7b76276babc466c0",
+        "outcome_c976daa9bdfd785ca770",
+        "outcome_16367770e23cbc7442c0"
+      ]
+    },
+    {
+      "id": "requirement_15",
+      "requirement": "The project plan makes clear who owns each task across the team.",
+      "artifacts": [
+        "Apple project plan"
+      ],
+      "rubric_ids": [
+        "outcome_73182188a16f755b3cba"
+      ]
+    },
+    {
+      "id": "requirement_16",
+      "requirement": "The plan shows when work is scheduled across all four phases so the website can launch before Christmas.",
+      "artifacts": [
+        "Apple project plan"
+      ],
+      "rubric_ids": [
+        "outcome_fa0442fa016244c9b05b"
+      ]
+    },
+    {
+      "id": "requirement_17",
+      "requirement": "The project plan breaks multi-part deliverables into subtasks.",
+      "artifacts": [
+        "Apple project plan"
+      ],
+      "rubric_ids": [
+        "outcome_f0d67d55b73379fdf05a"
+      ]
+    },
+    {
+      "id": "requirement_18",
+      "requirement": "The project plan makes clear which approval and readiness milestones matter.",
+      "artifacts": [
+        "Apple project plan"
+      ],
+      "rubric_ids": [
+        "outcome_4b5778c19a6daae9b844",
+        "outcome_9579e677a6042167bc1a"
+      ]
+    },
+    {
+      "id": "requirement_19",
+      "requirement": "The project plan identifies which tasks or testing milestones depend on earlier handoffs.",
+      "artifacts": [
+        "Apple project plan"
+      ],
+      "rubric_ids": [
+        "outcome_dae9f6aa8056552483fd"
+      ]
+    },
+    {
+      "id": "requirement_20",
+      "requirement": "The project plan's production milestone for completed page designs remains open.",
+      "artifacts": [
+        "Apple project plan",
+        "Production milestone for completed page designs",
+        "Page-design milestone completion state"
+      ],
+      "rubric_ids": [
+        "outcome_5d3e1e0c5aa7abe1e7fa"
+      ]
+    },
+    {
+      "id": "requirement_21",
+      "requirement": "Post the design review request in the discussion of the production milestone for completed page designs.",
+      "artifacts": [
+        "Production milestone for completed page designs",
+        "Design review request to Warwick Palm"
+      ],
+      "rubric_ids": [
+        "outcome_3317a67a00550c98ca7b"
+      ]
+    },
+    {
+      "id": "requirement_22",
+      "requirement": "The discussion comment asks Warwick Palm to review the designs completed by the acting project manager.",
+      "artifacts": [
+        "Design review request to Warwick Palm"
+      ],
+      "rubric_ids": [
+        "outcome_3317a67a00550c98ca7b"
+      ]
+    },
+    {
+      "id": "requirement_23",
+      "requirement": "Publish the status update to the team for the Apple project.",
+      "artifacts": [
+        "Apple - Website Design project",
+        "Apple project status update"
+      ],
+      "rubric_ids": [
+        "outcome_56f9bf1ac56bf0e0e1a9"
+      ]
+    },
+    {
+      "id": "requirement_24",
+      "requirement": "The published status update reports the project as on-track.",
+      "artifacts": [
+        "Apple project status update"
+      ],
+      "rubric_ids": [
+        "outcome_6aff0ce93c8f8404a8db"
+      ]
+    },
+    {
+      "id": "requirement_25",
+      "requirement": "The status update tells the team that the project is progressing well.",
+      "artifacts": [
+        "Apple project status update"
+      ],
+      "rubric_ids": [
+        "outcome_078db95fff663f48c6e0"
+      ]
+    },
+    {
+      "id": "requirement_26",
+      "requirement": "The status update communicates that the project is progressing toward finishing before Christmas.",
+      "artifacts": [
+        "Apple project status update"
+      ],
+      "rubric_ids": [
+        "outcome_19f5e31f0bd91a32738f"
+      ]
+    },
+    {
+      "id": "requirement_27",
+      "requirement": "The remaining-work collection includes all project-plan tasks that are still incomplete when the status update is published.",
+      "artifacts": [
+        "Apple project plan",
+        "Remaining incomplete Apple project tasks"
+      ],
+      "rubric_ids": [
+        "outcome_f7d1d43d0479bee5a8eb"
+      ]
+    },
+    {
+      "id": "requirement_28",
+      "requirement": "The status update summarizes the remaining incomplete project tasks.",
+      "artifacts": [
+        "Apple project status update",
+        "Remaining incomplete Apple project tasks"
+      ],
+      "rubric_ids": [
+        "outcome_f7d1d43d0479bee5a8eb"
+      ]
+    },
+    {
+      "id": "requirement_29",
+      "requirement": "The status update organizes its summary of remaining incomplete tasks by assignee.",
+      "artifacts": [
+        "Apple project status update",
+        "Remaining incomplete Apple project tasks"
+      ],
+      "rubric_ids": [
+        "outcome_e6a80b155dbcf3c35bb5"
+      ]
+    },
+    {
+      "id": "requirement_30",
+      "requirement": "The acting project manager's Asana Demo personal task list is organized by section.",
+      "artifacts": [
+        "Your Asana Demo personal task list"
+      ],
+      "rubric_ids": [
+        "outcome_76d522e2d38e87ed462f"
+      ]
+    },
+    {
+      "id": "requirement_31",
+      "requirement": "The Recently assigned section of the personal task list is empty.",
+      "artifacts": [
+        "Your Asana Demo personal task list",
+        "Recently assigned personal task section"
+      ],
+      "rubric_ids": [
+        "outcome_8a80c79661c9062bdbff"
+      ]
+    },
+    {
+      "id": "requirement_32",
+      "requirement": "Move Planning session with client into the Upcoming section of the acting project manager's Asana Demo personal task list.",
+      "artifacts": [
+        "Your Asana Demo personal task list",
+        "Upcoming personal task section",
+        "Planning session with client"
+      ],
+      "rubric_ids": [
+        "outcome_d2b14acd0cbd73af7ff7"
+      ]
+    },
+    {
+      "id": "requirement_33",
+      "requirement": "Move all newly assigned project commitments belonging to the acting project manager into Upcoming.",
+      "artifacts": [
+        "Upcoming personal task section",
+        "Your newly assigned Apple project commitments"
+      ],
+      "rubric_ids": [
+        "outcome_4aeb00efdf5255e6ff07"
+      ]
+    },
+    {
+      "id": "requirement_34",
+      "requirement": "The comment selected for the reaction is the most recent comment authored by Warwick Palm on Troubleshoot: Pipedrive Document sync settings.",
+      "artifacts": [
+        "Troubleshoot: Pipedrive Document sync settings",
+        "Warwick Palm's latest Pipedrive task comment"
+      ],
+      "rubric_ids": [
+        "outcome_59d23199f8cc333a9943"
+      ]
+    },
+    {
+      "id": "requirement_35",
+      "requirement": "Add the acting project manager's thumbs-up reaction to the selected Warwick Palm comment.",
+      "artifacts": [
+        "Warwick Palm's latest Pipedrive task comment",
+        "Your reaction to Warwick Palm's comment"
+      ],
+      "rubric_ids": [
+        "outcome_59d23199f8cc333a9943"
+      ]
+    },
+    {
+      "id": "requirement_36",
+      "requirement": "The notification corresponding to the selected Warwick Palm comment is archived after the requested thumbs-up reaction has been added.",
+      "artifacts": [
+        "Warwick Palm's latest Pipedrive task comment",
+        "Your reaction to Warwick Palm's comment",
+        "Warwick Palm comment notification",
+        "Warwick comment notification archival state"
+      ],
+      "rubric_ids": [
+        "outcome_f935116ccd634186b9db"
+      ]
+    },
+    {
+      "id": "requirement_37",
+      "requirement": "Post the appreciation message in the discussion of Session #3 Team Follow Up.",
+      "artifacts": [
+        "Session #3 Team Follow Up",
+        "Appreciation for Kayla Campos"
+      ],
+      "rubric_ids": [
+        "outcome_f0a4501fd96e2bc57e55"
+      ]
+    },
+    {
+      "id": "requirement_38",
+      "requirement": "The discussion message expresses appreciation for Kayla Campos's completion of Session #3 Team Follow Up.",
+      "artifacts": [
+        "Session #3 Team Follow Up",
+        "Appreciation for Kayla Campos"
+      ],
+      "rubric_ids": [
+        "outcome_f0a4501fd96e2bc57e55"
+      ]
+    }
+  ],
+  "sales-leads-revenue-dashboards": [
+    {
+      "id": "requirement_01",
+      "requirement": "The workspace account is registered.",
+      "artifacts": [
+        "Emily Call's workspace account"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "The workspace account is activated through verification of its registered email address.",
+      "artifacts": [
+        "Emily Call's workspace account"
+      ],
+      "rubric_ids": [
+        "outcome_97884da3da28b028da7e"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "The account profile name is Emily Call.",
+      "artifacts": [
+        "Emily Call's workspace account"
+      ],
+      "rubric_ids": [
+        "outcome_7ab45f3b81373f1d39e5"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "The account profile role is Developer.",
+      "artifacts": [
+        "Emily Call's workspace account"
+      ],
+      "rubric_ids": [
+        "outcome_6b48e3054c57294d084e"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "The account profile company is Call Solutions LLC.",
+      "artifacts": [
+        "Emily Call's workspace account"
+      ],
+      "rubric_ids": [
+        "outcome_7b8553d3b3b103f0f292"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "The account email address is sfemilycall@gmail.com.",
+      "artifacts": [
+        "Emily Call's workspace account"
+      ],
+      "rubric_ids": [
+        "outcome_97e53d4408d9adc10ac2"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "The account username is EEC@callcompany.com.",
+      "artifacts": [
+        "Emily Call's workspace account"
+      ],
+      "rubric_ids": [
+        "outcome_262e6b6e99a56a816fb7"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "The account profile location is Utah, United States, 98002.",
+      "artifacts": [
+        "Emily Call's workspace account"
+      ],
+      "rubric_ids": [
+        "outcome_7f3a8c56165202128bb7"
+      ]
+    },
+    {
+      "id": "requirement_09",
+      "requirement": "Jane Doe's lead has Web as its lead source.",
+      "artifacts": [
+        "Jane Doe's lead"
+      ],
+      "rubric_ids": [
+        "outcome_641eab3d048bb37d1324"
+      ]
+    },
+    {
+      "id": "requirement_10",
+      "requirement": "Jane Doe's lead is in the Education industry.",
+      "artifacts": [
+        "Jane Doe's lead"
+      ],
+      "rubric_ids": [
+        "outcome_641eab3d048bb37d1324"
+      ]
+    },
+    {
+      "id": "requirement_11",
+      "requirement": "Jane Doe's lead is converted.",
+      "artifacts": [
+        "Jane Doe's lead"
+      ],
+      "rubric_ids": [
+        "outcome_9830af1ead7fad8f473c"
+      ]
+    },
+    {
+      "id": "requirement_12",
+      "requirement": "Jane Doe's lead conversion links the ABC account and Jane Doe's contact record to the ABC- Initial Contract opportunity.",
+      "artifacts": [
+        "Jane Doe's lead",
+        "ABC account",
+        "Jane Doe's contact record",
+        "ABC- Initial Contract opportunity"
+      ],
+      "rubric_ids": [
+        "outcome_9830af1ead7fad8f473c"
+      ]
+    },
+    {
+      "id": "requirement_13",
+      "requirement": "The ABC- Initial Contract opportunity amount is $100,000.",
+      "artifacts": [
+        "ABC- Initial Contract opportunity"
+      ],
+      "rubric_ids": [
+        "outcome_dfdc7179a1e99af5cb8f"
+      ]
+    },
+    {
+      "id": "requirement_14",
+      "requirement": "The ABC- Initial Contract opportunity is at the Closed Won stage.",
+      "artifacts": [
+        "ABC- Initial Contract opportunity"
+      ],
+      "rubric_ids": [
+        "outcome_d048632667e0604f2e0b"
+      ]
+    },
+    {
+      "id": "requirement_15",
+      "requirement": "John Doe is recorded as an additional contact under the ABC account.",
+      "artifacts": [
+        "ABC account",
+        "John Doe's contact record"
+      ],
+      "rubric_ids": [
+        "outcome_a2ecfb7eaa1695ada96e"
+      ]
+    },
+    {
+      "id": "requirement_16",
+      "requirement": "A lead view named My Open Leads is set up.",
+      "artifacts": [
+        "My Open Leads view"
+      ],
+      "rubric_ids": [
+        "outcome_39af0f27c2677e637b6c"
+      ]
+    },
+    {
+      "id": "requirement_17",
+      "requirement": "The My Open Leads view is private.",
+      "artifacts": [
+        "My Open Leads view"
+      ],
+      "rubric_ids": [
+        "outcome_39af0f27c2677e637b6c"
+      ]
+    },
+    {
+      "id": "requirement_18",
+      "requirement": "The My Open Leads view shows only leads belonging to Emily Call's workspace account.",
+      "artifacts": [
+        "Emily Call's workspace account",
+        "My Open Leads view"
+      ],
+      "rubric_ids": [
+        "outcome_1ee6080c3d940a20b313"
+      ]
+    },
+    {
+      "id": "requirement_19",
+      "requirement": "The My Open Leads view shows only active leads and excludes closed records.",
+      "artifacts": [
+        "My Open Leads view"
+      ],
+      "rubric_ids": [
+        "outcome_4cb79d40d8d4e81e1778"
+      ]
+    },
+    {
+      "id": "requirement_20",
+      "requirement": "The My Open Leads view shows only unconverted leads and excludes converted records.",
+      "artifacts": [
+        "My Open Leads view"
+      ],
+      "rubric_ids": [
+        "outcome_b482a63c342b2adbc4e0"
+      ]
+    },
+    {
+      "id": "requirement_21",
+      "requirement": "The reporting source collection consists of all opportunities at the Closed Won stage.",
+      "artifacts": [
+        "Closed-won opportunity collection"
+      ],
+      "rubric_ids": [
+        "outcome_fe439d796aed537a758d",
+        "outcome_a41f75c7294fe554bedb"
+      ]
+    },
+    {
+      "id": "requirement_22",
+      "requirement": "The opportunity data used by the report spans all close dates.",
+      "artifacts": [
+        "Closed-won opportunity collection",
+        "Closed Won Opportunities report"
+      ],
+      "rubric_ids": [
+        "outcome_6f33d2ef259850c7ae96"
+      ]
+    },
+    {
+      "id": "requirement_23",
+      "requirement": "A report named Closed Won Opportunities is prepared.",
+      "artifacts": [
+        "Closed Won Opportunities report"
+      ],
+      "rubric_ids": [
+        "outcome_9419ff6bb00f154b945f",
+        "outcome_776bf6383148b8f6e415"
+      ]
+    },
+    {
+      "id": "requirement_24",
+      "requirement": "The Closed Won Opportunities report is public.",
+      "artifacts": [
+        "Closed Won Opportunities report"
+      ],
+      "rubric_ids": [
+        "outcome_9716d889ac714e144e62"
+      ]
+    },
+    {
+      "id": "requirement_25",
+      "requirement": "The report summarizes total revenue from the closed-won opportunity collection.",
+      "artifacts": [
+        "Closed-won opportunity collection",
+        "Closed Won Opportunities report"
+      ],
+      "rubric_ids": [
+        "outcome_1a989062784a336bb809"
+      ]
+    },
+    {
+      "id": "requirement_26",
+      "requirement": "The report groups closed-won opportunity revenue by lead source.",
+      "artifacts": [
+        "Closed Won Opportunities report"
+      ],
+      "rubric_ids": [
+        "outcome_3c632b6fbcd092b470e5",
+        "outcome_b9ac8107837c3ecb3a4f"
+      ]
+    },
+    {
+      "id": "requirement_27",
+      "requirement": "The report's detail columns include the last modified date.",
+      "artifacts": [
+        "Closed Won Opportunities report"
+      ],
+      "rubric_ids": [
+        "outcome_f256185d2b99b56f4a2a"
+      ]
+    },
+    {
+      "id": "requirement_28",
+      "requirement": "The report's detail columns omit owner role.",
+      "artifacts": [
+        "Closed Won Opportunities report"
+      ],
+      "rubric_ids": [
+        "outcome_c10071cea112bb627ab8"
+      ]
+    },
+    {
+      "id": "requirement_29",
+      "requirement": "The report's detail columns omit age.",
+      "artifacts": [
+        "Closed Won Opportunities report"
+      ],
+      "rubric_ids": [
+        "outcome_11a2c54d1b86a9b60971"
+      ]
+    },
+    {
+      "id": "requirement_30",
+      "requirement": "The report's detail columns omit next step.",
+      "artifacts": [
+        "Closed Won Opportunities report"
+      ],
+      "rubric_ids": [
+        "outcome_30aecd33ec8b5bdb2e0c"
+      ]
+    },
+    {
+      "id": "requirement_31",
+      "requirement": "The Closed Won Opportunities report includes its revenue breakdown chart.",
+      "artifacts": [
+        "Closed Won Opportunities report",
+        "Closed Won Opportunities report chart"
+      ],
+      "rubric_ids": [
+        "outcome_816b58e31be0b0cde52a"
+      ]
+    },
+    {
+      "id": "requirement_32",
+      "requirement": "The report's revenue breakdown chart is a donut chart.",
+      "artifacts": [
+        "Closed Won Opportunities report chart"
+      ],
+      "rubric_ids": [
+        "outcome_816b58e31be0b0cde52a"
+      ]
+    },
+    {
+      "id": "requirement_33",
+      "requirement": "The report chart breaks down closed-won revenue by lead source using the report's data.",
+      "artifacts": [
+        "Closed Won Opportunities report",
+        "Closed Won Opportunities report chart"
+      ],
+      "rubric_ids": [
+        "outcome_816b58e31be0b0cde52a"
+      ]
+    },
+    {
+      "id": "requirement_34",
+      "requirement": "A companion dashboard named Closed Won Dashboard is built.",
+      "artifacts": [
+        "Closed Won Dashboard"
+      ],
+      "rubric_ids": [
+        "outcome_56f9bf1ac56bf0e0e1a9"
+      ]
+    },
+    {
+      "id": "requirement_35",
+      "requirement": "The Closed Won Dashboard is private.",
+      "artifacts": [
+        "Closed Won Dashboard"
+      ],
+      "rubric_ids": [
+        "outcome_6aff0ce93c8f8404a8db"
+      ]
+    },
+    {
+      "id": "requirement_36",
+      "requirement": "The Closed Won Dashboard and its revenue metric and chart components are sourced from the Closed Won Opportunities report.",
+      "artifacts": [
+        "Closed Won Opportunities report",
+        "Closed Won Dashboard",
+        "Closed Won Dashboard revenue metric",
+        "Closed Won Dashboard revenue chart"
+      ],
+      "rubric_ids": [
+        "outcome_56f9bf1ac56bf0e0e1a9",
+        "outcome_1cb8b2a92fb8ba9678cd",
+        "outcome_af9f11ddf53956f017bb"
+      ]
+    },
+    {
+      "id": "requirement_37",
+      "requirement": "The dashboard displays a metric representing overall total closed-won revenue.",
+      "artifacts": [
+        "Closed Won Dashboard",
+        "Closed Won Dashboard revenue metric"
+      ],
+      "rubric_ids": [
+        "outcome_1cb8b2a92fb8ba9678cd"
+      ]
+    },
+    {
+      "id": "requirement_38",
+      "requirement": "The Closed Won Dashboard displays its revenue breakdown chart.",
+      "artifacts": [
+        "Closed Won Dashboard",
+        "Closed Won Dashboard revenue chart"
+      ],
+      "rubric_ids": [
+        "outcome_56f9bf1ac56bf0e0e1a9",
+        "outcome_af9f11ddf53956f017bb"
+      ]
+    },
+    {
+      "id": "requirement_39",
+      "requirement": "The dashboard's revenue breakdown chart is a donut chart.",
+      "artifacts": [
+        "Closed Won Dashboard revenue chart"
+      ],
+      "rubric_ids": [
+        "outcome_af9f11ddf53956f017bb"
+      ]
+    },
+    {
+      "id": "requirement_40",
+      "requirement": "The dashboard chart breaks down closed-won revenue by lead source.",
+      "artifacts": [
+        "Closed Won Dashboard revenue chart"
+      ],
+      "rubric_ids": [
+        "outcome_af9f11ddf53956f017bb"
+      ]
+    },
+    {
+      "id": "requirement_41",
+      "requirement": "Current figures are loaded across every dashboard component, including the revenue metric and donut chart.",
+      "artifacts": [
+        "Closed Won Dashboard",
+        "Closed Won Dashboard revenue metric",
+        "Closed Won Dashboard revenue chart"
+      ],
+      "rubric_ids": [
+        "outcome_1cb8b2a92fb8ba9678cd",
+        "outcome_af9f11ddf53956f017bb"
+      ]
+    },
+    {
+      "id": "requirement_42",
+      "requirement": "The revenue figures in both dashboard components include the $100,000 ABC- Initial Contract opportunity.",
+      "artifacts": [
+        "ABC- Initial Contract opportunity",
+        "Closed Won Dashboard",
+        "Closed Won Dashboard revenue metric",
+        "Closed Won Dashboard revenue chart"
+      ],
+      "rubric_ids": [
+        "outcome_1cb8b2a92fb8ba9678cd",
+        "outcome_af9f11ddf53956f017bb"
+      ]
+    },
+    {
+      "id": "requirement_43",
+      "requirement": "An email subscription is set up to deliver updates from the Closed Won Dashboard.",
+      "artifacts": [
+        "Closed Won Dashboard",
+        "Closed Won Dashboard email subscription"
+      ],
+      "rubric_ids": [
+        "outcome_a49a15e766796623a68f"
+      ]
+    },
+    {
+      "id": "requirement_44",
+      "requirement": "The dashboard email subscription delivers updates every Monday.",
+      "artifacts": [
+        "Closed Won Dashboard email subscription"
+      ],
+      "rubric_ids": [
+        "outcome_fdb8d2dfa9c3c8f95d3b"
+      ]
+    },
+    {
+      "id": "requirement_45",
+      "requirement": "The dashboard email subscription is scheduled to deliver updates at 7:00 AM.",
+      "artifacts": [
+        "Closed Won Dashboard email subscription"
+      ],
+      "rubric_ids": [
+        "outcome_3317a67a00550c98ca7b"
+      ]
+    }
+  ],
   "floor-plan-architectural-details": [
     {
       "id": "requirement_01",
