@@ -189,16 +189,20 @@
     pinned = false;
   }
 
-  function positionExcerpt() {
-    if (!activeSource) return;
-    const box = document.getElementById(activeSource.dataset.excerpt);
-    const rect = activeSource.getBoundingClientRect();
-    if (rect.bottom < 0 || rect.top > window.innerHeight) return closeExcerpt();
+  function positionPopup(box, trigger, close) {
+    const rect = trigger.getBoundingClientRect();
+    if (!rect.width || rect.right <= 0 || rect.left >= window.innerWidth ||
+        rect.bottom <= 0 || rect.top >= window.innerHeight) return close();
     const left = Math.max(12, Math.min(rect.left, window.innerWidth - box.offsetWidth - 12));
-    const below = rect.bottom + 6;
+    const gap = trigger.closest('#requirements-coverage') ? 0 : 6;
+    const below = rect.bottom + gap;
     box.style.left = left + 'px';
     box.style.top = Math.max(8, below + box.offsetHeight <= window.innerHeight - 8
-      ? below : rect.top - box.offsetHeight - 6) + 'px';
+      ? below : rect.top - box.offsetHeight - gap) + 'px';
+  }
+
+  function positionExcerpt() {
+    if (activeSource) positionPopup(document.getElementById(activeSource.dataset.excerpt), activeSource, closeExcerpt);
   }
 
   function openExcerpt(source) {
@@ -224,7 +228,7 @@
     if (!pinned) closeTimer = setTimeout(closeExcerpt, 180);
   }
 
-  citations.forEach(source => {
+  function bindCitation(source) {
     const box = document.getElementById(source.dataset.excerpt);
     source.addEventListener('pointerenter', event => {
       if (event.pointerType !== 'touch') openExcerpt(source);
@@ -252,10 +256,12 @@
     });
     box.addEventListener('pointerenter', () => clearTimeout(closeTimer));
     box.addEventListener('pointerleave', scheduleClose);
-  });
+  }
+  citations.forEach(bindCitation);
   if (citations.length) {
     document.addEventListener('keydown', event => {
       if (event.key === 'Escape' && activeSource) {
+        event.preventDefault();
         const box = document.getElementById(activeSource.dataset.excerpt);
         if (box.contains(document.activeElement)) activeSource.focus({preventScroll: true});
         closeExcerpt();
@@ -266,6 +272,103 @@
     });
     window.addEventListener('scroll', positionExcerpt, {capture: true, passive: true});
     window.addEventListener('resize', positionExcerpt);
+  }
+
+  const preview = document.getElementById('rubric-preview');
+  if (preview) {
+    const coverage = document.getElementById('requirements-coverage');
+    const title = preview.querySelector('h3 a');
+    let trigger;
+    let timer;
+
+    function dismiss() {
+      clearTimeout(timer);
+      if (!trigger) return;
+      if (preview.contains(activeSource)) closeExcerpt();
+      trigger.setAttribute('aria-expanded', 'false');
+      preview.hidden = true;
+      trigger = null;
+    }
+
+    function position() {
+      if (trigger) positionPopup(preview, trigger, dismiss);
+      if (preview.contains(activeSource)) positionExcerpt();
+    }
+
+    function show(link) {
+      clearTimeout(timer);
+      if (trigger === link) return;
+      dismiss();
+      trigger = link;
+      const row = document.getElementById(link.hash.slice(1));
+      title.href = link.hash;
+      title.textContent = link.getAttribute('aria-label');
+      const sources = preview.querySelector('.preview-sources');
+      const clips = preview.querySelector('.preview-clips');
+      preview.querySelector('.preview-criterion').replaceChildren(...row.cells[1].cloneNode(true).childNodes);
+      sources.replaceChildren(...row.cells[2].cloneNode(true).childNodes);
+      clips.parentElement.hidden = !row.cells[3];
+      if (row.cells[3]) clips.replaceChildren(...row.cells[3].cloneNode(true).childNodes);
+      // Keep the preview next in tab order and its nested excerpt in the same hover area.
+      link.after(preview);
+      sources.querySelectorAll('[data-excerpt]').forEach(source => {
+        const box = document.getElementById(source.dataset.excerpt).cloneNode(true);
+        box.id = 'preview-' + box.id;
+        box.hidden = true;
+        source.dataset.excerpt = box.id;
+        source.setAttribute('aria-describedby', box.id);
+        source.after(box);
+        bindCitation(source);
+      });
+      link.setAttribute('aria-expanded', 'true');
+      preview.hidden = false;
+      preview.scrollTop = 0;
+      position();
+    }
+
+    function leave() {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (trigger && !trigger.matches(':hover, :focus') && !preview.matches(':hover, :focus-within')
+            && !document.querySelector('.clip-player[open]')) dismiss();
+      }, 240);
+    }
+
+    coverage.querySelectorAll('.rubric-ref').forEach(link => {
+      link.setAttribute('aria-controls', preview.id);
+      link.setAttribute('aria-expanded', 'false');
+      link.addEventListener('pointerenter', event => {
+        if (event.pointerType !== 'touch') show(link);
+      });
+      link.addEventListener('pointerleave', leave);
+      link.addEventListener('focus', () => show(link));
+      link.addEventListener('blur', leave);
+      link.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        show(link);
+        title.focus({preventScroll: true});
+      });
+    });
+    preview.addEventListener('pointerenter', () => clearTimeout(timer));
+    preview.addEventListener('pointerleave', leave);
+    preview.addEventListener('focusout', leave);
+    title.addEventListener('click', dismiss);
+    coverage.querySelector('details').addEventListener('toggle', event => {
+      if (!event.target.open) dismiss();
+    });
+    document.addEventListener('pointerdown', event => {
+      if (trigger && !trigger.contains(event.target) && !preview.contains(event.target)
+          && !event.target.closest('.clip-player')) dismiss();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !event.defaultPrevented && trigger && !document.querySelector('.clip-player[open]')) {
+        if (preview.contains(document.activeElement)) trigger.focus({preventScroll: true});
+        dismiss();
+      }
+    });
+    window.addEventListener('scroll', position, {capture: true, passive: true});
+    window.addEventListener('resize', position);
   }
 
   const evidenceDialog = document.querySelector('dialog.run-evidence');
@@ -297,16 +400,15 @@
   const clipPlayer = document.querySelector('dialog.clip-player');
   if (clipPlayer && typeof clipPlayer.showModal === 'function') {
     const video = clipPlayer.querySelector('video');
-    document.querySelectorAll('a.clip-link').forEach(link => {
-      link.addEventListener('click', event => {
-        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-        event.preventDefault();
-        closeExcerpt();
-        clipPlayer.querySelector('h3').textContent = 'Criterion ' + link.dataset.criterion + ' · Evidence ' + link.textContent;
-        video.src = link.href;
-        clipPlayer.showModal();
-        video.play().catch(() => {});
-      });
+    document.addEventListener('click', event => {
+      const link = event.target.closest('a.clip-link');
+      if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      closeExcerpt();
+      clipPlayer.querySelector('h3').textContent = 'Criterion ' + link.dataset.criterion + ' · Evidence ' + link.textContent;
+      video.src = link.href;
+      clipPlayer.showModal();
+      video.play().catch(() => {});
     });
     clipPlayer.addEventListener('close', () => {
       video.pause();

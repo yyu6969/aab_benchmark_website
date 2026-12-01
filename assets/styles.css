@@ -116,13 +116,20 @@ code{font-family:var(--mono);font-size:.85em;border:1px solid var(--border);padd
 #requirements-coverage summary::marker{color:var(--accent)}
 #requirements-coverage summary h2{display:inline;font:500 .875rem/1.5 var(--mono)}
 #requirements-coverage details[open] summary{margin-bottom:18px}
-.rubric-table.requirements-table{min-width:35rem;table-layout:fixed}
-.requirements-table thead th:first-child{width:40%}
-.requirements-table thead th:last-child{width:32%}
-.requirements-table tbody th{font:inherit;color:inherit;overflow-wrap:anywhere}
+.rubric-table.requirements-table{min-width:38rem;table-layout:fixed}
+.requirements-table thead th:first-child{width:3rem}
+.requirements-table thead th:nth-child(2){width:37%}
+.requirements-table thead th:last-child{width:31%}
 .requirements-table td:nth-child(2){min-width:0}
 .requirements-table td:last-child{font-family:var(--mono);font-size:.8125rem;line-height:1.9}
 .requirements-table a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+#rubric-preview{position:fixed;z-index:90;width:min(30rem,calc(100vw - 24px));max-height:calc(100vh - 24px);overflow:auto;overscroll-behavior:contain;padding:16px;border:1px solid var(--border);border-radius:5px;background:var(--bg);color:var(--fg);box-shadow:0 5px 24px #0002;text-align:left;font:1rem/1.55 var(--sans)}
+#rubric-preview h3{font:500 .82rem/1.5 var(--mono)}
+#rubric-preview h3 a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.preview-criterion{margin:.5rem 0 .8rem}
+#rubric-preview dl{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;font:.8rem/1.65 var(--mono);overflow-wrap:anywhere}
+#rubric-preview dt{color:var(--muted);margin-bottom:.2rem}
+#rubric-preview .instruction-source{text-decoration-style:dotted}
 .material-list{list-style:none;border:1px solid var(--border)}
 .material-row{display:flex;gap:14px;padding:20px;align-items:flex-start;min-width:0}
 .material-row+.material-row{border-top:1px solid var(--border)}
@@ -333,7 +340,7 @@ code{font-family:var(--mono);font-size:.85em;border:1px solid var(--border);padd
   .rubric-clips::before{content:"Video clip";display:block;color:var(--muted)}
   .clip-link{display:inline-block;margin-right:.7em}
 }
-@media print{.source-popover,.clip-player{display:none!important}}
+@media print{.source-popover,.clip-player,#rubric-preview{display:none!important}}
 
 .instruction-run > details > summary { cursor: pointer; }
 .instruction-run h4 { margin: 1rem 0 .6rem; }

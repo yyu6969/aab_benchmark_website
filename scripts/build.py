@@ -376,17 +376,22 @@ def requirements_section(task: dict) -> str:
             raise ValueError(f"Invalid requirement {index} in {task['slug']}")
         if len(ids) != len(set(ids)) or set(ids) - numbers.keys():
             raise ValueError(f"Unknown or repeated rubric for {task['slug']} {req['id']}")
-        links = ", ".join(f'<a href="#rubric-{n}" aria-label="Criterion {n}">{n}</a>' for n in sorted(numbers[i] for i in ids))
+        links = ", ".join(f'<a class="rubric-ref" href="#rubric-{n}" aria-label="Criterion {n}">{n}</a>'
+                          for n in sorted(numbers[i] for i in ids))
         artifacts = ", ".join(esc(name) for name in req["artifacts"])
-        rows.append(f'<tr id="{req["id"]}"><th scope="row">{index:02d} · {esc(req["requirement"])}</th>'
+        rows.append(f'<tr id="{req["id"]}"><th scope="row">{index:02d}</th><td>{esc(req["requirement"])}</td>'
                     f'<td>{artifacts}</td><td>{links or "—"}</td></tr>')
     return ('<section id="requirements-coverage" class="task-section" aria-labelledby="requirements-title"><details>'
             '<summary><h2 id="requirements-title">Requirements Coverage</h2></summary>'
             '<div class="rubric-table-wrapper" role="region" aria-labelledby="requirements-title" tabindex="0">'
             '<table class="rubric-table requirements-table"><caption class="sr-only">Requirements mapped to outcome criteria</caption>'
-            '<thead><tr><th scope="col">Task instruction requirement</th><th scope="col">Related task artifacts</th>'
+            '<thead><tr><th scope="col">#</th><th scope="col">Task instruction requirement</th><th scope="col">Related task artifacts</th>'
             '<th scope="col">Rubric numbers</th></tr></thead>'
-            f'<tbody>{"".join(rows)}</tbody></table></div></details></section>')
+            f'<tbody>{"".join(rows)}</tbody></table></div></details>'
+            '<div id="rubric-preview" role="region" aria-labelledby="rubric-preview-title" hidden>'
+            '<h3 id="rubric-preview-title"><a></a></h3><div class="preview-criterion"></div>'
+            '<dl><div><dt>Source</dt><dd class="preview-sources"></dd></div>'
+            '<div><dt>Video clip</dt><dd class="preview-clips"></dd></div></dl></div></section>')
 
 
 def build_task(task: dict, tasks: list[dict]) -> str:

@@ -35,6 +35,7 @@ class Page(HTMLParser):
         self.rubrics = []
         self.requirement_id = None
         self.requirements = {}
+        self.requirement_cells = {}
         self.scores = {}
         self.score_row_id = None
         self.instruction_depth = 0
@@ -100,12 +101,13 @@ class Page(HTMLParser):
             self.requirement_id = attrs["id"]
             self.requirements[self.requirement_id] = []
         if tag == "a" and self.requirement_id:
+            assert "rubric-ref" in classes
             self.requirements[self.requirement_id].append(attrs["href"])
         if self.run_condition and tag == "tr":
             self.score_row_id = attrs.get("data-rubric-id")
-        if (self.in_table or self.score_row_id) and tag == "tr":
+        if (self.in_table or self.score_row_id or self.requirement_id) and tag == "tr":
             self.row = []
-        if (self.in_table or self.score_row_id) and tag in ("td", "th"):
+        if (self.in_table or self.score_row_id or self.requirement_id) and tag in ("td", "th"):
             self.cell = []
 
     def handle_endtag(self, tag):
@@ -121,7 +123,7 @@ class Page(HTMLParser):
         if tag == "code" and self.material is not None:
             self.materials.append("".join(self.material))
             self.material = None
-        if (self.in_table or self.score_row_id) and tag in ("td", "th"):
+        if (self.in_table or self.score_row_id or self.requirement_id) and tag in ("td", "th"):
             self.row.append(compact("".join(self.cell)))
             self.cell = None
         if self.in_table and tag == "tr" and self.row and self.row[0].isdigit():
@@ -129,7 +131,8 @@ class Page(HTMLParser):
         if tag == "tr" and self.score_row_id:
             self.scores[self.run_condition].append([self.score_row_id, *self.row])
             self.score_row_id = None
-        if tag == "tr":
+        if tag == "tr" and self.requirement_id:
+            self.requirement_cells[self.requirement_id] = self.row
             self.requirement_id = None
         if tag == "table":
             self.in_table = False
@@ -211,12 +214,18 @@ def check():
         assert (OUTPUT / "data" / f"{task['slug']}.md").read_text(encoding="utf-8") == task["markdown"]
         ordered = page.section_ids
         if "requirements_coverage" in task:
+            assert "rubric-preview" in page.ids
             assert ordered[ordered.index("instruction")+1:ordered.index("rubrics")] == ["requirements-coverage"]
             numbers = {r["id"]: r["number"] for r in task["rubrics"]}
             assert page.requirements == {
                 req["id"]: [f"#rubric-{n}" for n in sorted(numbers[i] for i in req["rubric_ids"])]
                 for req in task["requirements_coverage"]
             }
+            for index, req in enumerate(task["requirements_coverage"], 1):
+                refs = ", ".join(str(n) for n in sorted(numbers[i] for i in req["rubric_ids"]))
+                assert page.requirement_cells[req["id"]] == [
+                    f"{index:02d}", req["requirement"], ", ".join(req["artifacts"]), refs or "—"
+                ]
         assert ordered.index("agent-run") == ordered.index("support-materials") + 1
         assert "#agent-run" in page.links
         if "instruction_run" in task:
