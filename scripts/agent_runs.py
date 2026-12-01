@@ -15,8 +15,8 @@ CODEX_SCORES = {"met": 1, "incomplete": 0, "insufficient": 0}
 def load_agent_runs(tasks, root, plain_text):
     manifest = json.loads((root / "agent-runs.json").read_text(encoding="utf-8"))
     scores = json.loads((root / "run-scores.json").read_text(encoding="utf-8"))
-    if manifest.keys() != {task["slug"] for task in tasks} or scores.keys() != manifest.keys():
-        raise ValueError("Agent runs must cover every task")
+    if manifest.keys() != {task["slug"] for task in tasks} or scores.keys() - manifest.keys():
+        raise ValueError("Agent runs must cover every task and scores must refer to recorded runs")
     instruction_runs = json.loads((root / "instruction-runs.json").read_text(encoding="utf-8"))
     if set(instruction_runs) - {t["slug"] for t in tasks if "id" in t["rubrics"][0]}:
         raise ValueError("An instruction-only run must refer to a task with a reviewed rubric")
@@ -28,22 +28,25 @@ def load_agent_runs(tasks, root, plain_text):
             ids = {r["id"] for r in graded}
             if len(ids) != len(graded) or [r["number"] for r in graded] != list(range(1, len(graded) + 1)):
                 raise ValueError(f"Invalid criterion order or repeated criterion in trial for {slug}")
-            if run["rows"].keys() - ids or (run["status"] == "Graded" and run["rows"].keys() != ids):
+            if run["status"] == "Recorded":
+                if {"rows", "evidence", "graded_rubrics", "reverification"} & run.keys():
+                    raise ValueError(f"Unexpected grading data on a recording for {slug}")
+            elif run["rows"].keys() - ids or (run["status"] == "Graded" and run["rows"].keys() != ids):
                 raise ValueError(f"Instruction-only verdicts differ from the rubric for {slug}")
             task["instruction_run"] = run
         if manifest[slug].keys() != CONDITIONS.keys():
             raise ValueError(f"Expected both conditions for {slug}")
         task["agent_runs"] = {}
-        grading = scores[slug]
-        criteria = grading["criteria"]
+        grading = scores.get(slug)
+        criteria = grading["criteria"] if grading is not None else []
         reviewed = "clips" in task["rubrics"][0]
         if len({r["id"] for r in criteria}) != len(criteria) or (
-                not reviewed and [r["criterion"] for r in criteria] != [plain_text(r["criterion"]) for r in task["rubrics"]]):
+                grading is not None and not reviewed and [r["criterion"] for r in criteria] != [plain_text(r["criterion"]) for r in task["rubrics"]]):
             raise ValueError(f"Scores do not match the published criteria for {slug}")
         for condition in CONDITIONS:
             run = manifest[slug][condition]
-            source = grading["runs"][condition]
-            if source["trial"] != run["trial"]:
+            source = grading["runs"][condition] if grading is not None else None
+            if source is not None and source["trial"] != run["trial"]:
                 raise ValueError(f"Scores refer to a different trial: {slug}/{condition}")
             rubric_scores = []
             for criterion in criteria:
@@ -57,13 +60,16 @@ def load_agent_runs(tasks, root, plain_text):
                             key=lambda name: int(name[6:-4]))
             if not frames or len(frames) != run["frame_count"] or not (folder / "traj.jsonl").is_file():
                 raise ValueError(f"Incomplete agent recording: {folder}")
-            task["agent_runs"][condition] = dict(run, asset_path=path.as_posix(), frames=frames,
-                                                 rubric_scores=rubric_scores, harbor_source=source["harbor_source"])
-            if reviewed:
+            task["agent_runs"][condition] = dict(run, asset_path=path.as_posix(), frames=frames)
+            if source is not None:
+                task["agent_runs"][condition].update(rubric_scores=rubric_scores, harbor_source=source["harbor_source"])
+            if reviewed and source is not None:
                 task["agent_runs"][condition]["score_basis"] = "earlier_rubric"
 
 
 def render_scores(task, condition, title):
+    if "rubric_scores" not in task["agent_runs"][condition]:
+        return ""
     scores = task["agent_runs"][condition]["rubric_scores"]
     count = len(scores)
     harbor_full = sum(s["harbor_score"] for s in scores)
@@ -270,7 +276,8 @@ def render_instruction_run(task, prefix, inline):
     metrics = "".join(f"<div><dt>{key}</dt><dd>{escape(value)}</dd></div>" for key, value in summary)
     rows = []
     historical = "graded_rubrics" in run
-    for rubric in run.get("graded_rubrics", task["rubrics"]):
+    graded = run.get("graded_rubrics", task["rubrics"]) if "rows" in run else []
+    for rubric in graded:
         key, number = rubric["id"], rubric["number"]
         record = run["rows"].get(key, {})
         score = record.get("score")
@@ -293,7 +300,7 @@ def render_instruction_run(task, prefix, inline):
         rows.append(f'<tr data-rubric-id="{escape(key)}"><th scope="row">{reference}</th>'
                     f'<td>{inline(rubric["criterion"])}</td><td data-label="Score"><strong>{value}</strong></td>'
                     f'<td data-label="Reason">{escape(reason)}{carried}{note}</td><td data-label="Evidence">{refs}</td></tr>')
-    scored = [r["score"] for r in run["rows"].values() if r["score"] is not None]
+    scored = [r["score"] for r in run.get("rows", {}).values() if r["score"] is not None]
     total = len(rows)
     status = (f'{sum(scored)} / {total}' if len(scored) == total else
               f'{len(scored)} / {total} criteria scored · null = no score recorded')
@@ -326,12 +333,13 @@ def render_instruction_run(task, prefix, inline):
         archive_link = (f'<p><a class="text-link" href="{escape(archive["url"], quote=True)}">'
                         f'{label} (ZIP · {file_size(archive["bytes"])})</a>{note}</p>')
     heading = "Task instruction · earlier rubric" if historical else "Task instruction"
-    return (f'<article class="agent-run instruction-run" id="run-instruction-only"><details><summary>{heading}</summary>'
-            f'<dl class="run-metrics">{metrics}</dl>{archive_link}{review_info}<h4>{status}</h4>'
+    table = (f'<h4>{status}</h4>'
             '<div class="rubric-table-wrapper" role="region" aria-label="Agent run scores" tabindex="0">'
             '<table class="rubric-table run-results"><caption class="sr-only">Task instruction run results</caption>'
             '<thead><tr><th scope="col">#</th><th scope="col">Outcome criterion</th><th scope="col">Score</th>'
             '<th scope="col">Reason</th><th scope="col">Evidence</th></tr></thead>'
-            f'<tbody>{"".join(rows)}</tbody></table></div>'
+            f'<tbody>{"".join(rows)}</tbody></table></div>') if rows else ""
+    return (f'<article class="agent-run instruction-run" id="run-instruction-only"><details><summary>{heading}</summary>'
+            f'<dl class="run-metrics">{metrics}</dl>{archive_link}{review_info}{table}'
             f'{render_outputs(run.get("output_files", []), directory, "instruction-only")}</details></article>'
-            + evidence_viewer(run["evidence"], directory))
+            + (evidence_viewer(run["evidence"], directory) if "evidence" in run else ""))

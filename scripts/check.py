@@ -236,7 +236,7 @@ def check():
                 assert archive["bytes"] > 0 and re.fullmatch(r"[0-9a-f]{64}", archive["sha256"])
                 assert page.links.count(archive["url"]) == 1
             actual = page.scores["instruction-only"]
-            graded = run.get("graded_rubrics", task["rubrics"])
+            graded = [] if run["status"] == "Recorded" else run.get("graded_rubrics", task["rubrics"])
             assert len(actual) == len(graded)
             for rubric, cells in zip(graded, actual):
                 item = run["rows"].get(rubric["id"], {})
@@ -263,7 +263,7 @@ def check():
         for condition, run in task["agent_runs"].items():
             assert f"run-{condition}" in page.ids
             expected_scores = []
-            for number, score in enumerate(run["rubric_scores"], 1):
+            for number, score in enumerate(run.get("rubric_scores", []), 1):
                 cells = []
                 for value in (HARBOR_SCORES[score["harbor_verdict"]], CODEX_SCORES[score["codex_finding"]]):
                     cells.append({1: "✓ 1", 0: "0"}[value])
