@@ -126,6 +126,7 @@ def parse_tasks(source: str) -> list[dict]:
     if len(starts) != 10:
         raise ValueError(f"Expected 10 tasks; found {len(starts)}")
     evidence = json.loads((ROOT / "rubric-evidence.json").read_text(encoding="utf-8"))
+    coverage = json.loads((ROOT / "requirements-coverage.json").read_text(encoding="utf-8"))
     tasks = []
     for i, start in enumerate(starts):
         category, summary, slug = METADATA[i]
@@ -182,6 +183,10 @@ def parse_tasks(source: str) -> list[dict]:
                       "category": category, "summary": summary, "slug": slug,
                       "instruction": instruction, "materials": materials, "rubrics": rubrics,
                       "markdown": text.removesuffix("---").strip() + "\n"})
+        if slug in coverage:
+            tasks[-1]["requirements_coverage"] = coverage.pop(slug)
+    if coverage:
+        raise ValueError(f"Requirements coverage refers to unknown tasks: {list(coverage)}")
     if [task["id"] for task in tasks] != list(range(1, 11)):
         raise ValueError("Expected task IDs 1 through 10")
     return tasks
@@ -360,6 +365,30 @@ def rubric_sources(task, rubric, materials, prefix, popovers):
     return " ".join(links)
 
 
+def requirements_section(task: dict) -> str:
+    if "requirements_coverage" not in task:
+        return ""
+    numbers = {rubric["id"]: rubric["number"] for rubric in task["rubrics"]}
+    rows = []
+    for index, req in enumerate(task["requirements_coverage"], 1):
+        ids = req["rubric_ids"]
+        if req["id"] != f"requirement_{index:02d}" or not req["requirement"] or not req["artifacts"]:
+            raise ValueError(f"Invalid requirement {index} in {task['slug']}")
+        if len(ids) != len(set(ids)) or set(ids) - numbers.keys():
+            raise ValueError(f"Unknown or repeated rubric for {task['slug']} {req['id']}")
+        links = ", ".join(f'<a href="#rubric-{n}" aria-label="Criterion {n}">{n}</a>' for n in sorted(numbers[i] for i in ids))
+        artifacts = ", ".join(esc(name) for name in req["artifacts"])
+        rows.append(f'<tr id="{req["id"]}"><th scope="row">{index:02d} · {esc(req["requirement"])}</th>'
+                    f'<td>{artifacts}</td><td>{links or "—"}</td></tr>')
+    return ('<section id="requirements-coverage" class="task-section" aria-labelledby="requirements-title"><details>'
+            '<summary><h2 id="requirements-title">Requirements Coverage</h2></summary>'
+            '<div class="rubric-table-wrapper" role="region" aria-labelledby="requirements-title" tabindex="0">'
+            '<table class="rubric-table requirements-table"><caption class="sr-only">Requirements mapped to outcome criteria</caption>'
+            '<thead><tr><th scope="col">Task instruction requirement</th><th scope="col">Related task artifacts</th>'
+            '<th scope="col">Rubric numbers</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div></details></section>')
+
+
 def build_task(task: dict, tasks: list[dict]) -> str:
     prefix = "../../"
     rows = []
@@ -406,6 +435,8 @@ def build_task(task: dict, tasks: list[dict]) -> str:
     for other in tasks:
         current = 'aria-current="page"' if other["id"] == task["id"] else ""
         task_links.append(f'<li><a href="../{other["slug"]}/index.html" {current}><span>{other["id"]:02d}</span>{esc(other["title"])}</a></li>')
+    coverage_section = requirements_section(task)
+    coverage_link = '<a href="#requirements-coverage">Requirements Coverage</a>' if coverage_section else ""
     content = f'''<main id="main" class="container detail-page" tabindex="-1">
       <header class="task-hero">
         <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html#tasks">Tasks</a></li><li>{esc(task['category'])}</li><li aria-current="page">Task {task['id']:02d}</li></ol></nav>
@@ -419,7 +450,7 @@ def build_task(task: dict, tasks: list[dict]) -> str:
           <section id="instruction" class="task-section" aria-labelledby="instruction-title">
             <div class="section-heading"><h2 id="instruction-title">Task instruction</h2><button type="button" class="text-button copy-button" data-copy="{esc(plain_text(task['instruction']))}" hidden>{icon('copy')} Copy instruction</button></div>
             <div class="instruction-panel prose">{prose(task['instruction'])}</div>
-          </section>
+          </section>{coverage_section}
           <section id="rubrics" class="task-section" aria-labelledby="rubrics-title">
             <div class="section-heading"><h2 id="rubrics-title">Outcome rubric</h2><span class="section-meta">{len(task['rubrics'])} criteria</span></div>
             <div class="rubric-table-wrapper" role="region" aria-label="Outcome rubric table" tabindex="0"><table class="rubric-table"><caption class="sr-only">Outcome rubric for {esc(task['title'])}</caption><thead><tr><th scope="col">#</th><th scope="col">Outcome criterion</th><th scope="col">Source</th>{clip_heading}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>{evidence_ui}
@@ -430,7 +461,7 @@ def build_task(task: dict, tasks: list[dict]) -> str:
           {render_agent_runs(task, prefix, inline)}
           <nav class="task-pagination" aria-label="Task navigation">{''.join(pagination)}</nav>
         </div>
-        <aside class="task-sidebar" aria-label="Task page navigation"><div class="sidebar-sticky"><nav class="section-nav" aria-label="On this page"><h2>On this page</h2><a href="#instruction" class="current" aria-current="location">Task instruction</a><a href="#rubrics">Outcome rubric <span>{len(task['rubrics'])}</span></a><a href="#support-materials">Support materials <span>{len(task['materials'])}</span></a><a href="#agent-run">Agent run</a></nav><a class="button download-task" href="../../data/{task['slug']}.md" download>{icon('download')} Download task</a><details class="browse-tasks" open><summary>In this collection</summary><ol>{''.join(task_links)}</ol></details></div></aside>
+        <aside class="task-sidebar" aria-label="Task page navigation"><div class="sidebar-sticky"><nav class="section-nav" aria-label="On this page"><h2>On this page</h2><a href="#instruction" class="current" aria-current="location">Task instruction</a>{coverage_link}<a href="#rubrics">Outcome rubric <span>{len(task['rubrics'])}</span></a><a href="#support-materials">Support materials <span>{len(task['materials'])}</span></a><a href="#agent-run">Agent run</a></nav><a class="button download-task" href="../../data/{task['slug']}.md" download>{icon('download')} Download task</a><details class="browse-tasks" open><summary>In this collection</summary><ol>{''.join(task_links)}</ol></details></div></aside>
       </div>
     </main>'''
     return page(f"{task['title']} | AAB Benchmark", task["summary"], content, prefix)

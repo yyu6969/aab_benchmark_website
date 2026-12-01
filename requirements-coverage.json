@@ -1,0 +1,426 @@
+{
+  "floor-plan-architectural-details": [
+    {
+      "id": "requirement_01",
+      "requirement": "The completed drawing is saved in place at /home/ga/Documents/CAD/floor plan exercise.dwg and remains editable.",
+      "artifacts": [
+        "Continued floor plan drawing"
+      ],
+      "rubric_ids": [
+        "outcome_f1006fe78496491981ca"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "The drawing uses meters.",
+      "artifacts": [
+        "Continued floor plan drawing"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "The drawing follows /home/ga/Documents/CAD/floor plan exercise reference.pdf for floor plan geometry, circulation, fixtures, room identities, and architectural details.",
+      "artifacts": [
+        "Continued floor plan drawing",
+        "Floor plan design reference"
+      ],
+      "rubric_ids": [
+        "outcome_97884da3da28b028da7e",
+        "outcome_b8ac6ff3fd2f7f7f6ac1",
+        "outcome_b2e6be0d16a888b6ba8c",
+        "outcome_f123d18d5278575917d3",
+        "outcome_dfbdc555c354f6047151",
+        "outcome_4b5778c19a6daae9b844",
+        "outcome_9830af1ead7fad8f473c",
+        "outcome_017ca97ec323077cf044",
+        "outcome_27cac5cf7fb6df36e418",
+        "outcome_e253792ed46091771d0f",
+        "outcome_74b98b79c09c1a969ffe",
+        "outcome_4798c50dcc61f15102c3",
+        "outcome_e4770d5cb72b8f6d0fff",
+        "outcome_4548d378e6b10317755a",
+        "outcome_dfdc7179a1e99af5cb8f",
+        "outcome_9f7b0cb5f7bcedda06db",
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_39af0f27c2677e637b6c",
+        "outcome_d146d1057b4367cea557",
+        "outcome_85af92db3bc5cd05bc9b",
+        "outcome_6f33d2ef259850c7ae96",
+        "outcome_ec222ae312d8dc25c6a3",
+        "outcome_3317a67a00550c98ca7b",
+        "outcome_87919b1d8678c25ec8f1",
+        "outcome_d2b14acd0cbd73af7ff7",
+        "outcome_a895363c2c6aa5a5e39b",
+        "outcome_76d522e2d38e87ed462f",
+        "outcome_6679a860bcd2023b4cb0",
+        "outcome_3e5a6c1934adcd1be965",
+        "outcome_59d23199f8cc333a9943",
+        "outcome_efc71eb3b20561fbe68c",
+        "outcome_594125dc08f4163867ee",
+        "outcome_95d759b2697367ca3d2a",
+        "outcome_f935116ccd634186b9db",
+        "outcome_7b633f7c6e19bf6d0174",
+        "outcome_a0e9b8a2f5b7c075cbe1",
+        "outcome_d9e114610803db74e8cc",
+        "outcome_bf0e7b4d8595dcfe38e5",
+        "outcome_c905b4c0adea8af312df",
+        "outcome_fed2206afb0497035b2f",
+        "outcome_d0669253dc7d2e229bff",
+        "outcome_7486fb2049efb1fcb8e1",
+        "outcome_a0e3177e622620a3036d",
+        "outcome_257497ef795a42eb6a8f",
+        "outcome_8c3ac236138b1bfd299a",
+        "outcome_1d4b00a03bb2aa99574b",
+        "outcome_c64a21ab07d5b5c25bb7",
+        "outcome_6cd001880804bb616d4d",
+        "outcome_8b7434cb27fc079f1bb2",
+        "outcome_ca308db02af4284c99b5",
+        "outcome_af35e6b21617f65ecd87",
+        "outcome_de30fe66c906fd65b069",
+        "outcome_601c268dea9dc2e6cb44",
+        "outcome_83bccfea7bb053fa52a6",
+        "outcome_982c5ce419777ea96d76",
+        "outcome_1f6374a87a1d49920616",
+        "outcome_df7f3c12424e7d76e783"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "The drawing is organized cleanly across dedicated layers for building elements, fixtures, room labels, dimensions, and non-plotting viewports.",
+      "artifacts": [
+        "Continued floor plan drawing",
+        "Drawing layers"
+      ],
+      "rubric_ids": [
+        "outcome_d85870a880012c1e2336",
+        "outcome_0f2e47541afdd16804f3",
+        "outcome_42238eef041af15aba06",
+        "outcome_4b5778c19a6daae9b844",
+        "outcome_7ae1cb7bee32953cce39",
+        "outcome_0620272a831951f07eb2",
+        "outcome_c2d7e252e04a9262718b",
+        "outcome_ec222ae312d8dc25c6a3",
+        "outcome_d2b14acd0cbd73af7ff7",
+        "outcome_a895363c2c6aa5a5e39b",
+        "outcome_76d522e2d38e87ed462f",
+        "outcome_6679a860bcd2023b4cb0",
+        "outcome_95d759b2697367ca3d2a",
+        "outcome_ebe870b4b86d738dfba0",
+        "outcome_c905b4c0adea8af312df",
+        "outcome_fed2206afb0497035b2f",
+        "outcome_c437df67277ca306b264",
+        "outcome_601c268dea9dc2e6cb44",
+        "outcome_83bccfea7bb053fa52a6",
+        "outcome_79c800812d81c953bc96",
+        "outcome_0ee3c4df399b0122a40a",
+        "outcome_29e020ccedfe003c2584",
+        "outcome_982c5ce419777ea96d76",
+        "outcome_1f6374a87a1d49920616",
+        "outcome_df7f3c12424e7d76e783"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "Build reusable single-door, private-restroom, double-door, and window components for the plan.",
+      "artifacts": [
+        "Single-door assembly component",
+        "Private-restroom assembly component",
+        "Double-door component",
+        "Window component"
+      ],
+      "rubric_ids": [
+        "outcome_b482a63c342b2adbc4e0",
+        "outcome_56f9bf1ac56bf0e0e1a9",
+        "outcome_21d8a1637944ee730330",
+        "outcome_9e2a41eb70b01f2cad2d",
+        "outcome_5d53d5464c01836525c6",
+        "outcome_95d759b2697367ca3d2a",
+        "outcome_605f5b1e4fa9229703ce",
+        "outcome_595fcff8c957b3563abb",
+        "outcome_bf0e7b4d8595dcfe38e5"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "The single-door assembly can be flipped for opposing orientations.",
+      "artifacts": [
+        "Single-door assembly component"
+      ],
+      "rubric_ids": [
+        "outcome_56f9bf1ac56bf0e0e1a9"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "The private-restroom assembly can be flipped for opposing orientations.",
+      "artifacts": [
+        "Private-restroom assembly component"
+      ],
+      "rubric_ids": [
+        "outcome_5d53d5464c01836525c6"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "The double-door component is symmetrical.",
+      "artifacts": [
+        "Double-door component"
+      ],
+      "rubric_ids": [
+        "outcome_87919b1d8678c25ec8f1"
+      ]
+    },
+    {
+      "id": "requirement_09",
+      "requirement": "The window component has an adjustable width that fits the varying opening widths.",
+      "artifacts": [
+        "Window component"
+      ],
+      "rubric_ids": [
+        "outcome_595fcff8c957b3563abb",
+        "outcome_bf0e7b4d8595dcfe38e5",
+        "outcome_c905b4c0adea8af312df"
+      ]
+    },
+    {
+      "id": "requirement_10",
+      "requirement": "Label every room and residential unit named on the reference plan.",
+      "artifacts": [
+        "Ground-floor plan",
+        "Room and residential-unit labels"
+      ],
+      "rubric_ids": [
+        "outcome_fed2206afb0497035b2f",
+        "outcome_c437df67277ca306b264",
+        "outcome_d0669253dc7d2e229bff",
+        "outcome_7486fb2049efb1fcb8e1",
+        "outcome_a0e3177e622620a3036d",
+        "outcome_257497ef795a42eb6a8f",
+        "outcome_8c3ac236138b1bfd299a",
+        "outcome_1d4b00a03bb2aa99574b",
+        "outcome_c64a21ab07d5b5c25bb7",
+        "outcome_6cd001880804bb616d4d",
+        "outcome_8b7434cb27fc079f1bb2",
+        "outcome_ca308db02af4284c99b5",
+        "outcome_af35e6b21617f65ecd87",
+        "outcome_de30fe66c906fd65b069",
+        "outcome_601c268dea9dc2e6cb44",
+        "outcome_83bccfea7bb053fa52a6"
+      ]
+    },
+    {
+      "id": "requirement_11",
+      "requirement": "Dimensions cover the exterior ground-floor plan and both sheeted detail views.",
+      "artifacts": [
+        "Ground-floor plan",
+        "Plan and detail dimensions",
+        "Single-door detail view",
+        "Window/profile detail view"
+      ],
+      "rubric_ids": [
+        "outcome_982c5ce419777ea96d76",
+        "outcome_1f6374a87a1d49920616",
+        "outcome_df7f3c12424e7d76e783"
+      ]
+    },
+    {
+      "id": "requirement_12",
+      "requirement": "The exterior-plan and sheeted-detail dimensions use meters.",
+      "artifacts": [
+        "Plan and detail dimensions"
+      ],
+      "rubric_ids": [
+        "outcome_982c5ce419777ea96d76",
+        "outcome_1f6374a87a1d49920616",
+        "outcome_df7f3c12424e7d76e783"
+      ]
+    },
+    {
+      "id": "requirement_13",
+      "requirement": "The exterior-plan and sheeted-detail dimensions are annotative.",
+      "artifacts": [
+        "Plan and detail dimensions"
+      ],
+      "rubric_ids": [
+        "outcome_982c5ce419777ea96d76",
+        "outcome_1f6374a87a1d49920616",
+        "outcome_df7f3c12424e7d76e783"
+      ]
+    },
+    {
+      "id": "requirement_14",
+      "requirement": "The annotative dimensions are scaled for their respective views: the ground-floor presentation at 1:200, the single-door detail at 1:16, and the window/profile detail at 1:10.",
+      "artifacts": [
+        "Plan and detail dimensions",
+        "Layout1 presentation sheet",
+        "Single-door detail view",
+        "Window/profile detail view"
+      ],
+      "rubric_ids": [
+        "outcome_982c5ce419777ea96d76",
+        "outcome_1f6374a87a1d49920616",
+        "outcome_df7f3c12424e7d76e783"
+      ]
+    },
+    {
+      "id": "requirement_15",
+      "requirement": "The drawing includes the two requested presentation sheets named Layout1 and details.",
+      "artifacts": [
+        "Continued floor plan drawing",
+        "Layout1 presentation sheet",
+        "details presentation sheet"
+      ],
+      "rubric_ids": [
+        "outcome_314061ed6be507023f3f"
+      ]
+    },
+    {
+      "id": "requirement_16",
+      "requirement": "Both presentation sheets have rectangular sheet borders.",
+      "artifacts": [
+        "Layout1 presentation sheet",
+        "details presentation sheet"
+      ],
+      "rubric_ids": [
+        "outcome_b68c2d480a6ecb182bda",
+        "outcome_2f7107aff387dcdf3e67",
+        "outcome_36c068e83fa987f08fe9"
+      ]
+    },
+    {
+      "id": "requirement_17",
+      "requirement": "Layout1 contains its title block, and details contains its title block.",
+      "artifacts": [
+        "Layout1 presentation sheet",
+        "Layout1 title block",
+        "details presentation sheet",
+        "details title block"
+      ],
+      "rubric_ids": [
+        "outcome_94f1470686a27838517a",
+        "outcome_10f5dfe8b9008f81983f",
+        "outcome_cbe3d60d7c94bb72c2f4",
+        "outcome_2f7107aff387dcdf3e67",
+        "outcome_d910d9d2c062b6a8784f"
+      ]
+    },
+    {
+      "id": "requirement_18",
+      "requirement": "Viewport frames on both presentation sheets are hidden in plotted output by being non-plotting.",
+      "artifacts": [
+        "Layout1 presentation sheet",
+        "details presentation sheet"
+      ],
+      "rubric_ids": [
+        "outcome_79c800812d81c953bc96",
+        "outcome_2f7107aff387dcdf3e67",
+        "outcome_29e020ccedfe003c2584"
+      ]
+    },
+    {
+      "id": "requirement_19",
+      "requirement": "Layout1 presents the ground-floor plan at 1:200.",
+      "artifacts": [
+        "Ground-floor plan",
+        "Layout1 presentation sheet"
+      ],
+      "rubric_ids": [
+        "outcome_f5e3184d2a1c6679700a",
+        "outcome_2f7107aff387dcdf3e67"
+      ]
+    },
+    {
+      "id": "requirement_20",
+      "requirement": "The Layout1 title block has completed Project, Location, Drawing name, Drawn, Scale, and Date fields.",
+      "artifacts": [
+        "Layout1 title block"
+      ],
+      "rubric_ids": [
+        "outcome_94f1470686a27838517a",
+        "outcome_10f5dfe8b9008f81983f",
+        "outcome_cbe3d60d7c94bb72c2f4"
+      ]
+    },
+    {
+      "id": "requirement_21",
+      "requirement": "The Project field in the Layout1 title block records Example 1.",
+      "artifacts": [
+        "Layout1 title block"
+      ],
+      "rubric_ids": [
+        "outcome_10f5dfe8b9008f81983f"
+      ]
+    },
+    {
+      "id": "requirement_22",
+      "requirement": "The Drawing name field in the Layout1 title block records Ground floor.",
+      "artifacts": [
+        "Layout1 title block"
+      ],
+      "rubric_ids": [
+        "outcome_10f5dfe8b9008f81983f"
+      ]
+    },
+    {
+      "id": "requirement_23",
+      "requirement": "The Scale field in the Layout1 title block records 1:200.",
+      "artifacts": [
+        "Layout1 title block"
+      ],
+      "rubric_ids": [
+        "outcome_cbe3d60d7c94bb72c2f4"
+      ]
+    },
+    {
+      "id": "requirement_24",
+      "requirement": "The details sheet presents two detail views side by side: the single-door detail and the window/profile detail.",
+      "artifacts": [
+        "details presentation sheet",
+        "Single-door detail view",
+        "Window/profile detail view"
+      ],
+      "rubric_ids": [
+        "outcome_60e09942787050b012b7",
+        "outcome_a47c96d52abe339ccf2d",
+        "outcome_3bcb97368e16daed2733",
+        "outcome_982c5ce419777ea96d76",
+        "outcome_1f6374a87a1d49920616",
+        "outcome_df7f3c12424e7d76e783"
+      ]
+    },
+    {
+      "id": "requirement_25",
+      "requirement": "The single-door detail view is presented at 1:16.",
+      "artifacts": [
+        "Single-door detail view"
+      ],
+      "rubric_ids": [
+        "outcome_1cd5c023f36b21465b78"
+      ]
+    },
+    {
+      "id": "requirement_26",
+      "requirement": "The window/profile detail view is presented at 1:10.",
+      "artifacts": [
+        "Window/profile detail view"
+      ],
+      "rubric_ids": [
+        "outcome_d224466ee9953a96c685"
+      ]
+    },
+    {
+      "id": "requirement_27",
+      "requirement": "The Layout1 ground-floor sheet is published as a PDF at /home/ga/Documents/CAD/example 2.pdf.",
+      "artifacts": [
+        "Layout1 presentation sheet",
+        "Published ground-floor sheet PDF"
+      ],
+      "rubric_ids": [
+        "outcome_2f7107aff387dcdf3e67"
+      ]
+    }
+  ]
+}

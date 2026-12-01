@@ -33,6 +33,8 @@ class Page(HTMLParser):
         self.cell = None
         self.row = []
         self.rubrics = []
+        self.requirement_id = None
+        self.requirements = {}
         self.scores = {}
         self.score_row_id = None
         self.instruction_depth = 0
@@ -92,8 +94,13 @@ class Page(HTMLParser):
             self.instruction.append(" ")
         if tag == "code" and "material-path" in attrs.get("class", "").split():
             self.material = []
-        if tag == "table" and "rubric-table" in classes and "run-results" not in classes:
+        if tag == "table" and "rubric-table" in classes and not {"run-results", "requirements-table"}.intersection(classes):
             self.in_table = True
+        if tag == "tr" and attrs.get("id", "").startswith("requirement_"):
+            self.requirement_id = attrs["id"]
+            self.requirements[self.requirement_id] = []
+        if tag == "a" and self.requirement_id:
+            self.requirements[self.requirement_id].append(attrs["href"])
         if self.run_condition and tag == "tr":
             self.score_row_id = attrs.get("data-rubric-id")
         if (self.in_table or self.score_row_id) and tag == "tr":
@@ -122,6 +129,8 @@ class Page(HTMLParser):
         if tag == "tr" and self.score_row_id:
             self.scores[self.run_condition].append([self.score_row_id, *self.row])
             self.score_row_id = None
+        if tag == "tr":
+            self.requirement_id = None
         if tag == "table":
             self.in_table = False
 
@@ -201,6 +210,13 @@ def check():
         assert sha256(OUTPUT / guide) == sha256(ROOT / guide), f"Guidance download differs: {guide}"
         assert (OUTPUT / "data" / f"{task['slug']}.md").read_text(encoding="utf-8") == task["markdown"]
         ordered = page.section_ids
+        if "requirements_coverage" in task:
+            assert ordered[ordered.index("instruction")+1:ordered.index("rubrics")] == ["requirements-coverage"]
+            numbers = {r["id"]: r["number"] for r in task["rubrics"]}
+            assert page.requirements == {
+                req["id"]: [f"#rubric-{n}" for n in sorted(numbers[i] for i in req["rubric_ids"])]
+                for req in task["requirements_coverage"]
+            }
         assert ordered.index("agent-run") == ordered.index("support-materials") + 1
         assert "#agent-run" in page.links
         if "instruction_run" in task:

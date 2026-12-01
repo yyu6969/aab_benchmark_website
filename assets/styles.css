@@ -112,6 +112,17 @@ code{font-family:var(--mono);font-size:.85em;border:1px solid var(--border);padd
 .rubric-table tbody tr:nth-child(even){background:var(--subtle)}
 .rubric-table tbody tr:target{background:var(--wash)}
 .rubric-table tr[id]{scroll-margin-top:0}
+#requirements-coverage summary{cursor:pointer;padding-bottom:12px;border-bottom:1px solid var(--border)}
+#requirements-coverage summary::marker{color:var(--accent)}
+#requirements-coverage summary h2{display:inline;font:500 .875rem/1.5 var(--mono)}
+#requirements-coverage details[open] summary{margin-bottom:18px}
+.rubric-table.requirements-table{min-width:35rem;table-layout:fixed}
+.requirements-table thead th:first-child{width:40%}
+.requirements-table thead th:last-child{width:32%}
+.requirements-table tbody th{font:inherit;color:inherit;overflow-wrap:anywhere}
+.requirements-table td:nth-child(2){min-width:0}
+.requirements-table td:last-child{font-family:var(--mono);font-size:.8125rem;line-height:1.9}
+.requirements-table a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .material-list{list-style:none;border:1px solid var(--border)}
 .material-row{display:flex;gap:14px;padding:20px;align-items:flex-start;min-width:0}
 .material-row+.material-row{border-top:1px solid var(--border)}
