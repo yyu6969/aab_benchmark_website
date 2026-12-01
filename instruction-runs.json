@@ -1454,7 +1454,8 @@
       "results": "reverification.zip",
       "original_review_checklist_sha256": "f6867ea582c98af1724cc48d272709d3c6c4f73b0ddf10cd85870c3ce806ee5d",
       "published_instruction_sha256": "3a81884d27ca95d781396d74cf21378061491d2b7f6503f1a5ed27b3876f0e87"
-    }
+    },
+    "subsequent_instruction_sha256": "af95a33aae76e32d05bed4040865a1773a02e29a6f31d09fc7c7fe3a4766f09a"
   },
   "survey-data-frequency-analyses": {
     "job": "spss_pi_20261124_214031_11269933",

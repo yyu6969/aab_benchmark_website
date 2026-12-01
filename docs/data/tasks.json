@@ -5411,7 +5411,7 @@
     "category": "Education",
     "summary": "Grade student work, return submissions, and update the class gradebook.",
     "slug": "update-class-gradebook",
-    "instruction": "Grade and return the requested \"Week 1: Writing\" work in the \"Organize and Educate\" course, then export and annotate the updated class gradebook.\n\nFor \"Week 1: Writing\", assess Casey Boehm's turned-in submission using the attached Writing Rubric for a total score of 7/8:  \n- Sentence Writing: 2/2  \n- Organization: 2/2  \n- Punctuation: 2/2  \n- Spelling: 1/2\n\nPost the individual private comment \"Awesome work sounding out your words and using sight words!\" on that turned-in submission before returning work. Return three of the four \"Week 1: Writing\" roster records—both Casey Boehm entries (the turned-in submission and the unsubmitted entry) and Hannah Koenig's entry—with the shared private comment \"Super sentence writing!\" while leaving Caitie Instone's entry unreturned.\n\nOnce the \"Week 1: Writing\" grading and returns are complete, export all course grades for \"Organize and Educate\" into a complete class gradebook. Because this environment produces a local spreadsheet workbook rather than generating a live online spreadsheet, save the updated gradebook at `/home/ga/Documents/Grades Organize and Educate 08-06-2020.ods` and add the comment \"Needs to make corrections\" to cell D7 in that workbook.",
+    "instruction": "Grade and return the requested \"Week 1: Writing\" work in the \"Organize and Educate\" course, then export and annotate the updated class gradebook.\n\nFor \"Week 1: Writing\", assess Casey Boehm's turned-in submission using the attached Writing Rubric for a total score of 7/8:  \n- Sentence Writing: 2/2  \n- Organization: 2/2  \n- Punctuation: 2/2  \n- Spelling: 1/2\n\nPost the individual private comment \"Awesome work sounding out your words and using sight words!\" on that turned-in submission before returning work. Return three of the four \"Week 1: Writing\" roster records—both Casey Boehm entries (the turned-in submission and the unsubmitted entry) and Hannah Koenig's entry—with the shared private comment \"Super sentence writing!\" while leaving Caitie Instone's entry unreturned.\n\nOnce the \"Week 1: Writing\" grading and returns are complete, export all course grades for \"Organize and Educate\" into a complete class gradebook. In the exported gradebook, add the spreadsheet comment \"Needs to make corrections\" to cell D7.",
     "materials": [],
     "rubrics": [
       {
@@ -6161,16 +6161,6 @@
                 "provenance": [
                   "completion"
                 ]
-              },
-              {
-                "locator": "Line 11",
-                "passage": "Because this environment produces a local spreadsheet workbook rather than generating a live online spreadsheet, save the updated gradebook at `/home/ga/Documents/Grades Organize and Educate 08-06-2020.ods`",
-                "scope": [
-                  "description"
-                ],
-                "provenance": [
-                  "completion"
-                ]
               }
             ]
           }
@@ -6198,16 +6188,17 @@
         "sources": [
           {
             "name": "instruction.md",
-            "highlight": "add the comment \"Needs to make corrections\" to cell D7 in that workbook.",
+            "highlight": "In the exported gradebook, add the spreadsheet comment \"Needs to make corrections\" to cell D7.",
             "references": [
               {
                 "locator": "Line 11",
-                "passage": "Because this environment produces a local spreadsheet workbook rather than generating a live online spreadsheet, save the updated gradebook at `/home/ga/Documents/Grades Organize and Educate 08-06-2020.ods` and add the comment \"Needs to make corrections\" to cell D7 in that workbook.",
+                "passage": "In the exported gradebook, add the spreadsheet comment \"Needs to make corrections\" to cell D7.",
                 "scope": [
-                  "criterion"
+                  "criterion",
+                  "description"
                 ],
                 "provenance": [
-                  "completion"
+                  "editorial"
                 ]
               },
               {
@@ -6219,32 +6210,11 @@
                 "provenance": [
                   "completion"
                 ]
-              },
-              {
-                "locator": "Line 11",
-                "passage": "add the comment \"Needs to make corrections\" to cell D7 in that workbook.",
-                "scope": [
-                  "criterion",
-                  "description"
-                ],
-                "provenance": [
-                  "completion"
-                ]
-              },
-              {
-                "locator": "Line 11",
-                "passage": "save the updated gradebook at `/home/ga/Documents/Grades Organize and Educate 08-06-2020.ods` and add the comment \"Needs to make corrections\" to cell D7 in that workbook.",
-                "scope": [
-                  "description"
-                ],
-                "provenance": [
-                  "completion"
-                ]
               }
             ]
           }
         ],
-        "passage": "Because this environment produces a local spreadsheet workbook rather than generating a live online spreadsheet, save the updated gradebook at `/home/ga/Documents/Grades Organize and Educate 08-06-2020.ods` and add the comment \"Needs to make corrections\" to cell D7 in that workbook.",
+        "passage": "In the exported gradebook, add the spreadsheet comment \"Needs to make corrections\" to cell D7.",
         "locator": "document",
         "clips": [
           {
@@ -6454,22 +6424,6 @@
       },
       {
         "id": "requirement_17",
-        "requirement": "Produce the complete class gradebook as a local spreadsheet workbook.",
-        "artifacts": [
-          "Updated Organize and Educate class gradebook"
-        ],
-        "rubric_ids": []
-      },
-      {
-        "id": "requirement_18",
-        "requirement": "Save the updated gradebook workbook at /home/ga/Documents/Grades Organize and Educate 08-06-2020.ods.",
-        "artifacts": [
-          "Updated Organize and Educate class gradebook"
-        ],
-        "rubric_ids": []
-      },
-      {
-        "id": "requirement_19",
         "requirement": "The gradebook cell comment contains exactly \"Needs to make corrections\".",
         "artifacts": [
           "Gradebook cell D7 comment"
@@ -6479,8 +6433,8 @@
         ]
       },
       {
-        "id": "requirement_20",
-        "requirement": "Add the annotation as a comment on cell D7 in the saved gradebook workbook.",
+        "id": "requirement_18",
+        "requirement": "Attach the spreadsheet comment to cell D7 of the exported gradebook.",
         "artifacts": [
           "Updated Organize and Educate class gradebook",
           "Gradebook cell D7 comment"
@@ -6850,7 +6804,8 @@
         "results": "reverification.zip",
         "original_review_checklist_sha256": "f6867ea582c98af1724cc48d272709d3c6c4f73b0ddf10cd85870c3ce806ee5d",
         "published_instruction_sha256": "3a81884d27ca95d781396d74cf21378061491d2b7f6503f1a5ed27b3876f0e87"
-      }
+      },
+      "subsequent_instruction_sha256": "af95a33aae76e32d05bed4040865a1773a02e29a6f31d09fc7c7fe3a4766f09a"
     },
     "agent_runs": {
       "guided": {

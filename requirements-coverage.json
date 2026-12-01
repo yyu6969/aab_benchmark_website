@@ -547,22 +547,6 @@
     },
     {
       "id": "requirement_17",
-      "requirement": "Produce the complete class gradebook as a local spreadsheet workbook.",
-      "artifacts": [
-        "Updated Organize and Educate class gradebook"
-      ],
-      "rubric_ids": []
-    },
-    {
-      "id": "requirement_18",
-      "requirement": "Save the updated gradebook workbook at /home/ga/Documents/Grades Organize and Educate 08-06-2020.ods.",
-      "artifacts": [
-        "Updated Organize and Educate class gradebook"
-      ],
-      "rubric_ids": []
-    },
-    {
-      "id": "requirement_19",
       "requirement": "The gradebook cell comment contains exactly \"Needs to make corrections\".",
       "artifacts": [
         "Gradebook cell D7 comment"
@@ -572,8 +556,8 @@
       ]
     },
     {
-      "id": "requirement_20",
-      "requirement": "Add the annotation as a comment on cell D7 in the saved gradebook workbook.",
+      "id": "requirement_18",
+      "requirement": "Attach the spreadsheet comment to cell D7 of the exported gradebook.",
       "artifacts": [
         "Updated Organize and Educate class gradebook",
         "Gradebook cell D7 comment"

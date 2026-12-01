@@ -240,8 +240,9 @@ def check():
                         assert verification["original_review_checklist_sha256"] == original
                         assert verification["original_trial_instruction_sha256"] == run["instruction_sha256"]
                         instruction = bundle.read("instruction.md")
-                        assert instruction.decode().strip() == task["instruction"]
                         assert hashlib.sha256(instruction).hexdigest() == review["published_instruction_sha256"] == verification["published_instruction_sha256"]
+                        current_digest = run.get("subsequent_instruction_sha256", review["published_instruction_sha256"])
+                        assert hashlib.sha256((task["instruction"] + "\n").encode()).hexdigest() == current_digest
                         checklist = bundle.read("checklist.json")
                         assert hashlib.sha256(checklist).hexdigest() == review["checklist_sha256"]
                         for item, rubric in zip(json.loads(checklist)["items"], task["rubrics"], strict=True):

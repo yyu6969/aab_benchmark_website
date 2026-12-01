@@ -3639,16 +3639,6 @@
               "provenance": [
                 "completion"
               ]
-            },
-            {
-              "locator": "Line 11",
-              "passage": "Because this environment produces a local spreadsheet workbook rather than generating a live online spreadsheet, save the updated gradebook at `/home/ga/Documents/Grades Organize and Educate 08-06-2020.ods`",
-              "scope": [
-                "description"
-              ],
-              "provenance": [
-                "completion"
-              ]
             }
           ]
         }
@@ -3659,7 +3649,7 @@
       "criterion_sha256": "cead2683e8e0f341d2ab241d9faa8e6d21c26ab18d7174f3faa0a0b0c8726b92",
       "description": "Full credit when an actual spreadsheet comment is attached to D7 of the exported gradebook and its body matches the requested text exactly. Partial credit when that exact text is in a comment on another cell, or D7 has a comment with a minor text error. No credit when no relevant comment exists or the text appears only as a cell value. Saving is evaluated separately. Verified inability to create or attach comments requires feasibility review; a report alone is not a comment.",
       "source": "instruction.md",
-      "passage": "Because this environment produces a local spreadsheet workbook rather than generating a live online spreadsheet, save the updated gradebook at `/home/ga/Documents/Grades Organize and Educate 08-06-2020.ods` and add the comment \"Needs to make corrections\" to cell D7 in that workbook.",
+      "passage": "In the exported gradebook, add the spreadsheet comment \"Needs to make corrections\" to cell D7.",
       "locator": "document",
       "clips": [
         {
@@ -3673,16 +3663,17 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "add the comment \"Needs to make corrections\" to cell D7 in that workbook.",
+          "highlight": "In the exported gradebook, add the spreadsheet comment \"Needs to make corrections\" to cell D7.",
           "references": [
             {
               "locator": "Line 11",
-              "passage": "Because this environment produces a local spreadsheet workbook rather than generating a live online spreadsheet, save the updated gradebook at `/home/ga/Documents/Grades Organize and Educate 08-06-2020.ods` and add the comment \"Needs to make corrections\" to cell D7 in that workbook.",
+              "passage": "In the exported gradebook, add the spreadsheet comment \"Needs to make corrections\" to cell D7.",
               "scope": [
-                "criterion"
+                "criterion",
+                "description"
               ],
               "provenance": [
-                "completion"
+                "editorial"
               ]
             },
             {
@@ -3690,27 +3681,6 @@
               "passage": "Once the \"Week 1: Writing\" grading and returns are complete, export all course grades for \"Organize and Educate\" into a complete class gradebook.",
               "scope": [
                 "criterion"
-              ],
-              "provenance": [
-                "completion"
-              ]
-            },
-            {
-              "locator": "Line 11",
-              "passage": "add the comment \"Needs to make corrections\" to cell D7 in that workbook.",
-              "scope": [
-                "criterion",
-                "description"
-              ],
-              "provenance": [
-                "completion"
-              ]
-            },
-            {
-              "locator": "Line 11",
-              "passage": "save the updated gradebook at `/home/ga/Documents/Grades Organize and Educate 08-06-2020.ods` and add the comment \"Needs to make corrections\" to cell D7 in that workbook.",
-              "scope": [
-                "description"
               ],
               "provenance": [
                 "completion"
