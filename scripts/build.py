@@ -440,6 +440,7 @@ def build_task(task: dict, tasks: list[dict]) -> str:
     for other in tasks:
         current = 'aria-current="page"' if other["id"] == task["id"] else ""
         task_links.append(f'<li><a href="../{other["slug"]}/index.html" {current}><span>{other["id"]:02d}</span>{esc(other["title"])}</a></li>')
+    run_link = '<a href="#agent-run">Agent run</a>' if "instruction_run" in task else ""
     coverage_section = requirements_section(task)
     coverage_link = '<a href="#requirements-coverage">Requirements Coverage</a>' if coverage_section else ""
     content = f'''<main id="main" class="container detail-page" tabindex="-1">
@@ -466,7 +467,7 @@ def build_task(task: dict, tasks: list[dict]) -> str:
           {render_agent_runs(task, prefix, inline)}
           <nav class="task-pagination" aria-label="Task navigation">{''.join(pagination)}</nav>
         </div>
-        <aside class="task-sidebar" aria-label="Task page navigation"><div class="sidebar-sticky"><nav class="section-nav" aria-label="On this page"><h2>On this page</h2><a href="#instruction" class="current" aria-current="location">Task instruction</a>{coverage_link}<a href="#rubrics">Outcome rubric <span>{len(task['rubrics'])}</span></a><a href="#support-materials">Support materials <span>{len(task['materials'])}</span></a><a href="#agent-run">Agent run</a></nav><a class="button download-task" href="../../data/{task['slug']}.md" download>{icon('download')} Download task</a><details class="browse-tasks" open><summary>In this collection</summary><ol>{''.join(task_links)}</ol></details></div></aside>
+        <aside class="task-sidebar" aria-label="Task page navigation"><div class="sidebar-sticky"><nav class="section-nav" aria-label="On this page"><h2>On this page</h2><a href="#instruction" class="current" aria-current="location">Task instruction</a>{coverage_link}<a href="#rubrics">Outcome rubric <span>{len(task['rubrics'])}</span></a><a href="#support-materials">Support materials <span>{len(task['materials'])}</span></a>{run_link}</nav><a class="button download-task" href="../../data/{task['slug']}.md" download>{icon('download')} Download task</a><details class="browse-tasks" open><summary>In this collection</summary><ol>{''.join(task_links)}</ol></details></div></aside>
       </div>
     </main>'''
     return page(f"{task['title']} | AAB Benchmark", task["summary"], content, prefix)
@@ -476,7 +477,7 @@ def build() -> list[dict]:
     tasks = parse_tasks(SOURCE.read_text(encoding="utf-8"))
     load_materials(tasks, ROOT)
     load_tutorials(tasks)
-    load_agent_runs(tasks, ROOT, plain_text)
+    load_agent_runs(tasks, ROOT)
     OUTPUT.mkdir(exist_ok=True)
     (OUTPUT / "data").mkdir(exist_ok=True)
     for previous in (OUTPUT / "assets/agent-runs").glob("*/*/outputs/*"):

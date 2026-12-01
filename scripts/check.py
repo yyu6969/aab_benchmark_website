@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from zipfile import ZipFile
 
-from agent_runs import CODEX_SCORES, EVIDENCE_TYPES, HARBOR_SCORES, load_agent_runs
+from agent_runs import EVIDENCE_TYPES, load_agent_runs
 from build import OUTPUT, ROOT, SOURCE, load_tutorials, parse_tasks, plain_text
 from materials import file_url, load_materials, sha256
 
@@ -25,7 +25,6 @@ class Page(HTMLParser):
         self.links = []
         self.ids = set()
         self.section_ids = []
-        self.run_frames = {}
         self.evidence_groups = {}
         self.run_condition = None
         self.h1_count = 0
@@ -75,10 +74,7 @@ class Page(HTMLParser):
             self.section_ids.append(attrs["id"])
         if tag == "article" and "agent-run" in attrs.get("class", "").split():
             self.run_condition = attrs["id"].removeprefix("run-")
-            self.run_frames[self.run_condition] = []
             self.scores[self.run_condition] = []
-        if tag == "option" and self.run_condition:
-            self.run_frames[self.run_condition].append(attrs["value"])
         if attrs.get("id"):
             assert attrs["id"] not in self.ids, f"Duplicate ID in {self.path}: {attrs['id']}"
             self.ids.add(attrs["id"])
@@ -153,7 +149,7 @@ def check():
     tasks = parse_tasks(SOURCE.read_text(encoding="utf-8"))
     manifest = load_materials(tasks, ROOT)
     load_tutorials(tasks)
-    load_agent_runs(tasks, ROOT, plain_text)
+    load_agent_runs(tasks, ROOT)
     assert (OUTPUT / "data/new_10_tasks.md").read_bytes() == SOURCE.read_bytes(), "Source download differs"
     exported = json.loads((OUTPUT / "data/tasks.json").read_text(encoding="utf-8"))
     assert exported == [{k: v for k, v in task.items() if k != "markdown"} for task in tasks], "JSON differs from source"
@@ -226,9 +222,11 @@ def check():
                 assert page.requirement_cells[req["id"]] == [
                     f"{index:02d}", req["requirement"], ", ".join(req["artifacts"]), refs or "—"
                 ]
-        assert ordered.index("agent-run") == ordered.index("support-materials") + 1
-        assert "#agent-run" in page.links
+        assert "agent_runs" not in task
+        assert set(page.scores) == ({"instruction-only"} if "instruction_run" in task else set())
+        assert ("#agent-run" in page.links) == ("instruction_run" in task)
         if "instruction_run" in task:
+            assert ordered.index("agent-run") == ordered.index("support-materials") + 1
             run = task["instruction_run"]
             if review := run.get("reverification"):
                 folder = Path("assets/agent-runs") / task["slug"] / run["trial"]
@@ -286,34 +284,11 @@ def check():
                 assert page.evidence_groups.get(rubric["id"], {}) == expected_groups
                 for kind, refs in expected_groups.items():
                     assert f"{EVIDENCE_TYPES[kind]} ({len(refs)})" in cells[5]
-        for condition, run in task["agent_runs"].items():
-            assert f"run-{condition}" in page.ids
-            expected_scores = []
-            for number, score in enumerate(run.get("rubric_scores", []), 1):
-                cells = []
-                for value in (HARBOR_SCORES[score["harbor_verdict"]], CODEX_SCORES[score["codex_finding"]]):
-                    cells.append({1: "✓ 1", 0: "0"}[value])
-                expected_scores.append([score["id"], f"{number:02d} {score['criterion']}", *cells])
-            assert page.scores[condition] == expected_scores, f"Score checklist mismatch: {task['slug']}/{condition}"
-            folder = Path(run["asset_path"])
-            outputs = run["output_files"]
-            assert (f"outputs-{condition}" in page.ids) == bool(outputs)
-            expected_files = {item["name"] for item in outputs}
-            for root in (ROOT, OUTPUT):
-                assert {p.name for p in (root / folder / "outputs").glob("*")} == expected_files
-            for item in outputs:
-                path = folder / "outputs" / item["name"]
+            for item in run.get("output_files", []):
+                path = Path("assets/agent-runs") / task["slug"] / run["trial"] / "outputs" / item["name"]
                 assert f"../../{file_url(path.as_posix())}" in page.links
                 assert (OUTPUT / path).stat().st_size == item["bytes"]
                 assert sha256(OUTPUT / path) == sha256(ROOT / path) == item["sha256"]
-            assert run["total_tokens"] == run["input_tokens"] + run["output_tokens"]
-            assert 0 <= run["cached_input_tokens"] <= run["input_tokens"] and run["runtime_seconds"] > 0
-            assert page.run_frames[condition] == [f"../../{folder}/{name}" for name in run["frames"]]
-            for name in [*run["frames"], "traj.jsonl"]:
-                assert sha256(ROOT / folder / name) == sha256(OUTPUT / folder / name)
-            assert f"../../{folder}/traj.jsonl" in page.links
-            with (OUTPUT / folder / "traj.jsonl").open(encoding="utf-8") as stream:
-                assert sum(1 for line in stream if json.loads(line)["event"]) == run["event_count"]
     for css in (OUTPUT / "assets").glob("*.css"):
         for ref in re.findall(r"url\(['\"]?([^)'\"]+)", css.read_text(encoding="utf-8")):
             assert (css.parent / ref).is_file(), f"Missing CSS asset {ref}"
