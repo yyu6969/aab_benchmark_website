@@ -19,45 +19,45 @@ Ensure the entire floor plan layout—including all exterior walls, partitions, 
 
 ## Outcome rubric
 
-### 1. Base outer rectangular boundary frame with outer dimensions of 15 units is present on the drawing canvas
+### 1. The floor plan contains a closed exterior boundary with at least one overall outer dimension of 15 units.
 
-Evaluate whether the base outer rectangular boundary frame is constructed on the drawing canvas in Drawing1.dxf with outer dimensions of 15 units. Full credit is awarded if a closed rectangular boundary frame with outer dimensions of 15 units is drawn on the canvas. Partial credit is awarded if a rectangular frame is present but dimensions deviate from 15 units, or if 15-unit boundary segments are drawn but remain unclosed or incomplete. No credit is awarded if no rectangular boundary geometry is present on the drawing canvas.
-
-instruction.md
-
-[0:40–0:44.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-40000-44250.webm?context=2)
-
-### 2. Drawing canvas in Drawing1.dxf contains inner frame border lines offset inward by 0.30 units from the outer boundary rectangle
-
-Evaluate whether the drawing canvas in LibreCAD (or Drawing1.dxf) contains the inner frame border lines offset inward by 0.30 units from the outer boundary rectangle to establish the exterior double-wall thickness. Full credit is awarded if inner frame border lines are present inside the outer boundary rectangle offset inward by 0.30 units on all four sides, whether as a joined rectangular perimeter or individual offset lines (corner trimming is not penalized at this node). Partial credit is awarded if the inner frame lines are drawn with an incorrect offset distance, offset outward rather than inward, or if only a subset of sides are offset inward. No credit is awarded if no inner frame border lines are created or if only the original outer rectangle is present. If uncontrollable environment blockers such as CAD interface freezing, tool unavailability, or application crashes prevent creating the inner frame, no outcome credit is awarded, but the scorer should record the blocker in reality_notes or the scoring justification; blocker reporting does not grant outcome credit because the node does not define blocker reporting as an accepted final outcome.
+Full credit is awarded when a closed exterior boundary has an overall outer dimension of 15 units. Do not require a rectangular or square outline or prescribe a second dimension. Partial credit is awarded when recognizable exterior-boundary geometry is present but the dimension is incorrect or the boundary is incomplete or unclosed. No credit is awarded when no meaningful exterior-boundary geometry is present. Assess inward wall thickness and corner cleanup separately.
 
 instruction.md
 
-[1:08.5–1:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-68500-85500.webm?context=2)
+[0:43.25–0:44.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-4.webm?context=2)
 
-### 3. Floor plan drawing contains a vertical divider positioned through the midpoint of the inner frame to create two equal left and right sections
+### 2. The exterior double-wall boundary has an inner perimeter offset inward by 0.30 units from the outer boundary.
 
-Evaluate whether the floor plan drawing contains a vertical dividing line positioned at the midpoint of the inner frame, extending between the top and bottom inner boundaries to divide the interior space into two equal left and right sections. Full credit is awarded if the vertical divider is present at the midpoint of the inner frame and cleanly partitions the interior space into two equal halves. Partial credit is awarded if a vertical dividing line is drawn within the inner frame but is visibly off-center, creates unequal left and right sections, or has minor endpoint gaps or overshoots relative to the inner frame lines. No credit is awarded if no vertical dividing line is present, if the line is oriented horizontally, or if the interior space remains undivided. If an uncontrollable environment blocker occurs (such as the CAD application crashing, becoming unresponsive, or the drawing file being inaccessible), the scorer should record the blocker in reality_notes or the scoring justification; however, blocker reporting alone does not receive full outcome credit because the node does not accept blocker reporting as a successful final outcome.
-
-instruction.md
-
-[1:29–1:34.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-89000-94500.webm?context=2)
-
-### 4. Floor plan drawing contains a horizontal dividing line across the lower section of the left interior pane, extending from the left inner wall border to the center vertical divider
-
-Evaluate whether the floor plan drawing contains a horizontal dividing line across the lower section of the left interior pane connecting the left inner border to the center vertical divider to establish the bedroom and bathroom partition. Full credit is awarded if a horizontal line is present across the lower left compartment, spanning continuously from the left inner wall border to the center vertical divider. Partial credit is awarded if a dividing line is drawn in the lower left section but is slightly misaligned, non-horizontal, misplaced vertically, leaves a visible gap or overshoot, or if upstream reference geometry is missing or misaligned but the dividing line is drawn in the expected lower-left compartment. No credit is awarded if no dividing line is drawn across the lower left compartment or if it is placed in an entirely different section. If an uncontrollable environment blocker occurs (such as an inaccessible or corrupted drawing file, CAD application crash, or missing upstream reference elements that prevent line creation), the scorer should record the blocker in reality_notes or the scoring justification; missing-line reporting or blocker presence alone does not earn full outcome credit because the node scope context does not accept blocker reporting as a successful final outcome.
+Full credit is awarded when the inner perimeter establishes an inward wall thickness of 0.30 units around the exterior boundary. Accept equivalent joined or separate CAD geometry without requiring a rectangular outline, four sides, particular entity types or a particular construction method. Assess corner trimming separately. Partial credit is awarded for incomplete perimeter coverage, an incorrect offset distance or an outward offset. No credit is awarded when no inner-perimeter geometry establishes a double wall. Score observable geometry; blocker reporting neither substitutes for the outcome nor changes credit earned by completed portions.
 
 instruction.md
 
-[1:42–1:45.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-102000-105250.webm?context=2)
+[1:08.5–1:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-12.webm?context=2)
 
-### 5. Horizontal dividing line is drawn across the right interior section of the floor plan drawing (Drawing1.dxf), connecting the central vertical divider to the right inner wall boundary
+### 3. The floor plan contains a vertical divider through the midpoint of the inner frame, creating equal left and right sections.
 
-Evaluate whether a horizontal dividing line has been drawn across the right interior section in the floor plan drawing (Drawing1.dxf). Full credit is awarded if a horizontal dividing line is present across the right section, connecting the central vertical divider to the right inner wall boundary to partition the upper living room and lower kitchen. Partial credit is awarded if the dividing line is drawn across the right interior section but exhibits minor defects, such as slight endpoint gaps, small overshoots at the bounding walls, or a slight deviation from horizontal. No credit is awarded if the dividing line is missing, drawn in an incorrect location or orientation, or fails substantially to span the right interior section. If an environment-uncontrollable blocker prevents completion (such as an inaccessible or corrupted drawing file, application crash, or missing upstream reference boundaries), the scorer should record the blocker in reality_notes or the scoring justification; however, full outcome credit should not be awarded because blocker reporting is not an accepted final outcome for this node.
+Full credit is awarded when a vertical divider extends across the interior between the top and bottom inner boundaries at the inner frame's midpoint and creates equal left and right sections. Accept equivalent CAD geometry without prescribing an entity type or construction method. Partial credit is awarded for a recognizable vertical division that is off-center, produces unequal sections or has endpoint gaps or overshoots. No credit is awarded when no meaningful vertical division is present, including when only a horizontal divider exists. Score observable geometry; blocker reporting alone does not satisfy the outcome, and unavailable execution history must not affect credit.
 
 instruction.md
 
-[1:49–1:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-109000-114500.webm?context=2)
+[1:28.25–1:34.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-15.webm?context=2)
+
+### 4. The floor plan contains a horizontal partition across the lower-left interior, separating the upper bedroom from the lower bathroom.
+
+Full credit is awarded when a horizontal partition spans the lower-left interior overall between the left inner boundary and the central divider and establishes the upper-bedroom/lower-bathroom separation. Accept equivalent CAD geometry and openings that preserve the recognizable room separation. Do not impose an exact vertical coordinate within the lower section. Partial credit is awarded for a recognizable partition with orientation defects, unintended connection gaps, overshoots, incomplete extent or missing or misaligned reference geometry. No credit is awarded when no meaningful lower-left partition exists or the partition is entirely elsewhere. Assess the 0.30-unit downward wall thickness separately. Score observable geometry without requiring runtime-blocker evidence or reporting.
+
+instruction.md
+
+[1:44.25–1:45.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-19.webm?context=2)
+
+### 5. The floor plan contains a horizontal partition across the right interior section separating the upper living room from the lower kitchen, while allowing the assigned passage opening.
+
+Full credit is awarded when horizontal partition geometry spans the right interior overall between the central divider and the right inner boundary and establishes the upper-living-room/lower-kitchen separation. Allow the passage opening and equivalent segmented CAD geometry; do not require an uninterrupted line, exact partition elevation or exact opening width. Partial credit is awarded for a recognizable partition with unintended gaps, overshoots, incomplete extent or deviations from horizontal. No credit is awarded when no meaningful right-side horizontal partition exists or the geometry is entirely elsewhere. Do not treat the passage opening as missing partition geometry. Assess the 0.30-unit downward thickness and vertical passage-wall segment as separate outcomes. Score observable geometry without requiring runtime-blocker evidence or reporting.
+
+instruction.md
+
+[1:45.75–1:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-21.webm?context=2)
 
 ### 6. Floor plan drawing contains a downward offset line 0.30 units below the left horizontal dividing line
 
@@ -65,7 +65,7 @@ Evaluate whether the floor plan drawing contains a parallel offset line located 
 
 instruction.md
 
-[2:06–2:09](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-126000-129000.webm?context=2)
+[2:01–2:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-24.webm?context=2)
 
 ### 7. Floor plan drawing contains a downward offset line 0.30 units below the right horizontal dividing line
 
@@ -73,31 +73,37 @@ Evaluate whether the floor plan drawing contains a parallel offset line located 
 
 instruction.md
 
-[2:08.5–2:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-128500-131000.webm?context=2)
+[2:01–2:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-24.webm?context=2)
 
-### 8. Exterior double-wall boundary linework in Drawing1.dxf displays clean, closed corner intersections with protruding line extensions removed
+### 8. Exterior double-wall boundary linework in Drawing1.dxf has clean, closed corner intersections without protruding extensions.
 
-Evaluate the exterior double-wall boundary in the active floor plan drawing (Drawing1.dxf) to verify that the corner linework has been trimmed to form clean, closed intersections. Full credit is awarded if all corner intersections of the exterior double-wall boundary are cleanly closed with no protruding line extensions extending beyond the outer wall edges. Partial credit is awarded if some corner intersections have been trimmed while others remain untrimmed, or if corners exhibit minor gaps or overlapping remnants. No credit is awarded if the protruding line extensions remain untrimmed across the exterior corners or if the geometry is corrupted due to agent error. If an environment blocker or upstream dependency failure (such as an application crash, inaccessible file, or missing upstream boundary linework) prevents completing or verifying the drawing state, the scorer should record the blocker in reality_notes or the scoring justification; full outcome credit should not be awarded for effort or blocker reporting alone because the node does not accept blocker reporting as a final outcome.
-
-instruction.md
-
-[2:44–2:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-164000-174000.webm?context=2)
-
-### 9. Floor plan drawing contains uppercase text label 'QUARTO' positioned inside the upper-left compartment with a height of 0.5 units
-
-Evaluate whether the floor plan drawing contains an uppercase text entity 'QUARTO' placed inside the upper-left room compartment with a height of 0.5 units. Full credit is awarded if the text string 'QUARTO' is uppercase, positioned inside the boundaries of the upper-left compartment (or its expected region if upstream partition walls are imperfect), and has a text height of 0.5 units, regardless of the specific text tool or palette used. Partial credit is awarded if the text label 'QUARTO' is located inside the upper-left space but has an incorrect height, minor casing discrepancies (such as 'Quarto' or 'quarto'), or placement overlapping boundary walls rather than centered inside the compartment. No credit is awarded if the label is entirely absent, placed in an incorrect compartment, or contains unrelated text. If an uncontrollable environment blocker (such as CAD tool crashes or file inaccessibility) prevents creating the entity, the scorer should document the blocker in reality_notes or the scoring justification; however, blocker reporting alone does not receive full outcome credit because Node Scope Context does not accept blocker reporting as a final outcome.
+Evaluate the final exterior double-wall corner geometry. Award full credit when all corners of both wall boundaries meet cleanly without gaps, protruding extensions, or overlapping remnants that impair the intersections. Accept equivalent line, polyline, or other boundary geometry regardless of construction method; no trimming history is required. Award partial credit when some corners meet the requirement or the remaining defects are minor. Award no credit when the relevant boundary geometry is absent or the exterior corners show no meaningful satisfaction of the requirement. Base scoring on accessible final-state evidence, without attributing defects to the solver or requiring unavailable execution history. Record verification blockers separately; effort or blocker reporting alone does not establish the completed geometry.
 
 instruction.md
 
-[3:44–3:51](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-224000-231000.webm?context=2)
+[2:20–3:00.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-27.webm?context=2)
 
-### 10. Floor plan drawing contains uppercase text label 'SALA' with height 0.5 in the upper-right compartment
+### 9. Floor plan drawing contains the uppercase label 'QUARTO' at text height 0.5 units inside the upper-left compartment.
 
-Evaluate whether the floor plan drawing contains the text label 'SALA' positioned inside the upper-right compartment. Full credit if the text entity 'SALA' is in uppercase, has a height of 0.5 units, and is placed inside the upper-right room boundary. Partial credit if the text is present but has an incorrect height, incorrect casing, or is placed slightly outside the room boundary. No credit if the 'SALA' label is absent.
+Award full credit when the readable label is exactly 'QUARTO', uppercase, at text height 0.5 units, and wholly inside the upper-left compartment or its identifiable intended region if separately graded partitions are imperfect. Any position inside the compartment qualifies; individual label centering is not required. Accept equivalent label representations and creation methods when the requested content and size can be verified. Award partial credit for recognizable but incomplete satisfaction, including incorrect height, casing or spelling errors, wall overlap, or a correct label placed in the wrong compartment. Award no credit when the label is absent or there is no recognizable attempt at the assigned label. Evaluate accessible final-state evidence; record verification blockers separately without requiring unavailable execution history. Effort or blocker reporting alone does not establish the label.
 
 instruction.md
 
-[4:06–4:09.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-246000-249500.webm?context=2)
+[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-36.webm?context=2)
+
+[3:50.5–3:53.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-42.webm?context=2)
+
+### 10. Floor plan drawing contains the uppercase label 'SALA' at text height 0.5 units inside the upper-right compartment.
+
+Award full credit when the readable label is exactly 'SALA', uppercase, at text height 0.5 units, and wholly inside the upper-right compartment or its identifiable intended region if separately graded partitions are imperfect. Any position inside the compartment qualifies. Accept equivalent label representations and creation methods when the requested content and size can be verified. Award partial credit for recognizable but incomplete satisfaction, including incorrect height, casing or spelling errors, wall overlap, or incorrect compartment placement. Award no credit when the label is absent or there is no recognizable attempt at the assigned label. Evaluate accessible final-state evidence without requiring a particular CAD entity type or unavailable execution history.
+
+instruction.md
+
+[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-36.webm?context=2)
+
+[3:55.25–4:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-45.webm?context=2)
+
+[4:09–4:12](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-47.webm?context=2)
 
 ### 11. Floor plan drawing contains uppercase text label 'COZINHA' with height 0.5 in the lower-right compartment
 
@@ -105,7 +111,11 @@ Evaluate whether the floor plan drawing contains the text label 'COZINHA' positi
 
 instruction.md
 
-[4:10–4:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-250000-253500.webm?context=2)
+[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-36.webm?context=2)
+
+[3:55.25–4:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-45.webm?context=2)
+
+[4:12–4:16](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-48.webm?context=2)
 
 ### 12. Floor plan drawing contains uppercase text label 'W.C' with height 0.5 in the lower-left compartment
 
@@ -113,15 +123,19 @@ Evaluate whether the floor plan drawing contains the text label 'W.C' positioned
 
 instruction.md
 
-[4:14–4:18](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-254000-258000.webm?context=2)
+[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-36.webm?context=2)
 
-### 13. Floor plan drawing includes a vertical wall segment at the passage opening between SALA and COZINHA connecting the upper and lower horizontal partition lines
+[3:55.25–4:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-45.webm?context=2)
 
-Evaluate whether the CAD floor plan drawing contains a vertical wall segment established across the passage opening between the SALA and COZINHA compartments. Full credit is awarded if a vertical wall segment is drawn at the passage opening and connects the upper and lower horizontal partition lines. Partial credit is awarded if the vertical segment is drawn at the passage opening between SALA and COZINHA but exhibits minor geometric flaws, such as small endpoint gaps, minor overshoots, or slight angular deviation from vertical. If an environment blocker (such as an application crash or inaccessible drawing file) prevents drawing the segment, the scorer should record the blocker in reality_notes or the scoring justification, but blocker reporting alone does not earn outcome credit because the node does not accept blocker reporting as a final outcome. No credit is awarded if the vertical wall segment is missing due to agent error, drawn in an incorrect room or location, or oriented horizontally.
+[4:16–4:19](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-49.webm?context=2)
+
+### 13. The floor plan contains a vertical wall segment at the passage opening between SALA and COZINHA.
+
+Full credit is awarded if a vertical wall segment is present at the passage opening between the upper-right living room and lower-right kitchen. The brief does not prescribe an exact opening coordinate, segment length, or pair of endpoints. Partial credit is awarded if the segment is recognizably at that opening but has minor attachment gaps, overshoots, or a slight deviation from vertical. No credit is awarded if the segment is absent, horizontal, or located away from the passage between those rooms. Record any environment blocker in the scoring justification; reporting a blocker does not substitute for the required geometry.
 
 instruction.md
 
-[4:36–4:42.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-276000-282250.webm?context=2)
+[4:41.5–4:42.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-55.webm?context=2)
 
 ### 14. Active workspace viewport displays the complete floor plan layout centered and fully visible without clipping
 
@@ -129,4 +143,10 @@ Evaluate whether the active CAD workspace viewport is adjusted so that the compl
 
 instruction.md
 
-[5:47.5–5:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-347500-350500.webm?context=2)
+[5:48–5:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-60.webm?context=2)
+
+### 15. The completed floor plan is saved as an editable DXF file at `/home/ga/Documents/LibreCAD/four_room_floor_plan/Drawing1.dxf`.
+
+Full credit is awarded if an editable DXF at the exact required destination persistently contains the final drafted state. Partial credit is awarded if the final state is saved as an editable DXF under an incorrect filename or directory, or if the required file contains an earlier drafted state that omits subsequent changes. No credit is awarded if the work exists only in the active session, only the unchanged blank starter remains saved, or no readable editable DXF is produced. Assess geometry, labels, and workspace composition under their existing outcomes rather than deducting for those defects again here.
+
+instruction.md

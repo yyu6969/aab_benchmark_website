@@ -514,21 +514,19 @@ You are an administrative assistant managing calendar schedules. On the Home cal
 
 ## Outcome rubric
 
-### 1. A new meeting composition window titled 'Untitled - Meeting' is open and active in Mozilla Thunderbird
+### 1. The new meeting series is configured to recur yearly on the second Saturday of July with no end date.
 
-Evaluate whether a new meeting composition window is opened and accessible in Mozilla Thunderbird. Full credit if a new meeting composition window (titled 'Untitled - Meeting' or equivalent meeting scheduling form) is open and active, displaying standard meeting scheduling fields such as Title, Attendees, and Time. Partial credit if an appointment window is opened instead of a meeting window, or if the composition window is minimized or partially loaded. No credit if no meeting composition window is opened or the application remains on the main calendar or mail view. If an uncontrollable environmental blocker (such as an application crash, freeze, or blocking system modal) prevents the window from opening, the scorer should document the blocker in reality_notes or the scoring justification, but full outcome credit should not be granted as the node goal does not accept blocker reporting as a final outcome.
+Full credit requires applied recurrence settings specifying every year on the second Saturday of July without an end date or occurrence limit. Equivalent native calendar representations qualify whether the editor is open or closed. Partial credit applies when the correct settings are entered but remain unconfirmed, or when an applied recurrence retains part of the required configuration but has an incorrect frequency, ordinal, weekday, month, or end condition. No credit applies to an unconfigured one-time item, a cancelled attempt leaving no recurrence, or effort or blocker reporting alone. Assess persistence and calendar destination only in the creation outcome.
 
-Demonstration
+instruction.md
 
-[0:32.25–0:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-recurring-meeting-in-outlook/range-32250-36000.webm?context=2)
+[2:13–2:14](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-recurring-meeting-in-outlook/segment-21.webm?context=2)
 
-### 2. Meeting composition window is converted to a recurring meeting series configured to recur yearly on the second Saturday of July with no end date
+### 2. A new meeting or equivalent calendar event is saved on the Home calendar associated with samiam5655@gmail.com.
 
-Evaluate whether the meeting composition window reflects an active recurring meeting series configured to recur yearly on the second Saturday of July with no end date. Full credit if the recurrence settings have been applied and the meeting window displays as an active meeting series with the required recurrence schedule (e.g., displaying the recurrence summary banner indicating recurrence yearly on the second Saturday of July with no end date). Partial credit if the required recurrence pattern and range were configured in the Appointment Recurrence dialog but the dialog remains open or unconfirmed, or if the recurrence settings were applied to convert the meeting to a series but have minor schedule inaccuracies (such as setting a fixed day of the month instead of the second Saturday, or leaving an end date/occurrence limit active). No credit if the meeting remains an unconfigured standard meeting, the recurrence dialog was cancelled without changes, or neither the pattern nor series conversion was completed. If an environment blocker (such as an Mozilla Thunderbird crash or unresponsive dialog) prevents configuring or applying recurrence, the scorer should document the blocker in reality_notes or the scoring justification; blocker reporting or effort alone does not grant full outcome credit because Node Scope Context does not define blocker reporting as an accepted final outcome.
+Full credit requires a newly created calendar item saved on Home associated with samiam5655@gmail.com; its editor may be closed. Partial credit applies to a new unsaved draft assigned to the correct calendar, or a newly saved item on an incorrect calendar or account. No credit applies when no new item exists or only a pre-existing item was modified. Recurrence correctness is assessed only in outcome_97884da3da28b028da7e. No subject, attendees, location, body text, particular date or time, or exported file is required.
 
-instruction.md, Home calendar
-
-[2:10–2:14](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-recurring-meeting-in-outlook/range-130000-134000.webm?context=2)
+instruction.md
 
 # Track Changes in LibreOffice Writer
 
@@ -544,45 +542,37 @@ Once these edits are recorded, disable change recording so that subsequent edits
 
 ## Outcome rubric
 
-### 1. The document example.odt is open and actively displayed in LibreOffice Writer
+### 1. Tracked revisions display is enabled in example.odt, visibly rendering revision markup on the document canvas
 
-Evaluate whether the document example.odt (located at /home/ga/Documents/example.odt) is visibly loaded and displayed within the LibreOffice Writer workspace. Full credit if example.odt is open and active in LibreOffice Writer, establishing the workspace for editing. Partial credit if LibreOffice Writer is launched but the document is only partially loaded, minimized, or opened in a read-only viewer. No credit if example.odt is not open or if LibreOffice Writer is not displaying the document. If example.odt is missing, inaccessible, or LibreOffice fails to run due to uncontrollable environment blockers, the scorer should record the blocker in reality_notes or the scoring justification, but missing-file or blocker reporting alone should not receive full outcome credit because the node does not define blocker reporting as an acceptable final outcome.
-
-Demonstration, example.odt
-
-[0:41.5–0:44](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-41500-44000.webm?context=2)
-
-### 2. Tracked revisions display is enabled in example.odt, visibly rendering revision markup on the document canvas
-
-Evaluate whether tracked revisions display is enabled in example.odt so that revision markup is visible. Full credit if tracked revisions display is activated and revision markup (such as insertions like ' Hello Example SUBSCRIBE' and deletions like 'himenaeos.') is visibly rendered on the document canvas with visual markup styling. Partial credit if tracked revision visibility is toggled or opened in an inspection panel or list, but markup is not rendered directly on the document canvas. No credit if tracked revisions remain hidden or the display setting is not enabled. If an environment blocker prevents the display from being enabled or rendered (such as an application crash, frozen UI, or inaccessible controls), the scorer should record the blocker in reality_notes or the scoring justification; blocker reporting or effort alone must not receive full outcome credit because the node goal does not accept blocker reporting as a final outcome.
-
-instruction.md, example.odt
-
-[0:59–1:02](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-59000-62000.webm?context=2)
-
-### 3. Tracked insertion of a comma is recorded between 'Hello' and 'Example' in example.odt
-
-Evaluate whether a comma is inserted between 'Hello' and 'Example' within the tracked text of the document. Full credit if a comma is present between 'Hello' and 'Example' and recorded as a tracked insertion in example.odt. Partial credit if the comma is inserted untracked, misplaced, or accompanied by extra unintentional edits. No credit if no comma is inserted.
-
-instruction.md, example.odt
-
-[1:39–1:43](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-99000-103000.webm?context=2)
-
-### 4. Two tracked paragraph breaks are recorded immediately following the first paragraph in example.odt
-
-Evaluate whether two paragraph breaks are inserted immediately after the first paragraph as tracked revisions. Full credit if two paragraph breaks exist immediately following the first paragraph and are recorded as tracked changes. Partial credit if only one tracked paragraph break is inserted, if more than two breaks are added, or if the paragraph breaks exist but were not recorded as tracked changes. No credit if no paragraph breaks are inserted.
+Full credit if tracked revision markup is visibly rendered on the document canvas in example.odt at task completion. No credit if markup is not visibly rendered on the document canvas, including when revisions are accessible only through an inspection panel or list.
 
 instruction.md
 
-[1:50–1:58](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-110000-118000.webm?context=2)
+[1:00.75–1:36.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-8.webm?context=2)
 
-### 5. Change recording is disabled in example.odt so that subsequent edits are not tracked
+### 2. A comma is inserted between 'Hello' and 'Example' within the tracked text of the first prose paragraph containing those words in example.odt and is recorded as a tracked insertion.
 
-Evaluate whether change recording is turned off after making the required edits. Full credit if change recording is disabled while previously tracked changes are retained. Partial credit if change recording was disabled but tracked revisions were cleared, accepted, or rejected. No credit if change recording remains enabled.
+Full credit if a new comma is inserted between 'Hello' and 'Example' within that paragraph's tracked text and the comma is recorded as a tracked revision. Partial credit if the comma is inserted at that location but is not recorded as a tracked revision. No credit if no new comma is inserted between those words in the target paragraph.
 
 instruction.md
 
-[2:04.75–2:07](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-124750-127000.webm?context=2)
+[1:36.5–1:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-9.webm?context=2)
+
+### 3. Two tracked paragraph breaks are recorded immediately after the first prose paragraph containing 'Hello' and 'Example' in example.odt.
+
+Full credit if exactly two new paragraph breaks are inserted immediately after the first prose paragraph containing 'Hello' and 'Example' and both are recorded as tracked revisions. Partial credit if one or more new paragraph breaks are inserted at that location but the exact count of two or tracking of both breaks is not satisfied. No credit if no new paragraph breaks are inserted at that location.
+
+instruction.md
+
+[1:36.5–1:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-9.webm?context=2)
+
+### 4. Change recording is disabled in example.odt so that subsequent edits are not tracked
+
+Full credit if change recording is disabled after the editing stage so that subsequent edits are not tracked. No credit if change recording remains enabled. There is no separate partial-credit state for this binary setting; assess the tracked insertions and visible revision markup under their respective criteria.
+
+instruction.md
+
+[2:05.75–2:06.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-12.webm?context=2)
 
 # Reconcile First Citizens Bank in GnuCash
 
@@ -604,27 +594,29 @@ Evaluate whether Journal Entry 1 is recorded and saved in the accounting records
 
 instruction.md
 
-[1:48–1:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-108000-111750.webm?context=2)
+[1:50.25–1:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/segment-9.webm?context=2)
 
 ### 2. Opening balance transaction splits debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00
 
-Evaluate whether the opening balance transaction splits are correctly allocated and balanced. Full credit if the saved transaction splits debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00. Partial credit if the correct accounts are selected but debit and credit sides are reversed, if there is a minor discrepancy in the dollar amount, if only one split line is correct, or if the splits are entered correctly but left unsaved. No credit if the accounts, amounts, or splits are missing or entirely incorrect. If an environment blocker prevents opening or editing the accounting book, document the blocker in reality_notes or the scoring justification; blocker reporting does not receive full outcome credit because saving the balanced transaction splits is required.
+Evaluate whether the opening balance transaction splits are correctly allocated and balanced. Full credit if the saved transaction splits debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00. Partial credit if the transaction meaningfully satisfies some but not all of these requirements, including correct accounts with reversed debit and credit sides, an amount discrepancy, one correct split line, or correct splits left unsaved. These partial-credit cases take precedence over the no-credit conditions. No credit if the opening balance transaction is missing or there is no meaningful satisfaction of the required split details. If an environment blocker prevents opening or editing the accounting book, document the blocker in reality_notes or the scoring justification; blocker reporting does not receive full outcome credit because saving the balanced transaction splits is required. Assess outcomes using accessible evidence; inability to inspect the book or session state does not by itself establish an incorrect or missing transaction.
 
-instruction.md, Sample Company ledger
+instruction.md
 
-[1:35–1:40](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-95000-100000.webm?context=2)
+[1:50.25–1:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/segment-9.webm?context=2)
 
 ### 3. First Citizens Bank account reconciliation is completed for statement ending June 30, 2024, clearing transactions through June 30 to match ending balance $591,800.00 with $0.00 discrepancy
 
-Evaluate whether the First Citizens Bank reconciliation is completed for the statement period ending June 30, 2024, starting from a beginning balance of $0.00 and ending balance of $591,800.00. Full credit if the reconciliation is completed with all account transactions through June 30, 2024 (including the June 1 opening balance) cleared, resulting in a cleared balance of $591,800.00 that matches the statement ending balance with $0.00 discrepancy. Partial credit if all required transactions through June 30 are cleared and balanced with zero difference but the reconciliation was not finalized, or if the reconciliation was finalized but with minor transaction omissions or a non-zero balance discrepancy. No credit if the account reconciliation is not performed, transactions remain uncleared, or balances do not match. If an uncontrollable environment blocker or upstream transaction defect (such as missing upstream transactions or an application crash) prevents completing or balancing the reconciliation, the scorer should document the blocker in reality_notes or scoring justification, but full credit should not be awarded since blocker reporting is not an accepted final outcome.
+Evaluate whether the First Citizens Bank reconciliation is completed for the statement period ending June 30, 2024, starting from a beginning balance of $0.00 and ending balance of $591,800.00. Full credit if the reconciliation is completed with all account transactions through June 30, 2024 (including the June 1 opening balance) cleared, resulting in a cleared balance of $591,800.00 that matches the statement ending balance with $0.00 discrepancy. Partial credit if there is meaningful but incomplete satisfaction of the requested reconciliation, including correct statement parameters, some correctly cleared required transactions, an otherwise balanced reconciliation left unfinalized, or a finalized reconciliation with transaction omissions or a balance discrepancy. These partial-credit cases take precedence over the no-credit conditions below. No credit if no meaningful part of the requested reconciliation has been performed. If an uncontrollable environment blocker or upstream transaction defect prevents completing or balancing the reconciliation, the scorer should document the blocker in reality_notes or scoring justification. Blocker reporting alone does not receive full outcome credit, but verifiable correct portions remain eligible for partial credit. Assess outcomes using accessible evidence; inability to inspect the book or session state does not by itself establish that reconciliation was not performed.
 
-instruction.md, Sample Company ledger
+instruction.md
 
-[3:33–3:37.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-213000-217500.webm?context=2)
+[2:29.75–2:31](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/segment-20.webm?context=2)
+
+[3:37.5–3:39.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/segment-24.webm?context=2)
 
 ### 4. Updated Sample Company GnuCash book is saved at /home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash
 
-Evaluate whether the updated accounting book containing the session modifications is persisted at the designated file path. Full credit if the file /home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash exists and is saved with the latest updates. Partial credit if the updated book is saved to an incorrect directory or filename, or if changes were saved only partially. No credit if the file is not saved or does not exist. If an environment blocker (such as file-system write permissions or storage failures) prevents saving the file to the target path, the scorer should document the blocker in reality_notes or scoring justification, but an unsaved file should not receive full outcome credit.
+Evaluate whether the updated accounting book containing the session modifications is persisted at the designated file path. Full credit if the file /home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash exists and is saved with the latest updates. Partial credit if the updated book is saved to an incorrect directory or filename, or if changes were saved only partially. No credit if no updated book, including a partially updated copy, is saved anywhere. If an environment blocker (such as file-system write permissions or storage failures) prevents saving the file to the target path, the scorer should document the blocker in reality_notes or scoring justification, but an unsaved file should not receive full outcome credit.
 
 instruction.md
 
@@ -643,45 +635,45 @@ Reorganize the workspace docks to expand the central canvas:
 
 ## Outcome rubric
 
-### 1. GIMP interface appearance is configured with the Symbolic icon theme
+### 1. The workspace interface uses the Symbolic icon theme
 
-Evaluate whether GIMP's interface appearance is configured to use the Symbolic icon theme. Full credit if the active icon theme is set to 'Symbolic' and successfully applied. No credit if a different icon theme remains active or the theme change was not applied.
-
-instruction.md
-
-[0:55.5–0:57](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-55500-57000.webm?context=2)
-
-### 2. GIMP custom icon sizing is configured to the maximum ('Huge') scale
-
-Evaluate whether GIMP's icon sizing is configured to custom maximum ('Huge') scale. Full credit if custom icon sizing is enabled and set to the 'Huge' scale. Partial credit if custom icon sizing is enabled but set to an incorrect scale (such as Medium or Large). No credit if icon sizing remains at the default setting or was not configured.
+Evaluate the assigned image-editing workspace's active icon theme. Full credit if Symbolic is active and applied. No credit if another theme remains active or Symbolic is only selected without taking effect. An already-correct active configuration qualifies; do not require a particular application identity or evidence of a settings-change action.
 
 instruction.md
 
-[0:51.75–0:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-51750-54000.webm?context=2)
+[0:55.75–0:56.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-21.webm?context=2)
+
+### 2. Custom icon sizing is enabled at the maximum ('Huge') scale
+
+Evaluate the assigned workspace's final icon-sizing configuration. Full credit if custom sizing is enabled and set to the maximum Huge scale. Partial credit if custom sizing is enabled at a smaller scale. No credit if default or automatic sizing remains active instead of custom sizing. An already-correct configuration qualifies without proof of a settings-change action.
+
+instruction.md
+
+[0:52.5–0:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-18.webm?context=2)
 
 ### 3. Alignment panel is docked in the right dock area alongside the Layers and Brushes panels
 
 Evaluate whether the Alignment panel has been relocated to the right-hand dock alongside the Layers and Brushes panels. Full credit if the Alignment panel is visibly docked in the right dock area alongside the Layers and Brushes panels and removed from beneath the left toolbox. Partial credit if the Alignment panel was detached or moved but is left floating or docked in an incorrect dock location. No credit if the Alignment panel remains beneath the left toolbox or is completely closed/missing.
 
-instruction.md, GIMP workspace
+instruction.md
 
-[0:58–1:00.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-58000-60750.webm?context=2)
+[0:59.75–1:00.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-25.webm?context=2)
 
-### 4. Device Status tab is closed and absent from the workspace dock layout
+### 4. Device Status is absent from the workspace dock layout
 
-Evaluate whether the Device Status panel has been removed from the workspace dock layout. Full credit if the Device Status tab/panel is completely closed and absent from the docks. Partial credit if the tab is minimized or detached into a floating window rather than removed. No credit if the Device Status tab remains visible and docked within the workspace layout.
-
-instruction.md, GIMP workspace
-
-[1:00.5–1:01.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-60500-61500.webm?context=2)
-
-### 5. The left toolbox dock displays tool icons arranged in a single vertical column
-
-Evaluate the visible workspace layout to confirm the left toolbox dock is narrowed into a single vertical column of tools. Full credit is awarded if the left toolbox displays its tool icons arranged strictly in a single vertical column, successfully expanding the adjacent canvas space. Partial credit is awarded if the toolbox was visibly narrowed from its original width but still spans multiple columns (e.g., two columns) or the layout adjustment is incomplete. No credit is awarded if the toolbox remains in its original multi-column layout, is hidden, or is closed. If an environment blocker (such as an application crash, interface freeze, or window manager restriction) prevents resizing or interacting with the toolbox dock, the scorer should document the blocker in `reality_notes` or the scoring justification; however, this should not grant full outcome credit because blocker reporting is not an accepted final outcome for this node.
+Full credit if Device Status is absent from the workspace docks. Closing the panel is an acceptable method, but complete closure is not independently required. Partial credit if the panel remains in the dock layout in a minimized or collapsed state. No credit if it remains ordinarily visible and docked. For a detached window, determine whether it remains part of the dock layout: a floating dock still counts as docked, while a panel genuinely outside the dock layout satisfies the removal requirement.
 
 instruction.md
 
-[1:01.5–1:04](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-61500-64000.webm?context=2)
+[1:01–1:01.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-27.webm?context=2)
+
+### 5. The visible left toolbox is narrowed to a single vertical column of tools
+
+Full credit if the visible left toolbox displays its tool icons in one vertical column, fulfilling its assigned contribution to expanding central canvas space. Partial credit for observable incomplete narrowing toward one column, such as a narrow toolbox that still displays two columns, when supported by accessible evidence. No credit if the toolbox is hidden or closed, or remains multi-column without supported partial progress. Do not require unavailable original-width measurements, a resizing history, or a blocker report. A blocker report alone does not earn full outcome credit.
+
+instruction.md
+
+[1:01.5–1:04](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-28.webm?context=2)
 
 # Set Up the Website Redesign Project in OpenProject
 
@@ -702,133 +694,109 @@ Adjust your personal appearance settings so the workspace uses the Light theme.
 
 ## Outcome rubric
 
-### 1. Account registration is submitted with 'team@terrific.digital' and the application has reached the email verification checkpoint
+### 1. Registration is submitted using team@terrific.digital through http://localhost:8080/login.
 
-Evaluate whether account registration at Terrific was initiated with the email address 'team@terrific.digital' and the application has reached the email verification stage. Full credit if registration was submitted using 'team@terrific.digital' at the target application (http://localhost:8080/login) and the email verification checkpoint is visibly reached (specific UI copy such as 'Please verify your email' is not required). Partial credit if 'team@terrific.digital' was entered into the registration form but submission to the verification stage was not finalized, or if the verification stage was reached with a minor typographical error in the email. No credit if registration was not initiated, an entirely incorrect email was used, or the application remained at an unsubmitted initial form. If the local application or registration endpoint is unavailable, unresponsive, or encounters an uncontrollable server error that prevents submission, the scorer should document the blocker in reality_notes or the scoring justification; however, encountering an environment blocker does not grant full outcome credit because blocker reporting is not an accepted final outcome.
-
-instruction.md
-
-[0:33.5–0:36.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-33500-36500.webm?context=2)
-
-### 2. Tristan's user account is activated via the verification link at http://localhost:8025/ and the browser session reaches the OpenProject account setup page
-
-Evaluate whether Tristan's user account activation has been completed via the verification email at http://localhost:8025/ and the active browser session has reached the OpenProject account setup page. Full credit is awarded if the verification link from the message received at http://localhost:8025/ was accessed and used, successfully activating the account and displaying the OpenProject account setup page ready for profile setup. Partial credit is awarded if the verification link was triggered and the account was activated, but the browser session stopped at an intermediate redirect or failed to fully load the setup page, or if the setup page was reached but account activation verification remains incomplete. If an uncontrollable environment blocker occurs (such as http://localhost:8025/ being inaccessible, the verification email not arriving, or an expired verification token/server error), the scorer should record the blocker in reality_notes or the scoring justification; however, full credit must not be awarded for effort alone because blocker reporting is not an accepted final outcome. No credit is awarded if the verification message was not accessed, the verification link was not used, or the account remains in an unverified state due to agent error.
-
-instruction.md, Activation inbox
-
-[0:41.5–0:46](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-41500-46000.webm?context=2)
-
-### 3. User account is configured with full name 'Tristan at Terrific' and a valid password meeting platform requirements
-
-Evaluate whether the account registration details include the full name 'Tristan at Terrific' and an account password satisfying the platform's minimum length requirement of at least 8 characters. Any valid password meeting system requirements is acceptable. Full credit if the full name 'Tristan at Terrific' and an acceptable password are provided. Partial credit if the full name has minor typographical or casing differences (such as 'Tristan' alone) while an acceptable password is provided, or if the name is correct but password issues occurred. No credit if the name is absent or incorrect, or no password is provided. If platform or environmental issues prevent accessing the setup form or establishing credentials, the scorer should document this blocker in reality_notes or the scoring justification; full outcome credit should not be awarded solely for encountering a blocker since blocker reporting is not an accepted final outcome.
-
-instruction.md, Demonstration
-
-[0:45–0:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-45000-50500.webm?context=2)
-
-### 4. Initial account setup form is submitted, advancing to the onboarding questionnaire
-
-Evaluate whether the initial account setup form is submitted to finalize registration and navigate forward. Full credit if the setup form is submitted and the user interface advances to the onboarding role selection questionnaire. Partial credit if form submission is initiated or completed but the questionnaire interface has not fully loaded. No credit if the form is not submitted and remains on the initial setup page. If an environmental or platform failure (such as a server error, network timeout, or unresponsive form submission) prevents advancing to the onboarding questionnaire, the scorer should document this blocker in reality_notes or the scoring justification; full outcome credit should not be awarded without achieving the final UI state.
-
-Demonstration
-
-[0:51–0:53.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-51000-53500.webm?context=2)
-
-### 5. Account profile role is configured with the role of Manager
-
-Evaluate whether the user account profile or onboarding role selection is configured with 'Manager'. Full credit if the profile reflects 'Manager' as the selected or saved primary role. Partial credit if an equivalent managerial role is indicated but not explicitly 'Manager'. No credit if a non-manager role is chosen or the role remains unselected. If an environment blocker (such as disabled dropdown options, page crash, or UI freeze) prevents configuring the role, the scorer should document this blocker in reality_notes or the scoring justification; full outcome credit should not be granted without the configured role state as blocker reporting is not an accepted final outcome.
+Full credit if registration is successfully submitted using the exact assigned email through the specified local application entry. A particular verification-checkpoint screen is unnecessary. Partial credit if the correct email is entered but registration remains unsubmitted, or registration is submitted with a minor email typo. No credit if neither partial-credit condition is met and registration is absent or uses an unrelated email. Record environmental blockers without awarding completion credit for the blocker alone.
 
 instruction.md
 
-[0:55.5–0:56.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-55500-56500.webm?context=2)
+[0:34.75–0:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-4.webm?context=2)
 
-### 6. Onboarding questionnaire has progressed to the work category step
+### 2. Tristan's account is activated using the verification message received at http://localhost:8025/.
 
-Evaluate whether the onboarding flow has successfully transitioned to the work category step (such as 'What kind of work do you do?'). Full credit if the work category questionnaire step is visibly active or loaded. Partial credit if the submission was made but the interface is still in a transitional or loading state. No credit if the interface remains on the role selection step or has exited onboarding. If transition to the work category step is blocked by an environment issue (such as an application crash, server error, or network timeout upon submission), the scorer should record the blocker in reality_notes or the scoring justification, but full outcome credit should not be awarded for effort alone.
-
-Demonstration
-
-[0:56–0:57.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-56000-57750.webm?context=2)
-
-### 7. Account onboarding profile is configured with 'Operations' as the work category
-
-Evaluate whether Tristan's account onboarding profile has 'Operations' configured as the selected work category. Full credit if 'Operations' is selected and confirmed as the work category. Partial credit if 'Operations' is selected but unconfirmed. No credit if a different work category (such as 'Marketing' or 'Project or Program Management') is set or if no category is configured. If an environment blocker (such as an unresponsive selection control, missing option, or backend error) prevents setting the category, the scorer should document the blocker in reality_notes or scoring justification, but full credit is not awarded without the required configuration.
+Full credit if the account is activated using the specified verification message, through whatever verification mechanism the application provides. No particular subsequent page is required. Partial credit if the message is accessed and activation is attempted but remains incomplete. No credit if no relevant activation attempt is made. Assess activation using accessible application evidence, including a setup page when its access reliably establishes activation; do not infer failure solely from unavailable interaction history. Record environmental blockers without awarding completion credit for the blocker alone.
 
 instruction.md
 
-[1:04.5–1:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-64500-66000.webm?context=2)
+[0:42.75–0:45](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-8.webm?context=2)
 
-### 8. Onboarding interface is advanced to the primary objective selection step ('What's your main objective in OpenProject?')
+### 3. The registered Terrific account has a committed identity identifying Tristan.
 
-Evaluate whether the onboarding flow has progressed from the work category selection step to the primary objective selection step. Full credit if the interface visibly displays the primary objective selection screen ('What's your main objective in OpenProject?'). Partial credit if the interface has begun transitioning away from the work category step but the primary objective view has not completely rendered. No credit if the interface remains on the work category step or navigates to an unrelated screen. If an environmental blocker (such as network failure, platform freeze, or server error) prevents navigating to the primary objective screen, document the blocker in reality_notes or scoring justification rather than attributing it to agent error, though full outcome credit still requires reaching the target screen.
-
-Demonstration
-
-[1:06.25–1:08](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-66250-68000.webm?context=2)
-
-### 9. Account profile primary objective is configured as 'Project and process management'
-
-Evaluate whether Tristan's user account profile onboarding questionnaire reflects 'Project and process management' as the selected primary objective. Full credit if 'Project and process management' is visibly selected as the primary objective (clicking the specific 'Continue' button to advance is excluded from scoring). Partial credit if an objective selection was initiated but an incorrect or partially matching option is selected. No credit if the primary objective is unselected, left blank, or contradicted by evidence. If the questionnaire is inaccessible, fails to load, or the option cannot be interacted with due to an environment error, document the blocker in reality_notes or the scoring justification; blocker encounters or reporting alone do not receive full outcome credit as the node does not accept blocker reporting as a completed final outcome.
+Full credit if the application accepts registration and the committed account identity identifies Tristan. 'Tristan' is sufficient without the employer phrase. Accept any registration and authentication mechanism supported by the application; no particular password, password length, password disclosure or separate sign-in demonstration is required. Partial credit if full credit does not apply and either an accepted account has a minor name typo or the correct identity is entered but registration remains incomplete. No credit if neither full nor partial credit applies and the identity is absent or unrelated. Record environmental blockers without awarding completion credit for the blocker alone.
 
 instruction.md
 
-[1:12–1:14](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-72000-74000.webm?context=2)
+[0:51.5–0:52.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-12.webm?context=2)
 
-### 10. Project named 'Website Redesign' exists in the workspace
+### 4. The account profile has Manager saved as its role.
 
-Full credit if a project explicitly named 'Website Redesign' is created and accessible in the workspace. Partial credit if the project exists but has minor casing or typographical differences. No credit if the project is missing or not created.
+Full credit if Manager is the persisted account profile role, including a correctly retained default, regardless of which supported application method establishes it. Partial credit if Manager is selected but not committed, or a different managerial role is saved. No credit if neither full nor partial credit applies and the role is absent or unrelated. An uncommitted or abandoned selection does not establish completion; an autosaved selection does. Record environmental blockers without awarding completion credit for the blocker alone.
 
 instruction.md
 
-[1:20–1:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-80000-84000.webm?context=2)
+[0:56.75–0:57](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-18.webm?context=2)
 
-### 11. Project workflow stages 'To do', 'Doing', and 'Done' are configured in 'Website Redesign'
+### 5. The account profile has Operations configured as its work category.
+
+Full credit if Operations is the persisted account work category, whether established during onboarding or through later profile configuration. Autosaved or already-correct persisted values qualify without a separate confirmation action. Partial credit if Operations is selected but not committed. No credit if neither full nor partial credit applies and a different category is saved or no category is configured. Document environmental blockers in the scoring justification, but do not award completion credit for the blocker alone.
+
+instruction.md
+
+[1:06.25–1:13.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-27.webm?context=2)
+
+### 6. Account profile primary objective is configured as 'Project and process management'
+
+Full credit if Project and process management is saved as the account profile primary objective, regardless of the method used. Partial credit if accessible evidence shows that the exact objective is selected but uncommitted, or a partially matching objective is saved. No credit if neither partial-credit condition is met and the objective is absent or unrelated. An unsaved recommended default alone does not earn full credit; an already saved matching objective does. Record observed environmental blockers without awarding completion credit for the blocker alone.
+
+instruction.md
+
+[1:13.75–1:14.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-28.webm?context=2)
+
+### 7. Project named 'Website Redesign' exists in the workspace
+
+Full credit if a project named 'Website Redesign' is configured and accessible in the workspace, whether newly created or adapted from an existing project. Partial credit if the relevant project exists but its name has minor casing or typographical differences. No credit if no relevant project exists in the workspace.
+
+instruction.md
+
+[2:24.5–3:23.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-42.webm?context=2)
+
+### 8. Project workflow stages 'To do', 'Doing', and 'Done' are configured in 'Website Redesign'
 
 Full credit if the project is organized across all three workflow sections/stages named 'To do', 'Doing', and 'Done'. Partial credit if some but not all three stages are present, or if stage names have minor typographical errors. No credit if the stages are not configured.
 
 instruction.md
 
-[1:37.5–1:41.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-97500-101750.webm?context=2)
+[1:41.25–1:41.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-36.webm?context=2)
 
-### 12. Task 'Prepare the initial design' is created under the 'To do' stage
+### 9. Task 'Prepare the initial design' exists in 'Website Redesign' with status 'To do'
 
-Full credit if a task named 'Prepare the initial design' exists in the project and is placed under or assigned to the 'To do' stage. Partial credit if the task is created but placed in a different stage, or if the task name has minor typographical errors. No credit if the task is not created.
-
-instruction.md
-
-[2:25–2:28](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-145000-148000.webm?context=2)
-
-### 13. Task 'Get feedback from clients' is created under the 'To do' stage
-
-Full credit if a task named 'Get feedback from clients' exists in the project and is placed under or assigned to the 'To do' stage. Partial credit if the task is created but placed in a different stage, or if the task name has minor typographical errors. No credit if the task is not created.
+Full credit if a task named 'Prepare the initial design' exists in Website Redesign and is placed under or assigned to the To do stage, regardless of whether it was newly created or added from elsewhere. Partial credit if the task exists in that project but is in a different stage, or its name has minor typographical errors. No credit if the relevant task is absent from Website Redesign. Assess its final status without requiring a particular creation or movement sequence.
 
 instruction.md
 
-[2:25–2:28](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-145000-148000.webm?context=2)
+[3:49.75–4:11.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-59.webm?context=2)
 
-### 14. Task 'Build new design' is created in the 'Website Redesign' project
+### 10. Task 'Get feedback from clients' exists in 'Website Redesign' with status 'To do'
+
+Full credit if a task named 'Get feedback from clients' exists in Website Redesign and is placed under or assigned to the To do stage, regardless of whether it was newly created or added from elsewhere. Partial credit if the task exists in that project but is in a different stage, or its name has minor typographical errors. No credit if the relevant task is absent from Website Redesign. Assess its final status without requiring a particular creation or movement sequence.
+
+instruction.md
+
+[3:49.75–4:11.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-59.webm?context=2)
+
+### 11. Task 'Build new design' is created in the 'Website Redesign' project
 
 Full credit if a task named 'Build new design' exists within the 'Website Redesign' project. Partial credit if the task is present with minor typographical errors. No credit if the task is not created.
 
 instruction.md
 
-[1:34–1:37.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-94000-97500.webm?context=2)
+[3:49.25–3:49.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-58.webm?context=2)
 
-### 15. Personal appearance settings are configured with the workspace theme set to 'Light'
+### 12. Personal appearance settings are configured with the workspace theme set to 'Light'
 
-Evaluate whether the personal appearance settings for the user account have the workspace theme configured to 'Light'. Full credit if the personal appearance settings show the 'Light' theme selected or the workspace visibly reflects the applied Light theme, regardless of the specific navigation route used or whether the settings dialog remains open. Partial credit if an appearance theme setting was modified but the Light theme was not successfully established. No credit if the workspace theme remains unchanged or appearance settings were not modified. If the settings interface or theme selection controls are disabled, crashed, or inaccessible due to platform or environment blockers, the scorer should record the blocker in `reality_notes` or the scoring justification, but environment blockers do not receive outcome credit as blocker reporting is not an accepted final outcome.
+Full credit if the account's personal theme preference is committed to Light, regardless of navigation route or whether the settings interface remains open. Partial credit if full credit does not apply and either Light is selected but uncommitted or the final personal theme preference was changed to a different mode. No credit if neither full nor partial credit applies, including when only a workspace that looks light under system synchronization is established. A workspace merely looking light does not establish a personal Light preference. Record environmental blockers without awarding completion credit for the blocker alone.
 
 instruction.md
 
-[3:28.75–3:30.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-208750-210750.webm?context=2)
+[3:29.5–3:30](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-50.webm?context=2)
 
-### 16. The 'Build new design' task is placed under the 'Doing' section with its status set to 'Doing' in the 'Website Redesign' project
+### 13. The 'Build new design' task has workflow status 'Doing' in the 'Website Redesign' project.
 
-Evaluate whether the 'Build new design' task has been moved to the 'Doing' section and reflects a status of 'Doing' within the 'Website Redesign' project workspace. Full credit is awarded if the task is visibly placed in the 'Doing' section or its status is set to 'Doing', regardless of the interaction method used. Partial credit is awarded if the task was moved but placed into an incorrect section or assigned a status other than 'Doing', or if an incorrect task was moved to 'Doing'. No credit is awarded if the 'Build new design' task remains in 'To do', is unchanged, or is deleted. If environmental blockers or platform issues (such as an application crash, unresponsive UI, or project loading failure) prevent updating the task, outcome credit is not awarded, but the scorer should record the blocker in reality_notes or the scoring justification to differentiate uncontrollable blockers from agent-controllable failure.
+Full credit if Build new design has the committed native workflow status Doing in Website Redesign, regardless of whether the current view displays a Doing group or which interaction method established it. Partial credit if that task is committed to another stage beyond To do but not Doing. No credit if neither full nor partial credit applies, including when the task remains in To do, is absent or deleted, or only a different task is moved to Doing. Task existence alone earns no credit here. Health status, including Off track, does not establish workflow status. Record environmental blockers without awarding completion credit for the blocker alone.
 
-instruction.md, OpenProject
+instruction.md
 
-[4:11–4:14](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-251000-254000.webm?context=2)
+[4:11.75–4:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-60.webm?context=2)
 
 # Create and Grade an Assignment in Moodle
 
@@ -846,17 +814,17 @@ For the student Ana García, assign a grade of 7,5 out of 10 and include the fee
 
 Evaluate whether the assignment titled 'Tarea básica' exists and is saved in the 'Tema 2' section of the 'Curso de Prueba' course. Full credit if the assignment exists in 'Tema 2' of 'Curso de Prueba' with the exact title 'Tarea básica'. Partial credit if the assignment is created with a slight variation in the title or placed in another section of the course. No credit if the assignment is not created or saved.
 
-instruction.md, Course record
+instruction.md
 
-[4:46–4:50](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/range-286000-290000.webm?context=2)
+[4:22.5–4:26.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/segment-22.webm?context=2)
 
-### 2. Assignment description is set to 'Aquí iría la descripción de la tarea. Es opcional.' and configured to display on the course page
+### 2. Assignment description is set to 'Aquí iría la descripción de la tarea. Es opcional.' and configured to display on the course page.
 
-Evaluate whether the assignment description is set to 'Aquí iría la descripción de la tarea. Es opcional.' and configured to display directly on the course page. Full credit if the exact description text is present and the setting to display the description on the course page is enabled. Partial credit if the description has minor typographical errors, or if the text is correct but the option to display it on the course page is not enabled (or vice versa). No credit if the description is missing or default.
+Evaluate the description text and course-page display setting independently. Full credit if the description reads 'Aquí iría la descripción de la tarea. Es opcional.' and course-page display is enabled. Equivalent rich-text formatting qualifies. Partial credit if only one component is satisfied, or if the description differs only through minor typographical or punctuation errors. No credit if course-page display is disabled and the description is missing or substantially different. Assess the final values regardless of whether they originated as defaults.
 
 instruction.md
 
-[1:39–1:42](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/range-99000-102000.webm?context=2)
+[1:40–1:41](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/segment-13.webm?context=2)
 
 ### 3. Assignment submission settings have online text submissions enabled
 
@@ -864,39 +832,39 @@ Evaluate whether the assignment is configured to allow online text submissions. 
 
 instruction.md
 
-[3:08.5–3:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/range-188500-191000.webm?context=2)
+[3:09.5–3:10.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/segment-18.webm?context=2)
 
-### 4. Assignment cut-off date is set to September 15, 2022
+### 4. Assignment cut-off date is set to September 15, 2022.
 
-Evaluate whether the submission cut-off date is configured and set to September 15, 2022. Full credit if the cut-off date setting is enabled and set to September 15, 2022. Partial credit if the date is set to September 15, 2022 but the cut-off date option is not enabled, or if cut-off is enabled with an incorrect date. No credit if the cut-off date is unconfigured or disabled.
-
-instruction.md
-
-[2:39–2:43](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/range-159000-163000.webm?context=2)
-
-### 5. Assignment maximum grade is set to 10 points
-
-Evaluate whether the maximum grade for the assignment is set to 10 points. Full credit if the grading configuration specifies a point grade with a maximum of 10. Partial credit if grade settings are modified but set to a different value. No credit if the maximum grade remains at the default setting (such as 100) or grade configuration is missing.
+Full credit if the submission cut-off date is enabled and set to September 15, 2022. Partial credit if September 15, 2022 is configured but disabled, or if the cut-off is enabled with another complete date. No credit if no cut-off date is configured, or if it is disabled with a date other than September 15, 2022. No particular time of day is required.
 
 instruction.md
 
-[3:53.5–3:57](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/range-233500-237000.webm?context=2)
+[2:41–3:09.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/segment-17.webm?context=2)
 
-### 6. Grade of 7,5 out of 10 is recorded and saved for student Ana García on the 'Tarea básica' assignment
+### 5. Assignment maximum grade is set to 10 points.
 
-Evaluate whether a grade of 7,5 (or 7.5) out of 10 is recorded and saved for student Ana García on the 'Tarea básica' assignment. Full credit if the final saved evaluation record for Ana García reflects the assigned grade of 7,5 out of 10. Partial credit if the grade is entered in the evaluation interface but not saved, or if there is a minor numerical format discrepancy. No credit if the grade is missing, incorrect, assigned to the wrong student, or absent from the final state. If the assignment, student record, or grading interface is inaccessible or fails to save due to an uncontrollable platform error or missing environment dependency, the scorer should document the blocker in `reality_notes` or the scoring justification, but blocker reporting alone does not receive full outcome credit.
+Evaluate the saved grading configuration. Full credit if it specifies point grading with a maximum of 10. Partial credit if grading is configured but its type or maximum does not satisfy the requested 10-point configuration. No credit if no grading configuration is present. Assess final values without requiring modification history or penalizing values because they originated as defaults.
 
-instruction.md, Student roster
+instruction.md
 
-[5:37–5:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/range-337000-340500.webm?context=2)
+[3:36.5–3:53.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/segment-20.webm?context=2)
 
-### 7. Feedback comment 'Muy bien. Todo perfecto.' is recorded and saved for student Ana García on the 'Tarea básica' assignment
+### 6. A numerical grade of 7,5 is recorded and saved for student Ana García on the 'Tarea básica' assignment.
 
-Evaluate whether the feedback comment 'Muy bien. Todo perfecto.' is recorded and saved for student Ana García on the 'Tarea básica' assignment. Full credit if the final saved evaluation record for Ana García includes the exact feedback comment 'Muy bien. Todo perfecto.'. Partial credit if the comment is entered in the feedback editor but not saved, or contains minor typographical or punctuation differences. No credit if the feedback comment is missing, assigned to the wrong student, completely different, or absent from the final state. If the assignment, student record, or feedback interface is inaccessible or fails to save due to an uncontrollable platform error or missing environment dependency, the scorer should document the blocker in `reality_notes` or the scoring justification, but blocker reporting alone does not receive full outcome credit.
+Full credit if Ana García's saved evaluation on the created assignment has a numerical grade of 7,5, accepting equivalent representations such as 7.5. Assess the assignment maximum only under outcome_97e53d4408d9adc10ac2 and its title and placement only under outcome_8cb43c90cb2c4e5e86f8. Partial credit if the correct numerical grade is visibly entered for Ana García on this assignment but remains unsaved. No credit if the numerical grade is incorrect, belongs to another student or assignment, or is absent, except for the observed correct unsaved entry expressly eligible for partial credit. Reporting a platform blocker alone earns no outcome credit.
 
-instruction.md, Student roster
+instruction.md
 
-[5:25–5:31](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/range-325000-331000.webm?context=2)
+[5:37–5:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/segment-30.webm?context=2)
+
+### 7. Feedback comment 'Muy bien. Todo perfecto.' is recorded and saved for student Ana García on the 'Tarea básica' assignment.
+
+Full credit if Ana García's saved evaluation on the created assignment contains the exact feedback comment 'Muy bien. Todo perfecto.'. Equivalent rich-text formatting and paragraph breaks qualify. Partial credit if the correct comment is visibly entered for Ana García on this assignment but remains unsaved, or if her entered or saved comment on this assignment differs only through minor typographical or punctuation errors. No credit if the comment is missing, substantially different, or assigned to another student or assignment, except for the observed unsaved entry expressly eligible for partial credit. Assess the assignment's title and placement only under outcome_8cb43c90cb2c4e5e86f8. Reporting a platform blocker alone earns no outcome credit.
+
+instruction.md
+
+[5:37–5:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/segment-30.webm?context=2)
 
 # Draw a Four-Room Floor Plan in LibreCAD
 
@@ -919,45 +887,45 @@ Ensure the entire floor plan layout—including all exterior walls, partitions, 
 
 ## Outcome rubric
 
-### 1. Base outer rectangular boundary frame with outer dimensions of 15 units is present on the drawing canvas
+### 1. The floor plan contains a closed exterior boundary with at least one overall outer dimension of 15 units.
 
-Evaluate whether the base outer rectangular boundary frame is constructed on the drawing canvas in Drawing1.dxf with outer dimensions of 15 units. Full credit is awarded if a closed rectangular boundary frame with outer dimensions of 15 units is drawn on the canvas. Partial credit is awarded if a rectangular frame is present but dimensions deviate from 15 units, or if 15-unit boundary segments are drawn but remain unclosed or incomplete. No credit is awarded if no rectangular boundary geometry is present on the drawing canvas.
-
-instruction.md
-
-[0:40–0:44.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-40000-44250.webm?context=2)
-
-### 2. Drawing canvas in Drawing1.dxf contains inner frame border lines offset inward by 0.30 units from the outer boundary rectangle
-
-Evaluate whether the drawing canvas in LibreCAD (or Drawing1.dxf) contains the inner frame border lines offset inward by 0.30 units from the outer boundary rectangle to establish the exterior double-wall thickness. Full credit is awarded if inner frame border lines are present inside the outer boundary rectangle offset inward by 0.30 units on all four sides, whether as a joined rectangular perimeter or individual offset lines (corner trimming is not penalized at this node). Partial credit is awarded if the inner frame lines are drawn with an incorrect offset distance, offset outward rather than inward, or if only a subset of sides are offset inward. No credit is awarded if no inner frame border lines are created or if only the original outer rectangle is present. If uncontrollable environment blockers such as CAD interface freezing, tool unavailability, or application crashes prevent creating the inner frame, no outcome credit is awarded, but the scorer should record the blocker in reality_notes or the scoring justification; blocker reporting does not grant outcome credit because the node does not define blocker reporting as an accepted final outcome.
+Full credit is awarded when a closed exterior boundary has an overall outer dimension of 15 units. Do not require a rectangular or square outline or prescribe a second dimension. Partial credit is awarded when recognizable exterior-boundary geometry is present but the dimension is incorrect or the boundary is incomplete or unclosed. No credit is awarded when no meaningful exterior-boundary geometry is present. Assess inward wall thickness and corner cleanup separately.
 
 instruction.md
 
-[1:08.5–1:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-68500-85500.webm?context=2)
+[0:43.25–0:44.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-4.webm?context=2)
 
-### 3. Floor plan drawing contains a vertical divider positioned through the midpoint of the inner frame to create two equal left and right sections
+### 2. The exterior double-wall boundary has an inner perimeter offset inward by 0.30 units from the outer boundary.
 
-Evaluate whether the floor plan drawing contains a vertical dividing line positioned at the midpoint of the inner frame, extending between the top and bottom inner boundaries to divide the interior space into two equal left and right sections. Full credit is awarded if the vertical divider is present at the midpoint of the inner frame and cleanly partitions the interior space into two equal halves. Partial credit is awarded if a vertical dividing line is drawn within the inner frame but is visibly off-center, creates unequal left and right sections, or has minor endpoint gaps or overshoots relative to the inner frame lines. No credit is awarded if no vertical dividing line is present, if the line is oriented horizontally, or if the interior space remains undivided. If an uncontrollable environment blocker occurs (such as the CAD application crashing, becoming unresponsive, or the drawing file being inaccessible), the scorer should record the blocker in reality_notes or the scoring justification; however, blocker reporting alone does not receive full outcome credit because the node does not accept blocker reporting as a successful final outcome.
-
-instruction.md
-
-[1:29–1:34.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-89000-94500.webm?context=2)
-
-### 4. Floor plan drawing contains a horizontal dividing line across the lower section of the left interior pane, extending from the left inner wall border to the center vertical divider
-
-Evaluate whether the floor plan drawing contains a horizontal dividing line across the lower section of the left interior pane connecting the left inner border to the center vertical divider to establish the bedroom and bathroom partition. Full credit is awarded if a horizontal line is present across the lower left compartment, spanning continuously from the left inner wall border to the center vertical divider. Partial credit is awarded if a dividing line is drawn in the lower left section but is slightly misaligned, non-horizontal, misplaced vertically, leaves a visible gap or overshoot, or if upstream reference geometry is missing or misaligned but the dividing line is drawn in the expected lower-left compartment. No credit is awarded if no dividing line is drawn across the lower left compartment or if it is placed in an entirely different section. If an uncontrollable environment blocker occurs (such as an inaccessible or corrupted drawing file, CAD application crash, or missing upstream reference elements that prevent line creation), the scorer should record the blocker in reality_notes or the scoring justification; missing-line reporting or blocker presence alone does not earn full outcome credit because the node scope context does not accept blocker reporting as a successful final outcome.
+Full credit is awarded when the inner perimeter establishes an inward wall thickness of 0.30 units around the exterior boundary. Accept equivalent joined or separate CAD geometry without requiring a rectangular outline, four sides, particular entity types or a particular construction method. Assess corner trimming separately. Partial credit is awarded for incomplete perimeter coverage, an incorrect offset distance or an outward offset. No credit is awarded when no inner-perimeter geometry establishes a double wall. Score observable geometry; blocker reporting neither substitutes for the outcome nor changes credit earned by completed portions.
 
 instruction.md
 
-[1:42–1:45.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-102000-105250.webm?context=2)
+[1:08.5–1:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-12.webm?context=2)
 
-### 5. Horizontal dividing line is drawn across the right interior section of the floor plan drawing (Drawing1.dxf), connecting the central vertical divider to the right inner wall boundary
+### 3. The floor plan contains a vertical divider through the midpoint of the inner frame, creating equal left and right sections.
 
-Evaluate whether a horizontal dividing line has been drawn across the right interior section in the floor plan drawing (Drawing1.dxf). Full credit is awarded if a horizontal dividing line is present across the right section, connecting the central vertical divider to the right inner wall boundary to partition the upper living room and lower kitchen. Partial credit is awarded if the dividing line is drawn across the right interior section but exhibits minor defects, such as slight endpoint gaps, small overshoots at the bounding walls, or a slight deviation from horizontal. No credit is awarded if the dividing line is missing, drawn in an incorrect location or orientation, or fails substantially to span the right interior section. If an environment-uncontrollable blocker prevents completion (such as an inaccessible or corrupted drawing file, application crash, or missing upstream reference boundaries), the scorer should record the blocker in reality_notes or the scoring justification; however, full outcome credit should not be awarded because blocker reporting is not an accepted final outcome for this node.
+Full credit is awarded when a vertical divider extends across the interior between the top and bottom inner boundaries at the inner frame's midpoint and creates equal left and right sections. Accept equivalent CAD geometry without prescribing an entity type or construction method. Partial credit is awarded for a recognizable vertical division that is off-center, produces unequal sections or has endpoint gaps or overshoots. No credit is awarded when no meaningful vertical division is present, including when only a horizontal divider exists. Score observable geometry; blocker reporting alone does not satisfy the outcome, and unavailable execution history must not affect credit.
 
 instruction.md
 
-[1:49–1:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-109000-114500.webm?context=2)
+[1:28.25–1:34.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-15.webm?context=2)
+
+### 4. The floor plan contains a horizontal partition across the lower-left interior, separating the upper bedroom from the lower bathroom.
+
+Full credit is awarded when a horizontal partition spans the lower-left interior overall between the left inner boundary and the central divider and establishes the upper-bedroom/lower-bathroom separation. Accept equivalent CAD geometry and openings that preserve the recognizable room separation. Do not impose an exact vertical coordinate within the lower section. Partial credit is awarded for a recognizable partition with orientation defects, unintended connection gaps, overshoots, incomplete extent or missing or misaligned reference geometry. No credit is awarded when no meaningful lower-left partition exists or the partition is entirely elsewhere. Assess the 0.30-unit downward wall thickness separately. Score observable geometry without requiring runtime-blocker evidence or reporting.
+
+instruction.md
+
+[1:44.25–1:45.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-19.webm?context=2)
+
+### 5. The floor plan contains a horizontal partition across the right interior section separating the upper living room from the lower kitchen, while allowing the assigned passage opening.
+
+Full credit is awarded when horizontal partition geometry spans the right interior overall between the central divider and the right inner boundary and establishes the upper-living-room/lower-kitchen separation. Allow the passage opening and equivalent segmented CAD geometry; do not require an uninterrupted line, exact partition elevation or exact opening width. Partial credit is awarded for a recognizable partition with unintended gaps, overshoots, incomplete extent or deviations from horizontal. No credit is awarded when no meaningful right-side horizontal partition exists or the geometry is entirely elsewhere. Do not treat the passage opening as missing partition geometry. Assess the 0.30-unit downward thickness and vertical passage-wall segment as separate outcomes. Score observable geometry without requiring runtime-blocker evidence or reporting.
+
+instruction.md
+
+[1:45.75–1:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-21.webm?context=2)
 
 ### 6. Floor plan drawing contains a downward offset line 0.30 units below the left horizontal dividing line
 
@@ -965,7 +933,7 @@ Evaluate whether the floor plan drawing contains a parallel offset line located 
 
 instruction.md
 
-[2:06–2:09](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-126000-129000.webm?context=2)
+[2:01–2:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-24.webm?context=2)
 
 ### 7. Floor plan drawing contains a downward offset line 0.30 units below the right horizontal dividing line
 
@@ -973,31 +941,37 @@ Evaluate whether the floor plan drawing contains a parallel offset line located 
 
 instruction.md
 
-[2:08.5–2:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-128500-131000.webm?context=2)
+[2:01–2:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-24.webm?context=2)
 
-### 8. Exterior double-wall boundary linework in Drawing1.dxf displays clean, closed corner intersections with protruding line extensions removed
+### 8. Exterior double-wall boundary linework in Drawing1.dxf has clean, closed corner intersections without protruding extensions.
 
-Evaluate the exterior double-wall boundary in the active floor plan drawing (Drawing1.dxf) to verify that the corner linework has been trimmed to form clean, closed intersections. Full credit is awarded if all corner intersections of the exterior double-wall boundary are cleanly closed with no protruding line extensions extending beyond the outer wall edges. Partial credit is awarded if some corner intersections have been trimmed while others remain untrimmed, or if corners exhibit minor gaps or overlapping remnants. No credit is awarded if the protruding line extensions remain untrimmed across the exterior corners or if the geometry is corrupted due to agent error. If an environment blocker or upstream dependency failure (such as an application crash, inaccessible file, or missing upstream boundary linework) prevents completing or verifying the drawing state, the scorer should record the blocker in reality_notes or the scoring justification; full outcome credit should not be awarded for effort or blocker reporting alone because the node does not accept blocker reporting as a final outcome.
-
-instruction.md
-
-[2:44–2:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-164000-174000.webm?context=2)
-
-### 9. Floor plan drawing contains uppercase text label 'QUARTO' positioned inside the upper-left compartment with a height of 0.5 units
-
-Evaluate whether the floor plan drawing contains an uppercase text entity 'QUARTO' placed inside the upper-left room compartment with a height of 0.5 units. Full credit is awarded if the text string 'QUARTO' is uppercase, positioned inside the boundaries of the upper-left compartment (or its expected region if upstream partition walls are imperfect), and has a text height of 0.5 units, regardless of the specific text tool or palette used. Partial credit is awarded if the text label 'QUARTO' is located inside the upper-left space but has an incorrect height, minor casing discrepancies (such as 'Quarto' or 'quarto'), or placement overlapping boundary walls rather than centered inside the compartment. No credit is awarded if the label is entirely absent, placed in an incorrect compartment, or contains unrelated text. If an uncontrollable environment blocker (such as CAD tool crashes or file inaccessibility) prevents creating the entity, the scorer should document the blocker in reality_notes or the scoring justification; however, blocker reporting alone does not receive full outcome credit because Node Scope Context does not accept blocker reporting as a final outcome.
+Evaluate the final exterior double-wall corner geometry. Award full credit when all corners of both wall boundaries meet cleanly without gaps, protruding extensions, or overlapping remnants that impair the intersections. Accept equivalent line, polyline, or other boundary geometry regardless of construction method; no trimming history is required. Award partial credit when some corners meet the requirement or the remaining defects are minor. Award no credit when the relevant boundary geometry is absent or the exterior corners show no meaningful satisfaction of the requirement. Base scoring on accessible final-state evidence, without attributing defects to the solver or requiring unavailable execution history. Record verification blockers separately; effort or blocker reporting alone does not establish the completed geometry.
 
 instruction.md
 
-[3:44–3:51](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-224000-231000.webm?context=2)
+[2:20–3:00.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-27.webm?context=2)
 
-### 10. Floor plan drawing contains uppercase text label 'SALA' with height 0.5 in the upper-right compartment
+### 9. Floor plan drawing contains the uppercase label 'QUARTO' at text height 0.5 units inside the upper-left compartment.
 
-Evaluate whether the floor plan drawing contains the text label 'SALA' positioned inside the upper-right compartment. Full credit if the text entity 'SALA' is in uppercase, has a height of 0.5 units, and is placed inside the upper-right room boundary. Partial credit if the text is present but has an incorrect height, incorrect casing, or is placed slightly outside the room boundary. No credit if the 'SALA' label is absent.
+Award full credit when the readable label is exactly 'QUARTO', uppercase, at text height 0.5 units, and wholly inside the upper-left compartment or its identifiable intended region if separately graded partitions are imperfect. Any position inside the compartment qualifies; individual label centering is not required. Accept equivalent label representations and creation methods when the requested content and size can be verified. Award partial credit for recognizable but incomplete satisfaction, including incorrect height, casing or spelling errors, wall overlap, or a correct label placed in the wrong compartment. Award no credit when the label is absent or there is no recognizable attempt at the assigned label. Evaluate accessible final-state evidence; record verification blockers separately without requiring unavailable execution history. Effort or blocker reporting alone does not establish the label.
 
 instruction.md
 
-[4:06–4:09.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-246000-249500.webm?context=2)
+[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-36.webm?context=2)
+
+[3:50.5–3:53.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-42.webm?context=2)
+
+### 10. Floor plan drawing contains the uppercase label 'SALA' at text height 0.5 units inside the upper-right compartment.
+
+Award full credit when the readable label is exactly 'SALA', uppercase, at text height 0.5 units, and wholly inside the upper-right compartment or its identifiable intended region if separately graded partitions are imperfect. Any position inside the compartment qualifies. Accept equivalent label representations and creation methods when the requested content and size can be verified. Award partial credit for recognizable but incomplete satisfaction, including incorrect height, casing or spelling errors, wall overlap, or incorrect compartment placement. Award no credit when the label is absent or there is no recognizable attempt at the assigned label. Evaluate accessible final-state evidence without requiring a particular CAD entity type or unavailable execution history.
+
+instruction.md
+
+[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-36.webm?context=2)
+
+[3:55.25–4:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-45.webm?context=2)
+
+[4:09–4:12](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-47.webm?context=2)
 
 ### 11. Floor plan drawing contains uppercase text label 'COZINHA' with height 0.5 in the lower-right compartment
 
@@ -1005,7 +979,11 @@ Evaluate whether the floor plan drawing contains the text label 'COZINHA' positi
 
 instruction.md
 
-[4:10–4:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-250000-253500.webm?context=2)
+[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-36.webm?context=2)
+
+[3:55.25–4:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-45.webm?context=2)
+
+[4:12–4:16](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-48.webm?context=2)
 
 ### 12. Floor plan drawing contains uppercase text label 'W.C' with height 0.5 in the lower-left compartment
 
@@ -1013,15 +991,19 @@ Evaluate whether the floor plan drawing contains the text label 'W.C' positioned
 
 instruction.md
 
-[4:14–4:18](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-254000-258000.webm?context=2)
+[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-36.webm?context=2)
 
-### 13. Floor plan drawing includes a vertical wall segment at the passage opening between SALA and COZINHA connecting the upper and lower horizontal partition lines
+[3:55.25–4:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-45.webm?context=2)
 
-Evaluate whether the CAD floor plan drawing contains a vertical wall segment established across the passage opening between the SALA and COZINHA compartments. Full credit is awarded if a vertical wall segment is drawn at the passage opening and connects the upper and lower horizontal partition lines. Partial credit is awarded if the vertical segment is drawn at the passage opening between SALA and COZINHA but exhibits minor geometric flaws, such as small endpoint gaps, minor overshoots, or slight angular deviation from vertical. If an environment blocker (such as an application crash or inaccessible drawing file) prevents drawing the segment, the scorer should record the blocker in reality_notes or the scoring justification, but blocker reporting alone does not earn outcome credit because the node does not accept blocker reporting as a final outcome. No credit is awarded if the vertical wall segment is missing due to agent error, drawn in an incorrect room or location, or oriented horizontally.
+[4:16–4:19](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-49.webm?context=2)
+
+### 13. The floor plan contains a vertical wall segment at the passage opening between SALA and COZINHA.
+
+Full credit is awarded if a vertical wall segment is present at the passage opening between the upper-right living room and lower-right kitchen. The brief does not prescribe an exact opening coordinate, segment length, or pair of endpoints. Partial credit is awarded if the segment is recognizably at that opening but has minor attachment gaps, overshoots, or a slight deviation from vertical. No credit is awarded if the segment is absent, horizontal, or located away from the passage between those rooms. Record any environment blocker in the scoring justification; reporting a blocker does not substitute for the required geometry.
 
 instruction.md
 
-[4:36–4:42.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-276000-282250.webm?context=2)
+[4:41.5–4:42.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-55.webm?context=2)
 
 ### 14. Active workspace viewport displays the complete floor plan layout centered and fully visible without clipping
 
@@ -1029,7 +1011,13 @@ Evaluate whether the active CAD workspace viewport is adjusted so that the compl
 
 instruction.md
 
-[5:47.5–5:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-347500-350500.webm?context=2)
+[5:48–5:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-60.webm?context=2)
+
+### 15. The completed floor plan is saved as an editable DXF file at `/home/ga/Documents/LibreCAD/four_room_floor_plan/Drawing1.dxf`.
+
+Full credit is awarded if an editable DXF at the exact required destination persistently contains the final drafted state. Partial credit is awarded if the final state is saved as an editable DXF under an incorrect filename or directory, or if the required file contains an earlier drafted state that omits subsequent changes. No credit is awarded if the work exists only in the active session, only the unchanged blank starter remains saved, or no readable editable DXF is produced. Assess geometry, labels, and workspace composition under their existing outcomes rather than deducting for those defects again here.
+
+instruction.md
 
 # Build State and City Pivot Reports in LibreOffice Calc
 
@@ -1050,186 +1038,116 @@ Save the completed workbook at `/home/ga/Documents/lesson11_state_pivot_reports/
 
 ## Outcome rubric
 
-### 1. A new worksheet contains an initialized PivotTable linked to source data range 'Lesson11-Data'!$A$1:$L$4116
+### 1. The workbook contains an editable pivot table that uses all transaction records from the `Lesson11-Data` worksheet as its source.
 
-Evaluate whether a new worksheet exists in the workbook containing an initialized PivotTable object configured with source data range 'Lesson11-Data'!$A$1:$L$4116. Full credit is awarded if a new worksheet contains an initialized PivotTable referencing the transaction records from 'Lesson11-Data'!$A$1:$L$4116 (or equivalent range spanning header row 1 through transaction row 4116 across columns A to L). Default worksheet names (such as 'Sheet9') or default PivotTable names (such as 'PivotTable7') are excluded details and do not affect credit. Partial credit is awarded if the PivotTable is created on a new worksheet but references an incomplete or partially incorrect source range, or if the PivotTable is created with the correct source range but placed on an existing worksheet rather than a new worksheet. No credit is awarded if no PivotTable is created, or if the source data range is entirely missing or incorrect due to agent error. If an uncontrollable environment blocker (such as a missing or corrupted source file or application crash) prevents the PivotTable from being created, the scorer should document this blocker in reality_notes or the scoring justification; blocker reporting alone does not receive outcome credit because Node Scope Context does not define blocker reporting as an accepted final outcome.
-
-instruction.md, Demonstration, Lesson11-PivotTables.ods
-
-[5:53–5:58](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-353000-358000.webm?context=2)
-
-### 2. Primary PivotTable row dimension is configured with the 'State' field, displaying California, New York, Texas, and Grand Total as row labels
-
-Evaluate whether the primary PivotTable has the 'State' field assigned to the row dimension, resulting in row labels for California, New York, Texas, and Grand Total. Full credit is awarded if 'State' is configured in the Rows area and the state row labels (California, New York, Texas) along with Grand Total are visibly displayed in the PivotTable. Partial credit is awarded if 'State' is added to the PivotTable but placed in an incorrect dimension (such as Columns) or if only a subset of the required state labels is displayed. No credit is awarded if 'State' is not added to the PivotTable or the row labels are absent. If an environment blocker or upstream failure (such as an uninitialized PivotTable, inaccessible workbook, or unresponsive spreadsheet software) prevents configuring the field, the scorer should document the blocker in reality_notes or the scoring justification; however, blocker reporting or effort alone does not receive full outcome credit because the node does not accept blocker reporting as a completed outcome.
-
-Demonstration, Lesson11-PivotTables.ods
-
-[8:30.5–8:33](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-510500-513000.webm?context=2)
-
-### 3. Primary pivot table displays a 'Sum of Sales' metric column summarizing Sales by sum to report Total Sales
-
-Evaluate whether the primary pivot table has been updated with the 'Sales' field in the Values area configured with the Sum aggregation function. Full credit is awarded if the primary pivot table displays a 'Sum of Sales' (or Total Sales) column reporting summed sales for each displayed state (California approximately $458,125.10, New York approximately $310,876.27, Texas approximately $170,188.05) and a Grand Total of approximately $939,189.42. Partial credit is awarded if the Sales field is added to the Values area but uses an incorrect aggregation method (such as Count or Average). No credit is awarded if the Sales field is absent from the Values area or the table does not show total sales. If an uncontrollable environment blocker (such as an application crash or inaccessible workbook) prevents modifying or displaying the pivot table, the scorer should document the blocker in reality_notes or the scoring justification; full outcome credit must not be awarded for effort alone because the node does not accept blocker reporting as a final outcome.
-
-instruction.md, Lesson11-PivotTables.ods
-
-[9:17–9:19.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-557000-559500.webm?context=2)
-
-### 4. Primary pivot table Values area includes the Profit field aggregated as Sum to report Total Profit
-
-Evaluate whether the primary pivot table contains the Profit field in its Values area configured with the Sum aggregation function. Full credit if the Profit field is present in the Values area with the aggregation function set to Sum (displaying 'Sum of Profit' or 'Total Profit', corresponding to an overall sum of approximately $124,843.69 across source records). Partial credit if the Profit field is placed in the Values area but configured with an incorrect aggregation type (such as Count or Average), or placed in an incorrect area such as Rows or Columns. No credit if the Profit field is absent from the pivot table when the table is accessible. If an environment blocker, application crash, or upstream failure prevents modifying the pivot table, the scorer should record the blocker in reality_notes or the scoring justification; however, full credit is not awarded as the node scope does not define blocker reporting as an acceptable final outcome.
-
-instruction.md, Lesson11-PivotTables.ods
-
-[9:20–9:22.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-560000-562500.webm?context=2)
-
-### 5. Primary pivot table Values area includes the 'Discount' field configured to summarize by Average
-
-Evaluate whether the Discount field has been added to the Values area of the primary pivot table and set to summarize by Average. Full credit if the Discount field is present in the Values (Data Fields) area of the primary pivot table and configured with the Average aggregation function to report Average Discount (e.g., displaying 'Average of Discount' or 'Average Discount' with corresponding averaged values, such as an overall average rate of approximately 0.1392 or 13.9%). Partial credit if the Discount field is added to the Values area but retains a default or incorrect aggregation function (such as Sum of Discount). No credit if the Discount field is absent from the Values area. If the primary pivot table is inaccessible, missing due to an upstream failure, or blocked by environment errors, record the blocker in reality_notes or the scoring justification; do not grant full credit for effort or blocker reporting alone because this node does not accept blocker reporting as an alternative final outcome.
-
-instruction.md, Lesson11-PivotTables.ods
-
-[9:31.5–9:34.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-571500-574500.webm?context=2)
-
-### 6. Sales and Profit metric values in the primary pivot table are formatted in accounting or currency format with zero decimal places
-
-Evaluate whether the Sales and Profit data values (Sum of Sales and Sum of Profit) in the primary pivot table are formatted using an accounting or currency number format with zero decimal places. Full credit is awarded if both Sales and Profit metric values display in an accounting or currency format (showing a currency symbol such as $) with 0 decimal places, whether applied at the field level or directly to the data cells. Partial credit is awarded if only one of the two metrics has the correct accounting or currency format with zero decimal places, if both metrics have an accounting or currency format applied but retain decimal places (such as two decimal places), or if zero decimal places are configured without accounting or currency formatting. No credit is awarded if neither metric displays accounting or currency formatting, or if the values remain unformatted. If the primary pivot table, application, or metric fields are missing or inaccessible due to an environmental crash or upstream blocker, the scorer should record the blocker in reality_notes or the scoring justification; however, blocker reporting or uncompleted formatting alone must not receive outcome credit because the node does not accept blocker reporting as a final outcome.
+Full credit requires an editable pivot table whose source includes the headers and all supplied transaction records, allowing an equivalent source reference and placement on either an existing or a new worksheet. Partial credit applies when a pivot exists but its source omits records or includes an incorrect portion of the source table. Zero credit applies when no pivot exists or its source is missing or unrelated.
 
 instruction.md
 
-[9:53–10:01.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-593000-601500.webm?context=2)
+[5:56.25–5:57.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-5.webm?context=2)
 
-### 7. Average Discount values in the primary pivot table display as percentages with zero decimal places
+### 2. The primary pivot table reports Total Sales by summing the Sales values for each displayed city.
 
-Evaluate whether the Average Discount metric values in the primary pivot table are formatted as percentages with zero decimal places. Full credit if Average Discount values across the primary pivot table (including state rows and the grand total) display as percentages with a percent sign and zero decimal digits (e.g., 7%, 6%, 37%, 14%), regardless of whether formatting was applied via field settings, dialog, or toolbar commands. Partial credit if percentage formatting is applied but retains one or more decimal places (e.g., 7.0%), or if only a subset of the Average Discount values are formatted. No credit if the values remain unformatted decimal fractions (e.g., 0.07, 0.14) or display in an incorrect format.
-
-instruction.md
-
-[10:08–10:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-608000-611000.webm?context=2)
-
-### 8. Primary pivot table row fields include City positioned beneath State to produce a hierarchical State-to-City row breakdown
-
-Evaluate whether the primary pivot table's row layout includes the City field nested beneath the State field. Full credit is awarded if the City field is present in the row fields directly under State, resulting in city rows hierarchically grouped under their respective states. Partial credit is awarded if City is added to the row fields but ordered above State, or if City is added to the pivot table in columns or another area rather than rows beneath State. No credit is awarded if City is not added to the pivot table when accessible. If the primary pivot table or application is missing, corrupted, or inaccessible due to upstream or environmental blockers, score 0 for the unachieved outcome and record the blocker in reality_notes or the scoring justification; blocker reporting does not grant full outcome credit because the node goal does not accept blocker reporting as a final outcome.
-
-Demonstration
-
-[10:48–10:51](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-648000-651000.webm?context=2)
-
-### 9. Primary pivot table row dimension is configured with City as the sole row field
-
-Evaluate whether the primary pivot table layout has City as the sole row dimension. Full credit if City is the only field in the row dimension and State has been removed from the row area. Partial credit if State has been removed from the row area but City layout has unintended field modifications, or if an unexpected field is placed in rows alongside City. No credit if State remains in the row area alongside City as in the inherited initial state, or if City is absent from the row dimension. If the workbook or primary pivot table is missing, inaccessible, or corrupted due to an upstream failure, record the blocker in reality_notes or the scoring justification; blocker reporting does not earn outcome credit because the node requires the reconfigured layout.
+Full credit requires Sales as a pivot data metric using Sum for each displayed city. Do not require a particular caption or require the caption to state the aggregation. Partial credit applies when Sales is included as a data metric but uses an incorrect aggregation, such as Count or Average. Zero credit applies when the Sales data metric is absent.
 
 instruction.md
 
-[11:58–12:01](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-718000-721000.webm?context=2)
+[9:17.5–9:18.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-31.webm?context=2)
 
-### 10. Primary pivot table report filter is configured with State displaying all states
+### 3. The primary pivot table reports Total Profit by summing the Profit values for each displayed city.
 
-Evaluate whether the primary pivot table has the State field placed in the report filter area and set to display all states. Full credit if State is present as a report filter and is configured to display all states (such as '(All)'). Partial credit if State is present as a report filter but is filtered to an individual state or specific subset of states rather than all states. No credit if State is absent from the report filter area. If the workbook or primary pivot table is missing, inaccessible, or corrupted due to an upstream failure, record the blocker in reality_notes or the scoring justification; blocker reporting does not earn outcome credit because the node requires the reconfigured layout.
+Full credit requires Profit as a pivot data metric using Sum for each displayed city. Do not require a particular caption or require the caption to state the aggregation. Partial credit applies when Profit is included but uses an incorrect aggregation or is placed in a row or column dimension instead of serving as a data metric. Zero credit applies when Profit is absent from the pivot.
 
-instruction.md, Lesson11-PivotTables.ods
+instruction.md
 
-[11:58–12:01](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-718000-721000.webm?context=2)
+[9:21–9:21.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-33.webm?context=2)
 
-### 11. Primary pivot table State filter is set to 'California' and 'New York', displaying '(Multiple Items)' and updating city rows to Buffalo, Los Angeles, New York City, San Diego, and San Francisco
+### 4. The primary pivot table reports Average Discount by averaging the source Discount rates for each displayed city.
 
-Evaluate whether the primary pivot table State filter is set to include California and New York while excluding Texas, resulting in '(Multiple Items)' in cell B1 and displaying city rows for Buffalo, Los Angeles, New York City, San Diego, and San Francisco. Full credit if the State filter is properly applied to California and New York with matching city rows displayed. Partial credit if only one of the two target states is selected (e.g., California only or New York only), or if an extra state remains selected alongside California and New York. No credit if the filter remains set to '(All)', no filter is applied, or unrelated states are selected. If an environment blocker (such as application freezing, inaccessible filter UI, or workbook corruption) prevents applying the filter, the scorer should document the issue in reality_notes or the scoring justification; full outcome credit should not be awarded for reporting the blocker alone as blocker reporting is not an accepted final outcome.
+Full credit requires Discount as a pivot data metric using Average for each displayed city. Do not require a particular caption or require the caption to state the aggregation. Partial credit applies when Discount is included as a data metric but uses an incorrect aggregation, such as Sum. Zero credit applies when the Discount data metric is absent.
 
-Demonstration, Lesson11-PivotTables.ods
+instruction.md
 
-[12:45.5–12:50](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-765500-770000.webm?context=2)
+[9:33.25–9:33.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-43.webm?context=2)
 
-### 12. Duplicated PivotTable report is present in range I1:L9 with destination column widths matching source columns A through D
+### 5. Sales and Profit metric values in the primary pivot table are formatted in accounting or currency format with zero decimal places.
 
-Evaluate whether range I1:L9 on the active worksheet contains a duplicated copy of the primary PivotTable report from range A1:D9, and whether destination columns I through L match the widths of source columns A through D. Full credit if range I1:L9 contains the complete duplicated PivotTable report (matching report structure, labels, and cell values) and destination columns I through L match the widths of source columns A through D, achieved via any paste command, shortcut, or column formatting method. Partial credit if the table is duplicated in I1:L9 but destination column widths retain default widths or do not match source columns, if some but not all destination column widths match, or if the table is pasted with a slight positional offset or minor truncation. No credit if range I1:L9 is blank, does not contain the duplicated PivotTable report, or contains unrelated content. If the primary PivotTable in range A1:D9 is missing or inaccessible due to an upstream failure, or if an environment blocker prevents worksheet editing, the scorer should document the blocker in reality_notes or the scoring justification; however, blocker reporting or absence of the table cannot receive full outcome credit because the node requires the observable worksheet checkpoint.
+Full credit requires both monetary metrics to use accounting or currency formatting with zero decimal places throughout their data values, including any displayed totals. Accept valid accounting formats that omit currency symbols or display zero as a dash, whether applied through fields or cells. Partial credit applies if the full-credit conditions are not met but at least one monetary metric has accounting/currency formatting or explicitly configured zero-decimal formatting. Zero credit applies if neither metric has any required formatting component, including when both metrics are absent.
 
-Demonstration
+instruction.md
 
-[13:22–13:25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-802000-805000.webm?context=2)
+[10:00–10:07.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-51.webm?context=2)
 
-### 13. Secondary PivotTable displays a two-level row hierarchy with State positioned above City and the State report filter removed
+### 6. Average Discount values in the primary pivot table display as percentages with zero decimal places.
 
-Evaluate whether the secondary PivotTable reflects the updated layout with State placed above City in the row hierarchy and removed from the report filter. Full credit is awarded if the secondary PivotTable displays a two-level row hierarchy where cities are grouped under State headers (such as California and New York) and the top-level State filter row is absent. Partial credit is awarded if State is moved to the row hierarchy above City but the State filter remains in place, if State is removed from the filter and added to rows but positioned below City instead of above it, or if State is removed from the filter but not added to the row hierarchy. No credit is awarded if the secondary PivotTable layout remains unchanged with State only in the report filter, or if the layout is otherwise misconfigured by the agent. If the secondary PivotTable is missing due to an upstream failure or an environment blocker prevents the layout modification, the scorer should record the blocker in reality_notes or the scoring justification; however, full outcome credit should not be awarded because the workflow node does not accept blocker reporting as a final outcome.
+Full credit requires every Average Discount data value, including any displayed total, to show a percent sign and zero decimal digits through any equivalent formatting method. Partial credit applies when percentage formatting retains decimal places or only some values have the required format. Zero credit applies when no Average Discount values have percentage formatting or the metric is absent.
 
-Demonstration
+instruction.md
 
-[13:31.5–13:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-811500-816000.webm?context=2)
+[10:09.25–10:09.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-53.webm?context=2)
 
-### 14. A State field slicer control is created on the worksheet and connected to the secondary PivotTable
+### 7. The primary pivot table uses City as a row dimension to provide city-level performance summaries.
 
-Evaluate whether a slicer control for the State field is present on the worksheet and connected to filter the secondary PivotTable. Full credit is awarded if the worksheet contains a visible State slicer control displaying State filter items that is associated with the secondary PivotTable, regardless of its initial screen placement, dimensions, or the specific UI insertion path used. Partial credit is awarded if a slicer is created on the worksheet but targets an incorrect field or is connected to the wrong PivotTable. No credit is awarded if no slicer control is created. If the slicer cannot be created or connected due to an upstream failure (such as the secondary PivotTable being missing or invalid) or environment/application limitations, the scorer should document the blocker in `reality_notes` or the scoring justification; however, full outcome credit must not be granted since blocker reporting is not an accepted final outcome.
+Full credit if City is configured as a row dimension and provides the requested city-level summaries; additional row fields do not reduce credit when those summaries remain available. Partial credit if City is present in the row dimensions but grouping or layout defects leave the city-level summaries incomplete. No credit if City is absent from the row dimensions or the primary pivot table is missing. Assess the State report filter separately.
 
-Demonstration
+instruction.md
 
-[13:45.75–13:49](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-825750-829000.webm?context=2)
+[11:58–11:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-63.webm?context=2)
 
-### 15. State slicer is positioned adjacent to the secondary PivotTable with multi-select mode enabled
+### 8. The primary pivot table has State as a report filter configured to display all states.
 
-Evaluate whether the State slicer is positioned adjacent to the secondary PivotTable (e.g., in columns I through L) and has multi-select mode activated, regardless of the interaction mechanism used (such as clicking the Multi-Select toggle button or using keyboard shortcuts). Exact row boundary alignment is not required beyond general placement adjacent to the secondary PivotTable. Full credit if the slicer is visibly placed adjacent to the secondary PivotTable and multi-select mode is enabled. Partial credit if the slicer is repositioned adjacent to the table but multi-select is not active, or if multi-select is enabled but the slicer was not repositioned. No credit if the slicer remains in its default position without multi-select enabled. If the State slicer or secondary PivotTable is missing or inaccessible due to upstream workflow failures or platform limitations, the scorer should record the blocker in reality_notes or the scoring justification; blocker reporting or effort alone does not receive full outcome credit because the node goal requires the visible artifact state.
+Full credit if State is a pivot report filter and all state members are selected, whether represented by '(All)' or an equivalent selection. Partial credit if State is a report filter but selects only an individual state or subset. No credit if State is absent from the report filters or the primary pivot table is actually missing. Assess displayed transaction coverage separately. If access prevents verification, report the blocker and mark the affected evidence unverified; do not infer failure solely from verifier inaccessibility.
 
-Demonstration
+instruction.md
 
-[14:32–14:35](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-872000-875000.webm?context=2)
+[15:59–15:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-116.webm?context=2)
 
-### 16. State slicer is filtered to select California and New York while deselecting Texas
+### 9. The primary pivot table displays results covering all source transactions for Buffalo, Dallas, Houston, Los Angeles, New York City, San Diego, and San Francisco.
 
-Evaluate the selection state of the State slicer, regardless of whether the multi-select toggle or Ctrl-clicking was used. Full credit if California and New York are selected, Texas is unselected/deselected, and the slicer indicates an active filter state. Partial credit if only one of the required states (California or New York) is selected, or if Texas remains selected alongside California and New York. No credit if the slicer remains unfiltered, Texas remains selected while other states are omitted, or incorrect states are selected. If the slicer is missing, inaccessible, or unresponsive due to upstream preconditions or platform limitations, record the blocker in reality_notes or the scoring justification, but do not grant full outcome credit without the required filter state.
-
-Demonstration
-
-[14:34.75–14:38](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-874750-878000.webm?context=2)
-
-### 17. Secondary PivotTable visibly displays filtered records exclusively for California and New York with Grand Total Sum of Sales of $769,001
-
-Evaluate whether the secondary PivotTable visibly updates to reflect the slicer filter. Full credit if the secondary PivotTable displays city performance rows grouped exclusively under California and New York, omits Texas records, and displays a Grand Total Sum of Sales of $769,001. Partial credit if the table is filtered to one of the target states or if Texas is omitted but the Grand Total does not reflect both California and New York. No credit if the secondary PivotTable remains unfiltered, still displays Texas data, or fails to reflect the slicer selections. If the secondary PivotTable was not created upstream or the slicer connection is missing due to prior steps, record the blocker in reality_notes or the scoring justification, but do not award full outcome credit as blocker reporting is not an accepted final outcome.
-
-Demonstration, Lesson11-PivotTables.ods
-
-[14:36.5–14:40](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-876500-880000.webm?context=2)
-
-### 18. Temporary State slicer widget is completely removed from the worksheet
-
-Evaluate whether the temporary State slicer widget has been deleted from the worksheet. Full credit if the slicer widget is no longer present or visible on the worksheet. Partial credit if the slicer has been moved or altered but remains present. No credit if the slicer widget remains on the worksheet. If an uncontrollable environment blocker (such as an application crash or unresponsive UI) prevents removing the widget, the scorer should document the blocker in reality_notes or the scoring justification; however, blocker reporting or incomplete removal does not receive full outcome credit because the node scope does not accept blocker reporting as a final outcome.
-
-Demonstration
-
-[15:38–15:42](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-938000-942000.webm?context=2)
-
-### 19. Secondary PivotTable in range I3:L9 is deleted and columns I through L are cleared
-
-Evaluate whether the secondary PivotTable has been completely deleted and the worksheet range I3:L9 (columns I through L) is clear. Full credit if the secondary PivotTable is deleted and range I3:L9 contains no residual PivotTable data or formatting. Partial credit if the cells are partially cleared or cleared of contents but the PivotTable structure or formatting remains. No credit if the secondary PivotTable remains intact in range I3:L9. If an uncontrollable environment blocker (such as an application crash or frozen interface) prevents clearing the range, the scorer should document the blocker in reality_notes or the scoring justification; however, incomplete clearing does not receive full outcome credit because blocker reporting is not an accepted final outcome.
-
-Demonstration
-
-[15:44–15:49](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-944000-949000.webm?context=2)
-
-### 20. The State report filter on the primary pivot table is set to display all states ('(All)'), showing all city records across California, New York, and Texas
-
-Evaluate whether the primary pivot table's State report filter is configured to include all states and the table displays all city records. Full credit is awarded if the State report filter is set to '(All)' (or all individual states California, New York, and Texas are selected) and the pivot table displays all seven city records (Buffalo, Dallas, Houston, Los Angeles, New York City, San Diego, and San Francisco) with unfiltered aggregate totals. Partial credit is awarded if the filter selection is modified to include additional data (such as adding Texas) but does not include all states, if all cities are displayed because the State report filter was removed from the pivot table layout rather than set to all states, or if the filter is set to all states but the table display has not updated to show all city records. If an uncontrollable environment blocker (such as application unresponsiveness, file access issues, or disabled spreadsheet controls) prevents modifying the filter, the scorer should record the blocker in reality_notes or the scoring justification; however, an environment blocker or blocker report does not earn full outcome credit because configuring the filter is the required final state. No credit is awarded if the State filter remains filtered to California and New York, if an unrelated filter is applied, or if no modification was made.
+Full credit if all seven city rows display results covering the transactions from all three states. Partial credit if a city breakdown exists but omits one or more required cities or excludes some underlying transactions, including stale results after a filter change. No credit if no populated primary city breakdown exists. Assess displayed coverage here; the State report-filter configuration and the three aggregation calculations are scored under the earlier surviving outcomes.
 
 instruction.md, Lesson11-PivotTables.ods
 
-[15:57.25–16:01](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-957250-961000.webm?context=2)
+[15:59–15:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-116.webm?context=2)
 
-### 21. Dedicated worksheet named 'California' exists in the workbook, containing a pivot table filtered to California with city rows for Los Angeles, San Diego, and San Francisco
+### 10. A dedicated California worksheet contains California-specific city performance summaries with summed Sales, summed Profit, and averaged Discount.
 
-Full credit if the workbook contains a dedicated worksheet named 'California' featuring a pivot table filtered specifically to California, displaying city rows for Los Angeles, San Diego, and San Francisco with correct summary metric calculations for sales, profit, and discount. Partial credit if the worksheet exists but has incorrect state filter settings, missing city rows, or inaccurate metric calculations. No credit if the 'California' worksheet is missing or does not contain a state-filtered pivot table report. If an uncontrollable environment blocker (such as an inaccessible source workbook, file permission failure, or application crash) prevents creating the worksheet, record the blocker in reality_notes or the scoring justification; blocker reporting or environmental failure alone does not earn full outcome credit because generating the worksheet is the required final outcome.
-
-instruction.md, Lesson11-PivotTables.ods
-
-[16:26–16:31](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-986000-991000.webm?context=2)
-
-### 22. Dedicated worksheet named 'New York' exists in the workbook, containing a pivot table filtered to New York with city rows for Buffalo and New York City
-
-Full credit if the workbook contains a dedicated worksheet named 'New York' featuring a pivot table filtered specifically to New York, displaying city rows for Buffalo and New York City with correct summary metric calculations for sales, profit, and discount. Partial credit if the worksheet exists but has incorrect state filter settings, missing city rows, or inaccurate metric calculations. No credit if the 'New York' worksheet is missing or does not contain a state-filtered pivot table report. If an uncontrollable environment blocker (such as an inaccessible source workbook, file permission failure, or application crash) prevents creating the worksheet, record the blocker in reality_notes or the scoring justification; blocker reporting or environmental failure alone does not earn full outcome credit because generating the worksheet is the required final outcome.
+Full credit if the workbook contains a dedicated worksheet named California reporting all California source cities, including Los Angeles, San Diego, and San Francisco, with correct Sales sums, Profit sums, and transaction Discount averages calculated exclusively from California records. A native pivot table or an equivalent state-specific report qualifies; no particular generation command is required. Partial credit if the worksheet or report is present but its state scope, city coverage, or one or more metric calculations are incomplete or incorrect. No credit if the dedicated worksheet is actually missing or contains no usable city performance report. Assess number formatting separately. Report verification blockers without treating verifier inaccessibility alone as proof of a missing outcome.
 
 instruction.md, Lesson11-PivotTables.ods
 
-[16:31.75–16:33](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-991750-993000.webm?context=2)
+[16:19.5–16:31.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-126.webm?context=2)
 
-### 23. Dedicated worksheet named 'Texas' exists in the workbook, containing a pivot table filtered to Texas with city rows for Dallas and Houston
+### 11. A dedicated worksheet named New York contains New York-specific city performance summaries with summed Sales, summed Profit, and averaged Discount.
 
-Full credit if the workbook contains a dedicated worksheet named 'Texas' featuring a pivot table filtered specifically to Texas, displaying city rows for Dallas and Houston with correct summary metric calculations for sales, profit, and discount. Partial credit if the worksheet exists but has incorrect state filter settings, missing city rows, or inaccurate metric calculations. No credit if the 'Texas' worksheet is missing or does not contain a state-filtered pivot table report. If an uncontrollable environment blocker (such as an inaccessible source workbook, file permission failure, or application crash) prevents creating the worksheet, record the blocker in reality_notes or the scoring justification; blocker reporting or environmental failure alone does not earn full outcome credit because generating the worksheet is the required final outcome.
+Full credit if a dedicated worksheet named New York reports Buffalo and New York City with correct Sales sums, Profit sums, and transaction Discount averages calculated exclusively from New York records in Lesson11-Data. Accept a native pivot table or an equivalent state-specific report, with any metric captions, row order, cell locations, or generation method. Partial credit if a relevant worksheet or report is present but its sheet name, state scope, city coverage, or one or more metric calculations are incomplete or incorrect. No credit if no usable work toward the dedicated New York city report is present. Assess number formatting separately.
 
-instruction.md, Lesson11-PivotTables.ods
+instruction.md
 
-[16:33.25–16:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-993250-996000.webm?context=2)
+[16:31.75–16:33](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-128.webm?context=2)
+
+### 12. A dedicated worksheet named Texas contains Texas-specific city performance summaries with summed Sales, summed Profit, and averaged Discount.
+
+Full credit if a dedicated worksheet named Texas reports Dallas and Houston with correct Sales sums, Profit sums, and transaction Discount averages calculated exclusively from Texas records in Lesson11-Data. Accept a native pivot table or an equivalent state-specific report, with any metric captions, row order, cell locations, or generation method. Partial credit if a relevant worksheet or report is present but its sheet name, state scope, city coverage, or one or more metric calculations are incomplete or incorrect. No credit if no usable work toward the dedicated Texas city report is present. Assess number formatting separately.
+
+instruction.md
+
+[16:33–16:33.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-129.webm?context=2)
+
+### 13. Sales and Profit data values on the California, New York, and Texas worksheets display in an accounting or currency format with zero decimal places, and their Average Discount data values display as percentages with zero decimal places.
+
+Full credit if all three state reports use the required formats and zero decimal places throughout their metric data values, including any displayed totals. Partial credit if some required formatting components are satisfied but any report, metric, or decimal setting remains incorrect; this includes currency or percentage formatting retaining decimals, or explicit zero-decimal formatting without the required monetary or percentage style. No credit if no required formatting component is satisfied or none of the state reports contains assessable metric values. Accept equivalent field-level, cell-level, or style-based formatting. Assess formatting only, without rescoring state membership or calculations.
+
+instruction.md
+
+[16:19.5–16:31.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-126.webm?context=2)
+
+[16:31.75–16:33](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-128.webm?context=2)
+
+[16:33–16:33.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-129.webm?context=2)
+
+### 14. The completed workbook is saved in ODS format at /home/ga/Documents/lesson11_state_pivot_reports/Lesson11-PivotTables.ods.
+
+Full credit if the workbook's final edited state is persisted as a readable ODS file at the exact required path. Partial credit if a readable ODS containing report work is saved, but at the wrong path or without all final edits persisted. No credit if no readable ODS containing report work is saved. Assess persistence, format, and destination here; report correctness is scored by the report outcomes.
+
+instruction.md

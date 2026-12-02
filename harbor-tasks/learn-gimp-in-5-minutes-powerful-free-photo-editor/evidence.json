@@ -7,20 +7,21 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "use the symbolic icon theme"
+          "highlight": "Configure the interface appearance to use the symbolic icon theme with custom icon sizing set to the maximum ('huge') scale.",
+          "references": [
+            "Configure the interface appearance to use the symbolic icon theme with custom icon sizing set to the maximum ('huge') scale.",
+            "You are a graphic designer optimizing your desktop image editing workspace for a clean layout and enlarged controls.\n\nConfigure the interface appearance to use the symbolic icon theme with custom icon sizing set to the maximum ('huge') scale."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            20,
-            21,
-            22
-          ],
-          "start_sec": 55.5,
-          "end_sec": 57,
-          "label": "0:55.5–0:57",
-          "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-55500-57000.webm"
+          "segment_id": 21,
+          "start_sec": 55.75,
+          "end_sec": 56.5,
+          "label": "0:55.75–0:56.5",
+          "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-21.webm",
+          "observation": "Selection changes from Color to Symbolic, and toolbox and dialog icons visibly become monochrome, confirming the theme takes effect."
         }
       ]
     },
@@ -28,21 +29,20 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "custom icon sizing set to the maximum ('huge') scale."
+          "highlight": "Configure the interface appearance to use the symbolic icon theme with custom icon sizing set to the maximum ('huge') scale.",
+          "references": [
+            "Configure the interface appearance to use the symbolic icon theme with custom icon sizing set to the maximum ('huge') scale."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            15,
-            16,
-            17,
-            18
-          ],
-          "start_sec": 51.75,
-          "end_sec": 54,
-          "label": "0:51.75–0:54",
-          "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-51750-54000.webm"
+          "segment_id": 18,
+          "start_sec": 52.5,
+          "end_sec": 54.0,
+          "label": "0:52.5–0:54",
+          "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-18.webm",
+          "observation": "Preferences shows 'Custom icon size' enabled. The slider moves from Small through Large at the midpoint to the far-right Huge setting at the end, with visibly enlarged toolbox icons."
         }
       ]
     },
@@ -50,26 +50,21 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Move the alignment panel from beneath the left toolbox to the right-hand dock alongside the layers and brushes panels."
-        },
-        {
-          "name": "GIMP workspace",
-          "locator": "provided_materials.md · GIMP workspace",
-          "note": "Tool Options and Device Status docked below the left toolbox, with Brushes and Layers available on the right.",
-          "kind": "native"
+          "highlight": "- Move the alignment panel from beneath the left toolbox to the right-hand dock alongside the layers and brushes panels.",
+          "references": [
+            "- Move the alignment panel from beneath the left toolbox to the right-hand dock alongside the layers and brushes panels.",
+            "Move the alignment panel from beneath the left toolbox to the right-hand dock alongside the layers and brushes panels."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            23,
-            24,
-            25
-          ],
-          "start_sec": 58,
+          "segment_id": 25,
+          "start_sec": 59.75,
           "end_sec": 60.75,
-          "label": "0:58–1:00.75",
-          "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-58000-60750.webm"
+          "label": "0:59.75–1:00.75",
+          "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-25.webm",
+          "observation": "The Tool Options panel displaying Alignment moves from beneath the left toolbox into a right-side dock column beside Brushes and Layers. Device Status becomes visible in its former left-side location."
         }
       ]
     },
@@ -77,26 +72,21 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Remove the device status panel from the dock layout."
-        },
-        {
-          "name": "GIMP workspace",
-          "locator": "provided_materials.md · GIMP workspace",
-          "note": "Tool Options and Device Status docked below the left toolbox, with Brushes and Layers available on the right.",
-          "kind": "native"
+          "highlight": "- Remove the device status panel from the dock layout.",
+          "references": [
+            "- Remove the device status panel from the dock layout.",
+            "Reorganize the workspace docks to expand the central canvas:\n- Move the alignment panel from beneath the left toolbox to the right-hand dock alongside the layers and brushes panels.\n- Remove the device status panel from the dock layout."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            25,
-            26,
-            27
-          ],
-          "start_sec": 60.5,
+          "segment_id": 27,
+          "start_sec": 61.0,
           "end_sec": 61.5,
-          "label": "1:00.5–1:01.5",
-          "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-60500-61500.webm"
+          "label": "1:01–1:01.5",
+          "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-27.webm",
+          "observation": "The Device Status tab menu shows Close Tab highlighted, then the menu and Device Status panel disappear, leaving the area beneath the toolbox empty."
         }
       ]
     },
@@ -104,20 +94,28 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Narrow the left toolbox into a single vertical column of tools."
+          "highlight": "- Narrow the left toolbox into a single vertical column of tools.",
+          "references": [
+            "- Narrow the left toolbox into a single vertical column of tools.",
+            "Reorganize the workspace docks to expand the central canvas:\n- Move the alignment panel from beneath the left toolbox to the right-hand dock alongside the layers and brushes panels.\n- Remove the device status panel from the dock layout.\n- Narrow the left toolbox into a single vertical column of tools."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            28
-          ],
+          "segment_id": 28,
           "start_sec": 61.5,
-          "end_sec": 64,
+          "end_sec": 64.0,
           "label": "1:01.5–1:04",
-          "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-61500-64000.webm"
+          "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-28.webm",
+          "observation": "The left toolbox narrows from multiple columns through a two-column layout to one vertical column of tool icons, expanding the central workspace."
         }
       ]
     }
+  },
+  "review": {
+    "report_sha256": "dbd1e15cc239648e3648789c28811e913c7a0662577ba29fb0af7bcaf9557485",
+    "checklist_sha256": "f957d9bee9a863b70571f1c2e5f96df21dff109deaa0b66edee4d20d27bfe9ee",
+    "published_checklist_sha256": "f957d9bee9a863b70571f1c2e5f96df21dff109deaa0b66edee4d20d27bfe9ee"
   }
 }

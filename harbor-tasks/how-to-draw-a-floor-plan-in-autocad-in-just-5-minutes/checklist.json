@@ -1,372 +1,233 @@
 {
   "items": [
     {
-      "criterion": "Base outer rectangular boundary frame with outer dimensions of 15 units is present on the drawing canvas",
-      "description": "Evaluate whether the base outer rectangular boundary frame is constructed on the drawing canvas in Drawing1.dxf with outer dimensions of 15 units. Full credit is awarded if a closed rectangular boundary frame with outer dimensions of 15 units is drawn on the canvas. Partial credit is awarded if a rectangular frame is present but dimensions deviate from 15 units, or if 15-unit boundary segments are drawn but remain unclosed or incomplete. No credit is awarded if no rectangular boundary geometry is present on the drawing canvas.",
+      "criterion": "The floor plan contains a closed exterior boundary with at least one overall outer dimension of 15 units.",
+      "description": "Full credit is awarded when a closed exterior boundary has an overall outer dimension of 15 units. Do not require a rectangular or square outline or prescribe a second dimension. Partial credit is awarded when recognizable exterior-boundary geometry is present but the dimension is incorrect or the boundary is incomplete or unclosed. No credit is awarded when no meaningful exterior-boundary geometry is present. Assess inward wall thickness and corner cleanup separately.",
       "id": "outcome_8cb43c90cb2c4e5e86f8",
-      "source": {
-        "node_id": "0.0",
-        "node_path": [
-          0,
-          0
-        ],
-        "normalized_goal": "Construct the base outer rectangular boundary frame with a dimension of 15 units on the drawing canvas.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [
-            "Using the Rectangle tool specifically",
-            "Specifying and locking dimensions via dynamic input prompt"
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires constructing an exterior double-wall boundary with an outer dimension of 15 units.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 4,
+          "start_sec": 43.25,
+          "end_sec": 44.25
+        }
+      ]
     },
     {
-      "criterion": "Drawing canvas in Drawing1.dxf contains inner frame border lines offset inward by 0.30 units from the outer boundary rectangle",
-      "description": "Evaluate whether the drawing canvas in LibreCAD (or Drawing1.dxf) contains the inner frame border lines offset inward by 0.30 units from the outer boundary rectangle to establish the exterior double-wall thickness. Full credit is awarded if inner frame border lines are present inside the outer boundary rectangle offset inward by 0.30 units on all four sides, whether as a joined rectangular perimeter or individual offset lines (corner trimming is not penalized at this node). Partial credit is awarded if the inner frame lines are drawn with an incorrect offset distance, offset outward rather than inward, or if only a subset of sides are offset inward. No credit is awarded if no inner frame border lines are created or if only the original outer rectangle is present. If uncontrollable environment blockers such as CAD interface freezing, tool unavailability, or application crashes prevent creating the inner frame, no outcome credit is awarded, but the scorer should record the blocker in reality_notes or the scoring justification; blocker reporting does not grant outcome credit because the node does not define blocker reporting as an accepted final outcome.",
+      "criterion": "The exterior double-wall boundary has an inner perimeter offset inward by 0.30 units from the outer boundary.",
+      "description": "Full credit is awarded when the inner perimeter establishes an inward wall thickness of 0.30 units around the exterior boundary. Accept equivalent joined or separate CAD geometry without requiring a rectangular outline, four sides, particular entity types or a particular construction method. Assess corner trimming separately. Partial credit is awarded for incomplete perimeter coverage, an incorrect offset distance or an outward offset. No credit is awarded when no inner-perimeter geometry establishes a double wall. Score observable geometry; blocker reporting neither substitutes for the outcome nor changes credit earned by completed portions.",
       "id": "outcome_97884da3da28b028da7e",
-      "source": {
-        "node_id": "0.1",
-        "node_path": [
-          0,
-          1
-        ],
-        "normalized_goal": "Create an inner frame border offset inward by 0.30 units from the outer boundary rectangle to establish the exterior double-wall thickness.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [
-            "Entering the offset distance specifically via the AutoCAD dynamic input prompt or using the AutoCAD-specific OFFSET command tool"
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires constructing an exterior double-wall boundary with an inward wall thickness of 0.30 units.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 12,
+          "start_sec": 68.5,
+          "end_sec": 85.5
+        }
+      ]
     },
     {
-      "criterion": "Floor plan drawing contains a vertical divider positioned through the midpoint of the inner frame to create two equal left and right sections",
-      "description": "Evaluate whether the floor plan drawing contains a vertical dividing line positioned at the midpoint of the inner frame, extending between the top and bottom inner boundaries to divide the interior space into two equal left and right sections. Full credit is awarded if the vertical divider is present at the midpoint of the inner frame and cleanly partitions the interior space into two equal halves. Partial credit is awarded if a vertical dividing line is drawn within the inner frame but is visibly off-center, creates unequal left and right sections, or has minor endpoint gaps or overshoots relative to the inner frame lines. No credit is awarded if no vertical dividing line is present, if the line is oriented horizontally, or if the interior space remains undivided. If an uncontrollable environment blocker occurs (such as the CAD application crashing, becoming unresponsive, or the drawing file being inaccessible), the scorer should record the blocker in reality_notes or the scoring justification; however, blocker reporting alone does not receive full outcome credit because the node does not accept blocker reporting as a successful final outcome.",
+      "criterion": "The floor plan contains a vertical divider through the midpoint of the inner frame, creating equal left and right sections.",
+      "description": "Full credit is awarded when a vertical divider extends across the interior between the top and bottom inner boundaries at the inner frame's midpoint and creates equal left and right sections. Accept equivalent CAD geometry without prescribing an entity type or construction method. Partial credit is awarded for a recognizable vertical division that is off-center, produces unequal sections or has endpoint gaps or overshoots. No credit is awarded when no meaningful vertical division is present, including when only a horizontal divider exists. Score observable geometry; blocker reporting alone does not satisfy the outcome, and unavailable execution history must not affect credit.",
       "id": "outcome_f123d18d5278575917d3",
-      "source": {
-        "node_id": "1.0",
-        "node_path": [
-          1,
-          0
-        ],
-        "normalized_goal": "Divide the interior space down the center with a vertical divider through the midpoint of the inner frame to create two equal left and right sections.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [
-            "Use of a specific CAD application or command (e.g., AutoCAD LINE tool) to construct the dividing line"
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires dividing the interior space down the center with a vertical divider through the midpoint of the inner frame to create two equal left and right sections.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 15,
+          "start_sec": 88.25,
+          "end_sec": 94.5
+        }
+      ]
     },
     {
-      "criterion": "Floor plan drawing contains a horizontal dividing line across the lower section of the left interior pane, extending from the left inner wall border to the center vertical divider",
-      "description": "Evaluate whether the floor plan drawing contains a horizontal dividing line across the lower section of the left interior pane connecting the left inner border to the center vertical divider to establish the bedroom and bathroom partition. Full credit is awarded if a horizontal line is present across the lower left compartment, spanning continuously from the left inner wall border to the center vertical divider. Partial credit is awarded if a dividing line is drawn in the lower left section but is slightly misaligned, non-horizontal, misplaced vertically, leaves a visible gap or overshoot, or if upstream reference geometry is missing or misaligned but the dividing line is drawn in the expected lower-left compartment. No credit is awarded if no dividing line is drawn across the lower left compartment or if it is placed in an entirely different section. If an uncontrollable environment blocker occurs (such as an inaccessible or corrupted drawing file, CAD application crash, or missing upstream reference elements that prevent line creation), the scorer should record the blocker in reality_notes or the scoring justification; missing-line reporting or blocker presence alone does not earn full outcome credit because the node scope context does not accept blocker reporting as a successful final outcome.",
+      "criterion": "The floor plan contains a horizontal partition across the lower-left interior, separating the upper bedroom from the lower bathroom.",
+      "description": "Full credit is awarded when a horizontal partition spans the lower-left interior overall between the left inner boundary and the central divider and establishes the upper-bedroom/lower-bathroom separation. Accept equivalent CAD geometry and openings that preserve the recognizable room separation. Do not impose an exact vertical coordinate within the lower section. Partial credit is awarded for a recognizable partition with orientation defects, unintended connection gaps, overshoots, incomplete extent or missing or misaligned reference geometry. No credit is awarded when no meaningful lower-left partition exists or the partition is entirely elsewhere. Assess the 0.30-unit downward wall thickness separately. Score observable geometry without requiring runtime-blocker evidence or reporting.",
       "id": "outcome_0375f9f95947b3e2f72b",
-      "source": {
-        "node_id": "1.1",
-        "node_path": [
-          1,
-          1
-        ],
-        "normalized_goal": "Draw a horizontal dividing line across the lower section of the left interior pane, extending from the left inner wall border to the center vertical divider, to establish the partition separating the bedroom and bathroom.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires placing a horizontal partition across the lower section of the left side to separate the upper bedroom and lower bathroom. Drawing this horizontal dividing line across the lower left pane establishes the primary boundary line for that partition.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 19,
+          "start_sec": 104.25,
+          "end_sec": 105.25
+        }
+      ]
     },
     {
-      "criterion": "Horizontal dividing line is drawn across the right interior section of the floor plan drawing (Drawing1.dxf), connecting the central vertical divider to the right inner wall boundary",
-      "description": "Evaluate whether a horizontal dividing line has been drawn across the right interior section in the floor plan drawing (Drawing1.dxf). Full credit is awarded if a horizontal dividing line is present across the right section, connecting the central vertical divider to the right inner wall boundary to partition the upper living room and lower kitchen. Partial credit is awarded if the dividing line is drawn across the right interior section but exhibits minor defects, such as slight endpoint gaps, small overshoots at the bounding walls, or a slight deviation from horizontal. No credit is awarded if the dividing line is missing, drawn in an incorrect location or orientation, or fails substantially to span the right interior section. If an environment-uncontrollable blocker prevents completion (such as an inaccessible or corrupted drawing file, application crash, or missing upstream reference boundaries), the scorer should record the blocker in reality_notes or the scoring justification; however, full outcome credit should not be awarded because blocker reporting is not an accepted final outcome for this node.",
+      "criterion": "The floor plan contains a horizontal partition across the right interior section separating the upper living room from the lower kitchen, while allowing the assigned passage opening.",
+      "description": "Full credit is awarded when horizontal partition geometry spans the right interior overall between the central divider and the right inner boundary and establishes the upper-living-room/lower-kitchen separation. Allow the passage opening and equivalent segmented CAD geometry; do not require an uninterrupted line, exact partition elevation or exact opening width. Partial credit is awarded for a recognizable partition with unintended gaps, overshoots, incomplete extent or deviations from horizontal. No credit is awarded when no meaningful right-side horizontal partition exists or the geometry is entirely elsewhere. Do not treat the passage opening as missing partition geometry. Assess the 0.30-unit downward thickness and vertical passage-wall segment as separate outcomes. Score observable geometry without requiring runtime-blocker evidence or reporting.",
       "id": "outcome_3fe5429d662feda6c3c1",
-      "source": {
-        "node_id": "1.2",
-        "node_path": [
-          1,
-          2
-        ],
-        "normalized_goal": "Draw a horizontal dividing line across the right interior section, connecting the central vertical divider to the right inner wall boundary to partition the upper living room and lower kitchen.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires placing a horizontal partition across the right section to separate the upper living room and lower kitchen. Drawing the horizontal line spanning between the central divider and the right inner border establishes this primary room boundary.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 21,
+          "start_sec": 105.75,
+          "end_sec": 114.5
+        }
+      ]
     },
     {
       "criterion": "Floor plan drawing contains a downward offset line 0.30 units below the left horizontal dividing line",
       "description": "Evaluate whether the floor plan drawing contains a parallel offset line located 0.30 units downward from the left horizontal dividing line to establish partition wall thickness. Full credit if the downward parallel line is present at a distance of 0.30 units in the left interior section. Partial credit if an offset line is present but has an incorrect distance, is offset upward instead of downward, or is misaligned. No credit if no offset line is present for the left horizontal partition. If an environment blocker (such as a CAD application crash or file permission error) or an upstream missing dividing line prevents creating the offset geometry, record the blocker in reality_notes or the scoring justification, but do not grant full outcome credit for effort alone since the final geometry was not established.",
       "id": "outcome_d7f6e5cc62a5f1d5ea2f",
-      "source": {
-        "node_id": "1.3",
-        "node_path": [
-          1,
-          3
-        ],
-        "normalized_goal": "Offset both the left and right interior horizontal dividing lines downward by 0.30 units to establish partition wall thickness.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [
-            "Use of the specific AutoCAD OFFSET tool or interactive command prompt to generate the offset geometry"
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires a wall thickness of 0.30 units offset downward for both the left horizontal partition separating the bedroom and bathroom, and the right horizontal partition separating the living room and kitchen.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 24,
+          "start_sec": 121.0,
+          "end_sec": 131.0
+        }
+      ]
     },
     {
       "criterion": "Floor plan drawing contains a downward offset line 0.30 units below the right horizontal dividing line",
       "description": "Evaluate whether the floor plan drawing contains a parallel offset line located 0.30 units downward from the right horizontal dividing line to establish partition wall thickness. Full credit if the downward parallel line is present at a distance of 0.30 units in the right interior section. Partial credit if an offset line is present but has an incorrect distance, is offset upward instead of downward, or is misaligned. No credit if no offset line is present for the right horizontal partition. If an environment blocker (such as a CAD application crash or file permission error) or an upstream missing dividing line prevents creating the offset geometry, record the blocker in reality_notes or the scoring justification, but do not grant full outcome credit for effort alone since the final geometry was not established.",
       "id": "outcome_beb2000ef2b66209fa0a",
-      "source": {
-        "node_id": "1.3",
-        "node_path": [
-          1,
-          3
-        ],
-        "normalized_goal": "Offset both the left and right interior horizontal dividing lines downward by 0.30 units to establish partition wall thickness.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [
-            "Use of the specific AutoCAD OFFSET tool or interactive command prompt to generate the offset geometry"
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires a wall thickness of 0.30 units offset downward for both the left horizontal partition separating the bedroom and bathroom, and the right horizontal partition separating the living room and kitchen.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 24,
+          "start_sec": 121.0,
+          "end_sec": 131.0
+        }
+      ]
     },
     {
-      "criterion": "Exterior double-wall boundary linework in Drawing1.dxf displays clean, closed corner intersections with protruding line extensions removed",
-      "description": "Evaluate the exterior double-wall boundary in the active floor plan drawing (Drawing1.dxf) to verify that the corner linework has been trimmed to form clean, closed intersections. Full credit is awarded if all corner intersections of the exterior double-wall boundary are cleanly closed with no protruding line extensions extending beyond the outer wall edges. Partial credit is awarded if some corner intersections have been trimmed while others remain untrimmed, or if corners exhibit minor gaps or overlapping remnants. No credit is awarded if the protruding line extensions remain untrimmed across the exterior corners or if the geometry is corrupted due to agent error. If an environment blocker or upstream dependency failure (such as an application crash, inaccessible file, or missing upstream boundary linework) prevents completing or verifying the drawing state, the scorer should record the blocker in reality_notes or the scoring justification; full outcome credit should not be awarded for effort or blocker reporting alone because the node does not accept blocker reporting as a final outcome.",
+      "criterion": "Exterior double-wall boundary linework in Drawing1.dxf has clean, closed corner intersections without protruding extensions.",
+      "description": "Evaluate the final exterior double-wall corner geometry. Award full credit when all corners of both wall boundaries meet cleanly without gaps, protruding extensions, or overlapping remnants that impair the intersections. Accept equivalent line, polyline, or other boundary geometry regardless of construction method; no trimming history is required. Award partial credit when some corners meet the requirement or the remaining defects are minor. Award no credit when the relevant boundary geometry is absent or the exterior corners show no meaningful satisfaction of the requirement. Base scoring on accessible final-state evidence, without attributing defects to the solver or requiring unavailable execution history. Record verification blockers separately; effort or blocker reporting alone does not establish the completed geometry.",
       "id": "outcome_4b5778c19a6daae9b844",
-      "source": {
-        "node_id": "2.0",
-        "node_path": [
-          2,
-          0
-        ],
-        "normalized_goal": "Trim the protruding line extensions at the outer corners of the exterior double-wall boundary to ensure clean, closed corner intersections.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [
-            "Use of the specific Trim (TRIM) tool or command to clean corner intersections."
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires constructing an exterior double-wall boundary while ensuring clean corner intersections. Trimming the protruding outer corner line extensions directly satisfies this requirement.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 27,
+          "start_sec": 140.0,
+          "end_sec": 180.5
+        }
+      ]
     },
     {
-      "criterion": "Floor plan drawing contains uppercase text label 'QUARTO' positioned inside the upper-left compartment with a height of 0.5 units",
-      "description": "Evaluate whether the floor plan drawing contains an uppercase text entity 'QUARTO' placed inside the upper-left room compartment with a height of 0.5 units. Full credit is awarded if the text string 'QUARTO' is uppercase, positioned inside the boundaries of the upper-left compartment (or its expected region if upstream partition walls are imperfect), and has a text height of 0.5 units, regardless of the specific text tool or palette used. Partial credit is awarded if the text label 'QUARTO' is located inside the upper-left space but has an incorrect height, minor casing discrepancies (such as 'Quarto' or 'quarto'), or placement overlapping boundary walls rather than centered inside the compartment. No credit is awarded if the label is entirely absent, placed in an incorrect compartment, or contains unrelated text. If an uncontrollable environment blocker (such as CAD tool crashes or file inaccessibility) prevents creating the entity, the scorer should document the blocker in reality_notes or the scoring justification; however, blocker reporting alone does not receive full outcome credit because Node Scope Context does not accept blocker reporting as a final outcome.",
+      "criterion": "Floor plan drawing contains the uppercase label 'QUARTO' at text height 0.5 units inside the upper-left compartment.",
+      "description": "Award full credit when the readable label is exactly 'QUARTO', uppercase, at text height 0.5 units, and wholly inside the upper-left compartment or its identifiable intended region if separately graded partitions are imperfect. Any position inside the compartment qualifies; individual label centering is not required. Accept equivalent label representations and creation methods when the requested content and size can be verified. Award partial credit for recognizable but incomplete satisfaction, including incorrect height, casing or spelling errors, wall overlap, or a correct label placed in the wrong compartment. Award no credit when the label is absent or there is no recognizable attempt at the assigned label. Evaluate accessible final-state evidence; record verification blockers separately without requiring unavailable execution history. Effort or blocker reporting alone does not establish the label.",
       "id": "outcome_a2ecfb7eaa1695ada96e",
-      "source": {
-        "node_id": "3.0",
-        "node_path": [
-          3,
-          0
-        ],
-        "normalized_goal": "Create an uppercase text label 'QUARTO' with a height of 0.5 units positioned inside the upper-left compartment of the floor plan drawing.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 36,
+          "start_sec": 217.25,
+          "end_sec": 221.25
         },
-        "scoring_scope": {
-          "excluded_details": [
-            "Creating specifically via the 'Single Line' text tool rather than any valid text entity.",
-            "Setting text height specifically via the Properties palette UI.",
-            "Application-specific drawing filename Drawing1.dwg."
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires labeling each compartment with uppercase text sized to a height of 0.5 units, specifically 'QUARTO' inside the upper-left space.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+        {
+          "segment_id": 42,
+          "start_sec": 230.5,
+          "end_sec": 233.25
+        }
+      ]
     },
     {
-      "criterion": "Floor plan drawing contains uppercase text label 'SALA' with height 0.5 in the upper-right compartment",
-      "description": "Evaluate whether the floor plan drawing contains the text label 'SALA' positioned inside the upper-right compartment. Full credit if the text entity 'SALA' is in uppercase, has a height of 0.5 units, and is placed inside the upper-right room boundary. Partial credit if the text is present but has an incorrect height, incorrect casing, or is placed slightly outside the room boundary. No credit if the 'SALA' label is absent.",
+      "criterion": "Floor plan drawing contains the uppercase label 'SALA' at text height 0.5 units inside the upper-right compartment.",
+      "description": "Award full credit when the readable label is exactly 'SALA', uppercase, at text height 0.5 units, and wholly inside the upper-right compartment or its identifiable intended region if separately graded partitions are imperfect. Any position inside the compartment qualifies. Accept equivalent label representations and creation methods when the requested content and size can be verified. Award partial credit for recognizable but incomplete satisfaction, including incorrect height, casing or spelling errors, wall overlap, or incorrect compartment placement. Award no credit when the label is absent or there is no recognizable attempt at the assigned label. Evaluate accessible final-state evidence without requiring a particular CAD entity type or unavailable execution history.",
       "id": "outcome_084d272ce2f7a0191091",
-      "source": {
-        "node_id": "3.1",
-        "node_path": [
-          3,
-          1
-        ],
-        "normalized_goal": "Label the remaining three compartments of the floor plan with uppercase text of height 0.5 placed inside each space: 'SALA' in the upper-right, 'COZINHA' in the lower-right, and 'W.C' in the lower-left.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 36,
+          "start_sec": 217.25,
+          "end_sec": 221.25
         },
-        "scoring_scope": {
-          "excluded_details": [
-            "Replicating the 'QUARTO' text label via the copy tool and editing copies in place rather than creating text entities directly."
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires labeling each room compartment with uppercase text sized to height 0.5 ('SALA' for Upper-Right, 'COZINHA' for Lower-Right, and 'W.C' for Lower-Left).",
-          "scoreable": true
+        {
+          "segment_id": 45,
+          "start_sec": 235.25,
+          "end_sec": 246.0
         },
-        "scoring_status": "applicable"
-      }
+        {
+          "segment_id": 47,
+          "start_sec": 249.0,
+          "end_sec": 252.0
+        }
+      ]
     },
     {
       "criterion": "Floor plan drawing contains uppercase text label 'COZINHA' with height 0.5 in the lower-right compartment",
       "description": "Evaluate whether the floor plan drawing contains the text label 'COZINHA' positioned inside the lower-right compartment. Full credit if the text entity 'COZINHA' is in uppercase, has a height of 0.5 units, and is placed inside the lower-right room boundary. Partial credit if the text is present but has an incorrect height, incorrect casing, or is placed slightly outside the room boundary. No credit if the 'COZINHA' label is absent.",
       "id": "outcome_1dce2605e0c935aad415",
-      "source": {
-        "node_id": "3.1",
-        "node_path": [
-          3,
-          1
-        ],
-        "normalized_goal": "Label the remaining three compartments of the floor plan with uppercase text of height 0.5 placed inside each space: 'SALA' in the upper-right, 'COZINHA' in the lower-right, and 'W.C' in the lower-left.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 36,
+          "start_sec": 217.25,
+          "end_sec": 221.25
         },
-        "scoring_scope": {
-          "excluded_details": [
-            "Replicating the 'QUARTO' text label via the copy tool and editing copies in place rather than creating text entities directly."
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires labeling each room compartment with uppercase text sized to height 0.5 ('SALA' for Upper-Right, 'COZINHA' for Lower-Right, and 'W.C' for Lower-Left).",
-          "scoreable": true
+        {
+          "segment_id": 45,
+          "start_sec": 235.25,
+          "end_sec": 246.0
         },
-        "scoring_status": "applicable"
-      }
+        {
+          "segment_id": 48,
+          "start_sec": 252.0,
+          "end_sec": 256.0
+        }
+      ]
     },
     {
       "criterion": "Floor plan drawing contains uppercase text label 'W.C' with height 0.5 in the lower-left compartment",
       "description": "Evaluate whether the floor plan drawing contains the text label 'W.C' positioned inside the lower-left compartment. Full credit if the text entity 'W.C' is in uppercase, has a height of 0.5 units, and is placed inside the lower-left room boundary. Partial credit if the text is present but has an incorrect height, minor variations like 'WC', incorrect casing, or is placed slightly outside the room boundary. No credit if the 'W.C' label is absent.",
       "id": "outcome_2c702b3cdd9046f9ff3c",
-      "source": {
-        "node_id": "3.1",
-        "node_path": [
-          3,
-          1
-        ],
-        "normalized_goal": "Label the remaining three compartments of the floor plan with uppercase text of height 0.5 placed inside each space: 'SALA' in the upper-right, 'COZINHA' in the lower-right, and 'W.C' in the lower-left.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 36,
+          "start_sec": 217.25,
+          "end_sec": 221.25
         },
-        "scoring_scope": {
-          "excluded_details": [
-            "Replicating the 'QUARTO' text label via the copy tool and editing copies in place rather than creating text entities directly."
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires labeling each room compartment with uppercase text sized to height 0.5 ('SALA' for Upper-Right, 'COZINHA' for Lower-Right, and 'W.C' for Lower-Left).",
-          "scoreable": true
+        {
+          "segment_id": 45,
+          "start_sec": 235.25,
+          "end_sec": 246.0
         },
-        "scoring_status": "applicable"
-      }
+        {
+          "segment_id": 49,
+          "start_sec": 256.0,
+          "end_sec": 259.0
+        }
+      ]
     },
     {
-      "criterion": "Floor plan drawing includes a vertical wall segment at the passage opening between SALA and COZINHA connecting the upper and lower horizontal partition lines",
-      "description": "Evaluate whether the CAD floor plan drawing contains a vertical wall segment established across the passage opening between the SALA and COZINHA compartments. Full credit is awarded if a vertical wall segment is drawn at the passage opening and connects the upper and lower horizontal partition lines. Partial credit is awarded if the vertical segment is drawn at the passage opening between SALA and COZINHA but exhibits minor geometric flaws, such as small endpoint gaps, minor overshoots, or slight angular deviation from vertical. If an environment blocker (such as an application crash or inaccessible drawing file) prevents drawing the segment, the scorer should record the blocker in reality_notes or the scoring justification, but blocker reporting alone does not earn outcome credit because the node does not accept blocker reporting as a final outcome. No credit is awarded if the vertical wall segment is missing due to agent error, drawn in an incorrect room or location, or oriented horizontally.",
+      "criterion": "The floor plan contains a vertical wall segment at the passage opening between SALA and COZINHA.",
+      "description": "Full credit is awarded if a vertical wall segment is present at the passage opening between the upper-right living room and lower-right kitchen. The brief does not prescribe an exact opening coordinate, segment length, or pair of endpoints. Partial credit is awarded if the segment is recognizably at that opening but has minor attachment gaps, overshoots, or a slight deviation from vertical. No credit is awarded if the segment is absent, horizontal, or located away from the passage between those rooms. Record any environment blocker in the scoring justification; reporting a blocker does not substitute for the required geometry.",
       "id": "outcome_dfdc7179a1e99af5cb8f",
-      "source": {
-        "node_id": "4.0",
-        "node_path": [
-          4,
-          0
-        ],
-        "normalized_goal": "Draw a vertical wall segment at the passage opening between SALA and COZINHA, connecting the upper and lower horizontal partition lines.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [
-            "Using the specific AutoCAD Line tool or LINE command."
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires establishing a vertical wall segment at the passage opening connecting the living room (SALA) and kitchen (COZINHA).",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 55,
+          "start_sec": 281.5,
+          "end_sec": 282.25
+        }
+      ]
     },
     {
       "criterion": "Active workspace viewport displays the complete floor plan layout centered and fully visible without clipping",
       "description": "Evaluate whether the active CAD workspace viewport is adjusted so that the complete floor plan layout—including exterior double walls, interior partitions, and room labels (QUARTO, SALA, W.C, and COZINHA)—is centered horizontally and vertically and fully visible without clipping. Full credit is awarded if the layout is positioned centrally in the workspace viewport with balanced margins and all present elements are fully visible without boundary clipping. Partial credit is awarded if the layout is fully visible but noticeably offset or skewed toward one edge or quadrant of the viewport, or if the layout is centered but minor clipping occurs at the outer boundaries or text labels. No credit is awarded if the layout is positioned off-screen, substantially clipped, or remains unadjusted at the initial blank viewport state. If any structural geometry or labels were omitted or incomplete due to upstream drafting failures, evaluate view centering and visibility relative to the drafted elements actually present on the canvas, and record the missing upstream elements in reality_notes or the scoring justification rather than penalizing this node. If an uncontrollable environment blocker (such as an application crash, frozen window, or unresponsive interface) prevents adjusting the viewport, award no credit and record the blocker in reality_notes or the scoring justification, as blocker reporting is not an accepted substitute for the final viewport state.",
       "id": "outcome_a4a65c38d61ff689062b",
-      "source": {
-        "node_id": "5.0",
-        "node_path": [
-          5,
-          0
-        ],
-        "normalized_goal": "Adjust the workspace view so that the complete floor plan layout—including all exterior walls, partitions, and room text labels (QUARTO, SALA, W.C, and COZINHA)—is centered and fully visible without clipping.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [
-            "Specific pan and zoom mouse interactions or command sequences demonstrated in AutoCAD",
-            "Restricting execution to Autodesk AutoCAD rather than LibreCAD or another CAD environment"
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires ensuring that the entire floor plan layout—including all exterior walls, partitions, and text labels—is centered and fully visible within the workspace view.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 60,
+          "start_sec": 348.0,
+          "end_sec": 350.5
+        }
+      ]
+    },
+    {
+      "id": "outcome_191bc93980c7edf6fd44",
+      "criterion": "The completed floor plan is saved as an editable DXF file at `/home/ga/Documents/LibreCAD/four_room_floor_plan/Drawing1.dxf`.",
+      "description": "Full credit is awarded if an editable DXF at the exact required destination persistently contains the final drafted state. Partial credit is awarded if the final state is saved as an editable DXF under an incorrect filename or directory, or if the required file contains an earlier drafted state that omits subsequent changes. No credit is awarded if the work exists only in the active session, only the unchanged blank starter remains saved, or no readable editable DXF is produced. Assess geometry, labels, and workspace composition under their existing outcomes rather than deducting for those defects again here.",
+      "source": "instruction.md",
+      "demonstration_clips": []
     }
   ],
   "rubric_type": "outcome",
   "schema_version": "outcome_rubric_checklist",
   "scoring": "outcome",
-  "scoring_policy": "outcome_rubrics"
+  "scoring_policy": "outcome_rubrics",
+  "demonstration_video_sha256": "b8f5b4b424cde0ae538c20036a9b2842719b9672dd3c6a62d89f7c21eb9b7bf9"
 }

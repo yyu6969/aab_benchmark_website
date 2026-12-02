@@ -7,19 +7,21 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "under Journal Entry 1 with the description \"Opening Balance\"."
+          "highlight": "Record the opening balance for the First Citizens Bank account as of June 1, 2024, under Journal Entry 1 with the description \"Opening Balance\".",
+          "references": [
+            "Record the opening balance for the First Citizens Bank account as of June 1, 2024, under Journal Entry 1 with the description \"Opening Balance\".",
+            "Complete the reconciliation and save the updated book at `/home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash`."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            8,
-            9
-          ],
-          "start_sec": 108,
+          "segment_id": 9,
+          "start_sec": 110.25,
           "end_sec": 111.75,
-          "label": "1:48–1:51.75",
-          "file": "assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-108000-111750.webm"
+          "label": "1:50.25–1:51.75",
+          "file": "assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/segment-9.webm",
+          "observation": "The form shows Journal Entry #1, date 06/01/2024, journal number 1, and 'Opening Balance' descriptions. Saving closes the form and displays 'Journal Entry 1 saved'."
         }
       ]
     },
@@ -27,24 +29,24 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00."
-        },
-        {
-          "name": "Sample Company ledger",
-          "locator": "provided_materials.md · Sample Company ledger",
-          "note": "The USD ledger includes First Citizens Bank and Checking Account under Assets, and Opening Balance Equity under Equity.",
-          "kind": "native"
+          "highlight": "Debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00.",
+          "references": [
+            "Debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00.",
+            "Complete the reconciliation and save the updated book at `/home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash`.",
+            "Record the opening balance for the First Citizens Bank account as of June 1, 2024, under Journal Entry 1 with the description \"Opening Balance\".",
+            "You are an accountant finalizing the June 2024 bank records for Sample Company in `/home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash`.",
+            "Record the opening balance for the First Citizens Bank account as of June 1, 2024, under Journal Entry 1 with the description \"Opening Balance\". Debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            8
-          ],
-          "start_sec": 95,
-          "end_sec": 100,
-          "label": "1:35–1:40",
-          "file": "assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-95000-100000.webm"
+          "segment_id": 9,
+          "start_sec": 110.25,
+          "end_sec": 111.75,
+          "label": "1:50.25–1:51.75",
+          "file": "assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/segment-9.webm",
+          "observation": "The saved entry debits First Citizens Bank 1,007,800.00 and credits Opening Balance Equity 1,007,800.00. Both totals match, and the subsequent banner confirms the entry was saved."
         }
       ]
     },
@@ -52,26 +54,33 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Clear the June 1 opening balance and all account transactions through June 30, 2024, ensuring the cleared balance matches the statement ending balance with no discrepancy."
-        },
-        {
-          "name": "Sample Company ledger",
-          "locator": "provided_materials.md · Sample Company ledger",
-          "note": "First Citizens Bank contains the existing June 2024 transfer payments, the individual bank entries within Journal Entry 2, and the June 30 transfer deposit from Checking Account.",
-          "kind": "native"
+          "highlight": "Reconcile the First Citizens Bank account for the statement period ending June 30, 2024, starting from a beginning balance of $0.00 against the statement ending balance of $591,800.00. Clear the June 1 opening balance and all account transactions through June 30, 2024, ensuring the cleared balance matches the statement ending balance with no discrepancy.\n\nComplete the reconciliation and save the updated book at `/home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash`.",
+          "references": [
+            "Reconcile the First Citizens Bank account for the statement period ending June 30, 2024, starting from a beginning balance of $0.00 against the statement ending balance of $591,800.00. Clear the June 1 opening balance and all account transactions through June 30, 2024, ensuring the cleared balance matches the statement ending balance with no discrepancy.\n\nComplete the reconciliation and save the updated book at `/home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash`.",
+            "Reconcile the First Citizens Bank account for the statement period ending June 30, 2024, starting from a beginning balance of $0.00 against the statement ending balance of $591,800.00.",
+            "Complete the reconciliation and save the updated book at `/home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash`.",
+            "Clear the June 1 opening balance and all account transactions through June 30, 2024, ensuring the cleared balance matches the statement ending balance with no discrepancy.",
+            "Reconcile the First Citizens Bank account for the statement period ending June 30, 2024, starting from a beginning balance of $0.00 against the statement ending balance of $591,800.00. Clear the June 1 opening balance and all account transactions through June 30, 2024, ensuring the cleared balance matches the statement ending balance with no discrepancy.",
+            "Clear the June 1 opening balance and all account transactions through June 30, 2024, ensuring the cleared balance matches the statement ending balance with no discrepancy.\n\nComplete the reconciliation and save the updated book at `/home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash`."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            21,
-            22,
-            23
-          ],
-          "start_sec": 213,
-          "end_sec": 217.5,
-          "label": "3:33–3:37.5",
-          "file": "assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-213000-217500.webm"
+          "segment_id": 20,
+          "start_sec": 149.75,
+          "end_sec": 151.0,
+          "label": "2:29.75–2:31",
+          "file": "assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/segment-20.webm",
+          "observation": "For First Citizens Bank, statement ending June 30, 2024, the final 80,000.00 deposit becomes cleared. All transaction clearance marks and the header mark are checked. Beginning balance is 0.00; cleared and statement ending balances match at 591,800.00, with 0.00 difference."
+        },
+        {
+          "segment_id": 24,
+          "start_sec": 217.5,
+          "end_sec": 219.5,
+          "label": "3:37.5–3:39.5",
+          "file": "assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/segment-24.webm",
+          "observation": "The 'You reconciled this account' confirmation is visible. Dismissing it returns to First Citizens Bank's setup page, showing last statement ending date 06/30/2024 and the next beginning balance of 591,800.00."
         }
       ]
     },
@@ -79,10 +88,18 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "save the updated book at `/home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash`."
+          "highlight": "Complete the reconciliation and save the updated book at `/home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash`.",
+          "references": [
+            "Complete the reconciliation and save the updated book at `/home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash`."
+          ]
         }
       ],
       "clips": []
     }
+  },
+  "review": {
+    "report_sha256": "4d01b0e0b8c4b6fe862f465085da8d255a5f26150b97365794445a6c1335dcd4",
+    "checklist_sha256": "ef89856a1aa3f2cfb263f8bb0c5225ae2be3ce00f0da6d43b767e0044072f770",
+    "published_checklist_sha256": "ef89856a1aa3f2cfb263f8bb0c5225ae2be3ce00f0da6d43b767e0044072f770"
   }
 }

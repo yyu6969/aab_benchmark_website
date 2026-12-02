@@ -12,42 +12,34 @@ Once these edits are recorded, disable change recording so that subsequent edits
 
 ## Outcome rubric
 
-### 1. The document example.odt is open and actively displayed in LibreOffice Writer
+### 1. Tracked revisions display is enabled in example.odt, visibly rendering revision markup on the document canvas
 
-Evaluate whether the document example.odt (located at /home/ga/Documents/example.odt) is visibly loaded and displayed within the LibreOffice Writer workspace. Full credit if example.odt is open and active in LibreOffice Writer, establishing the workspace for editing. Partial credit if LibreOffice Writer is launched but the document is only partially loaded, minimized, or opened in a read-only viewer. No credit if example.odt is not open or if LibreOffice Writer is not displaying the document. If example.odt is missing, inaccessible, or LibreOffice fails to run due to uncontrollable environment blockers, the scorer should record the blocker in reality_notes or the scoring justification, but missing-file or blocker reporting alone should not receive full outcome credit because the node does not define blocker reporting as an acceptable final outcome.
-
-Demonstration, example.odt
-
-[0:41.5–0:44](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-41500-44000.webm?context=2)
-
-### 2. Tracked revisions display is enabled in example.odt, visibly rendering revision markup on the document canvas
-
-Evaluate whether tracked revisions display is enabled in example.odt so that revision markup is visible. Full credit if tracked revisions display is activated and revision markup (such as insertions like ' Hello Example SUBSCRIBE' and deletions like 'himenaeos.') is visibly rendered on the document canvas with visual markup styling. Partial credit if tracked revision visibility is toggled or opened in an inspection panel or list, but markup is not rendered directly on the document canvas. No credit if tracked revisions remain hidden or the display setting is not enabled. If an environment blocker prevents the display from being enabled or rendered (such as an application crash, frozen UI, or inaccessible controls), the scorer should record the blocker in reality_notes or the scoring justification; blocker reporting or effort alone must not receive full outcome credit because the node goal does not accept blocker reporting as a final outcome.
-
-instruction.md, example.odt
-
-[0:59–1:02](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-59000-62000.webm?context=2)
-
-### 3. Tracked insertion of a comma is recorded between 'Hello' and 'Example' in example.odt
-
-Evaluate whether a comma is inserted between 'Hello' and 'Example' within the tracked text of the document. Full credit if a comma is present between 'Hello' and 'Example' and recorded as a tracked insertion in example.odt. Partial credit if the comma is inserted untracked, misplaced, or accompanied by extra unintentional edits. No credit if no comma is inserted.
-
-instruction.md, example.odt
-
-[1:39–1:43](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-99000-103000.webm?context=2)
-
-### 4. Two tracked paragraph breaks are recorded immediately following the first paragraph in example.odt
-
-Evaluate whether two paragraph breaks are inserted immediately after the first paragraph as tracked revisions. Full credit if two paragraph breaks exist immediately following the first paragraph and are recorded as tracked changes. Partial credit if only one tracked paragraph break is inserted, if more than two breaks are added, or if the paragraph breaks exist but were not recorded as tracked changes. No credit if no paragraph breaks are inserted.
+Full credit if tracked revision markup is visibly rendered on the document canvas in example.odt at task completion. No credit if markup is not visibly rendered on the document canvas, including when revisions are accessible only through an inspection panel or list.
 
 instruction.md
 
-[1:50–1:58](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-110000-118000.webm?context=2)
+[1:00.75–1:36.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-8.webm?context=2)
 
-### 5. Change recording is disabled in example.odt so that subsequent edits are not tracked
+### 2. A comma is inserted between 'Hello' and 'Example' within the tracked text of the first prose paragraph containing those words in example.odt and is recorded as a tracked insertion.
 
-Evaluate whether change recording is turned off after making the required edits. Full credit if change recording is disabled while previously tracked changes are retained. Partial credit if change recording was disabled but tracked revisions were cleared, accepted, or rejected. No credit if change recording remains enabled.
+Full credit if a new comma is inserted between 'Hello' and 'Example' within that paragraph's tracked text and the comma is recorded as a tracked revision. Partial credit if the comma is inserted at that location but is not recorded as a tracked revision. No credit if no new comma is inserted between those words in the target paragraph.
 
 instruction.md
 
-[2:04.75–2:07](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-124750-127000.webm?context=2)
+[1:36.5–1:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-9.webm?context=2)
+
+### 3. Two tracked paragraph breaks are recorded immediately after the first prose paragraph containing 'Hello' and 'Example' in example.odt.
+
+Full credit if exactly two new paragraph breaks are inserted immediately after the first prose paragraph containing 'Hello' and 'Example' and both are recorded as tracked revisions. Partial credit if one or more new paragraph breaks are inserted at that location but the exact count of two or tracking of both breaks is not satisfied. No credit if no new paragraph breaks are inserted at that location.
+
+instruction.md
+
+[1:36.5–1:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-9.webm?context=2)
+
+### 4. Change recording is disabled in example.odt so that subsequent edits are not tracked
+
+Full credit if change recording is disabled after the editing stage so that subsequent edits are not tracked. No credit if change recording remains enabled. There is no separate partial-credit state for this binary setting; assess the tracked insertions and visible revision markup under their respective criteria.
+
+instruction.md
+
+[2:05.75–2:06.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-12.webm?context=2)

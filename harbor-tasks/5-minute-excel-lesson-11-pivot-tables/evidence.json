@@ -9,55 +9,20 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Using the transaction records on the `Lesson11-Data` worksheet, construct a pivot table summarizing city performance."
-        },
-        {
-          "name": "Demonstration",
-          "note": "The Create PivotTable dialog identifies the source range and uses a new worksheet."
-        },
-        {
-          "name": "Lesson11-PivotTables.ods",
-          "locator": "Lesson11-Data · A1:L4116",
-          "note": "The transaction table occupies A1:L4116 on Lesson11-Data."
+          "highlight": "Using the transaction records on the `Lesson11-Data` worksheet, construct a pivot table summarizing city performance.",
+          "references": [
+            "Using the transaction records on the `Lesson11-Data` worksheet, construct a pivot table summarizing city performance."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            4,
-            5,
-            6
-          ],
-          "start_sec": 353,
-          "end_sec": 358,
-          "label": "5:53–5:58",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-353000-358000.webm"
-        }
-      ]
-    },
-    "outcome_97884da3da28b028da7e": {
-      "sources": [
-        {
-          "name": "Demonstration",
-          "note": "State is placed in Rows and the pivot shows three states plus Grand Total."
-        },
-        {
-          "name": "Lesson11-PivotTables.ods",
-          "locator": "Lesson11-Data · D2:D4116",
-          "note": "The State column contains California, New York, and Texas."
-        }
-      ],
-      "clips": [
-        {
-          "source_segment_ids": [
-            22,
-            23,
-            24
-          ],
-          "start_sec": 510.5,
-          "end_sec": 513,
-          "label": "8:30.5–8:33",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-510500-513000.webm"
+          "segment_id": 5,
+          "start_sec": 356.25,
+          "end_sec": 357.25,
+          "label": "5:56.25–5:57.25",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-5.webm",
+          "observation": "The dialog shows source 'Lesson11-Data'!$A$1:$L$4116. Confirming it creates PivotTable7 at A3 on Sheet9 and opens the PivotTable Fields pane."
         }
       ]
     },
@@ -65,25 +30,22 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Total Sales (summed)"
-        },
-        {
-          "name": "Lesson11-PivotTables.ods",
-          "locator": "Lesson11-Data · I1",
-          "note": "The source column is named Sales."
+          "highlight": "- Total Sales (summed)",
+          "references": [
+            "- Total Sales (summed)",
+            "Using the transaction records on the `Lesson11-Data` worksheet, construct a pivot table summarizing city performance. Configure the summary metrics to report:\n- Total Sales (summed)",
+            "Configure the summary metrics to report:\n- Total Sales (summed)"
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            30,
-            31,
-            32
-          ],
-          "start_sec": 557,
-          "end_sec": 559.5,
-          "label": "9:17–9:19.5",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-557000-559500.webm"
+          "segment_id": 31,
+          "start_sec": 557.5,
+          "end_sec": 558.5,
+          "label": "9:17.5–9:18.5",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-31.webm",
+          "observation": "Sales is added to Values as 'Sum of Sales'; the table displays California sales of 458125.1035 and a grand total of 939189.4203. Rows are still states at this stage."
         }
       ]
     },
@@ -91,25 +53,22 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Total Profit (summed)"
-        },
-        {
-          "name": "Lesson11-PivotTables.ods",
-          "locator": "Lesson11-Data · L1",
-          "note": "The source column is named Profit."
+          "highlight": "- Total Profit (summed)",
+          "references": [
+            "- Total Profit (summed)",
+            "Using the transaction records on the `Lesson11-Data` worksheet, construct a pivot table summarizing city performance. Configure the summary metrics to report:\n- Total Sales (summed)\n- Total Profit (summed)",
+            "Configure the summary metrics to report:\n- Total Sales (summed)\n- Total Profit (summed)"
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            32,
-            33,
-            34
-          ],
-          "start_sec": 560,
-          "end_sec": 562.5,
-          "label": "9:20–9:22.5",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-560000-562500.webm"
+          "segment_id": 33,
+          "start_sec": 561.0,
+          "end_sec": 561.5,
+          "label": "9:21–9:21.5",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-33.webm",
+          "observation": "Profit is dropped into Values and becomes 'Sum of Profit'. The resulting column shows California 76534.5023, New York 74038.5486, Texas -25729.3563, and a grand total of 124843.6946."
         }
       ]
     },
@@ -117,27 +76,21 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Average Discount (averaged)"
-        },
-        {
-          "name": "Lesson11-PivotTables.ods",
-          "locator": "Lesson11-Data · K1",
-          "note": "The source column is named Discount."
+          "highlight": "- Average Discount (averaged)",
+          "references": [
+            "- Average Discount (averaged)",
+            "Using the transaction records on the `Lesson11-Data` worksheet, construct a pivot table summarizing city performance. Configure the summary metrics to report:\n- Total Sales (summed)\n- Total Profit (summed)\n- Average Discount (averaged)"
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            40,
-            41,
-            42,
-            43,
-            44
-          ],
-          "start_sec": 571.5,
-          "end_sec": 574.5,
-          "label": "9:31.5–9:34.5",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-571500-574500.webm"
+          "segment_id": 43,
+          "start_sec": 573.25,
+          "end_sec": 573.75,
+          "label": "9:33.25–9:33.75",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-43.webm",
+          "observation": "The Discount settings show Average selected. After confirmation, 'Average of Discount' replaces 'Sum of Discount', with California displaying 0.072827173 and the grand total 0.139207776."
         }
       ]
     },
@@ -145,24 +98,20 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Sales and Profit display in an accounting or currency format with zero decimal places"
+          "highlight": "Apply number formatting to the data values so that Sales and Profit display in an accounting or currency format with zero decimal places, and Average Discount displays as a percentage with zero decimal places.",
+          "references": [
+            "Apply number formatting to the data values so that Sales and Profit display in an accounting or currency format with zero decimal places, and Average Discount displays as a percentage with zero decimal places."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            45,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51
-          ],
-          "start_sec": 593,
-          "end_sec": 601.5,
-          "label": "9:53–10:01.5",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-593000-601500.webm"
+          "segment_id": 51,
+          "start_sec": 600.0,
+          "end_sec": 607.25,
+          "label": "10:00–10:07.25",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-51.webm",
+          "observation": "Sales and Profit values in B4:C7 change from one decimal place to zero while retaining dollar signs, thousands separators, and parentheses for negative profit. Grand totals also display zero decimals."
         }
       ]
     },
@@ -170,41 +119,22 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Average Discount displays as a percentage with zero decimal places."
+          "highlight": "Apply number formatting to the data values so that Sales and Profit display in an accounting or currency format with zero decimal places, and Average Discount displays as a percentage with zero decimal places.",
+          "references": [
+            "Apply number formatting to the data values so that Sales and Profit display in an accounting or currency format with zero decimal places, and Average Discount displays as a percentage with zero decimal places.",
+            "Average Discount displays as a percentage with zero decimal places.",
+            "- Average Discount (averaged)"
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            52,
-            53,
-            54
-          ],
-          "start_sec": 608,
-          "end_sec": 611,
-          "label": "10:08–10:11",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-608000-611000.webm"
-        }
-      ]
-    },
-    "outcome_f123d18d5278575917d3": {
-      "sources": [
-        {
-          "name": "Demonstration",
-          "note": "The City field is placed below State in Rows to show a two-level hierarchy."
-        }
-      ],
-      "clips": [
-        {
-          "source_segment_ids": [
-            54,
-            55,
-            56
-          ],
-          "start_sec": 648,
-          "end_sec": 651,
-          "label": "10:48–10:51",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-648000-651000.webm"
+          "segment_id": 53,
+          "start_sec": 609.25,
+          "end_sec": 609.75,
+          "label": "10:09.25–10:09.75",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-53.webm",
+          "observation": "Average Discount cells D4:D7 change from decimal rates to 7%, 6%, 37%, and grand total 14%. The ribbon displays Percentage."
         }
       ]
     },
@@ -212,19 +142,20 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "with City as the row dimension"
+          "highlight": "Structure the primary pivot table layout with City as the row dimension and State as a report filter, set to display all states.",
+          "references": [
+            "Structure the primary pivot table layout with City as the row dimension and State as a report filter, set to display all states."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            63,
-            64
-          ],
-          "start_sec": 718,
-          "end_sec": 721,
-          "label": "11:58–12:01",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-718000-721000.webm"
+          "segment_id": 63,
+          "start_sec": 718.0,
+          "end_sec": 719.75,
+          "label": "11:58–11:59.75",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-63.webm",
+          "observation": "State moves from Rows to Filters, leaving City in Rows. The resulting table lists seven cities with Sales, Profit, and Average Discount; the State filter displays (All)."
         }
       ]
     },
@@ -232,223 +163,21 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "State as a report filter, set to display all states."
-        },
-        {
-          "name": "Lesson11-PivotTables.ods",
-          "locator": "Lesson11-Data · D2:D4116",
-          "note": "The State column contains California, New York, and Texas."
+          "highlight": "Structure the primary pivot table layout with City as the row dimension and State as a report filter, set to display all states.",
+          "references": [
+            "Structure the primary pivot table layout with City as the row dimension and State as a report filter, set to display all states.",
+            "Using the transaction records on the `Lesson11-Data` worksheet, construct a pivot table summarizing city performance."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            63,
-            64
-          ],
-          "start_sec": 718,
-          "end_sec": 721,
-          "label": "11:58–12:01",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-718000-721000.webm"
-        }
-      ]
-    },
-    "outcome_3fe5429d662feda6c3c1": {
-      "sources": [
-        {
-          "name": "Demonstration",
-          "note": "The presenter selects California and New York in the report filter."
-        },
-        {
-          "name": "Lesson11-PivotTables.ods",
-          "locator": "Lesson11-Data · C:D",
-          "note": "The California and New York transactions cover Buffalo, Los Angeles, New York City, San Diego, and San Francisco."
-        }
-      ],
-      "clips": [
-        {
-          "source_segment_ids": [
-            78,
-            79,
-            80,
-            81,
-            82,
-            83,
-            84
-          ],
-          "start_sec": 765.5,
-          "end_sec": 770,
-          "label": "12:45.5–12:50",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-765500-770000.webm"
-        }
-      ]
-    },
-    "outcome_dbe63bc1681477a2fbbd": {
-      "sources": [
-        {
-          "name": "Demonstration",
-          "note": "The copied report is pasted at I1 with the source column widths."
-        }
-      ],
-      "clips": [
-        {
-          "source_segment_ids": [
-            88,
-            89,
-            90
-          ],
-          "start_sec": 802,
-          "end_sec": 805,
-          "label": "13:22–13:25",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-802000-805000.webm"
-        }
-      ]
-    },
-    "outcome_10ab23a597b5cb14bca6": {
-      "sources": [
-        {
-          "name": "Demonstration",
-          "note": "On the secondary pivot the presenter moves State out of Filters and places it above City in Rows."
-        }
-      ],
-      "clips": [
-        {
-          "source_segment_ids": [
-            91,
-            92
-          ],
-          "start_sec": 811.5,
-          "end_sec": 816,
-          "label": "13:31.5–13:36",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-811500-816000.webm"
-        }
-      ]
-    },
-    "outcome_e2662dbe0fbd87db1e8a": {
-      "sources": [
-        {
-          "name": "Demonstration",
-          "note": "The presenter chooses State in Insert Slicers and inserts the slicer."
-        }
-      ],
-      "clips": [
-        {
-          "source_segment_ids": [
-            97,
-            98,
-            99,
-            100
-          ],
-          "start_sec": 825.75,
-          "end_sec": 829,
-          "label": "13:45.75–13:49",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-825750-829000.webm"
-        }
-      ]
-    },
-    "outcome_13f414d9d071afc7480b": {
-      "sources": [
-        {
-          "name": "Demonstration",
-          "note": "The State slicer is beside the secondary report as the presenter uses its multi-select control."
-        }
-      ],
-      "clips": [
-        {
-          "source_segment_ids": [
-            104,
-            105
-          ],
-          "start_sec": 872,
-          "end_sec": 875,
-          "label": "14:32–14:35",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-872000-875000.webm"
-        }
-      ]
-    },
-    "outcome_c2784f20c36ce1d8d9d9": {
-      "sources": [
-        {
-          "name": "Demonstration",
-          "note": "The presenter changes the slicer selection to California and New York."
-        }
-      ],
-      "clips": [
-        {
-          "source_segment_ids": [
-            105,
-            106,
-            107,
-            108
-          ],
-          "start_sec": 874.75,
-          "end_sec": 878,
-          "label": "14:34.75–14:38",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-874750-878000.webm"
-        }
-      ]
-    },
-    "outcome_b6414f556659182f618a": {
-      "sources": [
-        {
-          "name": "Demonstration",
-          "note": "The filtered secondary report shows California, New York, and the resulting Grand Total."
-        },
-        {
-          "name": "Lesson11-PivotTables.ods",
-          "locator": "Lesson11-Data · State and Sales",
-          "note": "The California and New York sales sum to 769,001.3745, displayed as 769,001 at zero decimal places."
-        }
-      ],
-      "clips": [
-        {
-          "source_segment_ids": [
-            108
-          ],
-          "start_sec": 876.5,
-          "end_sec": 880,
-          "label": "14:36.5–14:40",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-876500-880000.webm"
-        }
-      ]
-    },
-    "outcome_e253792ed46091771d0f": {
-      "sources": [
-        {
-          "name": "Demonstration",
-          "note": "The State slicer is removed from the worksheet."
-        }
-      ],
-      "clips": [
-        {
-          "source_segment_ids": [
-            108,
-            109
-          ],
-          "start_sec": 938,
-          "end_sec": 942,
-          "label": "15:38–15:42",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-938000-942000.webm"
-        }
-      ]
-    },
-    "outcome_74b98b79c09c1a969ffe": {
-      "sources": [
-        {
-          "name": "Demonstration",
-          "note": "The secondary pivot cells are selected and cleared."
-        }
-      ],
-      "clips": [
-        {
-          "source_segment_ids": [
-            110,
-            111
-          ],
-          "start_sec": 944,
-          "end_sec": 949,
-          "label": "15:44–15:49",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-944000-949000.webm"
+          "segment_id": 116,
+          "start_sec": 959.0,
+          "end_sec": 959.75,
+          "label": "15:59–15:59.75",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-116.webm",
+          "observation": "The State filter menu has California, New York, Texas, and '(All)' checked. Confirming closes the menu, and the report filter displays 'State (All)'."
         }
       ]
     },
@@ -456,26 +185,57 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "State as a report filter, set to display all states."
+          "highlight": "Structure the primary pivot table layout with City as the row dimension and State as a report filter, set to display all states.",
+          "references": [
+            "Structure the primary pivot table layout with City as the row dimension and State as a report filter, set to display all states.",
+            "Using the transaction records on the `Lesson11-Data` worksheet, construct a pivot table summarizing city performance.",
+            "Configure the summary metrics to report:\n- Total Sales (summed)\n- Total Profit (summed)\n- Average Discount (averaged)"
+          ]
         },
         {
           "name": "Lesson11-PivotTables.ods",
-          "locator": "Lesson11-Data · D2:D4116",
-          "note": "The State column contains California, New York, and Texas."
+          "references": [
+            {
+              "locator": "content.xml",
+              "passage": "250682 8/10/2017 Buffalo New York"
+            },
+            {
+              "locator": "content.xml",
+              "passage": "218995 11/22/2016 Dallas Texas"
+            },
+            {
+              "locator": "content.xml",
+              "passage": "207739 10/19/2018 Houston Texas"
+            },
+            {
+              "locator": "content.xml",
+              "passage": "238700 6/12/2017 Los Angeles California"
+            },
+            {
+              "locator": "content.xml",
+              "passage": "250881 1/3/2017 New York City New York"
+            },
+            {
+              "locator": "content.xml",
+              "passage": "250483 3/17/2018 San Diego California"
+            },
+            {
+              "locator": "content.xml",
+              "passage": "243348 8/27/2015 San Francisco California"
+            }
+          ],
+          "locator": "content.xml",
+          "note": "250682 8/10/2017 Buffalo New York\n\n218995 11/22/2016 Dallas Texas\n\n207739 10/19/2018 Houston Texas\n\n238700 6/12/2017 Los Angeles California\n\n250881 1/3/2017 New York City New York\n\n250483 3/17/2018 San Diego California\n\n243348 8/27/2015 San Francisco California"
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            114,
-            115,
-            116,
-            117
-          ],
-          "start_sec": 957.25,
-          "end_sec": 961,
-          "label": "15:57.25–16:01",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-957250-961000.webm"
+          "segment_id": 116,
+          "start_sec": 959.0,
+          "end_sec": 959.75,
+          "label": "15:59–15:59.75",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-116.webm",
+          "observation": "After the State filter is confirmed, the primary report displays Buffalo, Dallas, Houston, Los Angeles, New York City, San Diego, and San Francisco. Grand totals show Sales $939,189, Profit $124,844, and Average Discount 14%."
         }
       ]
     },
@@ -483,23 +243,46 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state."
+          "highlight": "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state.",
+          "references": [
+            "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state.",
+            "- Total Sales (summed)",
+            "- Total Profit (summed)",
+            "- Average Discount (averaged)",
+            "Using the transaction records on the `Lesson11-Data` worksheet, construct a pivot table summarizing city performance.",
+            "Using the transaction records on the `Lesson11-Data` worksheet, construct a pivot table summarizing city performance. Configure the summary metrics to report:\n- Total Sales (summed)\n- Total Profit (summed)\n- Average Discount (averaged)",
+            "Configure the summary metrics to report:\n- Total Sales (summed)\n- Total Profit (summed)\n- Average Discount (averaged)",
+            "Apply number formatting to the data values so that Sales and Profit display in an accounting or currency format with zero decimal places, and Average Discount displays as a percentage with zero decimal places."
+          ]
         },
         {
           "name": "Lesson11-PivotTables.ods",
-          "locator": "Lesson11-Data · City and State",
-          "note": "California records contain Los Angeles, San Diego, and San Francisco."
+          "references": [
+            {
+              "locator": "content.xml",
+              "passage": "238700 6/12/2017 Los Angeles California"
+            },
+            {
+              "locator": "content.xml",
+              "passage": "250483 3/17/2018 San Diego California"
+            },
+            {
+              "locator": "content.xml",
+              "passage": "243348 8/27/2015 San Francisco California"
+            }
+          ],
+          "locator": "content.xml",
+          "note": "238700 6/12/2017 Los Angeles California\n\n250483 3/17/2018 San Diego California\n\n243348 8/27/2015 San Francisco California"
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            126
-          ],
-          "start_sec": 986,
-          "end_sec": 991,
-          "label": "16:26–16:31",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-986000-991000.webm"
+          "segment_id": 126,
+          "start_sec": 979.5,
+          "end_sec": 991.25,
+          "label": "16:19.5–16:31.25",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-126.webm",
+          "observation": "A dedicated California worksheet appears with State filtered to California and City in Rows. Its report lists Los Angeles, San Diego, and San Francisco under 'Sum of Sales', 'Sum of Profit', and 'Average of Discount'; totals display $458,125, $76,535, and 7%."
         }
       ]
     },
@@ -507,23 +290,22 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state."
-        },
-        {
-          "name": "Lesson11-PivotTables.ods",
-          "locator": "Lesson11-Data · City and State",
-          "note": "New York records contain Buffalo and New York City."
+          "highlight": "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state.",
+          "references": [
+            "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state.",
+            "Configure the summary metrics to report:\n- Total Sales (summed)\n- Total Profit (summed)\n- Average Discount (averaged)",
+            "Apply number formatting to the data values so that Sales and Profit display in an accounting or currency format with zero decimal places, and Average Discount displays as a percentage with zero decimal places."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            128
-          ],
+          "segment_id": 128,
           "start_sec": 991.75,
-          "end_sec": 993,
+          "end_sec": 993.0,
           "label": "16:31.75–16:33",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-991750-993000.webm"
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-128.webm",
+          "observation": "Selecting the New York worksheet reveals State filtered to New York and rows for Buffalo and New York City. Sum of Sales displays 30,221 and 280,655; Sum of Profit displays 5,716 and 68,323; Average of Discount displays 5% and 6%."
         }
       ]
     },
@@ -531,26 +313,79 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state."
-        },
-        {
-          "name": "Lesson11-PivotTables.ods",
-          "locator": "Lesson11-Data · City and State",
-          "note": "Texas records contain Dallas and Houston."
+          "highlight": "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state.",
+          "references": [
+            "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state.",
+            "Configure the summary metrics to report:\n- Total Sales (summed)\n- Total Profit (summed)\n- Average Discount (averaged)",
+            "Apply number formatting to the data values so that Sales and Profit display in an accounting or currency format with zero decimal places, and Average Discount displays as a percentage with zero decimal places."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            129,
-            130
-          ],
-          "start_sec": 993.25,
-          "end_sec": 996,
-          "label": "16:33.25–16:36",
-          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-993250-996000.webm"
+          "segment_id": 129,
+          "start_sec": 993.0,
+          "end_sec": 993.5,
+          "label": "16:33–16:33.5",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-129.webm",
+          "observation": "Selecting the Texas worksheet reveals State filtered to Texas and rows for Dallas and Houston. Sum of Sales displays 52,046 and 118,142; Sum of Profit displays (3,895) and (21,834); Average of Discount displays 36% and 37%."
         }
       ]
+    },
+    "outcome_1ceecae7d6d879a4520f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Apply number formatting to the data values so that Sales and Profit display in an accounting or currency format with zero decimal places, and Average Discount displays as a percentage with zero decimal places.",
+          "references": [
+            "Apply number formatting to the data values so that Sales and Profit display in an accounting or currency format with zero decimal places, and Average Discount displays as a percentage with zero decimal places.",
+            "Apply number formatting to the data values so that Sales and Profit display in an accounting or currency format with zero decimal places, and Average Discount displays as a percentage with zero decimal places.\n\nStructure the primary pivot table layout with City as the row dimension and State as a report filter, set to display all states. Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 126,
+          "start_sec": 979.5,
+          "end_sec": 991.25,
+          "label": "16:19.5–16:31.25",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-126.webm",
+          "observation": "The California report displays Sales and Profit with dollar signs and zero decimal places, and Discount as whole percentages throughout its three city rows and total."
+        },
+        {
+          "segment_id": 128,
+          "start_sec": 991.75,
+          "end_sec": 993.0,
+          "label": "16:31.75–16:33",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-128.webm",
+          "observation": "The New York worksheet displays Buffalo and New York City with monetary values using dollar signs and zero decimals, and Discount values of 5% and 6%. Its total is also formatted as $310,876, $74,039, and 6%."
+        },
+        {
+          "segment_id": 129,
+          "start_sec": 993.0,
+          "end_sec": 993.5,
+          "label": "16:33–16:33.5",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-129.webm",
+          "observation": "The Texas worksheet displays Dallas and Houston with whole-dollar Sales and accounting-style negative Profit in parentheses. Discount displays 36% and 37%; totals display $170,188, $(25,729), and 37%."
+        }
+      ]
+    },
+    "outcome_6858cd004f1c58b8e0af": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Save the completed workbook at `/home/ga/Documents/lesson11_state_pivot_reports/Lesson11-PivotTables.ods`.",
+          "references": [
+            "Save the completed workbook at `/home/ga/Documents/lesson11_state_pivot_reports/Lesson11-PivotTables.ods`."
+          ]
+        }
+      ],
+      "clips": []
     }
+  },
+  "review": {
+    "report_sha256": "1bb550d32ff046793abe59b7939e5b425df4bc5672b7647e7df4ad59bdef21a8",
+    "checklist_sha256": "bcac6d4820b6b2711252088ef81c783df0a6d7a1794c8c9380d5edd500e22765",
+    "published_checklist_sha256": "f92c71c0f269ee2f0e6c36fa1cef70957f166201f83d134051ab8305ee355de7"
   }
 }

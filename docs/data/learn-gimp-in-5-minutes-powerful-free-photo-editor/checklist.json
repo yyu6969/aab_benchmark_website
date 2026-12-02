@@ -1,134 +1,74 @@
 {
   "items": [
     {
-      "criterion": "GIMP interface appearance is configured with the Symbolic icon theme",
-      "description": "Evaluate whether GIMP's interface appearance is configured to use the Symbolic icon theme. Full credit if the active icon theme is set to 'Symbolic' and successfully applied. No credit if a different icon theme remains active or the theme change was not applied.",
+      "criterion": "The workspace interface uses the Symbolic icon theme",
+      "description": "Evaluate the assigned image-editing workspace's active icon theme. Full credit if Symbolic is active and applied. No credit if another theme remains active or Symbolic is only selected without taking effect. An already-correct active configuration qualifies; do not require a particular application identity or evidence of a settings-change action.",
       "id": "outcome_8cb43c90cb2c4e5e86f8",
-      "source": {
-        "node_id": "0.0",
-        "node_path": [
-          0,
-          0
-        ],
-        "normalized_goal": "Configure GIMP's interface appearance to use the symbolic icon theme with custom icon sizing set to the maximum ('huge') scale.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [
-            "Specific UI navigation path through Edit > Preferences > Interface > Icon Theme and clicking the 'OK' button, as long as the icon theme and size settings are successfully applied and persisted."
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The original task explicitly requests configuring the interface appearance to use the symbolic icon theme with custom icon sizing set to the maximum ('huge') scale.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 21,
+          "start_sec": 55.75,
+          "end_sec": 56.5
+        }
+      ]
     },
     {
-      "criterion": "GIMP custom icon sizing is configured to the maximum ('Huge') scale",
-      "description": "Evaluate whether GIMP's icon sizing is configured to custom maximum ('Huge') scale. Full credit if custom icon sizing is enabled and set to the 'Huge' scale. Partial credit if custom icon sizing is enabled but set to an incorrect scale (such as Medium or Large). No credit if icon sizing remains at the default setting or was not configured.",
+      "criterion": "Custom icon sizing is enabled at the maximum ('Huge') scale",
+      "description": "Evaluate the assigned workspace's final icon-sizing configuration. Full credit if custom sizing is enabled and set to the maximum Huge scale. Partial credit if custom sizing is enabled at a smaller scale. No credit if default or automatic sizing remains active instead of custom sizing. An already-correct configuration qualifies without proof of a settings-change action.",
       "id": "outcome_7ab45f3b81373f1d39e5",
-      "source": {
-        "node_id": "0.0",
-        "node_path": [
-          0,
-          0
-        ],
-        "normalized_goal": "Configure GIMP's interface appearance to use the symbolic icon theme with custom icon sizing set to the maximum ('huge') scale.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [
-            "Specific UI navigation path through Edit > Preferences > Interface > Icon Theme and clicking the 'OK' button, as long as the icon theme and size settings are successfully applied and persisted."
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The original task explicitly requests configuring the interface appearance to use the symbolic icon theme with custom icon sizing set to the maximum ('huge') scale.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 18,
+          "start_sec": 52.5,
+          "end_sec": 54.0
+        }
+      ]
     },
     {
       "criterion": "Alignment panel is docked in the right dock area alongside the Layers and Brushes panels",
       "description": "Evaluate whether the Alignment panel has been relocated to the right-hand dock alongside the Layers and Brushes panels. Full credit if the Alignment panel is visibly docked in the right dock area alongside the Layers and Brushes panels and removed from beneath the left toolbox. Partial credit if the Alignment panel was detached or moved but is left floating or docked in an incorrect dock location. No credit if the Alignment panel remains beneath the left toolbox or is completely closed/missing.",
       "id": "outcome_f123d18d5278575917d3",
-      "source": {
-        "node_id": "1.0",
-        "node_path": [
-          1,
-          0
-        ],
-        "normalized_goal": "Relocate the Alignment panel from beneath the left toolbox to the right-hand dock alongside the layers and brushes panels, and remove the Device Status tab from the workspace dock layout.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [],
-          "grounding_type": "task_explicit",
-          "reason": "Both moving the Alignment panel to the right dock alongside layers and brushes and removing the Device Status panel from the dock layout are explicitly requested task requirements.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 25,
+          "start_sec": 59.75,
+          "end_sec": 60.75
+        }
+      ]
     },
     {
-      "criterion": "Device Status tab is closed and absent from the workspace dock layout",
-      "description": "Evaluate whether the Device Status panel has been removed from the workspace dock layout. Full credit if the Device Status tab/panel is completely closed and absent from the docks. Partial credit if the tab is minimized or detached into a floating window rather than removed. No credit if the Device Status tab remains visible and docked within the workspace layout.",
+      "criterion": "Device Status is absent from the workspace dock layout",
+      "description": "Full credit if Device Status is absent from the workspace docks. Closing the panel is an acceptable method, but complete closure is not independently required. Partial credit if the panel remains in the dock layout in a minimized or collapsed state. No credit if it remains ordinarily visible and docked. For a detached window, determine whether it remains part of the dock layout: a floating dock still counts as docked, while a panel genuinely outside the dock layout satisfies the removal requirement.",
       "id": "outcome_71cfbecccbf035259a94",
-      "source": {
-        "node_id": "1.0",
-        "node_path": [
-          1,
-          0
-        ],
-        "normalized_goal": "Relocate the Alignment panel from beneath the left toolbox to the right-hand dock alongside the layers and brushes panels, and remove the Device Status tab from the workspace dock layout.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [],
-          "grounding_type": "task_explicit",
-          "reason": "Both moving the Alignment panel to the right dock alongside layers and brushes and removing the Device Status panel from the dock layout are explicitly requested task requirements.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 27,
+          "start_sec": 61.0,
+          "end_sec": 61.5
+        }
+      ]
     },
     {
-      "criterion": "The left toolbox dock displays tool icons arranged in a single vertical column",
-      "description": "Evaluate the visible workspace layout to confirm the left toolbox dock is narrowed into a single vertical column of tools. Full credit is awarded if the left toolbox displays its tool icons arranged strictly in a single vertical column, successfully expanding the adjacent canvas space. Partial credit is awarded if the toolbox was visibly narrowed from its original width but still spans multiple columns (e.g., two columns) or the layout adjustment is incomplete. No credit is awarded if the toolbox remains in its original multi-column layout, is hidden, or is closed. If an environment blocker (such as an application crash, interface freeze, or window manager restriction) prevents resizing or interacting with the toolbox dock, the scorer should document the blocker in `reality_notes` or the scoring justification; however, this should not grant full outcome credit because blocker reporting is not an accepted final outcome for this node.",
+      "criterion": "The visible left toolbox is narrowed to a single vertical column of tools",
+      "description": "Full credit if the visible left toolbox displays its tool icons in one vertical column, fulfilling its assigned contribution to expanding central canvas space. Partial credit for observable incomplete narrowing toward one column, such as a narrow toolbox that still displays two columns, when supported by accessible evidence. No credit if the toolbox is hidden or closed, or remains multi-column without supported partial progress. Do not require unavailable original-width measurements, a resizing history, or a blocker report. A blocker report alone does not earn full outcome credit.",
       "id": "outcome_0375f9f95947b3e2f72b",
-      "source": {
-        "node_id": "1.1",
-        "node_path": [
-          1,
-          1
-        ],
-        "normalized_goal": "Narrow the left toolbox dock into a single vertical column of tools.",
-        "rubric_applicability": {
-          "outcome": true,
-          "process": true
-        },
-        "scoring_scope": {
-          "excluded_details": [
-            "Dragging the right border to the left as the mandatory interface interaction."
-          ],
-          "grounding_type": "task_explicit",
-          "reason": "The task explicitly requires narrowing the left toolbox into a single vertical column of tools to expand the central canvas.",
-          "scoreable": true
-        },
-        "scoring_status": "applicable"
-      }
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 28,
+          "start_sec": 61.5,
+          "end_sec": 64.0
+        }
+      ]
     }
   ],
   "rubric_type": "outcome",
   "schema_version": "outcome_rubric_checklist",
   "scoring": "outcome",
-  "scoring_policy": "outcome_rubrics"
+  "scoring_policy": "outcome_rubrics",
+  "demonstration_video_sha256": "f865866c87b568e595773abce31c170677542d2e0428b67fa5a8d729a7ddf7d2"
 }

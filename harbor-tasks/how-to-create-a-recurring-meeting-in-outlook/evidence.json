@@ -3,51 +3,43 @@
   "duration_seconds": 147.215,
   "materials": {},
   "criteria": {
-    "outcome_8cb43c90cb2c4e5e86f8": {
-      "sources": [
-        {
-          "name": "Demonstration",
-          "note": "Outlook opens the new meeting form from the New Items menu."
-        }
-      ],
-      "clips": [
-        {
-          "source_segment_ids": [
-            3,
-            4
-          ],
-          "start_sec": 32.25,
-          "end_sec": 36,
-          "label": "0:32.25–0:36",
-          "file": "assets/rubric-clips/how-to-create-a-recurring-meeting-in-outlook/range-32250-36000.webm"
-        }
-      ]
-    },
     "outcome_97884da3da28b028da7e": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "create a new meeting series configured to recur yearly on the second Saturday of July with no end date."
-        },
-        {
-          "name": "Home calendar",
-          "locator": "provided_materials.md · Home calendar",
-          "note": "Calendar name: **Home**.\n- Associated account: **samiam5655@gmail.com**.",
-          "kind": "native"
+          "highlight": "On the Home calendar associated with samiam5655@gmail.com, create a new meeting series configured to recur yearly on the second Saturday of July with no end date.",
+          "references": [
+            "On the Home calendar associated with samiam5655@gmail.com, create a new meeting series configured to recur yearly on the second Saturday of July with no end date."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            20,
-            21
-          ],
-          "start_sec": 130,
-          "end_sec": 134,
-          "label": "2:10–2:14",
-          "file": "assets/rubric-clips/how-to-create-a-recurring-meeting-in-outlook/range-130000-134000.webm"
+          "segment_id": 21,
+          "start_sec": 133.0,
+          "end_sec": 134.0,
+          "label": "2:13–2:14",
+          "file": "assets/rubric-clips/how-to-create-a-recurring-meeting-in-outlook/segment-21.webm",
+          "observation": "The recurrence dialog shows Yearly, every 1 year, the second Saturday of July, and No end date selected. The midpoint and end frames show the dialog closed, the editor titled 'Meeting Series,' and the applied summary 'Occurs the second Saturday of July effective 2024/07/13 from 19:30 to 20:00.'"
         }
       ]
+    },
+    "outcome_bd84943528393b454975": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "On the Home calendar associated with samiam5655@gmail.com, create a new meeting series configured to recur yearly on the second Saturday of July with no end date.",
+          "references": [
+            "On the Home calendar associated with samiam5655@gmail.com, create a new meeting series configured to recur yearly on the second Saturday of July with no end date."
+          ]
+        }
+      ],
+      "clips": []
     }
+  },
+  "review": {
+    "report_sha256": "7f3df55762a00178f112689524d6886e253d412e4986bf84d3566791b968b28d",
+    "checklist_sha256": "8f84014eba5de36d9a0f07841872f839d17e29e73f5a5c619bc071b93cbacad0",
+    "published_checklist_sha256": "8f84014eba5de36d9a0f07841872f839d17e29e73f5a5c619bc071b93cbacad0"
   }
 }

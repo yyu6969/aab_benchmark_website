@@ -5,54 +5,25 @@
     "example.odt": "/home/ga/Documents/example.odt"
   },
   "criteria": {
-    "outcome_8cb43c90cb2c4e5e86f8": {
-      "sources": [
-        {
-          "name": "Demonstration",
-          "note": "The recent document opens in the Writer editing window."
-        },
-        {
-          "name": "example.odt",
-          "locator": "Document",
-          "note": "The supplied starter opens as example.odt."
-        }
-      ],
-      "clips": [
-        {
-          "source_segment_ids": [
-            3,
-            4
-          ],
-          "start_sec": 41.5,
-          "end_sec": 44,
-          "label": "0:41.5–0:44",
-          "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-41500-44000.webm"
-        }
-      ]
-    },
     "outcome_f123d18d5278575917d3": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Ensure that tracked revisions are visible in the document."
-        },
-        {
-          "name": "example.odt",
-          "locator": "Tracked changes",
-          "note": "The starter document contains existing tracked insertions and deletions."
+          "highlight": "Once these edits are recorded, disable change recording so that subsequent edits are not tracked, while keeping the revision markup visible in the document.",
+          "references": [
+            "Once these edits are recorded, disable change recording so that subsequent edits are not tracked, while keeping the revision markup visible in the document.",
+            "Ensure that tracked revisions are visible in the document."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            6,
-            7,
-            8
-          ],
-          "start_sec": 59,
-          "end_sec": 62,
-          "label": "0:59–1:02",
-          "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-59000-62000.webm"
+          "segment_id": 8,
+          "start_sec": 60.75,
+          "end_sec": 96.5,
+          "label": "1:00.75–1:36.5",
+          "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-8.webm",
+          "observation": "The end frame visibly shows struck-through deleted text, underlined inserted text 'Hello Example SUBSCRIBE', and a left-margin revision bar in example.odt."
         }
       ]
     },
@@ -60,23 +31,21 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "In the first paragraph, insert a comma between `Hello` and `Example` within the tracked text."
-        },
-        {
-          "name": "example.odt",
-          "locator": "First body paragraph",
-          "note": "The tracked text in the first body paragraph contains Hello and Example."
+          "highlight": "With change recording active, make the following edits:\n- In the first paragraph, insert a comma between `Hello` and `Example` within the tracked text.",
+          "references": [
+            "With change recording active, make the following edits:\n- In the first paragraph, insert a comma between `Hello` and `Example` within the tracked text.",
+            "- In the first paragraph, insert a comma between `Hello` and `Example` within the tracked text."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            9
-          ],
-          "start_sec": 99,
-          "end_sec": 103,
-          "label": "1:39–1:43",
-          "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-99000-103000.webm"
+          "segment_id": 9,
+          "start_sec": 96.5,
+          "end_sec": 119.75,
+          "label": "1:36.5–1:59.75",
+          "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-9.webm",
+          "observation": "The first prose paragraph changes from 'Hello Example SUBSCRIBE' to 'Hello , Example SUBSCRIBE'; the comma appears within the underlined revision text."
         }
       ]
     },
@@ -84,18 +53,21 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Insert two paragraph breaks immediately following the first paragraph."
+          "highlight": "With change recording active, make the following edits:\n- In the first paragraph, insert a comma between `Hello` and `Example` within the tracked text.\n- Insert two paragraph breaks immediately following the first paragraph.",
+          "references": [
+            "With change recording active, make the following edits:\n- In the first paragraph, insert a comma between `Hello` and `Example` within the tracked text.\n- Insert two paragraph breaks immediately following the first paragraph.",
+            "- Insert two paragraph breaks immediately following the first paragraph."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            9
-          ],
-          "start_sec": 110,
-          "end_sec": 118,
-          "label": "1:50–1:58",
-          "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-110000-118000.webm"
+          "segment_id": 9,
+          "start_sec": 96.5,
+          "end_sec": 119.75,
+          "label": "1:36.5–1:59.75",
+          "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-9.webm",
+          "observation": "Between the midpoint and end frames, two empty paragraphs appear immediately after the first prose paragraph, each with a left-margin revision bar; the following prose shifts downward."
         }
       ]
     },
@@ -103,22 +75,28 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "disable change recording so that subsequent edits are not tracked"
+          "highlight": "Once these edits are recorded, disable change recording so that subsequent edits are not tracked, while keeping the revision markup visible in the document.",
+          "references": [
+            "Once these edits are recorded, disable change recording so that subsequent edits are not tracked, while keeping the revision markup visible in the document.",
+            "With change recording active, make the following edits:\n- In the first paragraph, insert a comma between `Hello` and `Example` within the tracked text.\n- Insert two paragraph breaks immediately following the first paragraph."
+          ]
         }
       ],
       "clips": [
         {
-          "source_segment_ids": [
-            11,
-            12,
-            13
-          ],
-          "start_sec": 124.75,
-          "end_sec": 127,
-          "label": "2:04.75–2:07",
-          "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-124750-127000.webm"
+          "segment_id": 12,
+          "start_sec": 125.75,
+          "end_sec": 126.5,
+          "label": "2:05.75–2:06.5",
+          "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-12.webm",
+          "observation": "The Track Changes submenu shows Record highlighted, then the menus close while revision markup remains visible."
         }
       ]
     }
+  },
+  "review": {
+    "report_sha256": "5afbc175b004462f20e7b7c0ad4532d72410b63e9a4ff28e7513e611a5b249b4",
+    "checklist_sha256": "3576ddae2dce8eefec8e604d68048e683f61408f619aee2214da622a2d3a15c9",
+    "published_checklist_sha256": "3576ddae2dce8eefec8e604d68048e683f61408f619aee2214da622a2d3a15c9"
   }
 }
