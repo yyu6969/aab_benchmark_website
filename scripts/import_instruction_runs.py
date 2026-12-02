@@ -60,7 +60,16 @@ def import_trial(trial, task, previous=None):
                                    "observations": list(dict.fromkeys(item.get("observations", [])))}
     folder = ROOT / "assets/agent-runs" / task["slug"] / trial.name
     folder.mkdir(parents=True, exist_ok=True)
+    if instruction.decode().strip() != task["instruction"].strip():
+        run["run_instruction"] = "instruction.md"
+        (folder / run["run_instruction"]).write_bytes(instruction)
     if result:
+        job_result = trial.parent / "result.json"
+        if job_result.is_file():
+            job = read(job_result)
+            if job.get("finished_at") and job.get("started_at") and job.get("n_total_trials") == 1:
+                start, end = [datetime.fromisoformat(job[k]) for k in ("started_at", "finished_at")]
+                run["job_runtime_seconds"] = int((end - start).total_seconds())
         runtime = result["agent_execution"]
         if runtime.get("finished_at") and runtime.get("started_at"):
             start, end = [datetime.fromisoformat(runtime[k].replace("Z", "+00:00")) for k in ("started_at", "finished_at")]

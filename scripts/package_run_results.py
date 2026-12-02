@@ -142,6 +142,11 @@ def write_public_zip(snapshot, target, run, slug):
                 raise ValueError(f"Output hash mismatch for {out['name']}")
             save(trial + "/artifacts/" + out["guest_path"].lstrip("/"), data)
         save(trial + "/artifacts/manifest.json", js(run.get("output_files", [])))
+        if run.get("run_instruction"):
+            brief = (assets / run["run_instruction"]).read_bytes()
+            if hashlib.sha256(brief).hexdigest() != run["instruction_sha256"]:
+                raise ValueError(f"Instruction hash mismatch for {trial}")
+            save(trial + "/instruction.md", brief)
         save("README.txt", (
             f"Public Harbor run results for {job}\n\n"
             "The job and trial metadata include the recorded usage, timing, and final result when available. "

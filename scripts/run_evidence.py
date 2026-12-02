@@ -117,6 +117,11 @@ def observation(record, verifier, folder):
         label += f' · page {record["page"]} of {record["pages"]}'
     item = {"kind": kind, "source": source, "label": label,
             "record_sha256": hashlib.sha256(json.dumps(record, sort_keys=True).encode()).hexdigest()}
+    if kind == "environment" and record["view"] == "run_python_check":
+        item["label"] = "Python check " + key.removeprefix("obs_code_").lstrip("0")
+        item["python_check"] = public_fields({k: record[k] for k in ("purpose", "code", "tables")}, slug)
+        item["record"] = public_fields(record["data"], slug)
+        return item
     if kind == "environment":
         item["inspection"] = {"view": record["view"], "page": record["page"]}
     if not record["ok"]:

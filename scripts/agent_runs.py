@@ -88,7 +88,19 @@ def evidence_template(ref, item, directory):
             blocks.append('<details class="inspection-example"><summary>' + escape(example["title"])
                           + '</summary><p>' + escape(example["instruction"]) + '</p>' + evidence_code(example["code"])
                           + '<h5>Example output</h5>' + evidence_code(example["output"]) + '</details>')
-    if item.get("availability"):
+    if check := item.get("python_check"):
+        if not item.get("explanation"):
+            blocks.append('<h5>Purpose</h5><p>' + escape(check["purpose"]) + '</p>')
+        blocks.append('<h5>Verifier tool call · run_python_check</h5>' + evidence_code(check["code"]))
+        if check.get("tables"):
+            blocks.append('<h5>Requested tables</h5>' + evidence_code(check["tables"]))
+        if item.get("file"):
+            src = directory + file_url(item["file"])
+            blocks.append(f'<a href="{src}"><img src="{src}" alt="Comparison image returned by {label}"></a>')
+            blocks.append('<details><summary>Original inspection result</summary>' + evidence_code(item["record"]) + '</details>')
+        else:
+            blocks.append('<h5>Original inspection result</h5>' + evidence_code(item["record"]))
+    elif item.get("availability"):
         blocks.append('<p>' + escape(item["availability"]) + '</p>')
     elif item.get("file"):
         src = directory + file_url(item["file"])
@@ -141,7 +153,11 @@ def render_instruction_run(task, prefix, inline):
     if "runtime_seconds" in run:
         mins, sec = divmod(run["runtime_seconds"], 60)
         hours, mins = divmod(mins, 60)
-        summary.append(("Runtime", f"{hours}:{mins:02}:{sec:02}"))
+        summary.append(("Solver runtime" if "job_runtime_seconds" in run else "Runtime", f"{hours}:{mins:02}:{sec:02}"))
+    if "job_runtime_seconds" in run:
+        mins, sec = divmod(run["job_runtime_seconds"], 60)
+        hours, mins = divmod(mins, 60)
+        summary.append(("Harbor runtime", f"{hours}:{mins:02}:{sec:02}"))
     if "total_tokens" in run:
         summary.append(("Total tokens", f"{run['total_tokens']:,}"))
     metrics = "".join(f"<div><dt>{key}</dt><dd>{escape(value)}</dd></div>" for key, value in summary)
@@ -203,6 +219,9 @@ def render_instruction_run(task, prefix, inline):
         note = f"<br>Snapshot taken {escape(captured)}." if captured else ""
         archive_link = (f'<p><a class="text-link" href="{escape(archive["url"], quote=True)}">'
                         f'{label} (ZIP · {file_size(archive["bytes"])})</a>{note}</p>')
+    if run.get("run_instruction"):
+        review_info += (f'<p><a class="text-link" href="{directory}{file_url(run["run_instruction"])}">'
+                        'Read the task instruction used for this run</a></p>')
     heading = f"Run-0 ({escape(run['model'])} w {escape(run['thinking'])})"
     if historical:
         heading += " · earlier rubric"
