@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "how-to-create-a-recurring-meeting-in-outlook",
+    "title": "Create a Yearly Recurring Meeting",
+    "category": "Calendar"
+  },
+  {
+    "slug": "how-to-track-changes-in-libreoffice-writer",
+    "title": "Track Changes in LibreOffice Writer",
+    "category": "Documents"
+  },
+  {
+    "slug": "reconcile-your-bank-accounts-fast-in-quickbooks-online",
+    "title": "Reconcile First Citizens Bank in GnuCash",
+    "category": "Accounting"
+  },
+  {
+    "slug": "learn-gimp-in-5-minutes-powerful-free-photo-editor",
+    "title": "Customize the GIMP Workspace",
+    "category": "Image editing"
+  },
+  {
+    "slug": "getting-started-with-asana-for-free-in-5-minutes",
+    "title": "Set Up the Website Redesign Project in OpenProject",
+    "category": "Project management"
+  },
+  {
+    "slug": "how-to-create-an-assignment-in-moodle-centros",
+    "title": "Create and Grade an Assignment in Moodle",
+    "category": "Education"
+  },
+  {
+    "slug": "how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes",
+    "title": "Draw a Four-Room Floor Plan in LibreCAD",
+    "category": "CAD & architecture"
+  },
+  {
+    "slug": "5-minute-excel-lesson-11-pivot-tables",
+    "title": "Build State and City Pivot Reports in LibreOffice Calc",
+    "category": "Data analysis"
+  }
+]

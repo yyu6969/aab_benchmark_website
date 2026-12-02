@@ -1,8 +1,8 @@
 # AAB Benchmark task website
 
-A static website for the 10 tasks in `new_10_tasks.md`, inspired by the typography and task-page structure of [TimelineBench](https://timelinebench.tensortest.com/tasks/klug-brand-story).
+A static website for the tasks in `new_10_tasks.md` and `harbor-tasks/`, inspired by the typography and task-page structure of [TimelineBench](https://timelinebench.tensortest.com/tasks/klug-brand-story).
 
-The site includes a searchable task catalog, 10 permanent task pages, complete instructions, all 286 outcome criteria with sources, and 15 openable support materials. It also includes light and dark themes, copy controls, Markdown and JSON downloads, responsive layouts, and print styles.
+The site includes a searchable task catalog, 18 permanent task pages, complete instructions, all 362 outcome criteria with sources, and 15 openable support materials. It also includes light and dark themes, copy controls, Markdown and JSON downloads, responsive layouts, and print styles.
 
 Support materials have dedicated preview pages and original-file downloads. PDFs open in the browser, Word documents have text previews that show tracked insertions and deletions, the style guide is rendered as Markdown, and audio and video have native playback controls. DWG files download for opening in a compatible CAD application.
 
@@ -10,7 +10,7 @@ Small originals and full-length 540p MP4 and WebM video previews are included in
 
 ## Publish on GitHub Pages
 
-Each task page includes its tutorial recording, measured duration, original software, and open-source benchmark application. The player streams the original MP4 from the repository’s `tutorial-videos-v1` release. Task slugs in `tutorial-videos.json` map the recordings and software to their pages.
+Each of the original ten task pages includes its tutorial recording, measured duration, original software, and open-source benchmark application. The player streams the original MP4 from the repository’s `tutorial-videos-v1` release. Task slugs in `tutorial-videos.json` map the recordings and software to their pages.
 
 The public copies of the ten `reference_guidance.md` files are in `assets/tutorial-guidance/`, named by task slug. The Salesforce guide redacts the account-recovery answer.
 
@@ -37,7 +37,7 @@ python3 -m http.server 8000 --directory docs
 
 Open `http://localhost:8000`. Individual pages can also be opened directly from `docs/`; search and theme controls work without a server.
 
-All ten tasks have reviewed rubrics. Outcomes with demonstration evidence link to playable excerpts. An explicitly assigned delivery requirement can cite the instruction alone. Hover, focus or tap an instruction source to read the highlighted passage together with the surrounding sentences or list items. Each Source cell lists the instruction and each supporting file cited for the criterion or its scoring description. The instruction popup highlights one selected passage in Markdown context. Each supporting filename links directly to its material. The instruction source’s `highlight` field identifies the selected passage. In the public JSON, `sources[].references` records the passages, locations, scope, and provenance. The singular `source` retains the primary review citation. The older Survey review was supplemented by inspecting the published questionnaire. `rubric-evidence.json` records the reviewed criterion IDs, scoring descriptions, citations, and original video times. Short WebM excerpts in `assets/rubric-clips/` are shared by criteria that cite the same interval. Playback adds up to two seconds on each side for human review. A human-reviewed excerpt may start inside a catalog segment or span adjacent segments. Its `source_segment_ids` identify every intersecting segment. The displayed timestamps and the `start_sec` and `end_sec` fields identify the verified evidence. The public task JSON also includes `playback_start_sec` and `playback_end_sec` for the longer excerpt. To regenerate the excerpts from the full tutorials, run `python3 scripts/rubric_clips.py /path/to/tutorials` with FFmpeg and ffprobe installed, then rebuild the site.
+The original ten tasks have reviewed rubrics. The eight Harbor task pages show the exported workflow criteria in verifier order, with their scoring descriptions and a downloadable copy of the checklist. Outcomes with demonstration evidence link to playable excerpts. An explicitly assigned delivery requirement can cite the instruction alone. Hover, focus or tap an instruction source to read the highlighted passage together with the surrounding sentences or list items. Each Source cell lists the instruction and each supporting file cited for the criterion or its scoring description. The instruction popup highlights one selected passage in Markdown context. Each supporting filename links directly to its material. The instruction source’s `highlight` field identifies the selected passage. In the public JSON, `sources[].references` records the passages, locations, scope, and provenance. The singular `source` retains the primary review citation. The older Survey review was supplemented by inspecting the published questionnaire. `rubric-evidence.json` records the reviewed criterion IDs, scoring descriptions, citations, and original video times. Short WebM excerpts in `assets/rubric-clips/` are shared by criteria that cite the same interval. Playback adds up to two seconds on each side for human review. A human-reviewed excerpt may start inside a catalog segment or span adjacent segments. Its `source_segment_ids` identify every intersecting segment. The displayed timestamps and the `start_sec` and `end_sec` fields identify the verified evidence. The public task JSON also includes `playback_start_sec` and `playback_end_sec` for the longer excerpt. To regenerate the excerpts from the full tutorials, run `python3 scripts/rubric_clips.py /path/to/tutorials` with FFmpeg and ffprobe installed, then rebuild the site.
 
 ## Agent runs
 
@@ -54,7 +54,8 @@ The Google Classroom gradebook is excluded from the public downloads.
 
 | Path | Purpose |
 | --- | --- |
-| `new_10_tasks.md` | Source of truth for task titles, instructions, rubrics, and material paths |
+| `new_10_tasks.md` | Reviewed collection of ten tasks, including instructions, rubrics, and material paths |
+| `harbor-tasks/` | Catalog metadata and the original exported instructions and verifier checklists for additional tasks |
 | `scripts/build.py` | Dependency-free site generator; edit summaries, categories, or slugs here |
 | `assets/` | Original site styles, browser scripts, icon, and self-hosted fonts |
 | `assets/materials/` | Original small support files and browser-compatible video previews |

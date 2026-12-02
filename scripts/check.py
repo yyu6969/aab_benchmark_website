@@ -10,7 +10,7 @@ from urllib.parse import unquote, urlsplit
 from zipfile import ZipFile
 
 from agent_runs import EVIDENCE_TYPES, load_agent_runs
-from build import OUTPUT, ROOT, SOURCE, load_tutorials, parse_tasks, plain_text
+from build import OUTPUT, ROOT, SOURCE, load_tasks, load_tutorials, plain_text
 from materials import file_url, load_materials, sha256
 
 
@@ -146,7 +146,7 @@ class Page(HTMLParser):
 
 
 def check():
-    tasks = parse_tasks(SOURCE.read_text(encoding="utf-8"))
+    tasks = load_tasks()
     manifest = load_materials(tasks, ROOT)
     load_tutorials(tasks)
     load_agent_runs(tasks, ROOT)
@@ -154,7 +154,7 @@ def check():
     exported = json.loads((OUTPUT / "data/tasks.json").read_text(encoding="utf-8"))
     assert exported == [{k: v for k, v in task.items() if k != "markdown"} for task in tasks], "JSON differs from source"
     pages = {path.resolve(): Page(path) for path in OUTPUT.rglob("*.html")}
-    expected_pages = 11 + len(manifest["files"])
+    expected_pages = len(tasks) + 1 + len(manifest["files"])
     assert len(pages) == expected_pages, f"Expected {expected_pages} HTML pages, found {len(pages)}"
     asset_versions = {name: sha256(OUTPUT / "assets" / name)[:16] for name in ("app.js", "styles.css")}
     checked_links = 0
@@ -192,6 +192,8 @@ def check():
                         assert compact("".join(excerpt["marked"])) == compact(quote)
                         if src["highlight"] != task["instruction"]:
                             assert compact("".join(excerpt["context"])).strip("… ")
+            if "checklist_path" in task:
+                row.append("Scoring details" + compact(rubric["description"]))
             if "clips" in rubric:
                 row.append(" ".join(c["label"] for c in rubric["clips"]) or "No direct clip")
                 for clip in rubric["clips"]:
@@ -204,9 +206,14 @@ def check():
         instruction = re.sub(r"(?m)^\s*-\s+", "", plain_text(task["instruction"]))
         assert compact("".join(page.instruction)) == compact(instruction), f"Instruction changed in task {task['id']}"
         assert page.materials == task["materials"], f"Material paths changed in task {task['id']}"
-        guide = task["tutorial"]["guidance_path"]
-        assert "reference-guidance" not in page.ids and f"../../{guide}" not in page.links
-        assert sha256(OUTPUT / guide) == sha256(ROOT / guide), f"Guidance download differs: {guide}"
+        if "checklist_path" in task:
+            raw = ROOT / "harbor-tasks" / task["slug"] / "checklist.json"
+            assert (OUTPUT / task["checklist_path"]).read_bytes() == raw.read_bytes()
+            assert "../../" + task["checklist_path"] in page.links
+        if "tutorial" in task:
+            guide = task["tutorial"]["guidance_path"]
+            assert "reference-guidance" not in page.ids and f"../../{guide}" not in page.links
+            assert sha256(OUTPUT / guide) == sha256(ROOT / guide), f"Guidance download differs: {guide}"
         assert (OUTPUT / "data" / f"{task['slug']}.md").read_text(encoding="utf-8") == task["markdown"]
         ordered = page.section_ids
         if "requirements_coverage" in task:
@@ -306,7 +313,7 @@ def check():
                 assert sha256(preview) == sha256(OUTPUT / material[key]), "Video preview copy differs"
         assert (OUTPUT / material["page"]).is_file(), "Missing material preview page"
     assert (ROOT / "assets/fonts/LICENSE").is_file(), "Missing font license"
-    print(f"Passed: {expected_pages} pages, {checked_links} local links, 10 complete instructions, "
+    print(f"Passed: {expected_pages} pages, {checked_links} local links, {len(tasks)} complete instructions, "
           f"{sum(len(t['rubrics']) for t in tasks)} exact rubric rows, "
           f"{sum(len(t['materials']) for t in tasks)} material paths, Markdown and JSON downloads.")
 

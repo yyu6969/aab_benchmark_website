@@ -1,0 +1,62 @@
+{
+  "items": [
+    {
+      "criterion": "A new meeting composition window titled 'Untitled - Meeting' is open and active in Mozilla Thunderbird",
+      "description": "Evaluate whether a new meeting composition window is opened and accessible in Mozilla Thunderbird. Full credit if a new meeting composition window (titled 'Untitled - Meeting' or equivalent meeting scheduling form) is open and active, displaying standard meeting scheduling fields such as Title, Attendees, and Time. Partial credit if an appointment window is opened instead of a meeting window, or if the composition window is minimized or partially loaded. No credit if no meeting composition window is opened or the application remains on the main calendar or mail view. If an uncontrollable environmental blocker (such as an application crash, freeze, or blocking system modal) prevents the window from opening, the scorer should document the blocker in reality_notes or the scoring justification, but full outcome credit should not be granted as the node goal does not accept blocker reporting as a final outcome.",
+      "id": "outcome_8cb43c90cb2c4e5e86f8",
+      "source": {
+        "node_id": "0.0",
+        "node_path": [
+          0,
+          0
+        ],
+        "normalized_goal": "Open a new meeting composition window in Microsoft Outlook.",
+        "rubric_applicability": {
+          "outcome": true,
+          "process": true
+        },
+        "scoring_scope": {
+          "excluded_details": [
+            "Opening the meeting window specifically via the 'New Items' dropdown menu on the Home ribbon tab rather than using equivalent shortcuts (such as Ctrl+Shift+Q) or alternative Outlook navigation."
+          ],
+          "grounding_type": "demonstration_only",
+          "reason": "The demonstration establishes opening a new meeting composition window as a discrete workflow step to initiate meeting creation. While intermediate window navigation is demonstration-specific and not an explicitly scored final deliverable of the task instruction, opening the meeting composition window establishes a verifiable in-app checkpoint required for subsequent workflow steps.",
+          "scoreable": true
+        },
+        "scoring_status": "applicable"
+      }
+    },
+    {
+      "criterion": "Meeting composition window is converted to a recurring meeting series configured to recur yearly on the second Saturday of July with no end date",
+      "description": "Evaluate whether the meeting composition window reflects an active recurring meeting series configured to recur yearly on the second Saturday of July with no end date. Full credit if the recurrence settings have been applied and the meeting window displays as an active meeting series with the required recurrence schedule (e.g., displaying the recurrence summary banner indicating recurrence yearly on the second Saturday of July with no end date). Partial credit if the required recurrence pattern and range were configured in the Appointment Recurrence dialog but the dialog remains open or unconfirmed, or if the recurrence settings were applied to convert the meeting to a series but have minor schedule inaccuracies (such as setting a fixed day of the month instead of the second Saturday, or leaving an end date/occurrence limit active). No credit if the meeting remains an unconfigured standard meeting, the recurrence dialog was cancelled without changes, or neither the pattern nor series conversion was completed. If an environment blocker (such as an Mozilla Thunderbird crash or unresponsive dialog) prevents configuring or applying recurrence, the scorer should document the blocker in reality_notes or the scoring justification; blocker reporting or effort alone does not grant full outcome credit because Node Scope Context does not define blocker reporting as an accepted final outcome.",
+      "id": "outcome_97884da3da28b028da7e",
+      "source": {
+        "node_id": "0.1",
+        "node_path": [
+          0,
+          1
+        ],
+        "normalized_goal": "Configure the meeting recurrence to occur yearly on the second Saturday of July with no end date, and apply the settings to convert the meeting into a recurring meeting series.",
+        "rubric_applicability": {
+          "outcome": true,
+          "process": true
+        },
+        "scoring_scope": {
+          "excluded_details": [
+            "Sequentially clicking Daily, Weekly, and Monthly recurrence options before selecting Yearly.",
+            "Specific UI shortcut or navigation path used to open the Appointment Recurrence dialog (such as Ctrl+G vs. ribbon button).",
+            "Default appointment start time, end time, and duration settings."
+          ],
+          "grounding_type": "task_explicit",
+          "reason": "The task explicitly requires creating a meeting series configured to recur yearly on the second Saturday of July with no end date.",
+          "scoreable": true
+        },
+        "scoring_status": "applicable"
+      }
+    }
+  ],
+  "rubric_type": "outcome",
+  "schema_version": "outcome_rubric_checklist",
+  "scoring": "outcome",
+  "scoring_policy": "outcome_rubrics"
+}

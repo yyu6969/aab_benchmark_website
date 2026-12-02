@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the GitHub Pages website from new_10_tasks.md. No dependencies."""
+"""Build the GitHub Pages website from the reviewed collection and Harbor exports."""
 
 from __future__ import annotations
 
@@ -9,9 +9,11 @@ import html
 import json
 import re
 import shutil
+from functools import partial
 from pathlib import Path
 
 from agent_runs import load_agent_runs, render_agent_runs
+from harbor_tasks import load_harbor_tasks
 from rubric_clips import CONTEXT_SECONDS, clip_file, playback_interval
 from materials import build_material_page, download_url, file_size, load_materials, sha256
 
@@ -192,6 +194,11 @@ def parse_tasks(source: str) -> list[dict]:
     return tasks
 
 
+def load_tasks():
+    tasks = parse_tasks(SOURCE.read_text(encoding="utf-8"))
+    return tasks + load_harbor_tasks(ROOT, tasks)
+
+
 ICONS = {
     "sun": '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>',
     "moon": '<path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/>',
@@ -206,7 +213,7 @@ def icon(name: str, cls: str = "") -> str:
     return f'<svg class="icon {cls}" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[name]}</svg>'
 
 
-def page(title: str, description: str, content: str, prefix: str = "./", home: bool = False) -> str:
+def page(title: str, description: str, content: str, prefix: str = "./", home: bool = False, *, task_count: int) -> str:
     app_version = sha256(ROOT / "assets/app.js")[:16]
     style_version = sha256(ROOT / "assets/styles.css")[:16]
     return f'''<!doctype html>
@@ -232,8 +239,8 @@ def page(title: str, description: str, content: str, prefix: str = "./", home: b
     <nav class="header-inner" aria-label="Main navigation">
       <a class="wordmark" href="{prefix}index.html" aria-label="AAB Benchmark home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>AAB<span class="wordmark-tail"> BENCHMARK</span></a>
       <div class="header-links">
-        <a class="nav-link active" href="{prefix}index.html#tasks" {'aria-current="page"' if home else ''}>Tasks <span class="nav-count">10</span></a>
-        <a class="nav-link source-link" href="{prefix}data/new_10_tasks.md" download>Source</a>
+        <a class="nav-link active" href="{prefix}index.html#tasks" {'aria-current="page"' if home else ''}>Tasks <span class="nav-count">{task_count}</span></a>
+        <a class="nav-link source-link" href="{prefix}data/collection.md" download>Source</a>
         <span class="nav-divider" aria-hidden="true"></span>
         <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme" hidden>{icon("sun", "sun-icon")}{icon("moon", "moon-icon")}</button>
       </div>
@@ -251,17 +258,20 @@ def build_catalog(tasks: list[dict]) -> str:
     for task in tasks:
         search = plain_text(" ".join([task["title"], task["category"], task["instruction"], *task["materials"],
                                       *[r["criterion"] + " " + ", ".join(s["name"] for s in r.get("sources", [{"name": r["source"]}])) for r in task["rubrics"]]]))
+        material_count = len(task["materials"])
+        material_meta = (f"<span>{material_count} support {'file' if material_count == 1 else 'files'}</span>"
+                         if "checklist_path" not in task or material_count else "")
         rows.append(f'''<li class="task-row" data-category="{esc(task['category'])}" data-search="{esc(search.lower())}">
           <a class="task-card" href="./tasks/{task['slug']}/index.html">
             <span class="task-id">TASK {task['id']:02d}</span>
             <div class="task-card-body"><span class="category-label">{esc(task['category'])}</span><h2>{esc(task['title'])}</h2></div>
-            <div class="task-card-meta"><span><strong>{len(task['rubrics'])}</strong> criteria</span><span>{len(task['materials'])} support {'file' if len(task['materials']) == 1 else 'files'}</span><span class="view-task">View task</span></div>
+            <div class="task-card-meta"><span><strong>{len(task['rubrics'])}</strong> criteria</span>{material_meta}<span class="view-task">View task</span></div>
           </a>
         </li>''')
-    options = "".join(f'<option value="{esc(t["category"])}">{esc(t["category"])}</option>' for t in tasks)
+    options = "".join(f'<option value="{esc(c)}">{esc(c)}</option>' for c in dict.fromkeys(t["category"] for t in tasks))
     content = f'''<main id="main" class="container catalog-page" tabindex="-1">
       <section id="tasks" aria-labelledby="tasks-heading">
-        <div class="section-heading"><h1 id="tasks-heading">Explore tasks</h1><span class="section-meta" id="result-count" role="status" aria-live="polite">10 tasks</span></div>
+        <div class="section-heading"><h1 id="tasks-heading">Explore tasks</h1><span class="section-meta" id="result-count" role="status" aria-live="polite">{len(tasks)} tasks</span></div>
         <form class="catalog-controls" role="search" hidden>
           <div class="search-field">{icon('search')}<label class="sr-only" for="task-search">Search task titles, instructions, rubrics, and materials</label><input type="search" id="task-search" placeholder="Search tasks, instructions, or rubrics…" autocomplete="off"><kbd aria-hidden="true">/</kbd></div>
           <div class="filter-field"><label class="sr-only" for="category-filter">Filter by work domain</label><select id="category-filter"><option value="">All domains</option>{options}</select></div>
@@ -270,14 +280,17 @@ def build_catalog(tasks: list[dict]) -> str:
         <div class="empty-state" hidden><h2>No matching tasks</h2><p>Try another keyword or work domain.</p><button type="button" class="button reset-filters">Clear filters</button></div>
       </section>
     </main>'''
-    return page("Tasks | AAB Benchmark", "Explore 10 professional tasks with complete instructions, reviewed outcome criteria and support-material references.", content, home=True)
+    return page("Tasks | AAB Benchmark", "Explore professional tasks, instructions, and outcome criteria.", content, home=True, task_count=len(tasks))
 
 
 def load_tutorials(tasks: list[dict]) -> None:
     videos = json.loads((ROOT / "tutorial-videos.json").read_text(encoding="utf-8"))
-    if set(videos) != {task["slug"] for task in tasks}:
-        raise ValueError("Expected one tutorial video for each task slug")
+    required = {t["slug"] for t in tasks if "checklist_path" not in t}
+    if required - videos.keys() or videos.keys() - {t["slug"] for t in tasks}:
+        raise ValueError("Missing tutorial for a reviewed task or unknown tutorial slug")
     for task in tasks:
+        if task["slug"] not in videos:
+            continue
         task["tutorial"] = videos[task["slug"]]
         task["tutorial"]["guidance_path"] = f"assets/tutorial-guidance/{task['slug']}.md"
         for rubric in task["rubrics"]:
@@ -399,21 +412,27 @@ def build_task(task: dict, tasks: list[dict]) -> str:
     rows = []
     popovers = []
     reviewed = "clips" in task["rubrics"][0]
-    clip_heading = '<th scope="col">Video clip</th>' if reviewed else ""
+    detail_heading = '<th scope="col">Video clip</th>' if reviewed else ""
+    checklist = task.get("checklist_path")
+    if checklist:
+        detail_heading = '<th scope="col">Scoring details</th>'
     sources = {material["name"]: material for material in task["material_files"]}
     for rubric in task["rubrics"]:
         source = inline(rubric["source"])
         if rubric["source"] in sources:
             source = f'<a class="rubric-material-link" href="{esc(prefix + sources[rubric["source"]]["page"])}">{source}</a>'
-        clip_cell = ""
+        detail_cell = ""
         if reviewed:
             number = rubric["number"]
             source = rubric_sources(task, rubric, sources, prefix, popovers)
             links = [f'<a class="clip-link" href="{esc(prefix+c["file"])}?context={CONTEXT_SECONDS}" data-criterion="{number}" '
                      f'aria-label="Play criterion {number} clip, {esc(c["label"])}">{esc(c["label"])}</a>'
                      for c in rubric["clips"]]
-            clip_cell = '<td class="rubric-clips">' + (' '.join(links) or 'No direct clip') + '</td>'
-        rows.append(f'<tr id="rubric-{rubric["number"]}"><th scope="row"><a href="#rubric-{rubric["number"]}" aria-label="Criterion {rubric["number"]} permalink">{rubric["number"]:02d}</a></th><td>{inline(rubric["criterion"])}</td><td class="rubric-source">{source}</td>{clip_cell}</tr>')
+            detail_cell = '<td class="rubric-clips">' + (' '.join(links) or 'No direct clip') + '</td>'
+        if checklist:
+            detail_cell = (f'<td><details><summary>Scoring details</summary>'
+                         f'<p>{esc(rubric["description"])}</p></details></td>')
+        rows.append(f'<tr id="rubric-{rubric["number"]}"><th scope="row"><a href="#rubric-{rubric["number"]}" aria-label="Criterion {rubric["number"]} permalink">{rubric["number"]:02d}</a></th><td>{inline(rubric["criterion"])}</td><td class="rubric-source">{source}</td>{detail_cell}</tr>')
     evidence_ui = "".join(popovers)
     if reviewed:
         evidence_ui += ('<dialog class="clip-player" aria-labelledby="clip-heading"><div class="clip-toolbar">'
@@ -435,7 +454,7 @@ def build_task(task: dict, tasks: list[dict]) -> str:
         if other:
             pagination.append(f'<a class="pagination-link" href="../{other["slug"]}/index.html"><span>{direction} · {other["id"]:02d}</span><strong>{esc(other["title"])}</strong></a>')
         else:
-            pagination.append('<a class="pagination-link" href="../../index.html#tasks"><span>Task collection</span><strong>Browse all 10 tasks</strong></a>')
+            pagination.append('<a class="pagination-link" href="../../index.html#tasks"><span>Task collection</span><strong>Browse all tasks</strong></a>')
     task_links = []
     for other in tasks:
         current = 'aria-current="page"' if other["id"] == task["id"] else ""
@@ -443,13 +462,21 @@ def build_task(task: dict, tasks: list[dict]) -> str:
     run_link = '<a href="#agent-run">Agent run</a>' if "instruction_run" in task else ""
     coverage_section = requirements_section(task)
     coverage_link = '<a href="#requirements-coverage">Requirements Coverage</a>' if coverage_section else ""
+    show_materials = bool(materials) or not checklist
+    materials_section = f'''<section id="support-materials" class="task-section" aria-labelledby="materials-title">
+            <div class="section-heading"><h2 id="materials-title">Support materials</h2><span class="section-meta">{len(task['materials'])} {'file' if len(task['materials']) == 1 else 'files'}</span></div>{materials_html}
+          </section>''' if show_materials else ""
+    materials_badge = f'''<a class="badge" href="#support-materials">{len(task['materials'])} support {'file' if len(task['materials']) == 1 else 'files'}</a>''' if show_materials else ""
+    materials_link = f'''<a href="#support-materials">Support materials <span>{len(task['materials'])}</span></a>''' if show_materials else ""
+    checklist_link = (f'<a class="button download-task" href="{esc(prefix + checklist)}" download>Download checklist</a>'
+                      if checklist else "")
     content = f'''<main id="main" class="container detail-page" tabindex="-1">
       <header class="task-hero">
         <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html#tasks">Tasks</a></li><li>{esc(task['category'])}</li><li aria-current="page">Task {task['id']:02d}</li></ol></nav>
-        <p class="eyebrow"><span class="accent-line" aria-hidden="true"></span> TASK {task['id']:02d} / 10</p>
+        <p class="eyebrow"><span class="accent-line" aria-hidden="true"></span> TASK {task['id']:02d} / {len(tasks)}</p>
         <h1>{esc(task['title'])}</h1>
-        {tutorial_player(task)}
-        <div class="task-badges"><span class="badge category-badge">{esc(task['category'])}</span><a class="badge" href="#rubrics">{len(task['rubrics'])} outcome criteria</a><a class="badge" href="#support-materials">{len(task['materials'])} support {'file' if len(task['materials']) == 1 else 'files'}</a></div>
+{tutorial_player(task) if "tutorial" in task else ""}
+        <div class="task-badges"><span class="badge category-badge">{esc(task['category'])}</span><a class="badge" href="#rubrics">{len(task['rubrics'])} outcome criteria</a>{materials_badge}</div>
       </header>
       <div class="detail-layout">
         <div class="task-content">
@@ -459,22 +486,20 @@ def build_task(task: dict, tasks: list[dict]) -> str:
           </section>{coverage_section}
           <section id="rubrics" class="task-section" aria-labelledby="rubrics-title">
             <div class="section-heading"><h2 id="rubrics-title">Outcome rubric</h2><span class="section-meta">{len(task['rubrics'])} criteria</span></div>
-            <div class="rubric-table-wrapper" role="region" aria-label="Outcome rubric table" tabindex="0"><table class="rubric-table"><caption class="sr-only">Outcome rubric for {esc(task['title'])}</caption><thead><tr><th scope="col">#</th><th scope="col">Outcome criterion</th><th scope="col">Source</th>{clip_heading}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>{evidence_ui}
+            <div class="rubric-table-wrapper" role="region" aria-label="Outcome rubric table" tabindex="0"><table class="rubric-table"><caption class="sr-only">Outcome rubric for {esc(task['title'])}</caption><thead><tr><th scope="col">#</th><th scope="col">Outcome criterion</th><th scope="col">Source</th>{detail_heading}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>{evidence_ui}
           </section>
-          <section id="support-materials" class="task-section" aria-labelledby="materials-title">
-            <div class="section-heading"><h2 id="materials-title">Support materials</h2><span class="section-meta">{len(task['materials'])} {'file' if len(task['materials']) == 1 else 'files'}</span></div>{materials_html}
-          </section>
-          {render_agent_runs(task, prefix, inline)}
+{materials_section}
+{render_agent_runs(task, prefix, inline)}
           <nav class="task-pagination" aria-label="Task navigation">{''.join(pagination)}</nav>
         </div>
-        <aside class="task-sidebar" aria-label="Task page navigation"><div class="sidebar-sticky"><nav class="section-nav" aria-label="On this page"><h2>On this page</h2><a href="#instruction" class="current" aria-current="location">Task instruction</a>{coverage_link}<a href="#rubrics">Outcome rubric <span>{len(task['rubrics'])}</span></a><a href="#support-materials">Support materials <span>{len(task['materials'])}</span></a>{run_link}</nav><a class="button download-task" href="../../data/{task['slug']}.md" download>{icon('download')} Download task</a><details class="browse-tasks" open><summary>In this collection</summary><ol>{''.join(task_links)}</ol></details></div></aside>
+        <aside class="task-sidebar" aria-label="Task page navigation"><div class="sidebar-sticky"><nav class="section-nav" aria-label="On this page"><h2>On this page</h2><a href="#instruction" class="current" aria-current="location">Task instruction</a>{coverage_link}<a href="#rubrics">Outcome rubric <span>{len(task['rubrics'])}</span></a>{materials_link}{run_link}</nav><a class="button download-task" href="../../data/{task['slug']}.md" download>{icon('download')} Download task</a>{checklist_link}<details class="browse-tasks" open><summary>In this collection</summary><ol>{''.join(task_links)}</ol></details></div></aside>
       </div>
     </main>'''
-    return page(f"{task['title']} | AAB Benchmark", task["summary"], content, prefix)
+    return page(f"{task['title']} | AAB Benchmark", task["summary"], content, prefix, task_count=len(tasks))
 
 
 def build() -> list[dict]:
-    tasks = parse_tasks(SOURCE.read_text(encoding="utf-8"))
+    tasks = load_tasks()
     load_materials(tasks, ROOT)
     load_tutorials(tasks)
     load_agent_runs(tasks, ROOT)
@@ -484,6 +509,9 @@ def build() -> list[dict]:
         if previous.is_file() and not (ROOT / previous.relative_to(OUTPUT)).is_file():
             previous.unlink()
     shutil.copytree(ROOT / "assets", OUTPUT / "assets", dirs_exist_ok=True)
+    collection = "\n\n".join("\n".join(line.rstrip() for line in task["markdown"].splitlines())
+                             for task in tasks) + "\n"
+    (OUTPUT / "data/collection.md").write_text(collection, encoding="utf-8")
     shutil.copyfile(SOURCE, OUTPUT / "data" / "new_10_tasks.md")
     shutil.copyfile(ROOT / "support-materials.json", OUTPUT / "data" / "support-materials.json")
     (OUTPUT / ".nojekyll").write_text("", encoding="utf-8")
@@ -493,10 +521,14 @@ def build() -> list[dict]:
         directory.mkdir(parents=True, exist_ok=True)
         (directory / "index.html").write_text(build_task(task, tasks), encoding="utf-8")
         (OUTPUT / "data" / f"{task['slug']}.md").write_text(task["markdown"], encoding="utf-8")
+        if checklist := task.get("checklist_path"):
+            target = OUTPUT / checklist
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(ROOT / "harbor-tasks" / task["slug"] / "checklist.json", target)
         for material in task["material_files"]:
             destination = OUTPUT / material["page"]
             destination.parent.mkdir(parents=True, exist_ok=True)
-            destination.write_text(build_material_page(material, task, ROOT, page, inline, prose), encoding="utf-8")
+            destination.write_text(build_material_page(material, task, ROOT, partial(page, task_count=len(tasks)), inline, prose), encoding="utf-8")
     public_tasks = [{k: v for k, v in task.items() if k != "markdown"} for task in tasks]
     (OUTPUT / "data" / "tasks.json").write_text(json.dumps(public_tasks, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Built {len(tasks)} tasks, {sum(len(t['rubrics']) for t in tasks)} rubric criteria, "

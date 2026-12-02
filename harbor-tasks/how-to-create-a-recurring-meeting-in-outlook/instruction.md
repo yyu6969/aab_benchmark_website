@@ -1,0 +1,1 @@
+You are an administrative assistant managing calendar schedules. On the Home calendar associated with samiam5655@gmail.com, create a new meeting series configured to recur yearly on the second Saturday of July with no end date.

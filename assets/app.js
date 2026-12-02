@@ -82,7 +82,7 @@
         row.hidden = !matches;
         if (matches) visible++;
       });
-      count.textContent = `${visible} ${visible === 1 ? 'task' : 'tasks'}${visible < rows.length ? ' of 10' : ''}`;
+      count.textContent = `${visible} ${visible === 1 ? 'task' : 'tasks'}${visible < rows.length ? ` of ${rows.length}` : ''}`;
       empty.hidden = visible !== 0;
       const url = new URL(window.location.href);
       for (const [key, value] of [['q', search.value.trim()], ['domain', filter.value]]) {
