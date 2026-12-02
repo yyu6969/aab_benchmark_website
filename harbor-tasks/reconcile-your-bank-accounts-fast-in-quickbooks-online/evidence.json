@@ -1,0 +1,88 @@
+{
+  "recording": "Reconcile Your Bank Accounts FAST in QuickBooks Online.mp4",
+  "duration_seconds": 269.584,
+  "materials": {},
+  "criteria": {
+    "outcome_8cb43c90cb2c4e5e86f8": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "under Journal Entry 1 with the description \"Opening Balance\"."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            8,
+            9
+          ],
+          "start_sec": 108,
+          "end_sec": 111.75,
+          "label": "1:48–1:51.75",
+          "file": "assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-108000-111750.webm"
+        }
+      ]
+    },
+    "outcome_7ab45f3b81373f1d39e5": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00."
+        },
+        {
+          "name": "Sample Company ledger",
+          "locator": "provided_materials.md · Sample Company ledger",
+          "note": "The USD ledger includes First Citizens Bank and Checking Account under Assets, and Opening Balance Equity under Equity.",
+          "kind": "native"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            8
+          ],
+          "start_sec": 95,
+          "end_sec": 100,
+          "label": "1:35–1:40",
+          "file": "assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-95000-100000.webm"
+        }
+      ]
+    },
+    "outcome_97884da3da28b028da7e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Clear the June 1 opening balance and all account transactions through June 30, 2024, ensuring the cleared balance matches the statement ending balance with no discrepancy."
+        },
+        {
+          "name": "Sample Company ledger",
+          "locator": "provided_materials.md · Sample Company ledger",
+          "note": "First Citizens Bank contains the existing June 2024 transfer payments, the individual bank entries within Journal Entry 2, and the June 30 transfer deposit from Checking Account.",
+          "kind": "native"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            21,
+            22,
+            23
+          ],
+          "start_sec": 213,
+          "end_sec": 217.5,
+          "label": "3:33–3:37.5",
+          "file": "assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-213000-217500.webm"
+        }
+      ]
+    },
+    "outcome_b8ac6ff3fd2f7f7f6ac1": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "save the updated book at `/home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash`."
+        }
+      ],
+      "clips": []
+    }
+  }
+}

@@ -61,7 +61,7 @@ class Page(HTMLParser):
             self.excerpt_id = attrs["id"]
             self.excerpts[self.excerpt_id] = {"marked": [], "context": []}
         if "data-excerpt" in attrs:
-            assert tag == "a" and "instruction-source" in classes and attrs["href"] == "#instruction"
+            assert tag == "a" and "instruction-source" in classes and attrs["href"]
             self.excerpt_triggers.append(attrs["data-excerpt"])
         if tag == "div" and (self.excerpt_depth or "excerpt-body" in classes):
             self.excerpt_depth += 1
@@ -180,7 +180,13 @@ def check():
         path = (OUTPUT / "tasks" / task["slug"] / "index.html").resolve()
         page = pages[path]
         expected = [[f"{r['number']:02d}", compact(plain_text(r["criterion"])), compact(plain_text(r["source"]))] for r in task["rubrics"]]
-        boxes = [f"source-{r['number']}" for r in task["rubrics"] if any(s["name"] == "instruction.md" for s in r.get("sources", []))]
+        boxes = []
+        for r in task["rubrics"]:
+            for index, source in enumerate(r.get("sources", []), 1):
+                if source["name"] == "instruction.md":
+                    boxes.append(f"source-{r['number']}")
+                elif "note" in source:
+                    boxes.append(f"source-{r['number']}-{index}")
         assert page.excerpt_triggers == boxes and set(page.excerpts) == set(boxes)
         for row, rubric in zip(expected, task["rubrics"]):
             if "sources" in rubric:
@@ -192,12 +198,10 @@ def check():
                         assert compact("".join(excerpt["marked"])) == compact(quote)
                         if src["highlight"] != task["instruction"]:
                             assert compact("".join(excerpt["context"])).strip("… ")
-            if "checklist_path" in task:
-                row.append("Scoring details" + compact(rubric["description"]))
             if "clips" in rubric:
                 row.append(" ".join(c["label"] for c in rubric["clips"]) or "No direct clip")
                 for clip in rubric["clips"]:
-                    duration = task["tutorial"]["duration_seconds"]
+                    duration = (task.get("tutorial") or task["recording"])["duration_seconds"]
                     assert 0 <= clip["playback_start_sec"] <= clip["start_sec"] < clip["end_sec"] <= clip["playback_end_sec"] <= duration
                     assert clip["playback_start_sec"] == max(0, clip["start_sec"] - 2)
                     assert clip["playback_end_sec"] == min(duration, clip["end_sec"] + 2)

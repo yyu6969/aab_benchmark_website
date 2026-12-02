@@ -1,0 +1,282 @@
+{
+  "recording": "How to Draw a FLOOR PLAN in AutoCAD in JUST 5 MINUTES!.mp4",
+  "duration_seconds": 424.81,
+  "materials": {},
+  "criteria": {
+    "outcome_8cb43c90cb2c4e5e86f8": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Construct an exterior double-wall boundary with an outer dimension of 15 units"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            3,
+            4
+          ],
+          "start_sec": 40,
+          "end_sec": 44.25,
+          "label": "0:40–0:44.25",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-40000-44250.webm"
+        }
+      ]
+    },
+    "outcome_97884da3da28b028da7e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "an inward wall thickness of 0.30 units"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            12
+          ],
+          "start_sec": 68.5,
+          "end_sec": 85.5,
+          "label": "1:08.5–1:25.5",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-68500-85500.webm"
+        }
+      ]
+    },
+    "outcome_f123d18d5278575917d3": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Divide the interior space down the center with a vertical divider through the midpoint of the inner frame to create two equal left and right sections."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            15
+          ],
+          "start_sec": 89,
+          "end_sec": 94.5,
+          "label": "1:29–1:34.5",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-89000-94500.webm"
+        }
+      ]
+    },
+    "outcome_0375f9f95947b3e2f72b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Place a horizontal partition across the lower section of the left side to separate the upper bedroom and lower bathroom"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            18,
+            19
+          ],
+          "start_sec": 102,
+          "end_sec": 105.25,
+          "label": "1:42–1:45.25",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-102000-105250.webm"
+        }
+      ]
+    },
+    "outcome_3fe5429d662feda6c3c1": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Place a horizontal partition across the right section to separate the upper living room and lower kitchen"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            21
+          ],
+          "start_sec": 109,
+          "end_sec": 114.5,
+          "label": "1:49–1:54.5",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-109000-114500.webm"
+        }
+      ]
+    },
+    "outcome_d7f6e5cc62a5f1d5ea2f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "with a wall thickness of 0.30 units offset downward."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            24
+          ],
+          "start_sec": 126,
+          "end_sec": 129,
+          "label": "2:06–2:09",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-126000-129000.webm"
+        }
+      ]
+    },
+    "outcome_beb2000ef2b66209fa0a": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "also with a wall thickness of 0.30 units offset downward"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            24
+          ],
+          "start_sec": 128.5,
+          "end_sec": 131,
+          "label": "2:08.5–2:11",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-128500-131000.webm"
+        }
+      ]
+    },
+    "outcome_4b5778c19a6daae9b844": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "ensuring clean corner intersections."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            27
+          ],
+          "start_sec": 164,
+          "end_sec": 174,
+          "label": "2:44–2:54",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-164000-174000.webm"
+        }
+      ]
+    },
+    "outcome_a2ecfb7eaa1695ada96e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Upper-Left: `QUARTO`"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            40,
+            41,
+            42
+          ],
+          "start_sec": 224,
+          "end_sec": 231,
+          "label": "3:44–3:51",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-224000-231000.webm"
+        }
+      ]
+    },
+    "outcome_084d272ce2f7a0191091": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Upper-Right: `SALA`"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            46,
+            47
+          ],
+          "start_sec": 246,
+          "end_sec": 249.5,
+          "label": "4:06–4:09.5",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-246000-249500.webm"
+        }
+      ]
+    },
+    "outcome_1dce2605e0c935aad415": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Lower-Right: `COZINHA`"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            47,
+            48
+          ],
+          "start_sec": 250,
+          "end_sec": 253.5,
+          "label": "4:10–4:13.5",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-250000-253500.webm"
+        }
+      ]
+    },
+    "outcome_2c702b3cdd9046f9ff3c": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Lower-Left: `W.C`"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            48,
+            49
+          ],
+          "start_sec": 254,
+          "end_sec": 258,
+          "label": "4:14–4:18",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-254000-258000.webm"
+        }
+      ]
+    },
+    "outcome_dfdc7179a1e99af5cb8f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "establish a vertical wall segment at the passage opening connecting the two rooms."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            54,
+            55
+          ],
+          "start_sec": 276,
+          "end_sec": 282.25,
+          "label": "4:36–4:42.25",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-276000-282250.webm"
+        }
+      ]
+    },
+    "outcome_a4a65c38d61ff689062b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "centered and fully visible within the workspace view"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            59,
+            60
+          ],
+          "start_sec": 347.5,
+          "end_sec": 350.5,
+          "label": "5:47.5–5:50.5",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-347500-350500.webm"
+        }
+      ]
+    }
+  }
+}

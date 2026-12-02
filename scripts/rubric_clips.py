@@ -60,6 +60,11 @@ def render(job):
 def render_all(tutorial_dir):
     tutorials = json.loads((ROOT / "tutorial-videos.json").read_text())
     rubrics = json.loads((ROOT / "rubric-evidence.json").read_text())
+    for path in (ROOT / "harbor-tasks").glob("*/evidence.json"):
+        evidence = json.loads(path.read_text())
+        slug = path.parent.name
+        tutorials[slug] = {"title": Path(evidence["recording"]).stem, "duration_seconds": evidence["duration_seconds"]}
+        rubrics[slug] = evidence["criteria"].values()
     jobs = {}
     for slug, items in rubrics.items():
         tutorial = tutorials[slug]

@@ -3,6 +3,8 @@
 import json
 import re
 
+from rubric_clips import clip_file, playback_interval
+
 
 def load_harbor_tasks(root, existing):
     directory = root / "harbor-tasks"
@@ -19,14 +21,37 @@ def load_harbor_tasks(root, existing):
         items = checklist["items"]
         if not instruction or not items or len({item["id"] for item in items}) != len(items):
             raise ValueError(f"Missing instruction or missing or duplicate criteria in {slug}")
+        evidence = json.loads((directory / slug / "evidence.json").read_text(encoding="utf-8"))
+        if evidence["criteria"].keys() != {item["id"] for item in items}:
+            raise ValueError(f"Evidence must match the exported criterion IDs for {slug}")
         rubrics = []
         markdown = [f"# {entry['title']}", "## Task instruction", instruction, "## Outcome rubric"]
         for index, item in enumerate(items, 1):
-            source = f"Workflow node {item['source']['node_id']}"
+            detail = evidence["criteria"][item["id"]]
+            sources, clips = detail["sources"], detail["clips"]
+            names = [src["name"] for src in sources]
+            if not names or len(names) != len(set(names)):
+                raise ValueError(f"Missing or repeated source for {slug} #{index}")
+            for src in sources:
+                if src["name"] == "instruction.md":
+                    if not src["highlight"] or instruction.count(src["highlight"]) != 1:
+                        raise ValueError(f"Ambiguous instruction passage for {slug} #{index}")
+                elif not src["note"] or (src["name"] == "Demonstration" and not clips):
+                    raise ValueError(f"Missing evidence for {slug} #{index}")
+            if len({clip["file"] for clip in clips}) != len(clips):
+                raise ValueError(f"Repeated evidence clip for {slug} #{index}")
+            for clip in clips:
+                clip_file(slug, clip)
+                clip["playback_start_sec"], clip["playback_end_sec"] = playback_interval(
+                    clip, evidence["duration_seconds"])
+            source = ", ".join(names)
             rubrics.append({"number": index, "id": item["id"], "criterion": item["criterion"],
-                            "description": item["description"], "source": source})
+                            "description": item["description"], "source": names[0], "sources": sources, "clips": clips})
             markdown.extend([f"### {index}. {item['criterion']}", item["description"], source])
+            for clip in clips:
+                markdown.append(f'[{clip["label"]}](https://yyu6969.github.io/aab_benchmark_website/{clip["file"]}?context=2)')
         tasks.append({**entry, "id": number, "summary": entry["title"], "instruction": instruction,
-                      "rubrics": rubrics, "materials": [], "markdown": "\n\n".join(markdown) + "\n",
+                      "rubrics": rubrics, "materials": list(evidence["materials"].values()),
+                      "recording": {"filename": evidence["recording"], "duration_seconds": evidence["duration_seconds"]}, "markdown": "\n\n".join(markdown) + "\n",
                       "checklist_path": f"data/{slug}/checklist.json"})
     return tasks

@@ -1,0 +1,124 @@
+{
+  "recording": "How to Track Changes in LibreOffice Writer.mp4",
+  "duration_seconds": 148.353,
+  "materials": {
+    "example.odt": "/home/ga/Documents/example.odt"
+  },
+  "criteria": {
+    "outcome_8cb43c90cb2c4e5e86f8": {
+      "sources": [
+        {
+          "name": "Demonstration",
+          "note": "The recent document opens in the Writer editing window."
+        },
+        {
+          "name": "example.odt",
+          "locator": "Document",
+          "note": "The supplied starter opens as example.odt."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            3,
+            4
+          ],
+          "start_sec": 41.5,
+          "end_sec": 44,
+          "label": "0:41.5–0:44",
+          "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-41500-44000.webm"
+        }
+      ]
+    },
+    "outcome_f123d18d5278575917d3": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Ensure that tracked revisions are visible in the document."
+        },
+        {
+          "name": "example.odt",
+          "locator": "Tracked changes",
+          "note": "The starter document contains existing tracked insertions and deletions."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            6,
+            7,
+            8
+          ],
+          "start_sec": 59,
+          "end_sec": 62,
+          "label": "0:59–1:02",
+          "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-59000-62000.webm"
+        }
+      ]
+    },
+    "outcome_0375f9f95947b3e2f72b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In the first paragraph, insert a comma between `Hello` and `Example` within the tracked text."
+        },
+        {
+          "name": "example.odt",
+          "locator": "First body paragraph",
+          "note": "The tracked text in the first body paragraph contains Hello and Example."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            9
+          ],
+          "start_sec": 99,
+          "end_sec": 103,
+          "label": "1:39–1:43",
+          "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-99000-103000.webm"
+        }
+      ]
+    },
+    "outcome_049d7b76276babc466c0": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Insert two paragraph breaks immediately following the first paragraph."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            9
+          ],
+          "start_sec": 110,
+          "end_sec": 118,
+          "label": "1:50–1:58",
+          "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-110000-118000.webm"
+        }
+      ]
+    },
+    "outcome_c976daa9bdfd785ca770": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "disable change recording so that subsequent edits are not tracked"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            11,
+            12,
+            13
+          ],
+          "start_sec": 124.75,
+          "end_sec": 127,
+          "label": "2:04.75–2:07",
+          "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-124750-127000.webm"
+        }
+      ]
+    }
+  }
+}

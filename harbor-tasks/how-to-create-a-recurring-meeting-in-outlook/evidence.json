@@ -1,0 +1,53 @@
+{
+  "recording": "How to Create a Recurring Meeting in Outlook.mp4",
+  "duration_seconds": 147.215,
+  "materials": {},
+  "criteria": {
+    "outcome_8cb43c90cb2c4e5e86f8": {
+      "sources": [
+        {
+          "name": "Demonstration",
+          "note": "Outlook opens the new meeting form from the New Items menu."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            3,
+            4
+          ],
+          "start_sec": 32.25,
+          "end_sec": 36,
+          "label": "0:32.25–0:36",
+          "file": "assets/rubric-clips/how-to-create-a-recurring-meeting-in-outlook/range-32250-36000.webm"
+        }
+      ]
+    },
+    "outcome_97884da3da28b028da7e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "create a new meeting series configured to recur yearly on the second Saturday of July with no end date."
+        },
+        {
+          "name": "Home calendar",
+          "locator": "provided_materials.md · Home calendar",
+          "note": "Calendar name: **Home**.\n- Associated account: **samiam5655@gmail.com**.",
+          "kind": "native"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            20,
+            21
+          ],
+          "start_sec": 130,
+          "end_sec": 134,
+          "label": "2:10–2:14",
+          "file": "assets/rubric-clips/how-to-create-a-recurring-meeting-in-outlook/range-130000-134000.webm"
+        }
+      ]
+    }
+  }
+}

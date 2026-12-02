@@ -16,22 +16,28 @@ Complete the reconciliation and save the updated book at `/home/ga/Documents/Ban
 
 Evaluate whether Journal Entry 1 is recorded and saved in the accounting records with the correct date and description. Full credit if the transaction is saved with the identifier 'Journal Entry 1' (or Entry 1 / 1), the date June 1, 2024 (or 06/01/2024), and the description 'Opening Balance'. Partial credit if the entry is recorded with the correct metadata but left unsaved, or if it is saved with a minor discrepancy or typo in the identifier, date, or description. No credit if the entry is missing or the metadata is completely incorrect. If the accounting file is missing, corrupted, or inaccessible due to an environment blocker, document the blocker in reality_notes or the scoring justification; blocker reporting does not receive full outcome credit because saving the transaction is required.
 
-Workflow node 0.0
+instruction.md
+
+[1:48–1:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-108000-111750.webm?context=2)
 
 ### 2. Opening balance transaction splits debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00
 
 Evaluate whether the opening balance transaction splits are correctly allocated and balanced. Full credit if the saved transaction splits debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00. Partial credit if the correct accounts are selected but debit and credit sides are reversed, if there is a minor discrepancy in the dollar amount, if only one split line is correct, or if the splits are entered correctly but left unsaved. No credit if the accounts, amounts, or splits are missing or entirely incorrect. If an environment blocker prevents opening or editing the accounting book, document the blocker in reality_notes or the scoring justification; blocker reporting does not receive full outcome credit because saving the balanced transaction splits is required.
 
-Workflow node 0.0
+instruction.md, Sample Company ledger
+
+[1:35–1:40](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-95000-100000.webm?context=2)
 
 ### 3. First Citizens Bank account reconciliation is completed for statement ending June 30, 2024, clearing transactions through June 30 to match ending balance $591,800.00 with $0.00 discrepancy
 
 Evaluate whether the First Citizens Bank reconciliation is completed for the statement period ending June 30, 2024, starting from a beginning balance of $0.00 and ending balance of $591,800.00. Full credit if the reconciliation is completed with all account transactions through June 30, 2024 (including the June 1 opening balance) cleared, resulting in a cleared balance of $591,800.00 that matches the statement ending balance with $0.00 discrepancy. Partial credit if all required transactions through June 30 are cleared and balanced with zero difference but the reconciliation was not finalized, or if the reconciliation was finalized but with minor transaction omissions or a non-zero balance discrepancy. No credit if the account reconciliation is not performed, transactions remain uncleared, or balances do not match. If an uncontrollable environment blocker or upstream transaction defect (such as missing upstream transactions or an application crash) prevents completing or balancing the reconciliation, the scorer should document the blocker in reality_notes or scoring justification, but full credit should not be awarded since blocker reporting is not an accepted final outcome.
 
-Workflow node 0.1
+instruction.md, Sample Company ledger
+
+[3:33–3:37.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-213000-217500.webm?context=2)
 
 ### 4. Updated Sample Company GnuCash book is saved at /home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash
 
 Evaluate whether the updated accounting book containing the session modifications is persisted at the designated file path. Full credit if the file /home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash exists and is saved with the latest updates. Partial credit if the updated book is saved to an incorrect directory or filename, or if changes were saved only partially. No credit if the file is not saved or does not exist. If an environment blocker (such as file-system write permissions or storage failures) prevents saving the file to the target path, the scorer should document the blocker in reality_notes or scoring justification, but an unsaved file should not receive full outcome credit.
 
-Workflow node 0.1
+instruction.md

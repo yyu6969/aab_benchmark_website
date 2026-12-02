@@ -324,6 +324,9 @@ code{font-family:var(--mono);font-size:.85em;border:1px solid var(--border);padd
 .excerpt-body li+li{margin-top:.3em}
 .excerpt-body .excerpt-link{color:var(--accent);text-decoration:underline}
 .source-popover mark{background:var(--accent-soft);color:var(--fg);box-decoration-break:clone}
+.clip-preview{position:fixed;z-index:100;width:min(24rem,calc(100vw - 24px));border:1px solid var(--border);border-radius:5px;overflow:hidden;background:#111;box-shadow:0 5px 24px #0002}
+.clip-preview[hidden]{display:none}
+.clip-preview video{display:block;width:100%;aspect-ratio:16/9;max-height:38vh;object-fit:contain}
 .clip-player{width:min(58rem,calc(100% - 24px));max-height:90vh;padding:0;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--fg)}
 .clip-player:not([open]){display:none}
 .clip-player::backdrop{background:#101018b8}
@@ -339,7 +342,7 @@ code{font-family:var(--mono);font-size:.85em;border:1px solid var(--border);padd
   .rubric-clips::before{content:"Video clip";display:block;color:var(--muted)}
   .clip-link{display:inline-block;margin-right:.7em}
 }
-@media print{.source-popover,.clip-player,#rubric-preview{display:none!important}}
+@media print{.source-popover,.clip-preview,.clip-player,#rubric-preview{display:none!important}}
 
 .instruction-run > details > summary { cursor: pointer; }
 .instruction-run h4 { margin: 1rem 0 .6rem; }

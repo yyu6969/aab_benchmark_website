@@ -364,13 +364,31 @@ def instruction_excerpt(instruction: str, passage: str, box: str) -> str:
 
 def rubric_sources(task, rubric, materials, prefix, popovers):
     links = []
-    for source in rubric["sources"]:
+    for index, source in enumerate(rubric["sources"], 1):
         name = source["name"]
         if name == "instruction.md":
             box = f'source-{rubric["number"]}'
             control = (f'<a class="instruction-source" href="#instruction" data-excerpt="{box}" '
                        f'aria-describedby="{box}">instruction.md</a>')
             popovers.append(instruction_excerpt(task["instruction"], source["highlight"], box))
+        elif "note" in source:
+            box = f'source-{rubric["number"]}-{index}'
+            if name == "Demonstration":
+                clip = rubric["clips"][0]
+                location = f'{task["recording"]["filename"]} · {clip["label"]}'
+                href = prefix + clip["file"] + f"?context={CONTEXT_SECONDS}"
+            elif name in materials:
+                location = f'{name} · {source["locator"]}'
+                href = prefix + materials[name]["page"]
+            else:
+                location = source["locator"]
+                href = f"#{box}"
+            follow = ' data-follow-source' if name in materials else ''
+            control = (f'<a class="instruction-source" href="{esc(href)}" data-excerpt="{box}"{follow} '
+                       f'aria-describedby="{box}">{esc(name)}</a>')
+            popovers.append(f'<div class="source-popover" id="{box}" role="tooltip" hidden>'
+                            f'<span class="excerpt-location">{esc(location)}</span>'
+                            f'<div class="excerpt-body" tabindex="0">{prose(source["note"])}</div></div>')
         else:
             href = esc(prefix + materials[name]["page"])
             control = f'<a class="rubric-material-link" href="{href}">{esc(name)}</a>'
@@ -414,8 +432,6 @@ def build_task(task: dict, tasks: list[dict]) -> str:
     reviewed = "clips" in task["rubrics"][0]
     detail_heading = '<th scope="col">Video clip</th>' if reviewed else ""
     checklist = task.get("checklist_path")
-    if checklist:
-        detail_heading = '<th scope="col">Scoring details</th>'
     sources = {material["name"]: material for material in task["material_files"]}
     for rubric in task["rubrics"]:
         source = inline(rubric["source"])
@@ -429,13 +445,11 @@ def build_task(task: dict, tasks: list[dict]) -> str:
                      f'aria-label="Play criterion {number} clip, {esc(c["label"])}">{esc(c["label"])}</a>'
                      for c in rubric["clips"]]
             detail_cell = '<td class="rubric-clips">' + (' '.join(links) or 'No direct clip') + '</td>'
-        if checklist:
-            detail_cell = (f'<td><details><summary>Scoring details</summary>'
-                         f'<p>{esc(rubric["description"])}</p></details></td>')
         rows.append(f'<tr id="rubric-{rubric["number"]}"><th scope="row"><a href="#rubric-{rubric["number"]}" aria-label="Criterion {rubric["number"]} permalink">{rubric["number"]:02d}</a></th><td>{inline(rubric["criterion"])}</td><td class="rubric-source">{source}</td>{detail_cell}</tr>')
     evidence_ui = "".join(popovers)
     if reviewed:
-        evidence_ui += ('<dialog class="clip-player" aria-labelledby="clip-heading"><div class="clip-toolbar">'
+        evidence_ui += ('<div class="clip-preview" hidden><video muted playsinline preload="none" aria-hidden="true"></video></div>'
+                        '<dialog class="clip-player" aria-labelledby="clip-heading"><div class="clip-toolbar">'
                         '<h3 id="clip-heading">Video clip</h3><form method="dialog"><button class="button" autofocus>Close</button></form></div>'
                         '<video controls playsinline preload="metadata"></video></dialog>')
     materials = []

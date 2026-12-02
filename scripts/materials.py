@@ -174,6 +174,10 @@ def build_material_page(material, task, root, page, inline, prose):
         document = markdown_preview((root / material["file_path"]).read_text(encoding="utf-8"), inline, prose)
         preview = f'<article class="document-preview prose" aria-label="Markdown preview">{document}</article>'
         note = "Rendered from the original Markdown support material."
+    elif kind == "opendocument":
+        app = {".ods": "LibreOffice Calc", ".odt": "LibreOffice Writer"}[Path(material["path"]).suffix]
+        preview = ""
+        note = f"Open the supplied file in {app}."
     elif kind == "cad":
         reference = next(item for item in task["material_files"] if item["kind"] == "pdf")
         preview = f'<div class="cad-preview"><span class="cad-file-type">DWG</span><h2>Open this drawing in a CAD application</h2><p>Download the original DWG file and open it in an application that supports DWG. A browser preview is available for the separate design reference.</p><div class="material-toolbar"><a class="button primary-button" href="{original}" download>Download DWG</a><a class="button" href="{escape(prefix + reference["page"])}">View design reference PDF</a></div></div>'

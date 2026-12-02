@@ -249,6 +249,7 @@
       if (event.relatedTarget !== source && !box.contains(event.relatedTarget)) closeExcerpt();
     });
     source.addEventListener('click', event => {
+      if (source.hasAttribute('data-follow-source')) return;
       event.preventDefault();
       if (pinned && activeSource === source) return closeExcerpt();
       openExcerpt(source);
@@ -400,10 +401,75 @@
   const clipPlayer = document.querySelector('dialog.clip-player');
   if (clipPlayer && typeof clipPlayer.showModal === 'function') {
     const video = clipPlayer.querySelector('video');
+    const previewBox = document.querySelector('.clip-preview');
+    const previewVideo = previewBox.querySelector('video');
+    let previewLink;
+    let previewTimer;
+
+    function closeClipPreview() {
+      clearTimeout(previewTimer);
+      previewLink = null;
+      if (previewBox.hidden) return;
+      previewBox.hidden = true;
+      previewVideo.pause();
+      previewVideo.removeAttribute('src');
+      previewVideo.load();
+    }
+
+    function placeClipPreview() {
+      if (previewLink && !previewBox.hidden) positionPopup(previewBox, previewLink, closeClipPreview);
+    }
+
+    function previewClip(link) {
+      if (clipPlayer.open || !link) return;
+      clearTimeout(previewTimer);
+      if (link === previewLink && !previewBox.hidden) return;
+      if (link !== previewLink) closeClipPreview();
+      previewLink = link;
+      previewTimer = setTimeout(() => {
+        if (clipPlayer.open || !link.isConnected) return closeClipPreview();
+        closeExcerpt();
+        previewVideo.src = link.href;
+        previewBox.hidden = false;
+        placeClipPreview();
+        if (!previewBox.hidden && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          previewVideo.play().catch(() => {});
+        }
+      }, 160);
+    }
+
+    function leaveClipPreview() {
+      clearTimeout(previewTimer);
+      previewTimer = setTimeout(closeClipPreview, 180);
+    }
+
+    document.addEventListener('pointerover', event => {
+      const link = event.target.closest('a.clip-link');
+      if (link && event.pointerType !== 'touch') previewClip(link);
+    });
+    document.addEventListener('pointerout', event => {
+      if (previewLink && event.target.closest('a.clip-link') === previewLink) leaveClipPreview();
+    });
+    document.addEventListener('focusin', event => {
+      if (event.target.matches('a.clip-link:focus-visible')) previewClip(event.target);
+    });
+    document.addEventListener('focusout', event => {
+      if (event.target === previewLink) closeClipPreview();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') closeClipPreview();
+    });
+    previewBox.addEventListener('pointerenter', () => clearTimeout(previewTimer));
+    previewBox.addEventListener('pointerleave', leaveClipPreview);
+    previewVideo.addEventListener('loadedmetadata', placeClipPreview);
+    window.addEventListener('scroll', placeClipPreview, {capture: true, passive: true});
+    window.addEventListener('resize', placeClipPreview);
+
     document.addEventListener('click', event => {
       const link = event.target.closest('a.clip-link');
       if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
+      closeClipPreview();
       closeExcerpt();
       clipPlayer.querySelector('h3').textContent = 'Criterion ' + link.dataset.criterion + ' · Evidence ' + link.textContent;
       video.src = link.href;

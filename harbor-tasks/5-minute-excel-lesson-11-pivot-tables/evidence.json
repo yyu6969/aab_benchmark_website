@@ -1,0 +1,556 @@
+{
+  "recording": "5-Minute Excel Lesson 11 - Pivot Tables.mp4",
+  "duration_seconds": 1024.72,
+  "materials": {
+    "Lesson11-PivotTables.ods": "/home/ga/Documents/lesson11_state_pivot_reports/Lesson11-PivotTables.ods"
+  },
+  "criteria": {
+    "outcome_8cb43c90cb2c4e5e86f8": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Using the transaction records on the `Lesson11-Data` worksheet, construct a pivot table summarizing city performance."
+        },
+        {
+          "name": "Demonstration",
+          "note": "The Create PivotTable dialog identifies the source range and uses a new worksheet."
+        },
+        {
+          "name": "Lesson11-PivotTables.ods",
+          "locator": "Lesson11-Data · A1:L4116",
+          "note": "The transaction table occupies A1:L4116 on Lesson11-Data."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            4,
+            5,
+            6
+          ],
+          "start_sec": 353,
+          "end_sec": 358,
+          "label": "5:53–5:58",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-353000-358000.webm"
+        }
+      ]
+    },
+    "outcome_97884da3da28b028da7e": {
+      "sources": [
+        {
+          "name": "Demonstration",
+          "note": "State is placed in Rows and the pivot shows three states plus Grand Total."
+        },
+        {
+          "name": "Lesson11-PivotTables.ods",
+          "locator": "Lesson11-Data · D2:D4116",
+          "note": "The State column contains California, New York, and Texas."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            22,
+            23,
+            24
+          ],
+          "start_sec": 510.5,
+          "end_sec": 513,
+          "label": "8:30.5–8:33",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-510500-513000.webm"
+        }
+      ]
+    },
+    "outcome_e7c2367a66552ab9ccce": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Total Sales (summed)"
+        },
+        {
+          "name": "Lesson11-PivotTables.ods",
+          "locator": "Lesson11-Data · I1",
+          "note": "The source column is named Sales."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            30,
+            31,
+            32
+          ],
+          "start_sec": 557,
+          "end_sec": 559.5,
+          "label": "9:17–9:19.5",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-557000-559500.webm"
+        }
+      ]
+    },
+    "outcome_166f4ce13914864b2a4e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Total Profit (summed)"
+        },
+        {
+          "name": "Lesson11-PivotTables.ods",
+          "locator": "Lesson11-Data · L1",
+          "note": "The source column is named Profit."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            32,
+            33,
+            34
+          ],
+          "start_sec": 560,
+          "end_sec": 562.5,
+          "label": "9:20–9:22.5",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-560000-562500.webm"
+        }
+      ]
+    },
+    "outcome_461df233b30fa622e7af": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Average Discount (averaged)"
+        },
+        {
+          "name": "Lesson11-PivotTables.ods",
+          "locator": "Lesson11-Data · K1",
+          "note": "The source column is named Discount."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "start_sec": 571.5,
+          "end_sec": 574.5,
+          "label": "9:31.5–9:34.5",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-571500-574500.webm"
+        }
+      ]
+    },
+    "outcome_777694f56a5e06361831": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Sales and Profit display in an accounting or currency format with zero decimal places"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "start_sec": 593,
+          "end_sec": 601.5,
+          "label": "9:53–10:01.5",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-593000-601500.webm"
+        }
+      ]
+    },
+    "outcome_c6807db67e1825978b27": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Average Discount displays as a percentage with zero decimal places."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            52,
+            53,
+            54
+          ],
+          "start_sec": 608,
+          "end_sec": 611,
+          "label": "10:08–10:11",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-608000-611000.webm"
+        }
+      ]
+    },
+    "outcome_f123d18d5278575917d3": {
+      "sources": [
+        {
+          "name": "Demonstration",
+          "note": "The City field is placed below State in Rows to show a two-level hierarchy."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            54,
+            55,
+            56
+          ],
+          "start_sec": 648,
+          "end_sec": 651,
+          "label": "10:48–10:51",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-648000-651000.webm"
+        }
+      ]
+    },
+    "outcome_0375f9f95947b3e2f72b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "with City as the row dimension"
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            63,
+            64
+          ],
+          "start_sec": 718,
+          "end_sec": 721,
+          "label": "11:58–12:01",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-718000-721000.webm"
+        }
+      ]
+    },
+    "outcome_049d7b76276babc466c0": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "State as a report filter, set to display all states."
+        },
+        {
+          "name": "Lesson11-PivotTables.ods",
+          "locator": "Lesson11-Data · D2:D4116",
+          "note": "The State column contains California, New York, and Texas."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            63,
+            64
+          ],
+          "start_sec": 718,
+          "end_sec": 721,
+          "label": "11:58–12:01",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-718000-721000.webm"
+        }
+      ]
+    },
+    "outcome_3fe5429d662feda6c3c1": {
+      "sources": [
+        {
+          "name": "Demonstration",
+          "note": "The presenter selects California and New York in the report filter."
+        },
+        {
+          "name": "Lesson11-PivotTables.ods",
+          "locator": "Lesson11-Data · C:D",
+          "note": "The California and New York transactions cover Buffalo, Los Angeles, New York City, San Diego, and San Francisco."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84
+          ],
+          "start_sec": 765.5,
+          "end_sec": 770,
+          "label": "12:45.5–12:50",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-765500-770000.webm"
+        }
+      ]
+    },
+    "outcome_dbe63bc1681477a2fbbd": {
+      "sources": [
+        {
+          "name": "Demonstration",
+          "note": "The copied report is pasted at I1 with the source column widths."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            88,
+            89,
+            90
+          ],
+          "start_sec": 802,
+          "end_sec": 805,
+          "label": "13:22–13:25",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-802000-805000.webm"
+        }
+      ]
+    },
+    "outcome_10ab23a597b5cb14bca6": {
+      "sources": [
+        {
+          "name": "Demonstration",
+          "note": "On the secondary pivot the presenter moves State out of Filters and places it above City in Rows."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            91,
+            92
+          ],
+          "start_sec": 811.5,
+          "end_sec": 816,
+          "label": "13:31.5–13:36",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-811500-816000.webm"
+        }
+      ]
+    },
+    "outcome_e2662dbe0fbd87db1e8a": {
+      "sources": [
+        {
+          "name": "Demonstration",
+          "note": "The presenter chooses State in Insert Slicers and inserts the slicer."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            97,
+            98,
+            99,
+            100
+          ],
+          "start_sec": 825.75,
+          "end_sec": 829,
+          "label": "13:45.75–13:49",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-825750-829000.webm"
+        }
+      ]
+    },
+    "outcome_13f414d9d071afc7480b": {
+      "sources": [
+        {
+          "name": "Demonstration",
+          "note": "The State slicer is beside the secondary report as the presenter uses its multi-select control."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            104,
+            105
+          ],
+          "start_sec": 872,
+          "end_sec": 875,
+          "label": "14:32–14:35",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-872000-875000.webm"
+        }
+      ]
+    },
+    "outcome_c2784f20c36ce1d8d9d9": {
+      "sources": [
+        {
+          "name": "Demonstration",
+          "note": "The presenter changes the slicer selection to California and New York."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            105,
+            106,
+            107,
+            108
+          ],
+          "start_sec": 874.75,
+          "end_sec": 878,
+          "label": "14:34.75–14:38",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-874750-878000.webm"
+        }
+      ]
+    },
+    "outcome_b6414f556659182f618a": {
+      "sources": [
+        {
+          "name": "Demonstration",
+          "note": "The filtered secondary report shows California, New York, and the resulting Grand Total."
+        },
+        {
+          "name": "Lesson11-PivotTables.ods",
+          "locator": "Lesson11-Data · State and Sales",
+          "note": "The California and New York sales sum to 769,001.3745, displayed as 769,001 at zero decimal places."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            108
+          ],
+          "start_sec": 876.5,
+          "end_sec": 880,
+          "label": "14:36.5–14:40",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-876500-880000.webm"
+        }
+      ]
+    },
+    "outcome_e253792ed46091771d0f": {
+      "sources": [
+        {
+          "name": "Demonstration",
+          "note": "The State slicer is removed from the worksheet."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            108,
+            109
+          ],
+          "start_sec": 938,
+          "end_sec": 942,
+          "label": "15:38–15:42",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-938000-942000.webm"
+        }
+      ]
+    },
+    "outcome_74b98b79c09c1a969ffe": {
+      "sources": [
+        {
+          "name": "Demonstration",
+          "note": "The secondary pivot cells are selected and cleared."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            110,
+            111
+          ],
+          "start_sec": 944,
+          "end_sec": 949,
+          "label": "15:44–15:49",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-944000-949000.webm"
+        }
+      ]
+    },
+    "outcome_a2ecfb7eaa1695ada96e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "State as a report filter, set to display all states."
+        },
+        {
+          "name": "Lesson11-PivotTables.ods",
+          "locator": "Lesson11-Data · D2:D4116",
+          "note": "The State column contains California, New York, and Texas."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            114,
+            115,
+            116,
+            117
+          ],
+          "start_sec": 957.25,
+          "end_sec": 961,
+          "label": "15:57.25–16:01",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-957250-961000.webm"
+        }
+      ]
+    },
+    "outcome_084d272ce2f7a0191091": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state."
+        },
+        {
+          "name": "Lesson11-PivotTables.ods",
+          "locator": "Lesson11-Data · City and State",
+          "note": "California records contain Los Angeles, San Diego, and San Francisco."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            126
+          ],
+          "start_sec": 986,
+          "end_sec": 991,
+          "label": "16:26–16:31",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-986000-991000.webm"
+        }
+      ]
+    },
+    "outcome_1dce2605e0c935aad415": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state."
+        },
+        {
+          "name": "Lesson11-PivotTables.ods",
+          "locator": "Lesson11-Data · City and State",
+          "note": "New York records contain Buffalo and New York City."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            128
+          ],
+          "start_sec": 991.75,
+          "end_sec": 993,
+          "label": "16:31.75–16:33",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-991750-993000.webm"
+        }
+      ]
+    },
+    "outcome_2c702b3cdd9046f9ff3c": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state."
+        },
+        {
+          "name": "Lesson11-PivotTables.ods",
+          "locator": "Lesson11-Data · City and State",
+          "note": "Texas records contain Dallas and Houston."
+        }
+      ],
+      "clips": [
+        {
+          "source_segment_ids": [
+            129,
+            130
+          ],
+          "start_sec": 993.25,
+          "end_sec": 996,
+          "label": "16:33.25–16:36",
+          "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-993250-996000.webm"
+        }
+      ]
+    }
+  }
+}

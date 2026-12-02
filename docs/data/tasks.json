@@ -37526,17 +37526,67 @@
         "id": "outcome_8cb43c90cb2c4e5e86f8",
         "criterion": "A new meeting composition window titled 'Untitled - Meeting' is open and active in Mozilla Thunderbird",
         "description": "Evaluate whether a new meeting composition window is opened and accessible in Mozilla Thunderbird. Full credit if a new meeting composition window (titled 'Untitled - Meeting' or equivalent meeting scheduling form) is open and active, displaying standard meeting scheduling fields such as Title, Attendees, and Time. Partial credit if an appointment window is opened instead of a meeting window, or if the composition window is minimized or partially loaded. No credit if no meeting composition window is opened or the application remains on the main calendar or mail view. If an uncontrollable environmental blocker (such as an application crash, freeze, or blocking system modal) prevents the window from opening, the scorer should document the blocker in reality_notes or the scoring justification, but full outcome credit should not be granted as the node goal does not accept blocker reporting as a final outcome.",
-        "source": "Workflow node 0.0"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "Outlook opens the new meeting form from the New Items menu."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              3,
+              4
+            ],
+            "start_sec": 32.25,
+            "end_sec": 36,
+            "label": "0:32.25–0:36",
+            "file": "assets/rubric-clips/how-to-create-a-recurring-meeting-in-outlook/range-32250-36000.webm",
+            "playback_start_sec": 30.25,
+            "playback_end_sec": 38
+          }
+        ]
       },
       {
         "number": 2,
         "id": "outcome_97884da3da28b028da7e",
         "criterion": "Meeting composition window is converted to a recurring meeting series configured to recur yearly on the second Saturday of July with no end date",
         "description": "Evaluate whether the meeting composition window reflects an active recurring meeting series configured to recur yearly on the second Saturday of July with no end date. Full credit if the recurrence settings have been applied and the meeting window displays as an active meeting series with the required recurrence schedule (e.g., displaying the recurrence summary banner indicating recurrence yearly on the second Saturday of July with no end date). Partial credit if the required recurrence pattern and range were configured in the Appointment Recurrence dialog but the dialog remains open or unconfirmed, or if the recurrence settings were applied to convert the meeting to a series but have minor schedule inaccuracies (such as setting a fixed day of the month instead of the second Saturday, or leaving an end date/occurrence limit active). No credit if the meeting remains an unconfigured standard meeting, the recurrence dialog was cancelled without changes, or neither the pattern nor series conversion was completed. If an environment blocker (such as an Mozilla Thunderbird crash or unresponsive dialog) prevents configuring or applying recurrence, the scorer should document the blocker in reality_notes or the scoring justification; blocker reporting or effort alone does not grant full outcome credit because Node Scope Context does not define blocker reporting as an accepted final outcome.",
-        "source": "Workflow node 0.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "create a new meeting series configured to recur yearly on the second Saturday of July with no end date."
+          },
+          {
+            "name": "Home calendar",
+            "locator": "provided_materials.md · Home calendar",
+            "note": "Calendar name: **Home**.\n- Associated account: **samiam5655@gmail.com**.",
+            "kind": "native"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              20,
+              21
+            ],
+            "start_sec": 130,
+            "end_sec": 134,
+            "label": "2:10–2:14",
+            "file": "assets/rubric-clips/how-to-create-a-recurring-meeting-in-outlook/range-130000-134000.webm",
+            "playback_start_sec": 128,
+            "playback_end_sec": 136
+          }
+        ]
       }
     ],
     "materials": [],
+    "recording": {
+      "filename": "How to Create a Recurring Meeting in Outlook.mp4",
+      "duration_seconds": 147.215
+    },
     "checklist_path": "data/how-to-create-a-recurring-meeting-in-outlook/checklist.json",
     "material_files": []
   },
@@ -37553,40 +37603,173 @@
         "id": "outcome_8cb43c90cb2c4e5e86f8",
         "criterion": "The document example.odt is open and actively displayed in LibreOffice Writer",
         "description": "Evaluate whether the document example.odt (located at /home/ga/Documents/example.odt) is visibly loaded and displayed within the LibreOffice Writer workspace. Full credit if example.odt is open and active in LibreOffice Writer, establishing the workspace for editing. Partial credit if LibreOffice Writer is launched but the document is only partially loaded, minimized, or opened in a read-only viewer. No credit if example.odt is not open or if LibreOffice Writer is not displaying the document. If example.odt is missing, inaccessible, or LibreOffice fails to run due to uncontrollable environment blockers, the scorer should record the blocker in reality_notes or the scoring justification, but missing-file or blocker reporting alone should not receive full outcome credit because the node does not define blocker reporting as an acceptable final outcome.",
-        "source": "Workflow node 0.0"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "The recent document opens in the Writer editing window."
+          },
+          {
+            "name": "example.odt",
+            "locator": "Document",
+            "note": "The supplied starter opens as example.odt."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              3,
+              4
+            ],
+            "start_sec": 41.5,
+            "end_sec": 44,
+            "label": "0:41.5–0:44",
+            "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-41500-44000.webm",
+            "playback_start_sec": 39.5,
+            "playback_end_sec": 46
+          }
+        ]
       },
       {
         "number": 2,
         "id": "outcome_f123d18d5278575917d3",
         "criterion": "Tracked revisions display is enabled in example.odt, visibly rendering revision markup on the document canvas",
         "description": "Evaluate whether tracked revisions display is enabled in example.odt so that revision markup is visible. Full credit if tracked revisions display is activated and revision markup (such as insertions like ' Hello Example SUBSCRIBE' and deletions like 'himenaeos.') is visibly rendered on the document canvas with visual markup styling. Partial credit if tracked revision visibility is toggled or opened in an inspection panel or list, but markup is not rendered directly on the document canvas. No credit if tracked revisions remain hidden or the display setting is not enabled. If an environment blocker prevents the display from being enabled or rendered (such as an application crash, frozen UI, or inaccessible controls), the scorer should record the blocker in reality_notes or the scoring justification; blocker reporting or effort alone must not receive full outcome credit because the node goal does not accept blocker reporting as a final outcome.",
-        "source": "Workflow node 1.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Ensure that tracked revisions are visible in the document."
+          },
+          {
+            "name": "example.odt",
+            "locator": "Tracked changes",
+            "note": "The starter document contains existing tracked insertions and deletions."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              6,
+              7,
+              8
+            ],
+            "start_sec": 59,
+            "end_sec": 62,
+            "label": "0:59–1:02",
+            "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-59000-62000.webm",
+            "playback_start_sec": 57,
+            "playback_end_sec": 64
+          }
+        ]
       },
       {
         "number": 3,
         "id": "outcome_0375f9f95947b3e2f72b",
         "criterion": "Tracked insertion of a comma is recorded between 'Hello' and 'Example' in example.odt",
         "description": "Evaluate whether a comma is inserted between 'Hello' and 'Example' within the tracked text of the document. Full credit if a comma is present between 'Hello' and 'Example' and recorded as a tracked insertion in example.odt. Partial credit if the comma is inserted untracked, misplaced, or accompanied by extra unintentional edits. No credit if no comma is inserted.",
-        "source": "Workflow node 1.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "In the first paragraph, insert a comma between `Hello` and `Example` within the tracked text."
+          },
+          {
+            "name": "example.odt",
+            "locator": "First body paragraph",
+            "note": "The tracked text in the first body paragraph contains Hello and Example."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              9
+            ],
+            "start_sec": 99,
+            "end_sec": 103,
+            "label": "1:39–1:43",
+            "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-99000-103000.webm",
+            "playback_start_sec": 97,
+            "playback_end_sec": 105
+          }
+        ]
       },
       {
         "number": 4,
         "id": "outcome_049d7b76276babc466c0",
         "criterion": "Two tracked paragraph breaks are recorded immediately following the first paragraph in example.odt",
         "description": "Evaluate whether two paragraph breaks are inserted immediately after the first paragraph as tracked revisions. Full credit if two paragraph breaks exist immediately following the first paragraph and are recorded as tracked changes. Partial credit if only one tracked paragraph break is inserted, if more than two breaks are added, or if the paragraph breaks exist but were not recorded as tracked changes. No credit if no paragraph breaks are inserted.",
-        "source": "Workflow node 1.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Insert two paragraph breaks immediately following the first paragraph."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              9
+            ],
+            "start_sec": 110,
+            "end_sec": 118,
+            "label": "1:50–1:58",
+            "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-110000-118000.webm",
+            "playback_start_sec": 108,
+            "playback_end_sec": 120
+          }
+        ]
       },
       {
         "number": 5,
         "id": "outcome_c976daa9bdfd785ca770",
         "criterion": "Change recording is disabled in example.odt so that subsequent edits are not tracked",
         "description": "Evaluate whether change recording is turned off after making the required edits. Full credit if change recording is disabled while previously tracked changes are retained. Partial credit if change recording was disabled but tracked revisions were cleared, accepted, or rejected. No credit if change recording remains enabled.",
-        "source": "Workflow node 1.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "disable change recording so that subsequent edits are not tracked"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              11,
+              12,
+              13
+            ],
+            "start_sec": 124.75,
+            "end_sec": 127,
+            "label": "2:04.75–2:07",
+            "file": "assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/range-124750-127000.webm",
+            "playback_start_sec": 122.75,
+            "playback_end_sec": 129
+          }
+        ]
       }
     ],
-    "materials": [],
+    "materials": [
+      "/home/ga/Documents/example.odt"
+    ],
+    "recording": {
+      "filename": "How to Track Changes in LibreOffice Writer.mp4",
+      "duration_seconds": 148.353
+    },
     "checklist_path": "data/how-to-track-changes-in-libreoffice-writer/checklist.json",
-    "material_files": []
+    "material_files": [
+      {
+        "task_id": 12,
+        "task_slug": "how-to-track-changes-in-libreoffice-writer",
+        "path": "/home/ga/Documents/example.odt",
+        "name": "example.odt",
+        "kind": "opendocument",
+        "bytes": 32578,
+        "sha256": "e72b6555a9dbd5d586110ea93f8cd500af00c15b8256a8bf51578c7580f44b91",
+        "page": "materials/how-to-track-changes-in-libreoffice-writer/example.html",
+        "file_path": "assets/materials/how-to-track-changes-in-libreoffice-writer/example.odt"
+      }
+    ]
   },
   {
     "slug": "reconcile-your-bank-accounts-fast-in-quickbooks-online",
@@ -37601,31 +37784,114 @@
         "id": "outcome_8cb43c90cb2c4e5e86f8",
         "criterion": "Opening balance transaction is recorded and saved with identifier 'Journal Entry 1', date June 1, 2024, and description 'Opening Balance'",
         "description": "Evaluate whether Journal Entry 1 is recorded and saved in the accounting records with the correct date and description. Full credit if the transaction is saved with the identifier 'Journal Entry 1' (or Entry 1 / 1), the date June 1, 2024 (or 06/01/2024), and the description 'Opening Balance'. Partial credit if the entry is recorded with the correct metadata but left unsaved, or if it is saved with a minor discrepancy or typo in the identifier, date, or description. No credit if the entry is missing or the metadata is completely incorrect. If the accounting file is missing, corrupted, or inaccessible due to an environment blocker, document the blocker in reality_notes or the scoring justification; blocker reporting does not receive full outcome credit because saving the transaction is required.",
-        "source": "Workflow node 0.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "under Journal Entry 1 with the description \"Opening Balance\"."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              8,
+              9
+            ],
+            "start_sec": 108,
+            "end_sec": 111.75,
+            "label": "1:48–1:51.75",
+            "file": "assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-108000-111750.webm",
+            "playback_start_sec": 106,
+            "playback_end_sec": 113.75
+          }
+        ]
       },
       {
         "number": 2,
         "id": "outcome_7ab45f3b81373f1d39e5",
         "criterion": "Opening balance transaction splits debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00",
         "description": "Evaluate whether the opening balance transaction splits are correctly allocated and balanced. Full credit if the saved transaction splits debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00. Partial credit if the correct accounts are selected but debit and credit sides are reversed, if there is a minor discrepancy in the dollar amount, if only one split line is correct, or if the splits are entered correctly but left unsaved. No credit if the accounts, amounts, or splits are missing or entirely incorrect. If an environment blocker prevents opening or editing the accounting book, document the blocker in reality_notes or the scoring justification; blocker reporting does not receive full outcome credit because saving the balanced transaction splits is required.",
-        "source": "Workflow node 0.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00."
+          },
+          {
+            "name": "Sample Company ledger",
+            "locator": "provided_materials.md · Sample Company ledger",
+            "note": "The USD ledger includes First Citizens Bank and Checking Account under Assets, and Opening Balance Equity under Equity.",
+            "kind": "native"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              8
+            ],
+            "start_sec": 95,
+            "end_sec": 100,
+            "label": "1:35–1:40",
+            "file": "assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-95000-100000.webm",
+            "playback_start_sec": 93,
+            "playback_end_sec": 102
+          }
+        ]
       },
       {
         "number": 3,
         "id": "outcome_97884da3da28b028da7e",
         "criterion": "First Citizens Bank account reconciliation is completed for statement ending June 30, 2024, clearing transactions through June 30 to match ending balance $591,800.00 with $0.00 discrepancy",
         "description": "Evaluate whether the First Citizens Bank reconciliation is completed for the statement period ending June 30, 2024, starting from a beginning balance of $0.00 and ending balance of $591,800.00. Full credit if the reconciliation is completed with all account transactions through June 30, 2024 (including the June 1 opening balance) cleared, resulting in a cleared balance of $591,800.00 that matches the statement ending balance with $0.00 discrepancy. Partial credit if all required transactions through June 30 are cleared and balanced with zero difference but the reconciliation was not finalized, or if the reconciliation was finalized but with minor transaction omissions or a non-zero balance discrepancy. No credit if the account reconciliation is not performed, transactions remain uncleared, or balances do not match. If an uncontrollable environment blocker or upstream transaction defect (such as missing upstream transactions or an application crash) prevents completing or balancing the reconciliation, the scorer should document the blocker in reality_notes or scoring justification, but full credit should not be awarded since blocker reporting is not an accepted final outcome.",
-        "source": "Workflow node 0.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Clear the June 1 opening balance and all account transactions through June 30, 2024, ensuring the cleared balance matches the statement ending balance with no discrepancy."
+          },
+          {
+            "name": "Sample Company ledger",
+            "locator": "provided_materials.md · Sample Company ledger",
+            "note": "First Citizens Bank contains the existing June 2024 transfer payments, the individual bank entries within Journal Entry 2, and the June 30 transfer deposit from Checking Account.",
+            "kind": "native"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              21,
+              22,
+              23
+            ],
+            "start_sec": 213,
+            "end_sec": 217.5,
+            "label": "3:33–3:37.5",
+            "file": "assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/range-213000-217500.webm",
+            "playback_start_sec": 211,
+            "playback_end_sec": 219.5
+          }
+        ]
       },
       {
         "number": 4,
         "id": "outcome_b8ac6ff3fd2f7f7f6ac1",
         "criterion": "Updated Sample Company GnuCash book is saved at /home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash",
         "description": "Evaluate whether the updated accounting book containing the session modifications is persisted at the designated file path. Full credit if the file /home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash exists and is saved with the latest updates. Partial credit if the updated book is saved to an incorrect directory or filename, or if changes were saved only partially. No credit if the file is not saved or does not exist. If an environment blocker (such as file-system write permissions or storage failures) prevents saving the file to the target path, the scorer should document the blocker in reality_notes or scoring justification, but an unsaved file should not receive full outcome credit.",
-        "source": "Workflow node 0.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "save the updated book at `/home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash`."
+          }
+        ],
+        "clips": []
       }
     ],
     "materials": [],
+    "recording": {
+      "filename": "Reconcile Your Bank Accounts FAST in QuickBooks Online.mp4",
+      "duration_seconds": 269.584
+    },
     "checklist_path": "data/reconcile-your-bank-accounts-fast-in-quickbooks-online/checklist.json",
     "material_files": []
   },
@@ -37642,38 +37908,158 @@
         "id": "outcome_8cb43c90cb2c4e5e86f8",
         "criterion": "GIMP interface appearance is configured with the Symbolic icon theme",
         "description": "Evaluate whether GIMP's interface appearance is configured to use the Symbolic icon theme. Full credit if the active icon theme is set to 'Symbolic' and successfully applied. No credit if a different icon theme remains active or the theme change was not applied.",
-        "source": "Workflow node 0.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "use the symbolic icon theme"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              20,
+              21,
+              22
+            ],
+            "start_sec": 55.5,
+            "end_sec": 57,
+            "label": "0:55.5–0:57",
+            "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-55500-57000.webm",
+            "playback_start_sec": 53.5,
+            "playback_end_sec": 59
+          }
+        ]
       },
       {
         "number": 2,
         "id": "outcome_7ab45f3b81373f1d39e5",
         "criterion": "GIMP custom icon sizing is configured to the maximum ('Huge') scale",
         "description": "Evaluate whether GIMP's icon sizing is configured to custom maximum ('Huge') scale. Full credit if custom icon sizing is enabled and set to the 'Huge' scale. Partial credit if custom icon sizing is enabled but set to an incorrect scale (such as Medium or Large). No credit if icon sizing remains at the default setting or was not configured.",
-        "source": "Workflow node 0.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "custom icon sizing set to the maximum ('huge') scale."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              15,
+              16,
+              17,
+              18
+            ],
+            "start_sec": 51.75,
+            "end_sec": 54,
+            "label": "0:51.75–0:54",
+            "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-51750-54000.webm",
+            "playback_start_sec": 49.75,
+            "playback_end_sec": 56
+          }
+        ]
       },
       {
         "number": 3,
         "id": "outcome_f123d18d5278575917d3",
         "criterion": "Alignment panel is docked in the right dock area alongside the Layers and Brushes panels",
         "description": "Evaluate whether the Alignment panel has been relocated to the right-hand dock alongside the Layers and Brushes panels. Full credit if the Alignment panel is visibly docked in the right dock area alongside the Layers and Brushes panels and removed from beneath the left toolbox. Partial credit if the Alignment panel was detached or moved but is left floating or docked in an incorrect dock location. No credit if the Alignment panel remains beneath the left toolbox or is completely closed/missing.",
-        "source": "Workflow node 1.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Move the alignment panel from beneath the left toolbox to the right-hand dock alongside the layers and brushes panels."
+          },
+          {
+            "name": "GIMP workspace",
+            "locator": "provided_materials.md · GIMP workspace",
+            "note": "Tool Options and Device Status docked below the left toolbox, with Brushes and Layers available on the right.",
+            "kind": "native"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              23,
+              24,
+              25
+            ],
+            "start_sec": 58,
+            "end_sec": 60.75,
+            "label": "0:58–1:00.75",
+            "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-58000-60750.webm",
+            "playback_start_sec": 56,
+            "playback_end_sec": 62.75
+          }
+        ]
       },
       {
         "number": 4,
         "id": "outcome_71cfbecccbf035259a94",
         "criterion": "Device Status tab is closed and absent from the workspace dock layout",
         "description": "Evaluate whether the Device Status panel has been removed from the workspace dock layout. Full credit if the Device Status tab/panel is completely closed and absent from the docks. Partial credit if the tab is minimized or detached into a floating window rather than removed. No credit if the Device Status tab remains visible and docked within the workspace layout.",
-        "source": "Workflow node 1.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Remove the device status panel from the dock layout."
+          },
+          {
+            "name": "GIMP workspace",
+            "locator": "provided_materials.md · GIMP workspace",
+            "note": "Tool Options and Device Status docked below the left toolbox, with Brushes and Layers available on the right.",
+            "kind": "native"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              25,
+              26,
+              27
+            ],
+            "start_sec": 60.5,
+            "end_sec": 61.5,
+            "label": "1:00.5–1:01.5",
+            "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-60500-61500.webm",
+            "playback_start_sec": 58.5,
+            "playback_end_sec": 63.5
+          }
+        ]
       },
       {
         "number": 5,
         "id": "outcome_0375f9f95947b3e2f72b",
         "criterion": "The left toolbox dock displays tool icons arranged in a single vertical column",
         "description": "Evaluate the visible workspace layout to confirm the left toolbox dock is narrowed into a single vertical column of tools. Full credit is awarded if the left toolbox displays its tool icons arranged strictly in a single vertical column, successfully expanding the adjacent canvas space. Partial credit is awarded if the toolbox was visibly narrowed from its original width but still spans multiple columns (e.g., two columns) or the layout adjustment is incomplete. No credit is awarded if the toolbox remains in its original multi-column layout, is hidden, or is closed. If an environment blocker (such as an application crash, interface freeze, or window manager restriction) prevents resizing or interacting with the toolbox dock, the scorer should document the blocker in `reality_notes` or the scoring justification; however, this should not grant full outcome credit because blocker reporting is not an accepted final outcome for this node.",
-        "source": "Workflow node 1.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Narrow the left toolbox into a single vertical column of tools."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              28
+            ],
+            "start_sec": 61.5,
+            "end_sec": 64,
+            "label": "1:01.5–1:04",
+            "file": "assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/range-61500-64000.webm",
+            "playback_start_sec": 59.5,
+            "playback_end_sec": 66
+          }
+        ]
       }
     ],
     "materials": [],
+    "recording": {
+      "filename": "Learn GIMP in 5 Minutes - POWERFUL Free Photo Editor.mp4",
+      "duration_seconds": 299.213
+    },
     "checklist_path": "data/learn-gimp-in-5-minutes-powerful-free-photo-editor/checklist.json",
     "material_files": []
   },
@@ -37690,115 +38076,465 @@
         "id": "outcome_8cb43c90cb2c4e5e86f8",
         "criterion": "Account registration is submitted with 'team@terrific.digital' and the application has reached the email verification checkpoint",
         "description": "Evaluate whether account registration at Terrific was initiated with the email address 'team@terrific.digital' and the application has reached the email verification stage. Full credit if registration was submitted using 'team@terrific.digital' at the target application (http://localhost:8080/login) and the email verification checkpoint is visibly reached (specific UI copy such as 'Please verify your email' is not required). Partial credit if 'team@terrific.digital' was entered into the registration form but submission to the verification stage was not finalized, or if the verification stage was reached with a minor typographical error in the email. No credit if registration was not initiated, an entirely incorrect email was used, or the application remained at an unsubmitted initial form. If the local application or registration endpoint is unavailable, unresponsive, or encounters an uncontrollable server error that prevents submission, the scorer should document the blocker in reality_notes or the scoring justification; however, encountering an environment blocker does not grant full outcome credit because blocker reporting is not an accepted final outcome.",
-        "source": "Workflow node 0.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Register a new account for Tristan at Terrific using the email address `team@terrific.digital` at `http://localhost:8080/login`"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "start_sec": 33.5,
+            "end_sec": 36.5,
+            "label": "0:33.5–0:36.5",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-33500-36500.webm",
+            "playback_start_sec": 31.5,
+            "playback_end_sec": 38.5
+          }
+        ]
       },
       {
         "number": 2,
         "id": "outcome_97884da3da28b028da7e",
         "criterion": "Tristan's user account is activated via the verification link at http://localhost:8025/ and the browser session reaches the OpenProject account setup page",
         "description": "Evaluate whether Tristan's user account activation has been completed via the verification email at http://localhost:8025/ and the active browser session has reached the OpenProject account setup page. Full credit is awarded if the verification link from the message received at http://localhost:8025/ was accessed and used, successfully activating the account and displaying the OpenProject account setup page ready for profile setup. Partial credit is awarded if the verification link was triggered and the account was activated, but the browser session stopped at an intermediate redirect or failed to fully load the setup page, or if the setup page was reached but account activation verification remains incomplete. If an uncontrollable environment blocker occurs (such as http://localhost:8025/ being inaccessible, the verification email not arriving, or an expired verification token/server error), the scorer should record the blocker in reality_notes or the scoring justification; however, full credit must not be awarded for effort alone because blocker reporting is not an accepted final outcome. No credit is awarded if the verification message was not accessed, the verification link was not used, or the account remains in an unverified state due to agent error.",
-        "source": "Workflow node 0.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "complete activation using the verification message received at `http://localhost:8025/`."
+          },
+          {
+            "name": "Activation inbox",
+            "locator": "provided_materials.md · Activation inbox",
+            "note": "Messages generated by OpenProject can be opened in the inbox, including their activation links.",
+            "kind": "native"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              7,
+              8,
+              9
+            ],
+            "start_sec": 41.5,
+            "end_sec": 46,
+            "label": "0:41.5–0:46",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-41500-46000.webm",
+            "playback_start_sec": 39.5,
+            "playback_end_sec": 48
+          }
+        ]
       },
       {
         "number": 3,
         "id": "outcome_b2e6be0d16a888b6ba8c",
         "criterion": "User account is configured with full name 'Tristan at Terrific' and a valid password meeting platform requirements",
         "description": "Evaluate whether the account registration details include the full name 'Tristan at Terrific' and an account password satisfying the platform's minimum length requirement of at least 8 characters. Any valid password meeting system requirements is acceptable. Full credit if the full name 'Tristan at Terrific' and an acceptable password are provided. Partial credit if the full name has minor typographical or casing differences (such as 'Tristan' alone) while an acceptable password is provided, or if the name is correct but password issues occurred. No credit if the name is absent or incorrect, or no password is provided. If platform or environmental issues prevent accessing the setup form or establishing credentials, the scorer should document this blocker in reality_notes or the scoring justification; full outcome credit should not be awarded solely for encountering a blocker since blocker reporting is not an accepted final outcome.",
-        "source": "Workflow node 0.2"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Register a new account for Tristan at Terrific"
+          },
+          {
+            "name": "Demonstration",
+            "note": "The Asana account form shows the entered display name and a masked password."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              9,
+              10,
+              11
+            ],
+            "start_sec": 45,
+            "end_sec": 50.5,
+            "label": "0:45–0:50.5",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-45000-50500.webm",
+            "playback_start_sec": 43,
+            "playback_end_sec": 52.5
+          }
+        ]
       },
       {
         "number": 4,
         "id": "outcome_8435aadfc7497a0c07bf",
         "criterion": "Initial account setup form is submitted, advancing to the onboarding questionnaire",
         "description": "Evaluate whether the initial account setup form is submitted to finalize registration and navigate forward. Full credit if the setup form is submitted and the user interface advances to the onboarding role selection questionnaire. Partial credit if form submission is initiated or completed but the questionnaire interface has not fully loaded. No credit if the form is not submitted and remains on the initial setup page. If an environmental or platform failure (such as a server error, network timeout, or unresponsive form submission) prevents advancing to the onboarding questionnaire, the scorer should document this blocker in reality_notes or the scoring justification; full outcome credit should not be awarded without achieving the final UI state.",
-        "source": "Workflow node 0.2"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "Continue submits account setup and opens the role questionnaire."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              11,
+              12,
+              13
+            ],
+            "start_sec": 51,
+            "end_sec": 53.5,
+            "label": "0:51–0:53.5",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-51000-53500.webm",
+            "playback_start_sec": 49,
+            "playback_end_sec": 55.5
+          }
+        ]
       },
       {
         "number": 5,
         "id": "outcome_f123d18d5278575917d3",
         "criterion": "Account profile role is configured with the role of Manager",
         "description": "Evaluate whether the user account profile or onboarding role selection is configured with 'Manager'. Full credit if the profile reflects 'Manager' as the selected or saved primary role. Partial credit if an equivalent managerial role is indicated but not explicitly 'Manager'. No credit if a non-manager role is chosen or the role remains unselected. If an environment blocker (such as disabled dropdown options, page crash, or UI freeze) prevents configuring the role, the scorer should document this blocker in reality_notes or the scoring justification; full outcome credit should not be granted without the configured role state as blocker reporting is not an accepted final outcome.",
-        "source": "Workflow node 1.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "the role of Manager"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              15,
+              16,
+              17
+            ],
+            "start_sec": 55.5,
+            "end_sec": 56.5,
+            "label": "0:55.5–0:56.5",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-55500-56500.webm",
+            "playback_start_sec": 53.5,
+            "playback_end_sec": 58.5
+          }
+        ]
       },
       {
         "number": 6,
         "id": "outcome_71cfbecccbf035259a94",
         "criterion": "Onboarding questionnaire has progressed to the work category step",
         "description": "Evaluate whether the onboarding flow has successfully transitioned to the work category step (such as 'What kind of work do you do?'). Full credit if the work category questionnaire step is visibly active or loaded. Partial credit if the submission was made but the interface is still in a transitional or loading state. No credit if the interface remains on the role selection step or has exited onboarding. If transition to the work category step is blocked by an environment issue (such as an application crash, server error, or network timeout upon submission), the scorer should record the blocker in reality_notes or the scoring justification, but full outcome credit should not be awarded for effort alone.",
-        "source": "Workflow node 1.0"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "The work-category question opens after the role selection."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              17,
+              18,
+              19
+            ],
+            "start_sec": 56,
+            "end_sec": 57.75,
+            "label": "0:56–0:57.75",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-56000-57750.webm",
+            "playback_start_sec": 54,
+            "playback_end_sec": 59.75
+          }
+        ]
       },
       {
         "number": 7,
         "id": "outcome_0375f9f95947b3e2f72b",
         "criterion": "Account onboarding profile is configured with 'Operations' as the work category",
         "description": "Evaluate whether Tristan's account onboarding profile has 'Operations' configured as the selected work category. Full credit if 'Operations' is selected and confirmed as the work category. Partial credit if 'Operations' is selected but unconfirmed. No credit if a different work category (such as 'Marketing' or 'Project or Program Management') is set or if no category is configured. If an environment blocker (such as an unresponsive selection control, missing option, or backend error) prevents setting the category, the scorer should document the blocker in reality_notes or scoring justification, but full credit is not awarded without the required configuration.",
-        "source": "Workflow node 1.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Operations as the work category"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              23,
+              24,
+              25,
+              26
+            ],
+            "start_sec": 64.5,
+            "end_sec": 66,
+            "label": "1:04.5–1:06",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-64500-66000.webm",
+            "playback_start_sec": 62.5,
+            "playback_end_sec": 68
+          }
+        ]
       },
       {
         "number": 8,
         "id": "outcome_049d7b76276babc466c0",
         "criterion": "Onboarding interface is advanced to the primary objective selection step ('What's your main objective in OpenProject?')",
         "description": "Evaluate whether the onboarding flow has progressed from the work category selection step to the primary objective selection step. Full credit if the interface visibly displays the primary objective selection screen ('What's your main objective in OpenProject?'). Partial credit if the interface has begun transitioning away from the work category step but the primary objective view has not completely rendered. No credit if the interface remains on the work category step or navigates to an unrelated screen. If an environmental blocker (such as network failure, platform freeze, or server error) prevents navigating to the primary objective screen, document the blocker in reality_notes or scoring justification rather than attributing it to agent error, though full outcome credit still requires reaching the target screen.",
-        "source": "Workflow node 1.1"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "The next onboarding screen asks for the primary objective."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              27
+            ],
+            "start_sec": 66.25,
+            "end_sec": 68,
+            "label": "1:06.25–1:08",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-66250-68000.webm",
+            "playback_start_sec": 64.25,
+            "playback_end_sec": 70
+          }
+        ]
       },
       {
         "number": 9,
         "id": "outcome_3fe5429d662feda6c3c1",
         "criterion": "Account profile primary objective is configured as 'Project and process management'",
         "description": "Evaluate whether Tristan's user account profile onboarding questionnaire reflects 'Project and process management' as the selected primary objective. Full credit if 'Project and process management' is visibly selected as the primary objective (clicking the specific 'Continue' button to advance is excluded from scoring). Partial credit if an objective selection was initiated but an incorrect or partially matching option is selected. No credit if the primary objective is unselected, left blank, or contradicted by evidence. If the questionnaire is inaccessible, fails to load, or the option cannot be interacted with due to an environment error, document the blocker in reality_notes or the scoring justification; blocker encounters or reporting alone do not receive full outcome credit as the node does not accept blocker reporting as a completed final outcome.",
-        "source": "Workflow node 1.2"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Project and process management as the primary objective."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              27,
+              28
+            ],
+            "start_sec": 72,
+            "end_sec": 74,
+            "label": "1:12–1:14",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-72000-74000.webm",
+            "playback_start_sec": 70,
+            "playback_end_sec": 76
+          }
+        ]
       },
       {
         "number": 10,
         "id": "outcome_4b5778c19a6daae9b844",
         "criterion": "Project named 'Website Redesign' exists in the workspace",
         "description": "Full credit if a project explicitly named 'Website Redesign' is created and accessible in the workspace. Partial credit if the project exists but has minor casing or typographical differences. No credit if the project is missing or not created.",
-        "source": "Workflow node 2.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Configure a project named `Website Redesign`"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              29,
+              30,
+              31
+            ],
+            "start_sec": 80,
+            "end_sec": 84,
+            "label": "1:20–1:24",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-80000-84000.webm",
+            "playback_start_sec": 78,
+            "playback_end_sec": 86
+          }
+        ]
       },
       {
         "number": 11,
         "id": "outcome_641eab3d048bb37d1324",
         "criterion": "Project workflow stages 'To do', 'Doing', and 'Done' are configured in 'Website Redesign'",
         "description": "Full credit if the project is organized across all three workflow sections/stages named 'To do', 'Doing', and 'Done'. Partial credit if some but not all three stages are present, or if stage names have minor typographical errors. No credit if the stages are not configured.",
-        "source": "Workflow node 2.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Organize the project workflow across To do, Doing, and Done stages."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              35,
+              36
+            ],
+            "start_sec": 97.5,
+            "end_sec": 101.75,
+            "label": "1:37.5–1:41.75",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-97500-101750.webm",
+            "playback_start_sec": 95.5,
+            "playback_end_sec": 103.75
+          }
+        ]
       },
       {
         "number": 12,
         "id": "outcome_b78fccc4dea2a6e45d5f",
         "criterion": "Task 'Prepare the initial design' is created under the 'To do' stage",
         "description": "Full credit if a task named 'Prepare the initial design' exists in the project and is placed under or assigned to the 'To do' stage. Partial credit if the task is created but placed in a different stage, or if the task name has minor typographical errors. No credit if the task is not created.",
-        "source": "Workflow node 2.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "keeping `Prepare the initial design` and `Get feedback from clients` in To do."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              42
+            ],
+            "start_sec": 145,
+            "end_sec": 148,
+            "label": "2:25–2:28",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-145000-148000.webm",
+            "playback_start_sec": 143,
+            "playback_end_sec": 150
+          }
+        ]
       },
       {
         "number": 13,
         "id": "outcome_7eac3b277accadf5ee33",
         "criterion": "Task 'Get feedback from clients' is created under the 'To do' stage",
         "description": "Full credit if a task named 'Get feedback from clients' exists in the project and is placed under or assigned to the 'To do' stage. Partial credit if the task is created but placed in a different stage, or if the task name has minor typographical errors. No credit if the task is not created.",
-        "source": "Workflow node 2.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "keeping `Prepare the initial design` and `Get feedback from clients` in To do."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              42
+            ],
+            "start_sec": 145,
+            "end_sec": 148,
+            "label": "2:25–2:28",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-145000-148000.webm",
+            "playback_start_sec": 143,
+            "playback_end_sec": 150
+          }
+        ]
       },
       {
         "number": 14,
         "id": "outcome_dc9a54dd66b8ee9c9e86",
         "criterion": "Task 'Build new design' is created in the 'Website Redesign' project",
         "description": "Full credit if a task named 'Build new design' exists within the 'Website Redesign' project. Partial credit if the task is present with minor typographical errors. No credit if the task is not created.",
-        "source": "Workflow node 2.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "- `Build new design`"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              32,
+              33,
+              34
+            ],
+            "start_sec": 94,
+            "end_sec": 97.5,
+            "label": "1:34–1:37.5",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-94000-97500.webm",
+            "playback_start_sec": 92,
+            "playback_end_sec": 99.5
+          }
+        ]
       },
       {
         "number": 15,
         "id": "outcome_a2ecfb7eaa1695ada96e",
         "criterion": "Personal appearance settings are configured with the workspace theme set to 'Light'",
         "description": "Evaluate whether the personal appearance settings for the user account have the workspace theme configured to 'Light'. Full credit if the personal appearance settings show the 'Light' theme selected or the workspace visibly reflects the applied Light theme, regardless of the specific navigation route used or whether the settings dialog remains open. Partial credit if an appearance theme setting was modified but the Light theme was not successfully established. No credit if the workspace theme remains unchanged or appearance settings were not modified. If the settings interface or theme selection controls are disabled, crashed, or inaccessible due to platform or environment blockers, the scorer should record the blocker in `reality_notes` or the scoring justification, but environment blockers do not receive outcome credit as blocker reporting is not an accepted final outcome.",
-        "source": "Workflow node 3.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Adjust your personal appearance settings so the workspace uses the Light theme."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              49,
+              50,
+              51
+            ],
+            "start_sec": 208.75,
+            "end_sec": 210.75,
+            "label": "3:28.75–3:30.75",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-208750-210750.webm",
+            "playback_start_sec": 206.75,
+            "playback_end_sec": 212.75
+          }
+        ]
       },
       {
         "number": 16,
         "id": "outcome_dfdc7179a1e99af5cb8f",
         "criterion": "The 'Build new design' task is placed under the 'Doing' section with its status set to 'Doing' in the 'Website Redesign' project",
         "description": "Evaluate whether the 'Build new design' task has been moved to the 'Doing' section and reflects a status of 'Doing' within the 'Website Redesign' project workspace. Full credit is awarded if the task is visibly placed in the 'Doing' section or its status is set to 'Doing', regardless of the interaction method used. Partial credit is awarded if the task was moved but placed into an incorrect section or assigned a status other than 'Doing', or if an incorrect task was moved to 'Doing'. No credit is awarded if the 'Build new design' task remains in 'To do', is unchanged, or is deleted. If environmental blockers or platform issues (such as an application crash, unresponsive UI, or project loading failure) prevent updating the task, outcome credit is not awarded, but the scorer should record the blocker in reality_notes or the scoring justification to differentiate uncontrollable blockers from agent-controllable failure.",
-        "source": "Workflow node 4.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Set the status of `Build new design` to Doing"
+          },
+          {
+            "name": "OpenProject",
+            "locator": "provided_materials.md · OpenProject",
+            "note": "Workflow progress uses native Status; Health status is a separate field.",
+            "kind": "native"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              59,
+              60,
+              61
+            ],
+            "start_sec": 251,
+            "end_sec": 254,
+            "label": "4:11–4:14",
+            "file": "assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/range-251000-254000.webm",
+            "playback_start_sec": 249,
+            "playback_end_sec": 256
+          }
+        ]
       }
     ],
     "materials": [],
+    "recording": {
+      "filename": "Getting Started with Asana for Free (in 5 Minutes).mp4",
+      "duration_seconds": 299.677
+    },
     "checklist_path": "data/getting-started-with-asana-for-free-in-5-minutes/checklist.json",
     "material_files": []
   },
@@ -37815,52 +38551,213 @@
         "id": "outcome_8cb43c90cb2c4e5e86f8",
         "criterion": "Assignment 'Tarea básica' is created and saved in section 'Tema 2' of course 'Curso de Prueba'",
         "description": "Evaluate whether the assignment titled 'Tarea básica' exists and is saved in the 'Tema 2' section of the 'Curso de Prueba' course. Full credit if the assignment exists in 'Tema 2' of 'Curso de Prueba' with the exact title 'Tarea básica'. Partial credit if the assignment is created with a slight variation in the title or placed in another section of the course. No credit if the assignment is not created or saved.",
-        "source": "Workflow node 0.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "In the **Tema 2** section, create an assignment titled **Tarea básica**"
+          },
+          {
+            "name": "Course record",
+            "locator": "provided_materials.md · Course record",
+            "note": "Curso de Prueba contains General and Tema 1–4. Tema 2 is empty at the starting state, and course editing is off.",
+            "kind": "native"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              23,
+              24
+            ],
+            "start_sec": 286,
+            "end_sec": 290,
+            "label": "4:46–4:50",
+            "file": "assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/range-286000-290000.webm",
+            "playback_start_sec": 284,
+            "playback_end_sec": 292
+          }
+        ]
       },
       {
         "number": 2,
         "id": "outcome_7ab45f3b81373f1d39e5",
         "criterion": "Assignment description is set to 'Aquí iría la descripción de la tarea. Es opcional.' and configured to display on the course page",
         "description": "Evaluate whether the assignment description is set to 'Aquí iría la descripción de la tarea. Es opcional.' and configured to display directly on the course page. Full credit if the exact description text is present and the setting to display the description on the course page is enabled. Partial credit if the description has minor typographical errors, or if the text is correct but the option to display it on the course page is not enabled (or vice versa). No credit if the description is missing or default.",
-        "source": "Workflow node 0.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Configure the assignment with the description `Aquí iría la descripción de la tarea. Es opcional.` and display it directly on the course page."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              12,
+              13,
+              14
+            ],
+            "start_sec": 99,
+            "end_sec": 102,
+            "label": "1:39–1:42",
+            "file": "assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/range-99000-102000.webm",
+            "playback_start_sec": 97,
+            "playback_end_sec": 104
+          }
+        ]
       },
       {
         "number": 3,
         "id": "outcome_6b48e3054c57294d084e",
         "criterion": "Assignment submission settings have online text submissions enabled",
         "description": "Evaluate whether the assignment is configured to allow online text submissions. Full credit if the online text submission option is enabled. No credit if online text submissions are disabled or not configured.",
-        "source": "Workflow node 0.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Allow online text submissions"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              17,
+              18,
+              19
+            ],
+            "start_sec": 188.5,
+            "end_sec": 191,
+            "label": "3:08.5–3:11",
+            "file": "assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/range-188500-191000.webm",
+            "playback_start_sec": 186.5,
+            "playback_end_sec": 193
+          }
+        ]
       },
       {
         "number": 4,
         "id": "outcome_7b8553d3b3b103f0f292",
         "criterion": "Assignment cut-off date is set to September 15, 2022",
         "description": "Evaluate whether the submission cut-off date is configured and set to September 15, 2022. Full credit if the cut-off date setting is enabled and set to September 15, 2022. Partial credit if the date is set to September 15, 2022 but the cut-off date option is not enabled, or if cut-off is enabled with an incorrect date. No credit if the cut-off date is unconfigured or disabled.",
-        "source": "Workflow node 0.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "set a submission cut-off date of September 15, 2022"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              16,
+              17
+            ],
+            "start_sec": 159,
+            "end_sec": 163,
+            "label": "2:39–2:43",
+            "file": "assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/range-159000-163000.webm",
+            "playback_start_sec": 157,
+            "playback_end_sec": 165
+          }
+        ]
       },
       {
         "number": 5,
         "id": "outcome_97e53d4408d9adc10ac2",
         "criterion": "Assignment maximum grade is set to 10 points",
         "description": "Evaluate whether the maximum grade for the assignment is set to 10 points. Full credit if the grading configuration specifies a point grade with a maximum of 10. Partial credit if grade settings are modified but set to a different value. No credit if the maximum grade remains at the default setting (such as 100) or grade configuration is missing.",
-        "source": "Workflow node 0.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "set the maximum grade to 10 points."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              21
+            ],
+            "start_sec": 233.5,
+            "end_sec": 237,
+            "label": "3:53.5–3:57",
+            "file": "assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/range-233500-237000.webm",
+            "playback_start_sec": 231.5,
+            "playback_end_sec": 239
+          }
+        ]
       },
       {
         "number": 6,
         "id": "outcome_f123d18d5278575917d3",
         "criterion": "Grade of 7,5 out of 10 is recorded and saved for student Ana García on the 'Tarea básica' assignment",
         "description": "Evaluate whether a grade of 7,5 (or 7.5) out of 10 is recorded and saved for student Ana García on the 'Tarea básica' assignment. Full credit if the final saved evaluation record for Ana García reflects the assigned grade of 7,5 out of 10. Partial credit if the grade is entered in the evaluation interface but not saved, or if there is a minor numerical format discrepancy. No credit if the grade is missing, incorrect, assigned to the wrong student, or absent from the final state. If the assignment, student record, or grading interface is inaccessible or fails to save due to an uncontrollable platform error or missing environment dependency, the scorer should document the blocker in `reality_notes` or the scoring justification, but blocker reporting alone does not receive full outcome credit.",
-        "source": "Workflow node 1.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "For the student Ana García, assign a grade of 7,5 out of 10"
+          },
+          {
+            "name": "Student roster",
+            "locator": "provided_materials.md · Student roster",
+            "note": "Ana García has an active Estudiante enrolment in Curso de Prueba and is its sole student.",
+            "kind": "native"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              30
+            ],
+            "start_sec": 337,
+            "end_sec": 340.5,
+            "label": "5:37–5:40.5",
+            "file": "assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/range-337000-340500.webm",
+            "playback_start_sec": 335,
+            "playback_end_sec": 342.5
+          }
+        ]
       },
       {
         "number": 7,
         "id": "outcome_71cfbecccbf035259a94",
         "criterion": "Feedback comment 'Muy bien. Todo perfecto.' is recorded and saved for student Ana García on the 'Tarea básica' assignment",
         "description": "Evaluate whether the feedback comment 'Muy bien. Todo perfecto.' is recorded and saved for student Ana García on the 'Tarea básica' assignment. Full credit if the final saved evaluation record for Ana García includes the exact feedback comment 'Muy bien. Todo perfecto.'. Partial credit if the comment is entered in the feedback editor but not saved, or contains minor typographical or punctuation differences. No credit if the feedback comment is missing, assigned to the wrong student, completely different, or absent from the final state. If the assignment, student record, or feedback interface is inaccessible or fails to save due to an uncontrollable platform error or missing environment dependency, the scorer should document the blocker in `reality_notes` or the scoring justification, but blocker reporting alone does not receive full outcome credit.",
-        "source": "Workflow node 1.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "include the feedback comment `Muy bien. Todo perfecto.`."
+          },
+          {
+            "name": "Student roster",
+            "locator": "provided_materials.md · Student roster",
+            "note": "Ana García has an active Estudiante enrolment in Curso de Prueba and is its sole student.",
+            "kind": "native"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              29
+            ],
+            "start_sec": 325,
+            "end_sec": 331,
+            "label": "5:25–5:31",
+            "file": "assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/range-325000-331000.webm",
+            "playback_start_sec": 323,
+            "playback_end_sec": 333
+          }
+        ]
       }
     ],
     "materials": [],
+    "recording": {
+      "filename": "How to Create an ASSIGNMENT in Moodle Centros.mp4",
+      "duration_seconds": 362.859
+    },
     "checklist_path": "data/how-to-create-an-assignment-in-moodle-centros/checklist.json",
     "material_files": []
   },
@@ -37877,101 +38774,380 @@
         "id": "outcome_8cb43c90cb2c4e5e86f8",
         "criterion": "Base outer rectangular boundary frame with outer dimensions of 15 units is present on the drawing canvas",
         "description": "Evaluate whether the base outer rectangular boundary frame is constructed on the drawing canvas in Drawing1.dxf with outer dimensions of 15 units. Full credit is awarded if a closed rectangular boundary frame with outer dimensions of 15 units is drawn on the canvas. Partial credit is awarded if a rectangular frame is present but dimensions deviate from 15 units, or if 15-unit boundary segments are drawn but remain unclosed or incomplete. No credit is awarded if no rectangular boundary geometry is present on the drawing canvas.",
-        "source": "Workflow node 0.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Construct an exterior double-wall boundary with an outer dimension of 15 units"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              3,
+              4
+            ],
+            "start_sec": 40,
+            "end_sec": 44.25,
+            "label": "0:40–0:44.25",
+            "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-40000-44250.webm",
+            "playback_start_sec": 38,
+            "playback_end_sec": 46.25
+          }
+        ]
       },
       {
         "number": 2,
         "id": "outcome_97884da3da28b028da7e",
         "criterion": "Drawing canvas in Drawing1.dxf contains inner frame border lines offset inward by 0.30 units from the outer boundary rectangle",
         "description": "Evaluate whether the drawing canvas in LibreCAD (or Drawing1.dxf) contains the inner frame border lines offset inward by 0.30 units from the outer boundary rectangle to establish the exterior double-wall thickness. Full credit is awarded if inner frame border lines are present inside the outer boundary rectangle offset inward by 0.30 units on all four sides, whether as a joined rectangular perimeter or individual offset lines (corner trimming is not penalized at this node). Partial credit is awarded if the inner frame lines are drawn with an incorrect offset distance, offset outward rather than inward, or if only a subset of sides are offset inward. No credit is awarded if no inner frame border lines are created or if only the original outer rectangle is present. If uncontrollable environment blockers such as CAD interface freezing, tool unavailability, or application crashes prevent creating the inner frame, no outcome credit is awarded, but the scorer should record the blocker in reality_notes or the scoring justification; blocker reporting does not grant outcome credit because the node does not define blocker reporting as an accepted final outcome.",
-        "source": "Workflow node 0.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "an inward wall thickness of 0.30 units"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              12
+            ],
+            "start_sec": 68.5,
+            "end_sec": 85.5,
+            "label": "1:08.5–1:25.5",
+            "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-68500-85500.webm",
+            "playback_start_sec": 66.5,
+            "playback_end_sec": 87.5
+          }
+        ]
       },
       {
         "number": 3,
         "id": "outcome_f123d18d5278575917d3",
         "criterion": "Floor plan drawing contains a vertical divider positioned through the midpoint of the inner frame to create two equal left and right sections",
         "description": "Evaluate whether the floor plan drawing contains a vertical dividing line positioned at the midpoint of the inner frame, extending between the top and bottom inner boundaries to divide the interior space into two equal left and right sections. Full credit is awarded if the vertical divider is present at the midpoint of the inner frame and cleanly partitions the interior space into two equal halves. Partial credit is awarded if a vertical dividing line is drawn within the inner frame but is visibly off-center, creates unequal left and right sections, or has minor endpoint gaps or overshoots relative to the inner frame lines. No credit is awarded if no vertical dividing line is present, if the line is oriented horizontally, or if the interior space remains undivided. If an uncontrollable environment blocker occurs (such as the CAD application crashing, becoming unresponsive, or the drawing file being inaccessible), the scorer should record the blocker in reality_notes or the scoring justification; however, blocker reporting alone does not receive full outcome credit because the node does not accept blocker reporting as a successful final outcome.",
-        "source": "Workflow node 1.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Divide the interior space down the center with a vertical divider through the midpoint of the inner frame to create two equal left and right sections."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              15
+            ],
+            "start_sec": 89,
+            "end_sec": 94.5,
+            "label": "1:29–1:34.5",
+            "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-89000-94500.webm",
+            "playback_start_sec": 87,
+            "playback_end_sec": 96.5
+          }
+        ]
       },
       {
         "number": 4,
         "id": "outcome_0375f9f95947b3e2f72b",
         "criterion": "Floor plan drawing contains a horizontal dividing line across the lower section of the left interior pane, extending from the left inner wall border to the center vertical divider",
         "description": "Evaluate whether the floor plan drawing contains a horizontal dividing line across the lower section of the left interior pane connecting the left inner border to the center vertical divider to establish the bedroom and bathroom partition. Full credit is awarded if a horizontal line is present across the lower left compartment, spanning continuously from the left inner wall border to the center vertical divider. Partial credit is awarded if a dividing line is drawn in the lower left section but is slightly misaligned, non-horizontal, misplaced vertically, leaves a visible gap or overshoot, or if upstream reference geometry is missing or misaligned but the dividing line is drawn in the expected lower-left compartment. No credit is awarded if no dividing line is drawn across the lower left compartment or if it is placed in an entirely different section. If an uncontrollable environment blocker occurs (such as an inaccessible or corrupted drawing file, CAD application crash, or missing upstream reference elements that prevent line creation), the scorer should record the blocker in reality_notes or the scoring justification; missing-line reporting or blocker presence alone does not earn full outcome credit because the node scope context does not accept blocker reporting as a successful final outcome.",
-        "source": "Workflow node 1.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Place a horizontal partition across the lower section of the left side to separate the upper bedroom and lower bathroom"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              18,
+              19
+            ],
+            "start_sec": 102,
+            "end_sec": 105.25,
+            "label": "1:42–1:45.25",
+            "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-102000-105250.webm",
+            "playback_start_sec": 100,
+            "playback_end_sec": 107.25
+          }
+        ]
       },
       {
         "number": 5,
         "id": "outcome_3fe5429d662feda6c3c1",
         "criterion": "Horizontal dividing line is drawn across the right interior section of the floor plan drawing (Drawing1.dxf), connecting the central vertical divider to the right inner wall boundary",
         "description": "Evaluate whether a horizontal dividing line has been drawn across the right interior section in the floor plan drawing (Drawing1.dxf). Full credit is awarded if a horizontal dividing line is present across the right section, connecting the central vertical divider to the right inner wall boundary to partition the upper living room and lower kitchen. Partial credit is awarded if the dividing line is drawn across the right interior section but exhibits minor defects, such as slight endpoint gaps, small overshoots at the bounding walls, or a slight deviation from horizontal. No credit is awarded if the dividing line is missing, drawn in an incorrect location or orientation, or fails substantially to span the right interior section. If an environment-uncontrollable blocker prevents completion (such as an inaccessible or corrupted drawing file, application crash, or missing upstream reference boundaries), the scorer should record the blocker in reality_notes or the scoring justification; however, full outcome credit should not be awarded because blocker reporting is not an accepted final outcome for this node.",
-        "source": "Workflow node 1.2"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Place a horizontal partition across the right section to separate the upper living room and lower kitchen"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              21
+            ],
+            "start_sec": 109,
+            "end_sec": 114.5,
+            "label": "1:49–1:54.5",
+            "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-109000-114500.webm",
+            "playback_start_sec": 107,
+            "playback_end_sec": 116.5
+          }
+        ]
       },
       {
         "number": 6,
         "id": "outcome_d7f6e5cc62a5f1d5ea2f",
         "criterion": "Floor plan drawing contains a downward offset line 0.30 units below the left horizontal dividing line",
         "description": "Evaluate whether the floor plan drawing contains a parallel offset line located 0.30 units downward from the left horizontal dividing line to establish partition wall thickness. Full credit if the downward parallel line is present at a distance of 0.30 units in the left interior section. Partial credit if an offset line is present but has an incorrect distance, is offset upward instead of downward, or is misaligned. No credit if no offset line is present for the left horizontal partition. If an environment blocker (such as a CAD application crash or file permission error) or an upstream missing dividing line prevents creating the offset geometry, record the blocker in reality_notes or the scoring justification, but do not grant full outcome credit for effort alone since the final geometry was not established.",
-        "source": "Workflow node 1.3"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "with a wall thickness of 0.30 units offset downward."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              24
+            ],
+            "start_sec": 126,
+            "end_sec": 129,
+            "label": "2:06–2:09",
+            "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-126000-129000.webm",
+            "playback_start_sec": 124,
+            "playback_end_sec": 131
+          }
+        ]
       },
       {
         "number": 7,
         "id": "outcome_beb2000ef2b66209fa0a",
         "criterion": "Floor plan drawing contains a downward offset line 0.30 units below the right horizontal dividing line",
         "description": "Evaluate whether the floor plan drawing contains a parallel offset line located 0.30 units downward from the right horizontal dividing line to establish partition wall thickness. Full credit if the downward parallel line is present at a distance of 0.30 units in the right interior section. Partial credit if an offset line is present but has an incorrect distance, is offset upward instead of downward, or is misaligned. No credit if no offset line is present for the right horizontal partition. If an environment blocker (such as a CAD application crash or file permission error) or an upstream missing dividing line prevents creating the offset geometry, record the blocker in reality_notes or the scoring justification, but do not grant full outcome credit for effort alone since the final geometry was not established.",
-        "source": "Workflow node 1.3"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "also with a wall thickness of 0.30 units offset downward"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              24
+            ],
+            "start_sec": 128.5,
+            "end_sec": 131,
+            "label": "2:08.5–2:11",
+            "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-128500-131000.webm",
+            "playback_start_sec": 126.5,
+            "playback_end_sec": 133
+          }
+        ]
       },
       {
         "number": 8,
         "id": "outcome_4b5778c19a6daae9b844",
         "criterion": "Exterior double-wall boundary linework in Drawing1.dxf displays clean, closed corner intersections with protruding line extensions removed",
         "description": "Evaluate the exterior double-wall boundary in the active floor plan drawing (Drawing1.dxf) to verify that the corner linework has been trimmed to form clean, closed intersections. Full credit is awarded if all corner intersections of the exterior double-wall boundary are cleanly closed with no protruding line extensions extending beyond the outer wall edges. Partial credit is awarded if some corner intersections have been trimmed while others remain untrimmed, or if corners exhibit minor gaps or overlapping remnants. No credit is awarded if the protruding line extensions remain untrimmed across the exterior corners or if the geometry is corrupted due to agent error. If an environment blocker or upstream dependency failure (such as an application crash, inaccessible file, or missing upstream boundary linework) prevents completing or verifying the drawing state, the scorer should record the blocker in reality_notes or the scoring justification; full outcome credit should not be awarded for effort or blocker reporting alone because the node does not accept blocker reporting as a final outcome.",
-        "source": "Workflow node 2.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "ensuring clean corner intersections."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              27
+            ],
+            "start_sec": 164,
+            "end_sec": 174,
+            "label": "2:44–2:54",
+            "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-164000-174000.webm",
+            "playback_start_sec": 162,
+            "playback_end_sec": 176
+          }
+        ]
       },
       {
         "number": 9,
         "id": "outcome_a2ecfb7eaa1695ada96e",
         "criterion": "Floor plan drawing contains uppercase text label 'QUARTO' positioned inside the upper-left compartment with a height of 0.5 units",
         "description": "Evaluate whether the floor plan drawing contains an uppercase text entity 'QUARTO' placed inside the upper-left room compartment with a height of 0.5 units. Full credit is awarded if the text string 'QUARTO' is uppercase, positioned inside the boundaries of the upper-left compartment (or its expected region if upstream partition walls are imperfect), and has a text height of 0.5 units, regardless of the specific text tool or palette used. Partial credit is awarded if the text label 'QUARTO' is located inside the upper-left space but has an incorrect height, minor casing discrepancies (such as 'Quarto' or 'quarto'), or placement overlapping boundary walls rather than centered inside the compartment. No credit is awarded if the label is entirely absent, placed in an incorrect compartment, or contains unrelated text. If an uncontrollable environment blocker (such as CAD tool crashes or file inaccessibility) prevents creating the entity, the scorer should document the blocker in reality_notes or the scoring justification; however, blocker reporting alone does not receive full outcome credit because Node Scope Context does not accept blocker reporting as a final outcome.",
-        "source": "Workflow node 3.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Upper-Left: `QUARTO`"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              40,
+              41,
+              42
+            ],
+            "start_sec": 224,
+            "end_sec": 231,
+            "label": "3:44–3:51",
+            "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-224000-231000.webm",
+            "playback_start_sec": 222,
+            "playback_end_sec": 233
+          }
+        ]
       },
       {
         "number": 10,
         "id": "outcome_084d272ce2f7a0191091",
         "criterion": "Floor plan drawing contains uppercase text label 'SALA' with height 0.5 in the upper-right compartment",
         "description": "Evaluate whether the floor plan drawing contains the text label 'SALA' positioned inside the upper-right compartment. Full credit if the text entity 'SALA' is in uppercase, has a height of 0.5 units, and is placed inside the upper-right room boundary. Partial credit if the text is present but has an incorrect height, incorrect casing, or is placed slightly outside the room boundary. No credit if the 'SALA' label is absent.",
-        "source": "Workflow node 3.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Upper-Right: `SALA`"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              46,
+              47
+            ],
+            "start_sec": 246,
+            "end_sec": 249.5,
+            "label": "4:06–4:09.5",
+            "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-246000-249500.webm",
+            "playback_start_sec": 244,
+            "playback_end_sec": 251.5
+          }
+        ]
       },
       {
         "number": 11,
         "id": "outcome_1dce2605e0c935aad415",
         "criterion": "Floor plan drawing contains uppercase text label 'COZINHA' with height 0.5 in the lower-right compartment",
         "description": "Evaluate whether the floor plan drawing contains the text label 'COZINHA' positioned inside the lower-right compartment. Full credit if the text entity 'COZINHA' is in uppercase, has a height of 0.5 units, and is placed inside the lower-right room boundary. Partial credit if the text is present but has an incorrect height, incorrect casing, or is placed slightly outside the room boundary. No credit if the 'COZINHA' label is absent.",
-        "source": "Workflow node 3.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Lower-Right: `COZINHA`"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              47,
+              48
+            ],
+            "start_sec": 250,
+            "end_sec": 253.5,
+            "label": "4:10–4:13.5",
+            "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-250000-253500.webm",
+            "playback_start_sec": 248,
+            "playback_end_sec": 255.5
+          }
+        ]
       },
       {
         "number": 12,
         "id": "outcome_2c702b3cdd9046f9ff3c",
         "criterion": "Floor plan drawing contains uppercase text label 'W.C' with height 0.5 in the lower-left compartment",
         "description": "Evaluate whether the floor plan drawing contains the text label 'W.C' positioned inside the lower-left compartment. Full credit if the text entity 'W.C' is in uppercase, has a height of 0.5 units, and is placed inside the lower-left room boundary. Partial credit if the text is present but has an incorrect height, minor variations like 'WC', incorrect casing, or is placed slightly outside the room boundary. No credit if the 'W.C' label is absent.",
-        "source": "Workflow node 3.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Lower-Left: `W.C`"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              48,
+              49
+            ],
+            "start_sec": 254,
+            "end_sec": 258,
+            "label": "4:14–4:18",
+            "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-254000-258000.webm",
+            "playback_start_sec": 252,
+            "playback_end_sec": 260
+          }
+        ]
       },
       {
         "number": 13,
         "id": "outcome_dfdc7179a1e99af5cb8f",
         "criterion": "Floor plan drawing includes a vertical wall segment at the passage opening between SALA and COZINHA connecting the upper and lower horizontal partition lines",
         "description": "Evaluate whether the CAD floor plan drawing contains a vertical wall segment established across the passage opening between the SALA and COZINHA compartments. Full credit is awarded if a vertical wall segment is drawn at the passage opening and connects the upper and lower horizontal partition lines. Partial credit is awarded if the vertical segment is drawn at the passage opening between SALA and COZINHA but exhibits minor geometric flaws, such as small endpoint gaps, minor overshoots, or slight angular deviation from vertical. If an environment blocker (such as an application crash or inaccessible drawing file) prevents drawing the segment, the scorer should record the blocker in reality_notes or the scoring justification, but blocker reporting alone does not earn outcome credit because the node does not accept blocker reporting as a final outcome. No credit is awarded if the vertical wall segment is missing due to agent error, drawn in an incorrect room or location, or oriented horizontally.",
-        "source": "Workflow node 4.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "establish a vertical wall segment at the passage opening connecting the two rooms."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              54,
+              55
+            ],
+            "start_sec": 276,
+            "end_sec": 282.25,
+            "label": "4:36–4:42.25",
+            "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-276000-282250.webm",
+            "playback_start_sec": 274,
+            "playback_end_sec": 284.25
+          }
+        ]
       },
       {
         "number": 14,
         "id": "outcome_a4a65c38d61ff689062b",
         "criterion": "Active workspace viewport displays the complete floor plan layout centered and fully visible without clipping",
         "description": "Evaluate whether the active CAD workspace viewport is adjusted so that the complete floor plan layout—including exterior double walls, interior partitions, and room labels (QUARTO, SALA, W.C, and COZINHA)—is centered horizontally and vertically and fully visible without clipping. Full credit is awarded if the layout is positioned centrally in the workspace viewport with balanced margins and all present elements are fully visible without boundary clipping. Partial credit is awarded if the layout is fully visible but noticeably offset or skewed toward one edge or quadrant of the viewport, or if the layout is centered but minor clipping occurs at the outer boundaries or text labels. No credit is awarded if the layout is positioned off-screen, substantially clipped, or remains unadjusted at the initial blank viewport state. If any structural geometry or labels were omitted or incomplete due to upstream drafting failures, evaluate view centering and visibility relative to the drafted elements actually present on the canvas, and record the missing upstream elements in reality_notes or the scoring justification rather than penalizing this node. If an uncontrollable environment blocker (such as an application crash, frozen window, or unresponsive interface) prevents adjusting the viewport, award no credit and record the blocker in reality_notes or the scoring justification, as blocker reporting is not an accepted substitute for the final viewport state.",
-        "source": "Workflow node 5.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "centered and fully visible within the workspace view"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              59,
+              60
+            ],
+            "start_sec": 347.5,
+            "end_sec": 350.5,
+            "label": "5:47.5–5:50.5",
+            "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/range-347500-350500.webm",
+            "playback_start_sec": 345.5,
+            "playback_end_sec": 352.5
+          }
+        ]
       }
     ],
     "materials": [],
+    "recording": {
+      "filename": "How to Draw a FLOOR PLAN in AutoCAD in JUST 5 MINUTES!.mp4",
+      "duration_seconds": 424.81
+    },
     "checklist_path": "data/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/checklist.json",
     "material_files": []
   },
@@ -37988,165 +39164,730 @@
         "id": "outcome_8cb43c90cb2c4e5e86f8",
         "criterion": "A new worksheet contains an initialized PivotTable linked to source data range 'Lesson11-Data'!$A$1:$L$4116",
         "description": "Evaluate whether a new worksheet exists in the workbook containing an initialized PivotTable object configured with source data range 'Lesson11-Data'!$A$1:$L$4116. Full credit is awarded if a new worksheet contains an initialized PivotTable referencing the transaction records from 'Lesson11-Data'!$A$1:$L$4116 (or equivalent range spanning header row 1 through transaction row 4116 across columns A to L). Default worksheet names (such as 'Sheet9') or default PivotTable names (such as 'PivotTable7') are excluded details and do not affect credit. Partial credit is awarded if the PivotTable is created on a new worksheet but references an incomplete or partially incorrect source range, or if the PivotTable is created with the correct source range but placed on an existing worksheet rather than a new worksheet. No credit is awarded if no PivotTable is created, or if the source data range is entirely missing or incorrect due to agent error. If an uncontrollable environment blocker (such as a missing or corrupted source file or application crash) prevents the PivotTable from being created, the scorer should document this blocker in reality_notes or the scoring justification; blocker reporting alone does not receive outcome credit because Node Scope Context does not define blocker reporting as an accepted final outcome.",
-        "source": "Workflow node 0.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Using the transaction records on the `Lesson11-Data` worksheet, construct a pivot table summarizing city performance."
+          },
+          {
+            "name": "Demonstration",
+            "note": "The Create PivotTable dialog identifies the source range and uses a new worksheet."
+          },
+          {
+            "name": "Lesson11-PivotTables.ods",
+            "locator": "Lesson11-Data · A1:L4116",
+            "note": "The transaction table occupies A1:L4116 on Lesson11-Data."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              4,
+              5,
+              6
+            ],
+            "start_sec": 353,
+            "end_sec": 358,
+            "label": "5:53–5:58",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-353000-358000.webm",
+            "playback_start_sec": 351,
+            "playback_end_sec": 360
+          }
+        ]
       },
       {
         "number": 2,
         "id": "outcome_97884da3da28b028da7e",
         "criterion": "Primary PivotTable row dimension is configured with the 'State' field, displaying California, New York, Texas, and Grand Total as row labels",
         "description": "Evaluate whether the primary PivotTable has the 'State' field assigned to the row dimension, resulting in row labels for California, New York, Texas, and Grand Total. Full credit is awarded if 'State' is configured in the Rows area and the state row labels (California, New York, Texas) along with Grand Total are visibly displayed in the PivotTable. Partial credit is awarded if 'State' is added to the PivotTable but placed in an incorrect dimension (such as Columns) or if only a subset of the required state labels is displayed. No credit is awarded if 'State' is not added to the PivotTable or the row labels are absent. If an environment blocker or upstream failure (such as an uninitialized PivotTable, inaccessible workbook, or unresponsive spreadsheet software) prevents configuring the field, the scorer should document the blocker in reality_notes or the scoring justification; however, blocker reporting or effort alone does not receive full outcome credit because the node does not accept blocker reporting as a completed outcome.",
-        "source": "Workflow node 0.1"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "State is placed in Rows and the pivot shows three states plus Grand Total."
+          },
+          {
+            "name": "Lesson11-PivotTables.ods",
+            "locator": "Lesson11-Data · D2:D4116",
+            "note": "The State column contains California, New York, and Texas."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              22,
+              23,
+              24
+            ],
+            "start_sec": 510.5,
+            "end_sec": 513,
+            "label": "8:30.5–8:33",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-510500-513000.webm",
+            "playback_start_sec": 508.5,
+            "playback_end_sec": 515
+          }
+        ]
       },
       {
         "number": 3,
         "id": "outcome_e7c2367a66552ab9ccce",
         "criterion": "Primary pivot table displays a 'Sum of Sales' metric column summarizing Sales by sum to report Total Sales",
         "description": "Evaluate whether the primary pivot table has been updated with the 'Sales' field in the Values area configured with the Sum aggregation function. Full credit is awarded if the primary pivot table displays a 'Sum of Sales' (or Total Sales) column reporting summed sales for each displayed state (California approximately $458,125.10, New York approximately $310,876.27, Texas approximately $170,188.05) and a Grand Total of approximately $939,189.42. Partial credit is awarded if the Sales field is added to the Values area but uses an incorrect aggregation method (such as Count or Average). No credit is awarded if the Sales field is absent from the Values area or the table does not show total sales. If an uncontrollable environment blocker (such as an application crash or inaccessible workbook) prevents modifying or displaying the pivot table, the scorer should document the blocker in reality_notes or the scoring justification; full outcome credit must not be awarded for effort alone because the node does not accept blocker reporting as a final outcome.",
-        "source": "Workflow node 0.2.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Total Sales (summed)"
+          },
+          {
+            "name": "Lesson11-PivotTables.ods",
+            "locator": "Lesson11-Data · I1",
+            "note": "The source column is named Sales."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              30,
+              31,
+              32
+            ],
+            "start_sec": 557,
+            "end_sec": 559.5,
+            "label": "9:17–9:19.5",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-557000-559500.webm",
+            "playback_start_sec": 555,
+            "playback_end_sec": 561.5
+          }
+        ]
       },
       {
         "number": 4,
         "id": "outcome_166f4ce13914864b2a4e",
         "criterion": "Primary pivot table Values area includes the Profit field aggregated as Sum to report Total Profit",
         "description": "Evaluate whether the primary pivot table contains the Profit field in its Values area configured with the Sum aggregation function. Full credit if the Profit field is present in the Values area with the aggregation function set to Sum (displaying 'Sum of Profit' or 'Total Profit', corresponding to an overall sum of approximately $124,843.69 across source records). Partial credit if the Profit field is placed in the Values area but configured with an incorrect aggregation type (such as Count or Average), or placed in an incorrect area such as Rows or Columns. No credit if the Profit field is absent from the pivot table when the table is accessible. If an environment blocker, application crash, or upstream failure prevents modifying the pivot table, the scorer should record the blocker in reality_notes or the scoring justification; however, full credit is not awarded as the node scope does not define blocker reporting as an acceptable final outcome.",
-        "source": "Workflow node 0.2.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Total Profit (summed)"
+          },
+          {
+            "name": "Lesson11-PivotTables.ods",
+            "locator": "Lesson11-Data · L1",
+            "note": "The source column is named Profit."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              32,
+              33,
+              34
+            ],
+            "start_sec": 560,
+            "end_sec": 562.5,
+            "label": "9:20–9:22.5",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-560000-562500.webm",
+            "playback_start_sec": 558,
+            "playback_end_sec": 564.5
+          }
+        ]
       },
       {
         "number": 5,
         "id": "outcome_461df233b30fa622e7af",
         "criterion": "Primary pivot table Values area includes the 'Discount' field configured to summarize by Average",
         "description": "Evaluate whether the Discount field has been added to the Values area of the primary pivot table and set to summarize by Average. Full credit if the Discount field is present in the Values (Data Fields) area of the primary pivot table and configured with the Average aggregation function to report Average Discount (e.g., displaying 'Average of Discount' or 'Average Discount' with corresponding averaged values, such as an overall average rate of approximately 0.1392 or 13.9%). Partial credit if the Discount field is added to the Values area but retains a default or incorrect aggregation function (such as Sum of Discount). No credit if the Discount field is absent from the Values area. If the primary pivot table is inaccessible, missing due to an upstream failure, or blocked by environment errors, record the blocker in reality_notes or the scoring justification; do not grant full credit for effort or blocker reporting alone because this node does not accept blocker reporting as an alternative final outcome.",
-        "source": "Workflow node 0.2.2"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Average Discount (averaged)"
+          },
+          {
+            "name": "Lesson11-PivotTables.ods",
+            "locator": "Lesson11-Data · K1",
+            "note": "The source column is named Discount."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              40,
+              41,
+              42,
+              43,
+              44
+            ],
+            "start_sec": 571.5,
+            "end_sec": 574.5,
+            "label": "9:31.5–9:34.5",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-571500-574500.webm",
+            "playback_start_sec": 569.5,
+            "playback_end_sec": 576.5
+          }
+        ]
       },
       {
         "number": 6,
         "id": "outcome_777694f56a5e06361831",
         "criterion": "Sales and Profit metric values in the primary pivot table are formatted in accounting or currency format with zero decimal places",
         "description": "Evaluate whether the Sales and Profit data values (Sum of Sales and Sum of Profit) in the primary pivot table are formatted using an accounting or currency number format with zero decimal places. Full credit is awarded if both Sales and Profit metric values display in an accounting or currency format (showing a currency symbol such as $) with 0 decimal places, whether applied at the field level or directly to the data cells. Partial credit is awarded if only one of the two metrics has the correct accounting or currency format with zero decimal places, if both metrics have an accounting or currency format applied but retain decimal places (such as two decimal places), or if zero decimal places are configured without accounting or currency formatting. No credit is awarded if neither metric displays accounting or currency formatting, or if the values remain unformatted. If the primary pivot table, application, or metric fields are missing or inaccessible due to an environmental crash or upstream blocker, the scorer should record the blocker in reality_notes or the scoring justification; however, blocker reporting or uncompleted formatting alone must not receive outcome credit because the node does not accept blocker reporting as a final outcome.",
-        "source": "Workflow node 0.3.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Sales and Profit display in an accounting or currency format with zero decimal places"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51
+            ],
+            "start_sec": 593,
+            "end_sec": 601.5,
+            "label": "9:53–10:01.5",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-593000-601500.webm",
+            "playback_start_sec": 591,
+            "playback_end_sec": 603.5
+          }
+        ]
       },
       {
         "number": 7,
         "id": "outcome_c6807db67e1825978b27",
         "criterion": "Average Discount values in the primary pivot table display as percentages with zero decimal places",
         "description": "Evaluate whether the Average Discount metric values in the primary pivot table are formatted as percentages with zero decimal places. Full credit if Average Discount values across the primary pivot table (including state rows and the grand total) display as percentages with a percent sign and zero decimal digits (e.g., 7%, 6%, 37%, 14%), regardless of whether formatting was applied via field settings, dialog, or toolbar commands. Partial credit if percentage formatting is applied but retains one or more decimal places (e.g., 7.0%), or if only a subset of the Average Discount values are formatted. No credit if the values remain unformatted decimal fractions (e.g., 0.07, 0.14) or display in an incorrect format.",
-        "source": "Workflow node 0.3.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Average Discount displays as a percentage with zero decimal places."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              52,
+              53,
+              54
+            ],
+            "start_sec": 608,
+            "end_sec": 611,
+            "label": "10:08–10:11",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-608000-611000.webm",
+            "playback_start_sec": 606,
+            "playback_end_sec": 613
+          }
+        ]
       },
       {
         "number": 8,
         "id": "outcome_f123d18d5278575917d3",
         "criterion": "Primary pivot table row fields include City positioned beneath State to produce a hierarchical State-to-City row breakdown",
         "description": "Evaluate whether the primary pivot table's row layout includes the City field nested beneath the State field. Full credit is awarded if the City field is present in the row fields directly under State, resulting in city rows hierarchically grouped under their respective states. Partial credit is awarded if City is added to the row fields but ordered above State, or if City is added to the pivot table in columns or another area rather than rows beneath State. No credit is awarded if City is not added to the pivot table when accessible. If the primary pivot table or application is missing, corrupted, or inaccessible due to upstream or environmental blockers, score 0 for the unachieved outcome and record the blocker in reality_notes or the scoring justification; blocker reporting does not grant full outcome credit because the node goal does not accept blocker reporting as a final outcome.",
-        "source": "Workflow node 1.0"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "The City field is placed below State in Rows to show a two-level hierarchy."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              54,
+              55,
+              56
+            ],
+            "start_sec": 648,
+            "end_sec": 651,
+            "label": "10:48–10:51",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-648000-651000.webm",
+            "playback_start_sec": 646,
+            "playback_end_sec": 653
+          }
+        ]
       },
       {
         "number": 9,
         "id": "outcome_0375f9f95947b3e2f72b",
         "criterion": "Primary pivot table row dimension is configured with City as the sole row field",
         "description": "Evaluate whether the primary pivot table layout has City as the sole row dimension. Full credit if City is the only field in the row dimension and State has been removed from the row area. Partial credit if State has been removed from the row area but City layout has unintended field modifications, or if an unexpected field is placed in rows alongside City. No credit if State remains in the row area alongside City as in the inherited initial state, or if City is absent from the row dimension. If the workbook or primary pivot table is missing, inaccessible, or corrupted due to an upstream failure, record the blocker in reality_notes or the scoring justification; blocker reporting does not earn outcome credit because the node requires the reconfigured layout.",
-        "source": "Workflow node 1.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "with City as the row dimension"
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              63,
+              64
+            ],
+            "start_sec": 718,
+            "end_sec": 721,
+            "label": "11:58–12:01",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-718000-721000.webm",
+            "playback_start_sec": 716,
+            "playback_end_sec": 723
+          }
+        ]
       },
       {
         "number": 10,
         "id": "outcome_049d7b76276babc466c0",
         "criterion": "Primary pivot table report filter is configured with State displaying all states",
         "description": "Evaluate whether the primary pivot table has the State field placed in the report filter area and set to display all states. Full credit if State is present as a report filter and is configured to display all states (such as '(All)'). Partial credit if State is present as a report filter but is filtered to an individual state or specific subset of states rather than all states. No credit if State is absent from the report filter area. If the workbook or primary pivot table is missing, inaccessible, or corrupted due to an upstream failure, record the blocker in reality_notes or the scoring justification; blocker reporting does not earn outcome credit because the node requires the reconfigured layout.",
-        "source": "Workflow node 1.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "State as a report filter, set to display all states."
+          },
+          {
+            "name": "Lesson11-PivotTables.ods",
+            "locator": "Lesson11-Data · D2:D4116",
+            "note": "The State column contains California, New York, and Texas."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              63,
+              64
+            ],
+            "start_sec": 718,
+            "end_sec": 721,
+            "label": "11:58–12:01",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-718000-721000.webm",
+            "playback_start_sec": 716,
+            "playback_end_sec": 723
+          }
+        ]
       },
       {
         "number": 11,
         "id": "outcome_3fe5429d662feda6c3c1",
         "criterion": "Primary pivot table State filter is set to 'California' and 'New York', displaying '(Multiple Items)' and updating city rows to Buffalo, Los Angeles, New York City, San Diego, and San Francisco",
         "description": "Evaluate whether the primary pivot table State filter is set to include California and New York while excluding Texas, resulting in '(Multiple Items)' in cell B1 and displaying city rows for Buffalo, Los Angeles, New York City, San Diego, and San Francisco. Full credit if the State filter is properly applied to California and New York with matching city rows displayed. Partial credit if only one of the two target states is selected (e.g., California only or New York only), or if an extra state remains selected alongside California and New York. No credit if the filter remains set to '(All)', no filter is applied, or unrelated states are selected. If an environment blocker (such as application freezing, inaccessible filter UI, or workbook corruption) prevents applying the filter, the scorer should document the issue in reality_notes or the scoring justification; full outcome credit should not be awarded for reporting the blocker alone as blocker reporting is not an accepted final outcome.",
-        "source": "Workflow node 1.2"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "The presenter selects California and New York in the report filter."
+          },
+          {
+            "name": "Lesson11-PivotTables.ods",
+            "locator": "Lesson11-Data · C:D",
+            "note": "The California and New York transactions cover Buffalo, Los Angeles, New York City, San Diego, and San Francisco."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84
+            ],
+            "start_sec": 765.5,
+            "end_sec": 770,
+            "label": "12:45.5–12:50",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-765500-770000.webm",
+            "playback_start_sec": 763.5,
+            "playback_end_sec": 772
+          }
+        ]
       },
       {
         "number": 12,
         "id": "outcome_dbe63bc1681477a2fbbd",
         "criterion": "Duplicated PivotTable report is present in range I1:L9 with destination column widths matching source columns A through D",
         "description": "Evaluate whether range I1:L9 on the active worksheet contains a duplicated copy of the primary PivotTable report from range A1:D9, and whether destination columns I through L match the widths of source columns A through D. Full credit if range I1:L9 contains the complete duplicated PivotTable report (matching report structure, labels, and cell values) and destination columns I through L match the widths of source columns A through D, achieved via any paste command, shortcut, or column formatting method. Partial credit if the table is duplicated in I1:L9 but destination column widths retain default widths or do not match source columns, if some but not all destination column widths match, or if the table is pasted with a slight positional offset or minor truncation. No credit if range I1:L9 is blank, does not contain the duplicated PivotTable report, or contains unrelated content. If the primary PivotTable in range A1:D9 is missing or inaccessible due to an upstream failure, or if an environment blocker prevents worksheet editing, the scorer should document the blocker in reality_notes or the scoring justification; however, blocker reporting or absence of the table cannot receive full outcome credit because the node requires the observable worksheet checkpoint.",
-        "source": "Workflow node 2.0.0"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "The copied report is pasted at I1 with the source column widths."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              88,
+              89,
+              90
+            ],
+            "start_sec": 802,
+            "end_sec": 805,
+            "label": "13:22–13:25",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-802000-805000.webm",
+            "playback_start_sec": 800,
+            "playback_end_sec": 807
+          }
+        ]
       },
       {
         "number": 13,
         "id": "outcome_10ab23a597b5cb14bca6",
         "criterion": "Secondary PivotTable displays a two-level row hierarchy with State positioned above City and the State report filter removed",
         "description": "Evaluate whether the secondary PivotTable reflects the updated layout with State placed above City in the row hierarchy and removed from the report filter. Full credit is awarded if the secondary PivotTable displays a two-level row hierarchy where cities are grouped under State headers (such as California and New York) and the top-level State filter row is absent. Partial credit is awarded if State is moved to the row hierarchy above City but the State filter remains in place, if State is removed from the filter and added to rows but positioned below City instead of above it, or if State is removed from the filter but not added to the row hierarchy. No credit is awarded if the secondary PivotTable layout remains unchanged with State only in the report filter, or if the layout is otherwise misconfigured by the agent. If the secondary PivotTable is missing due to an upstream failure or an environment blocker prevents the layout modification, the scorer should record the blocker in reality_notes or the scoring justification; however, full outcome credit should not be awarded because the workflow node does not accept blocker reporting as a final outcome.",
-        "source": "Workflow node 2.0.1"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "On the secondary pivot the presenter moves State out of Filters and places it above City in Rows."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              91,
+              92
+            ],
+            "start_sec": 811.5,
+            "end_sec": 816,
+            "label": "13:31.5–13:36",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-811500-816000.webm",
+            "playback_start_sec": 809.5,
+            "playback_end_sec": 818
+          }
+        ]
       },
       {
         "number": 14,
         "id": "outcome_e2662dbe0fbd87db1e8a",
         "criterion": "A State field slicer control is created on the worksheet and connected to the secondary PivotTable",
         "description": "Evaluate whether a slicer control for the State field is present on the worksheet and connected to filter the secondary PivotTable. Full credit is awarded if the worksheet contains a visible State slicer control displaying State filter items that is associated with the secondary PivotTable, regardless of its initial screen placement, dimensions, or the specific UI insertion path used. Partial credit is awarded if a slicer is created on the worksheet but targets an incorrect field or is connected to the wrong PivotTable. No credit is awarded if no slicer control is created. If the slicer cannot be created or connected due to an upstream failure (such as the secondary PivotTable being missing or invalid) or environment/application limitations, the scorer should document the blocker in `reality_notes` or the scoring justification; however, full outcome credit must not be granted since blocker reporting is not an accepted final outcome.",
-        "source": "Workflow node 2.1.0"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "The presenter chooses State in Insert Slicers and inserts the slicer."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              97,
+              98,
+              99,
+              100
+            ],
+            "start_sec": 825.75,
+            "end_sec": 829,
+            "label": "13:45.75–13:49",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-825750-829000.webm",
+            "playback_start_sec": 823.75,
+            "playback_end_sec": 831
+          }
+        ]
       },
       {
         "number": 15,
         "id": "outcome_13f414d9d071afc7480b",
         "criterion": "State slicer is positioned adjacent to the secondary PivotTable with multi-select mode enabled",
         "description": "Evaluate whether the State slicer is positioned adjacent to the secondary PivotTable (e.g., in columns I through L) and has multi-select mode activated, regardless of the interaction mechanism used (such as clicking the Multi-Select toggle button or using keyboard shortcuts). Exact row boundary alignment is not required beyond general placement adjacent to the secondary PivotTable. Full credit if the slicer is visibly placed adjacent to the secondary PivotTable and multi-select mode is enabled. Partial credit if the slicer is repositioned adjacent to the table but multi-select is not active, or if multi-select is enabled but the slicer was not repositioned. No credit if the slicer remains in its default position without multi-select enabled. If the State slicer or secondary PivotTable is missing or inaccessible due to upstream workflow failures or platform limitations, the scorer should record the blocker in reality_notes or the scoring justification; blocker reporting or effort alone does not receive full outcome credit because the node goal requires the visible artifact state.",
-        "source": "Workflow node 2.1.1"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "The State slicer is beside the secondary report as the presenter uses its multi-select control."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              104,
+              105
+            ],
+            "start_sec": 872,
+            "end_sec": 875,
+            "label": "14:32–14:35",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-872000-875000.webm",
+            "playback_start_sec": 870,
+            "playback_end_sec": 877
+          }
+        ]
       },
       {
         "number": 16,
         "id": "outcome_c2784f20c36ce1d8d9d9",
         "criterion": "State slicer is filtered to select California and New York while deselecting Texas",
         "description": "Evaluate the selection state of the State slicer, regardless of whether the multi-select toggle or Ctrl-clicking was used. Full credit if California and New York are selected, Texas is unselected/deselected, and the slicer indicates an active filter state. Partial credit if only one of the required states (California or New York) is selected, or if Texas remains selected alongside California and New York. No credit if the slicer remains unfiltered, Texas remains selected while other states are omitted, or incorrect states are selected. If the slicer is missing, inaccessible, or unresponsive due to upstream preconditions or platform limitations, record the blocker in reality_notes or the scoring justification, but do not grant full outcome credit without the required filter state.",
-        "source": "Workflow node 2.1.1"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "The presenter changes the slicer selection to California and New York."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              105,
+              106,
+              107,
+              108
+            ],
+            "start_sec": 874.75,
+            "end_sec": 878,
+            "label": "14:34.75–14:38",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-874750-878000.webm",
+            "playback_start_sec": 872.75,
+            "playback_end_sec": 880
+          }
+        ]
       },
       {
         "number": 17,
         "id": "outcome_b6414f556659182f618a",
         "criterion": "Secondary PivotTable visibly displays filtered records exclusively for California and New York with Grand Total Sum of Sales of $769,001",
         "description": "Evaluate whether the secondary PivotTable visibly updates to reflect the slicer filter. Full credit if the secondary PivotTable displays city performance rows grouped exclusively under California and New York, omits Texas records, and displays a Grand Total Sum of Sales of $769,001. Partial credit if the table is filtered to one of the target states or if Texas is omitted but the Grand Total does not reflect both California and New York. No credit if the secondary PivotTable remains unfiltered, still displays Texas data, or fails to reflect the slicer selections. If the secondary PivotTable was not created upstream or the slicer connection is missing due to prior steps, record the blocker in reality_notes or the scoring justification, but do not award full outcome credit as blocker reporting is not an accepted final outcome.",
-        "source": "Workflow node 2.1.1"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "The filtered secondary report shows California, New York, and the resulting Grand Total."
+          },
+          {
+            "name": "Lesson11-PivotTables.ods",
+            "locator": "Lesson11-Data · State and Sales",
+            "note": "The California and New York sales sum to 769,001.3745, displayed as 769,001 at zero decimal places."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              108
+            ],
+            "start_sec": 876.5,
+            "end_sec": 880,
+            "label": "14:36.5–14:40",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-876500-880000.webm",
+            "playback_start_sec": 874.5,
+            "playback_end_sec": 882
+          }
+        ]
       },
       {
         "number": 18,
         "id": "outcome_e253792ed46091771d0f",
         "criterion": "Temporary State slicer widget is completely removed from the worksheet",
         "description": "Evaluate whether the temporary State slicer widget has been deleted from the worksheet. Full credit if the slicer widget is no longer present or visible on the worksheet. Partial credit if the slicer has been moved or altered but remains present. No credit if the slicer widget remains on the worksheet. If an uncontrollable environment blocker (such as an application crash or unresponsive UI) prevents removing the widget, the scorer should document the blocker in reality_notes or the scoring justification; however, blocker reporting or incomplete removal does not receive full outcome credit because the node scope does not accept blocker reporting as a final outcome.",
-        "source": "Workflow node 2.2"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "The State slicer is removed from the worksheet."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              108,
+              109
+            ],
+            "start_sec": 938,
+            "end_sec": 942,
+            "label": "15:38–15:42",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-938000-942000.webm",
+            "playback_start_sec": 936,
+            "playback_end_sec": 944
+          }
+        ]
       },
       {
         "number": 19,
         "id": "outcome_74b98b79c09c1a969ffe",
         "criterion": "Secondary PivotTable in range I3:L9 is deleted and columns I through L are cleared",
         "description": "Evaluate whether the secondary PivotTable has been completely deleted and the worksheet range I3:L9 (columns I through L) is clear. Full credit if the secondary PivotTable is deleted and range I3:L9 contains no residual PivotTable data or formatting. Partial credit if the cells are partially cleared or cleared of contents but the PivotTable structure or formatting remains. No credit if the secondary PivotTable remains intact in range I3:L9. If an uncontrollable environment blocker (such as an application crash or frozen interface) prevents clearing the range, the scorer should document the blocker in reality_notes or the scoring justification; however, incomplete clearing does not receive full outcome credit because blocker reporting is not an accepted final outcome.",
-        "source": "Workflow node 2.2"
+        "source": "Demonstration",
+        "sources": [
+          {
+            "name": "Demonstration",
+            "note": "The secondary pivot cells are selected and cleared."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              110,
+              111
+            ],
+            "start_sec": 944,
+            "end_sec": 949,
+            "label": "15:44–15:49",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-944000-949000.webm",
+            "playback_start_sec": 942,
+            "playback_end_sec": 951
+          }
+        ]
       },
       {
         "number": 20,
         "id": "outcome_a2ecfb7eaa1695ada96e",
         "criterion": "The State report filter on the primary pivot table is set to display all states ('(All)'), showing all city records across California, New York, and Texas",
         "description": "Evaluate whether the primary pivot table's State report filter is configured to include all states and the table displays all city records. Full credit is awarded if the State report filter is set to '(All)' (or all individual states California, New York, and Texas are selected) and the pivot table displays all seven city records (Buffalo, Dallas, Houston, Los Angeles, New York City, San Diego, and San Francisco) with unfiltered aggregate totals. Partial credit is awarded if the filter selection is modified to include additional data (such as adding Texas) but does not include all states, if all cities are displayed because the State report filter was removed from the pivot table layout rather than set to all states, or if the filter is set to all states but the table display has not updated to show all city records. If an uncontrollable environment blocker (such as application unresponsiveness, file access issues, or disabled spreadsheet controls) prevents modifying the filter, the scorer should record the blocker in reality_notes or the scoring justification; however, an environment blocker or blocker report does not earn full outcome credit because configuring the filter is the required final state. No credit is awarded if the State filter remains filtered to California and New York, if an unrelated filter is applied, or if no modification was made.",
-        "source": "Workflow node 3.0"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "State as a report filter, set to display all states."
+          },
+          {
+            "name": "Lesson11-PivotTables.ods",
+            "locator": "Lesson11-Data · D2:D4116",
+            "note": "The State column contains California, New York, and Texas."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              114,
+              115,
+              116,
+              117
+            ],
+            "start_sec": 957.25,
+            "end_sec": 961,
+            "label": "15:57.25–16:01",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-957250-961000.webm",
+            "playback_start_sec": 955.25,
+            "playback_end_sec": 963
+          }
+        ]
       },
       {
         "number": 21,
         "id": "outcome_084d272ce2f7a0191091",
         "criterion": "Dedicated worksheet named 'California' exists in the workbook, containing a pivot table filtered to California with city rows for Los Angeles, San Diego, and San Francisco",
         "description": "Full credit if the workbook contains a dedicated worksheet named 'California' featuring a pivot table filtered specifically to California, displaying city rows for Los Angeles, San Diego, and San Francisco with correct summary metric calculations for sales, profit, and discount. Partial credit if the worksheet exists but has incorrect state filter settings, missing city rows, or inaccurate metric calculations. No credit if the 'California' worksheet is missing or does not contain a state-filtered pivot table report. If an uncontrollable environment blocker (such as an inaccessible source workbook, file permission failure, or application crash) prevents creating the worksheet, record the blocker in reality_notes or the scoring justification; blocker reporting or environmental failure alone does not earn full outcome credit because generating the worksheet is the required final outcome.",
-        "source": "Workflow node 3.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state."
+          },
+          {
+            "name": "Lesson11-PivotTables.ods",
+            "locator": "Lesson11-Data · City and State",
+            "note": "California records contain Los Angeles, San Diego, and San Francisco."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              126
+            ],
+            "start_sec": 986,
+            "end_sec": 991,
+            "label": "16:26–16:31",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-986000-991000.webm",
+            "playback_start_sec": 984,
+            "playback_end_sec": 993
+          }
+        ]
       },
       {
         "number": 22,
         "id": "outcome_1dce2605e0c935aad415",
         "criterion": "Dedicated worksheet named 'New York' exists in the workbook, containing a pivot table filtered to New York with city rows for Buffalo and New York City",
         "description": "Full credit if the workbook contains a dedicated worksheet named 'New York' featuring a pivot table filtered specifically to New York, displaying city rows for Buffalo and New York City with correct summary metric calculations for sales, profit, and discount. Partial credit if the worksheet exists but has incorrect state filter settings, missing city rows, or inaccurate metric calculations. No credit if the 'New York' worksheet is missing or does not contain a state-filtered pivot table report. If an uncontrollable environment blocker (such as an inaccessible source workbook, file permission failure, or application crash) prevents creating the worksheet, record the blocker in reality_notes or the scoring justification; blocker reporting or environmental failure alone does not earn full outcome credit because generating the worksheet is the required final outcome.",
-        "source": "Workflow node 3.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state."
+          },
+          {
+            "name": "Lesson11-PivotTables.ods",
+            "locator": "Lesson11-Data · City and State",
+            "note": "New York records contain Buffalo and New York City."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              128
+            ],
+            "start_sec": 991.75,
+            "end_sec": 993,
+            "label": "16:31.75–16:33",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-991750-993000.webm",
+            "playback_start_sec": 989.75,
+            "playback_end_sec": 995
+          }
+        ]
       },
       {
         "number": 23,
         "id": "outcome_2c702b3cdd9046f9ff3c",
         "criterion": "Dedicated worksheet named 'Texas' exists in the workbook, containing a pivot table filtered to Texas with city rows for Dallas and Houston",
         "description": "Full credit if the workbook contains a dedicated worksheet named 'Texas' featuring a pivot table filtered specifically to Texas, displaying city rows for Dallas and Houston with correct summary metric calculations for sales, profit, and discount. Partial credit if the worksheet exists but has incorrect state filter settings, missing city rows, or inaccurate metric calculations. No credit if the 'Texas' worksheet is missing or does not contain a state-filtered pivot table report. If an uncontrollable environment blocker (such as an inaccessible source workbook, file permission failure, or application crash) prevents creating the worksheet, record the blocker in reality_notes or the scoring justification; blocker reporting or environmental failure alone does not earn full outcome credit because generating the worksheet is the required final outcome.",
-        "source": "Workflow node 3.1"
+        "source": "instruction.md",
+        "sources": [
+          {
+            "name": "instruction.md",
+            "highlight": "Generate dedicated report filter worksheets for each state (`California`, `New York`, and `Texas`), where each state sheet contains the city breakdown and metric calculations filtered specifically for that state."
+          },
+          {
+            "name": "Lesson11-PivotTables.ods",
+            "locator": "Lesson11-Data · City and State",
+            "note": "Texas records contain Dallas and Houston."
+          }
+        ],
+        "clips": [
+          {
+            "source_segment_ids": [
+              129,
+              130
+            ],
+            "start_sec": 993.25,
+            "end_sec": 996,
+            "label": "16:33.25–16:36",
+            "file": "assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/range-993250-996000.webm",
+            "playback_start_sec": 991.25,
+            "playback_end_sec": 998
+          }
+        ]
       }
     ],
-    "materials": [],
+    "materials": [
+      "/home/ga/Documents/lesson11_state_pivot_reports/Lesson11-PivotTables.ods"
+    ],
+    "recording": {
+      "filename": "5-Minute Excel Lesson 11 - Pivot Tables.mp4",
+      "duration_seconds": 1024.72
+    },
     "checklist_path": "data/5-minute-excel-lesson-11-pivot-tables/checklist.json",
-    "material_files": []
+    "material_files": [
+      {
+        "task_id": 18,
+        "task_slug": "5-minute-excel-lesson-11-pivot-tables",
+        "path": "/home/ga/Documents/lesson11_state_pivot_reports/Lesson11-PivotTables.ods",
+        "name": "Lesson11-PivotTables.ods",
+        "kind": "opendocument",
+        "bytes": 261033,
+        "sha256": "966290f2b5ffcd53ca698e0f4429812f1362e85a6e2aa872a689c7a035df3284",
+        "page": "materials/5-minute-excel-lesson-11-pivot-tables/lesson11-pivottables.html",
+        "file_path": "assets/materials/5-minute-excel-lesson-11-pivot-tables/Lesson11-PivotTables.ods"
+      }
+    ]
   }
 ]

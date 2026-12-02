@@ -176,6 +176,28 @@
       "sha256": "b9e458becd3bbbc5f318c870ec4a0fc190a77bcecffa654cc28e91fb85fa59f4",
       "page": "materials/floor-plan-architectural-details/sink-8.html",
       "file_path": "assets/materials/floor-plan-architectural-details/sink 8.dwg"
+    },
+    {
+      "task_id": 12,
+      "task_slug": "how-to-track-changes-in-libreoffice-writer",
+      "path": "/home/ga/Documents/example.odt",
+      "name": "example.odt",
+      "kind": "opendocument",
+      "bytes": 32578,
+      "sha256": "e72b6555a9dbd5d586110ea93f8cd500af00c15b8256a8bf51578c7580f44b91",
+      "page": "materials/how-to-track-changes-in-libreoffice-writer/example.html",
+      "file_path": "assets/materials/how-to-track-changes-in-libreoffice-writer/example.odt"
+    },
+    {
+      "task_id": 18,
+      "task_slug": "5-minute-excel-lesson-11-pivot-tables",
+      "path": "/home/ga/Documents/lesson11_state_pivot_reports/Lesson11-PivotTables.ods",
+      "name": "Lesson11-PivotTables.ods",
+      "kind": "opendocument",
+      "bytes": 261033,
+      "sha256": "966290f2b5ffcd53ca698e0f4429812f1362e85a6e2aa872a689c7a035df3284",
+      "page": "materials/5-minute-excel-lesson-11-pivot-tables/lesson11-pivottables.html",
+      "file_path": "assets/materials/5-minute-excel-lesson-11-pivot-tables/Lesson11-PivotTables.ods"
     }
   ]
 }
