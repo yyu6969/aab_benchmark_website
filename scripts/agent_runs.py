@@ -203,10 +203,12 @@ def render_instruction_run(task, prefix, inline):
         note = f"<br>Snapshot taken {escape(captured)}." if captured else ""
         archive_link = (f'<p><a class="text-link" href="{escape(archive["url"], quote=True)}">'
                         f'{label} (ZIP · {file_size(archive["bytes"])})</a>{note}</p>')
-    heading = "Task instruction · earlier rubric" if historical else "Task instruction"
+    heading = f"Run-0 ({escape(run['model'])} w {escape(run['thinking'])})"
+    if historical:
+        heading += " · earlier rubric"
     table = (f'<h4>{status}</h4>'
             '<div class="rubric-table-wrapper" role="region" aria-label="Agent run scores" tabindex="0">'
-            '<table class="rubric-table run-results"><caption class="sr-only">Task instruction run results</caption>'
+            f'<table class="rubric-table run-results"><caption class="sr-only">{heading} results</caption>'
             '<thead><tr><th scope="col">#</th><th scope="col">Outcome criterion</th><th scope="col">Score</th>'
             '<th scope="col">Reason</th><th scope="col">Evidence</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div>') if rows else ""
