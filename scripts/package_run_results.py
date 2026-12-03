@@ -92,12 +92,13 @@ def write_public_zip(snapshot, target, run, slug):
 
         ag = trial + "/agent/"
         vr = trial + "/verifier/"
-        runtime = read(ag + "pi_runtime.json")
-        save(ag + "pi_runtime.json", js(public_metadata(fields(runtime, "pi_version node_version image provider model "
-                                                               "requested_thinking_level tools image_sha256 extension_sha256"))))
+        if has(ag + "pi_runtime.json"):
+            runtime = read(ag + "pi_runtime.json")
+            save(ag + "pi_runtime.json", js(public_metadata(fields(runtime, "pi_version node_version image provider model "
+                                                                   "requested_thinking_level tools image_sha256 extension_sha256"))))
         reviewed = {}
         observations = []
-        for obs_id, original in run["evidence"].items():
+        for obs_id, original in run.get("evidence", {}).items():
             item = dict(original, id=obs_id)
             if f := item.get("file"):
                 if f != Path(f).name:
@@ -122,9 +123,10 @@ def write_public_zip(snapshot, target, run, slug):
                     raise ValueError(f"Website and snapshot verdicts differ for {item['id']}")
             save(vr + "live-judge.json", js(public_metadata(judge)))
 
-        tr = read(ag + "trajectory.json")
-        tr["steps"] = [public_step(s, reviewed) for s in tr["steps"]]
-        save(ag + "trajectory.json", js(fields(tr, "schema_version session_id trajectory_id agent steps final_metrics")))
+        if has(ag + "trajectory.json"):
+            tr = read(ag + "trajectory.json")
+            tr["steps"] = [public_step(s, reviewed) for s in tr["steps"]]
+            save(ag + "trajectory.json", js(fields(tr, "schema_version session_id trajectory_id agent steps final_metrics")))
         for path in sorted(names):
             if not path.startswith(job + "/" + vr + "gym/"):
                 continue

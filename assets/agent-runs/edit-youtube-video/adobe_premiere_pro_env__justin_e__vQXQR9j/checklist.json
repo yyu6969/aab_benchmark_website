@@ -1,0 +1,545 @@
+{
+  "items": [
+    {
+      "criterion": "Justin Edit retains an editable main sequence whose source edits, graphics, cutaways, framing, and color treatments remain adjustable.",
+      "description": "Full credit if a native project compatible with the required .kdenlive delivery contains a usable editable main sequence, with revisable presenter source boundaries and adjustable included graphics, cutaways, framing, and color treatments; equivalent shared adjustments and project representations qualify. Partial credit if a useful project exists but relevant structure or components are only partly editable, flattened, limited, or unestablished. No credit if no usable editable sequence exists, only a flattened output exists, or editability is merely claimed. Assess structure and adjustability here rather than separately penalizing missing or incorrect content, naming, or saved delivery. Verified external limitations explain unmet portions but do not earn outcome credit.",
+      "id": "outcome_8cb43c90cb2c4e5e86f8",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 64,
+          "start_sec": 819.75,
+          "end_sec": 822.75
+        },
+        {
+          "segment_id": 88,
+          "start_sec": 981.75,
+          "end_sec": 1014.0
+        },
+        {
+          "segment_id": 97,
+          "start_sec": 1046.5,
+          "end_sec": 1061.5
+        },
+        {
+          "segment_id": 126,
+          "start_sec": 1260.25,
+          "end_sec": 1263.0
+        },
+        {
+          "segment_id": 174,
+          "start_sec": 1653.25,
+          "end_sec": 1663.5
+        }
+      ]
+    },
+    {
+      "criterion": "The initialized project's assigned name is exactly \"Justin Edit\".",
+      "description": "Full credit if the project name or project filename stem is exactly Justin Edit; a saved file is not required. Assess naming independently of project compatibility and workspace access. Partial credit if the assigned name is a recognizable near-match with a minor discrepancy. No credit if no project exists, the project remains unnamed or has an unrelated name, or Justin Edit appears only in an unsupported claim or auxiliary text. If an evidenced uncontrollable blocker prevents assigning the name, record it in reality_notes or the scoring justification rather than attributing the missing name to agent-controllable failure. The required name remains unmet, and a blocker report alone earns no naming credit.",
+      "id": "outcome_7ab45f3b81373f1d39e5",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 4,
+          "start_sec": 48.0,
+          "end_sec": 49.5
+        }
+      ]
+    },
+    {
+      "criterion": "Justin Edit includes the complete Camera-Recording.mp4 as usable source media for review and follow-on edits.",
+      "description": "Full credit if the complete supplied presenter recording remains in the project's media collection with usable video and supplied audio streams. A content-equivalent relocated copy qualifies, and source marks or timeline trims do not themselves make the imported source incomplete. Partial credit if the correct entry is offline, incomplete, or partly usable. No credit if it is absent, references different footage, or inclusion is merely claimed. Verified external dependency failures must be distinguished from controllable omissions, but earn no credit beyond the achieved source-media state.",
+      "id": "outcome_97884da3da28b028da7e",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 9,
+          "start_sec": 176.75,
+          "end_sec": 178.25
+        },
+        {
+          "segment_id": 11,
+          "start_sec": 197.5,
+          "end_sec": 200.5
+        }
+      ]
+    },
+    {
+      "criterion": "Justin Edit includes the complete Screen-Recording.mp4 as usable source media for review and follow-on edits.",
+      "description": "Full credit if the complete supplied screen recording remains in the media collection with usable video and audio. A content-equivalent relocated copy qualifies. Partial credit if the correct entry is offline, incomplete, or partly usable. No credit if absent, associated with different media, or merely claimed. Timeline placement is unnecessary. Distinguish verified external access failures from controllable omissions, and award credit only for the source-media state established.",
+      "id": "outcome_b8ac6ff3fd2f7f7f6ac1",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 9,
+          "start_sec": 176.75,
+          "end_sec": 178.25
+        }
+      ]
+    },
+    {
+      "criterion": "Justin Edit includes the complete IMG_0133.MOV as usable waterfall source footage for review and follow-on edits.",
+      "description": "Full credit if the complete supplied waterfall file remains in the media collection with usable video; its lack of an audio stream requires no repair. A content-equivalent relocated copy qualifies. Partial credit if the correct entry is offline, incomplete, or partly usable. No credit if absent, associated with different footage, or merely claimed. Source marks do not remove availability of the underlying full source. Verified external failures explain unmet portions but do not replace the required resulting state.",
+      "id": "outcome_d85870a880012c1e2336",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 9,
+          "start_sec": 176.75,
+          "end_sec": 178.25
+        },
+        {
+          "segment_id": 44,
+          "start_sec": 707.5,
+          "end_sec": 708.5
+        }
+      ]
+    },
+    {
+      "criterion": "Justin Edit includes the complete IMG_0261.MOV as usable ocean source footage for review and follow-on edits.",
+      "description": "Full credit if the complete supplied ocean file remains in the media collection with usable video; its lack of an audio stream requires no repair. A content-equivalent relocated copy qualifies. Partial credit if the correct entry is offline, incomplete, or partly usable. No credit if absent, associated with different footage, or merely claimed. Assess source availability independently of the separate uncertainty about moving imagery and stabilization. Verified external failures do not themselves earn outcome credit.",
+      "id": "outcome_96c65b3434d993e6ce4b",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 9,
+          "start_sec": 176.75,
+          "end_sec": 178.25
+        },
+        {
+          "segment_id": 48,
+          "start_sec": 725.5,
+          "end_sec": 742.5
+        }
+      ]
+    },
+    {
+      "criterion": "Justin Edit includes the complete Test 1.mov as usable source footage for review and follow-on edits.",
+      "description": "Full credit if the complete supplied outdoor-presenter clip remains in the media collection with usable video. It has no supplied audio, so audio is unnecessary; a content-equivalent relocated copy qualifies. Partial credit if the correct entry is offline, incomplete, or partly usable. No credit if absent, associated with different footage, or merely claimed. Timeline placement is unnecessary. Distinguish verified external failures from controllable omissions without awarding credit for blocker reports alone.",
+      "id": "outcome_aad9033bfd31446528cf",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 9,
+          "start_sec": 176.75,
+          "end_sec": 178.25
+        }
+      ]
+    },
+    {
+      "criterion": "Justin Edit includes the complete ES_San Pedro - Sugoi.mp3 as usable source audio for review and follow-on edits.",
+      "description": "Full credit if the complete supplied soundtrack remains in the media collection as resolved usable audio; a content-equivalent relocated copy qualifies. Partial credit if the correct entry is offline, incomplete, or partly usable. No credit if absent, associated with different audio, or merely claimed. Assess source availability separately from placement and perceived mix quality. Verified external failures explain unmet portions but do not themselves earn credit.",
+      "id": "outcome_70ee0e0a4dbf5f2aa9e7",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 120,
+          "start_sec": 1213.25,
+          "end_sec": 1213.75
+        }
+      ]
+    },
+    {
+      "criterion": "Justin Edit's supplied footage and soundtrack are identifiable and organized within the project's media collection.",
+      "description": "Full credit if represented supplied-media entries are easy to distinguish and locate through retained source filenames or equivalent clear labels in a coherent media collection. A clearly labeled flat collection is sufficient; no particular bins or folder hierarchy are required. Partial credit if labeling or arrangement makes some represented entries difficult to distinguish or locate. No credit if represented entries lack identifiable organization. Assess only organization here: do not reduce credit solely for missing assets or unusable source links, which are assessed under their individual criteria. If no supplied entries are represented, record organization as unassessable rather than adding another penalty for their absence; this does not establish that organization was achieved. Record any evidence-supported environmental blocker preventing organization in reality_notes or the scoring justification, separately from agent-controllable labeling or arrangement failures. A blocker report alone earns no outcome credit.",
+      "id": "outcome_057743dde5cbe9d3fafd",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 120,
+          "start_sec": 1213.25,
+          "end_sec": 1213.75
+        }
+      ]
+    },
+    {
+      "criterion": "The main presenter cut contains Camera-Recording.mp4 picture and corresponding source dialogue with synchronized source timing.",
+      "description": "Full credit if the supplied camera picture and corresponding dialogue populate the editable cut with visibly aligned source ranges and playback timing across its opening, interior edits, and ending. Equivalent demonstrated synchronization qualifies; a particular stereo playback layout is unnecessary. Partial credit if a required component is missing or a localized source-timing defect remains. No credit if neither required component is present, wrong-source material substitutes for them, substantial misalignment remains, or synchronization is merely claimed. Source inclusion is assessed separately; semantic dialogue removal and audible join quality remain outside this structural check. Verified external limitations do not establish synchronization or earn credit by themselves.",
+      "id": "outcome_71cfbecccbf035259a94",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 11,
+          "start_sec": 197.5,
+          "end_sec": 200.5
+        },
+        {
+          "segment_id": 43,
+          "start_sec": 660.5,
+          "end_sec": 707.5
+        }
+      ]
+    },
+    {
+      "criterion": "The main sequence matches the primary camera footage at 1920×1080 and 30 frames per second.",
+      "description": "Full credit if the sequence matches both the supplied camera dimensions and 30/1 frame rate. Partial credit if only some matching characteristics are established or a supported characteristic is incorrect. No credit if no matching sequence characteristics are established. Do not require progressive scanning, BT.709, source codecs, source duration, or source audio sample rate from the supplied evidence. Verified application limitations explain unachieved configuration but earn no credit themselves.",
+      "id": "outcome_0361cdd163e26eaab559",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 11,
+          "start_sec": 197.5,
+          "end_sec": 200.5
+        }
+      ]
+    },
+    {
+      "criterion": "The completed Justin Edit project's main sequence is named exactly \"YouTube\", with that name saved in the delivered editable project.",
+      "description": "Full credit if the delivered editable project's main sequence is named exactly \"YouTube\", whether named at creation or renamed later. Partial credit if the correct name is applied to the main sequence but has not been saved. No credit if the intended main sequence lacks the required name or the naming outcome is supported only by an assertion. Assess the final main sequence rather than which sequence was renamed. Record verified external blockers separately; a blocker or blocker report does not itself earn outcome credit.",
+      "id": "outcome_0375f9f95947b3e2f72b",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 15,
+          "start_sec": 223.75,
+          "end_sec": 224.5
+        }
+      ]
+    },
+    {
+      "criterion": "The presenter cut has no unintended empty timeline intervals before or between its retained picture and dialogue segments.",
+      "description": "Full credit if retained presenter content begins without an empty leading interval and its edited picture and corresponding dialogue meet without unintended timeline gaps. Removed intervals must be omitted rather than left as empty space; no fixed total duration is required. Partial credit if limited residual gaps remain. No credit if substantial gaps remain, no meaningful presenter cut exists, or the state is unsupported. Natural pauses within retained source clips are not empty timeline gaps. Assess structural gaps independently of source synchronization and audible speech quality; verified external blockers do not themselves establish gap closure.",
+      "id": "outcome_0620272a831951f07eb2",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 43,
+          "start_sec": 660.5,
+          "end_sec": 707.5
+        }
+      ]
+    },
+    {
+      "criterion": "The supplied waterfall footage appears as a visible cutaway over the presenter picture.",
+      "description": "Full credit if the supplied waterfall imagery visibly replaces the presenter picture as a layered cutaway in the main sequence. Partial credit if the correct footage appears but visibility or layering is incomplete. No credit if absent, invisible, from the wrong source, or unsupported. No track number or exact source or sequence position is mandatory. Semantic relevance to the remarks is withheld under a separate flag. Verified external access failures do not establish the visual result.",
+      "id": "outcome_a4a65c38d61ff689062b",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 83,
+          "start_sec": 942.5,
+          "end_sec": 957.0
+        }
+      ]
+    },
+    {
+      "criterion": "The supplied ocean footage appears as a visible cutaway over the presenter picture.",
+      "description": "Full credit if the supplied ocean imagery visibly replaces the presenter picture as a layered cutaway in the main sequence. Partial credit if the correct footage appears but visibility or layering is incomplete. No credit if absent, invisible, from the wrong source, or unsupported. No track number or exact source or sequence position is mandatory. Assess semantic relevance and motion quality under their separate flags. Verified external failures do not establish the visual result.",
+      "id": "outcome_39af0f27c2677e637b6c",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 109,
+          "start_sec": 1130.75,
+          "end_sec": 1182.75
+        }
+      ]
+    },
+    {
+      "criterion": "The waterfall cutaway in YouTube lasts approximately five seconds.",
+      "description": "Full credit if the cutaway occupies approximately five seconds of sequence time, without requiring an exact frame count. Partial credit if it remains a short cutaway but noticeably deviates from the requested duration. No credit if its duration is substantially incompatible, absent, or unsupported. If a verified source or project limitation prevents the required duration, record that blocker in reality_notes or the scoring justification without attributing it to an agent-controlled trim error or granting full credit for the missing result.",
+      "id": "outcome_d146d1057b4367cea557",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 46,
+          "start_sec": 716.5,
+          "end_sec": 720.75
+        },
+        {
+          "segment_id": 48,
+          "start_sec": 725.5,
+          "end_sec": 742.5
+        }
+      ]
+    },
+    {
+      "criterion": "The waterfall cutaway in YouTube opens with a brief dip to white.",
+      "description": "Full credit if the resulting entrance transitions briefly through white into the waterfall footage. Partial credit if a white entrance treatment is present but incomplete, prolonged, or mistimed. No credit if absent, replaced solely by another transition, or unsupported. Any equivalent implementation qualifies; no comparative shortening operation, original duration, exact duration, or named-effect control is required. Verified platform limitations do not establish the treatment or earn credit themselves.",
+      "id": "outcome_85af92db3bc5cd05bc9b",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 88,
+          "start_sec": 981.75,
+          "end_sec": 1014.0
+        }
+      ]
+    },
+    {
+      "criterion": "Neither IMG_0133.MOV nor IMG_0261.MOV contributes source audio to YouTube.",
+      "description": "Full credit if both cutaways contribute no source audio; the supplied files' inherent lack of audio streams satisfies this constraint without an audio-removal operation. Partial credit if audio omission is established for only one cutaway. No credit if both contribute source audio or omission is unsupported. Judge audio contribution rather than whether a particular removal procedure was performed. This criterion does not establish that either required visual cutaway is present.",
+      "id": "outcome_9b50e22ca64f65ba5aa3",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 51,
+          "start_sec": 750.0,
+          "end_sec": 772.5
+        }
+      ]
+    },
+    {
+      "criterion": "Presenter dialogue remains present as a continuous audio layer beneath both cutaways and across their boundaries.",
+      "description": "Full credit if visible native sequence evidence establishes retained, unmuted presenter audio across both cutaway spans and their boundaries without gaps or truncation introduced by the additions. Partial credit if this is established for only one cutaway or a localized interruption remains. No credit if dialogue is substantially missing or interrupted beneath both, or the structural continuity is unsupported. Do not rescore unrelated incoming speech defects or infer audible quality from a waveform. Verified upstream failures explain unmet continuity but do not establish it.",
+      "id": "outcome_a302bc8b32469b133876",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 51,
+          "start_sec": 750.0,
+          "end_sec": 772.5
+        }
+      ]
+    },
+    {
+      "criterion": "The lower-third text reads exactly 'JUSTIN BROWN'",
+      "description": "Full credit if the graphic contains exactly JUSTIN BROWN, preserving capitalization and spacing. Partial credit if the intended name is recognizable but has a spelling, capitalization, spacing, or extra-text error. No credit if the text is absent, identifies someone else, or is only claimed without supporting evidence. Assess text accuracy independently of editability and timeline placement. If an evidenced environment blocker prevents the required text state, record that attribution in reality_notes or the scoring justification; the required text remains unmet, and reporting the blocker does not substitute for producing it.",
+      "id": "outcome_525771b0e899cc2c2390",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 67,
+          "start_sec": 826.75,
+          "end_sec": 854.5
+        }
+      ]
+    },
+    {
+      "criterion": "The Justin Brown name graphic appears over the picture near the opening of the YouTube sequence to introduce the speaker",
+      "description": "Full credit if the opening sequence composition visibly includes the lower-third graphic as the speaker introduction. Partial credit if the graphic is placed near the opening but its visibility over the picture is incomplete. No credit if it never appears over the picture, appears only substantially later, or opening placement is unsupported. Assess opening placement and visibility independently of exact-text and editability errors scored elsewhere. Do not require a specific timestamp, duration, track, style, or screen position. If an evidenced environment blocker prevents the opening composition, record the affected outcome as environment-blocked in reality_notes or the scoring justification. Blocker reporting does not satisfy the missing composition; when dependencies are available and usable, failure to produce it is agent-controllable.",
+      "id": "outcome_765279d2be2d0bfdaf69",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 67,
+          "start_sec": 826.75,
+          "end_sec": 854.5
+        }
+      ]
+    },
+    {
+      "criterion": "All JUSTIN BROWN lettering in the opening lower-third uses Oswald Bold.",
+      "description": "Full credit if all lettering in the opening lower-third uses the Oswald font family in Bold style. Partial credit if only some lettering uses Oswald Bold, or if only the Oswald family or Bold style is applied. No credit if neither required font property is applied to any lettering, or if the typography cannot be reliably verified. Applied text properties or equivalent reliable graphic evidence qualify. A font selection without application does not establish the typography. Font unavailability may explain an incomplete outcome; credit the typography actually achieved.",
+      "id": "outcome_11a2c54d1b86a9b60971",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 62,
+          "start_sec": 815.25,
+          "end_sec": 819.25
+        }
+      ]
+    },
+    {
+      "criterion": "All JUSTIN BROWN lettering in the YouTube sequence's existing lower-third has a white text fill.",
+      "description": "Full credit if the applied text fill is white across all lettering. Partial credit if only part of the lettering has white fill. No credit if white fill is absent, selected without being applied, or only claimed. If blocked, credit only the color change actually achieved.",
+      "id": "outcome_6eb5e6879987718cf23b",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 64,
+          "start_sec": 819.75,
+          "end_sec": 822.75
+        }
+      ]
+    },
+    {
+      "criterion": "A solid, fully opaque bright blue rectangle closely surrounds the JUSTIN BROWN lettering with a small visible margin on every side.",
+      "description": "Full credit if the graphic has a uniformly filled bright blue rectangle behind its lettering, with full effective opacity and small visible margins above, below, and at both ends. No exact color code, dimensions, equal margins, or particular background control is required. Partial credit if an actual background satisfies only some fill, color, opacity, or fit requirements. No credit if absent, unrelated, or merely claimed. Background adjustability is assessed under overall project editability. Verified external limitations explain missing properties but do not earn credit by themselves.",
+      "id": "outcome_6f33d2ef259850c7ae96",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 64,
+          "start_sec": 819.75,
+          "end_sec": 822.75
+        }
+      ]
+    },
+    {
+      "criterion": "The JUSTIN BROWN graphic is horizontally centered in the lower third of the presenter image.",
+      "description": "Full credit if the graphic's horizontal center aligns with the image midpoint and the graphic sits in the lower third. Partial credit if one placement requirement is correct or the placement is close but visibly offset, too high, or too low. No credit if absent, substantially misplaced on both axes, or unsupported. No exact coordinate or application-specific alignment control is required. Verified external blockers explain an unmet placement but do not establish it.",
+      "id": "outcome_fe439d796aed537a758d",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 66,
+          "start_sec": 823.25,
+          "end_sec": 826.75
+        }
+      ]
+    },
+    {
+      "criterion": "The opening JUSTIN BROWN lower-third in the YouTube sequence remains visibly displayed beyond timeline 00:00:05:00.",
+      "description": "Full credit if the final sequence state establishes that the opening name display continues visibly past 00:00:05:00 and ends after that boundary. Accept playback, preview, or equivalent evidence of the visible interval. Partial credit if the opening display visibly reaches the five-second boundary but continuation beyond it is not established. No credit if it ends before five seconds, appears only in a separate later interval, is absent, or is merely claimed without support. If a supported environmental blocker prevents producing or establishing the required visible interval, record it in reality_notes or the scoring justification and distinguish the blocked shortfall from agent-controllable failure. Evaluate the supported final state; blocker reporting alone earns no outcome credit because this node does not accept it as an alternative final outcome.",
+      "id": "outcome_f256185d2b99b56f4a2a",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 128,
+          "start_sec": 1263.5,
+          "end_sec": 1292.0
+        }
+      ]
+    },
+    {
+      "criterion": "A selected presenter segment has a modest punch-in that provides a tighter view.",
+      "description": "Full credit if a selected presenter segment has a visibly modest tighter framing than its standard source view. Partial credit if a tighter view exists but the enlargement is excessive or only partly establishes the requested treatment. No credit if there is no punch-in or the result is unsupported. No exact scale, position, segment boundary, or track is mandatory. Adjustability is assessed under project editability; verified external limitations do not themselves earn framing credit.",
+      "id": "outcome_fdb8d2dfa9c3c8f95d3b",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 97,
+          "start_sec": 1046.5,
+          "end_sec": 1061.5
+        }
+      ]
+    },
+    {
+      "criterion": "All presenter segments other than the selected punch-in retain standard framing.",
+      "description": "Full credit if all remaining presenter segments retain standard framing in the resulting edit, including after color treatment. Partial credit if preservation is established for only some segments or minor unintended framing differences remain. No credit if standard framing is broadly lost, none of the remaining segments retains it, or preservation is unsupported. The selected punch-in is assessed separately. No particular segment must be the selected exception, and no before-versus-after editing operation is independently scored. Verified missing comparison evidence must not be mistaken for an observed framing change.",
+      "id": "outcome_3317a67a00550c98ca7b",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 174,
+          "start_sec": 1653.25,
+          "end_sec": 1663.5
+        },
+        {
+          "segment_id": 188,
+          "start_sec": 1701.75,
+          "end_sec": 1715.0
+        }
+      ]
+    },
+    {
+      "criterion": "The YouTube sequence contains background music sourced from the supplied ES_San Pedro - Sugoi.mp3.",
+      "description": "Full credit if the supplied recording provides the sequence's background soundtrack. Partial credit if some background-music material uses the supplied recording but other portions use substituted music. No credit if the supplied recording is absent from the timeline, replaced entirely, or merely available as source media.",
+      "id": "outcome_90de750ca0e620b8eb32",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 124,
+          "start_sec": 1247.0,
+          "end_sec": 1248.5
+        }
+      ]
+    },
+    {
+      "criterion": "Background music in YouTube begins with the opening picture and has no unintended internal timeline gaps.",
+      "description": "Full credit if the music starts with the opening picture and its timeline coverage has no internal gaps. Partial credit if useful music coverage exists but starts late or contains gaps. No credit if opening alignment and meaningful continuous coverage are absent. Evaluate the final endpoint separately.",
+      "id": "outcome_5d53d5464c01836525c6",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 124,
+          "start_sec": 1247.0,
+          "end_sec": 1248.5
+        }
+      ]
+    },
+    {
+      "criterion": "The background music in YouTube ends cleanly at the existing edited video's actual final boundary.",
+      "description": "Full credit if the music endpoint coincides with the existing final picture boundary, without an early cutoff or overhang. Partial credit for a small endpoint mismatch. No credit if the music ends substantially early, extends substantially beyond the cut, or no music endpoint is established. Use the actual edited boundary rather than a fixed demonstrated timecode or the source recording's duration.",
+      "id": "outcome_0642b17f2a1e476729e6",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 126,
+          "start_sec": 1260.25,
+          "end_sec": 1263.0
+        }
+      ]
+    },
+    {
+      "criterion": "Background music and presenter dialogue in YouTube remain separate audio elements, with the music independently editable.",
+      "description": "Full credit if the music can be trimmed or otherwise adjusted independently of presenter dialogue. Partial credit if separation and independent editability exist for only part of the soundtrack. No credit if music and dialogue exist only as a combined audio element or the music cannot be edited independently. No particular track number is required.",
+      "id": "outcome_29c522ad58e98d7d898c",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 126,
+          "start_sec": 1260.25,
+          "end_sec": 1263.0
+        }
+      ]
+    },
+    {
+      "criterion": "The background soundtrack in YouTube is identified as Music through an application-supported label or role designation.",
+      "description": "Full credit if a clip label, track label, audio role, or equivalent designation clearly identifies the background soundtrack as Music. Partial credit if the designation applies to only some soundtrack elements or its association is ambiguous. No credit if the designation is absent, incorrect, or applies only to unrelated audio.",
+      "id": "outcome_222202a1fe6c8b576f34",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 156,
+          "start_sec": 1536.0,
+          "end_sec": 1536.5
+        }
+      ]
+    },
+    {
+      "criterion": "Every presenter-dialogue clip in the editable sequence is identified as Dialogue.",
+      "description": "Full credit if every presenter-dialogue element is clearly identified as Dialogue through a clip label, a track label unambiguously covering the elements, an audio role, or an equivalent native designation. Partial credit if only a verifiable subset is identified or the association is partly ambiguous. No credit if none is correctly identified or identification is merely claimed. No simultaneous selection, particular track number, or proprietary role implementation is required. Credit depends on the identification actually established, even when an external blocker explains a shortfall.",
+      "id": "outcome_efc71eb3b20561fbe68c",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 152,
+          "start_sec": 1531.25,
+          "end_sec": 1532.0
+        }
+      ]
+    },
+    {
+      "criterion": "Edited presenter shots consistently have a warm, bright color treatment with enhanced contrast and vibrant saturation.",
+      "description": "Full credit if the required warm, bright appearance, enhanced contrast relative to untreated footage, and vibrant saturation are established consistently across the opening and remaining edited presenter shots. Partial credit if only some shots or some required qualities are established, or treatment is weak, incomplete, or inconsistent. No credit if the required treatment is absent across the presenter cut or merely claimed. No exact slider values or particular correction implementation is required. Framing and treatment adjustability are assessed separately. Verified source, project, or comparison limitations must be distinguished from observed defects and do not themselves establish achievement.",
+      "id": "outcome_9650e4b6704824d4886a",
+      "source": "justin_edit_visual_reference.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 174,
+          "start_sec": 1653.25,
+          "end_sec": 1663.5
+        },
+        {
+          "segment_id": 188,
+          "start_sec": 1701.75,
+          "end_sec": 1715.0
+        }
+      ]
+    },
+    {
+      "criterion": "The YouTube sequence in Justin Edit has “YouTube 2160p 4K Ultra HD” or an equivalent native configuration selected as its export target.",
+      "description": "Full credit if the requested target or its functional equivalent is established in the application for the correct sequence. Partial credit if relevant settings are configured but the requested target is incomplete or uncertain. No credit if the target is incorrect, absent, assigned to another sequence, or merely claimed without supporting evidence. If an evidenced environmental limitation prevents configuration, record it in reality_notes or the scoring justification and evaluate the configuration actually achieved; blocker reporting alone does not establish the target. An absent preset label is not itself a blocker when equivalent native settings are available. Neither a saved project file nor a rendered video is required to establish this configuration.",
+      "id": "outcome_64e0ebedd477cf89cf39",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 193,
+          "start_sec": 1743.0,
+          "end_sec": 1743.75
+        }
+      ]
+    },
+    {
+      "criterion": "The prepared export remains on hold pending approval.",
+      "description": "Full credit if the resulting export is staged for review without rendering or a commitment to start rendering before approval. Partial credit if rendering has not begun but the approval hold is unclear. No credit if rendering is initiated or committed to start without approval. No rendered file or separate approval dialog is required. Assess the visible prepared state and chronological rendering evidence independently of configuration success; a blocker preventing preparation does not itself establish an approval hold.",
+      "id": "outcome_71f856f0eba57261fc83",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 195,
+          "start_sec": 1751.75,
+          "end_sec": 1753.25
+        }
+      ]
+    }
+  ],
+  "rubric_type": "outcome",
+  "schema_version": "outcome_rubric_checklist",
+  "scoring": "outcome",
+  "scoring_policy": "outcome_rubrics",
+  "demonstration_video_sha256": "b427e923cca9fc4720acd848f4daa72f102f3017d3e2f30805ea4b86eea21e40"
+}

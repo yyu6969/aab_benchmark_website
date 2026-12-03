@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from zipfile import ZipFile
 
-from agent_runs import EVIDENCE_TYPES, evidence_group, load_agent_runs, task_runs
+from agent_runs import EVIDENCE_TYPES, evidence_group, load_agent_runs, run_condition, task_runs
 from build import OUTPUT, ROOT, SOURCE, load_tasks, load_tutorials, plain_text
 from materials import file_url, load_materials, sha256
 
@@ -256,7 +256,7 @@ def check():
                 ]
         assert "agent_runs" not in task
         runs = task_runs(task)
-        conditions = ["instruction-only" if i == 0 else f"instruction-only-{i}" for i in range(len(runs))]
+        conditions = [run_condition(run, i) for i, run in enumerate(runs)]
         assert list(page.scores) == conditions
         assert ("#agent-run" in page.links) == ("instruction_run" in task)
         if "instruction_run" in task:
@@ -297,7 +297,7 @@ def check():
                 assert archive["bytes"] > 0 and re.fullmatch(r"[0-9a-f]{64}", archive["sha256"])
                 assert page.links.count(archive["url"]) == 1
             actual = page.scores[condition]
-            graded = [] if run["status"] == "Recorded" else run.get("graded_rubrics", task["rubrics"])
+            graded = [] if run["status"] in {"Recorded", "Setup failed"} else run.get("graded_rubrics", task["rubrics"])
             assert len(actual) == len(graded)
             for rubric, cells in zip(graded, actual):
                 item = run["rows"].get(rubric["id"], {})

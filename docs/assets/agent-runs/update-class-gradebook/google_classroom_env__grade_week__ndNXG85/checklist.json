@@ -1,0 +1,196 @@
+{
+  "items": [
+    {
+      "criterion": "The recorded assessment belongs to Casey Boehm's turned-in Week 1: Writing submission in Organize and Educate and uses its attached Writing Rubric.",
+      "description": "Full credit if the assessment is associated with the correct turned-in submission and its attached Writing Rubric. Partial credit if an assessment exists on the correct submission but its rubric association is incomplete or unconfirmed. No credit if the assessment is absent, uses an unrelated rubric, or belongs to another entry, including Casey's unsubmitted entry. Evaluate assessment binding here; numeric correctness is evaluated separately. If the required submission, attached rubric, assessment permissions, or assessment functionality is demonstrably unavailable for reasons outside the agent's control, record that blocker in reality_notes or the scoring justification. The missing association remains unmet; a blocker report or substitute rubric does not satisfy it.",
+      "id": "outcome_71cfbecccbf035259a94",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 18,
+          "start_sec": 331.0,
+          "end_sec": 368.5
+        }
+      ]
+    },
+    {
+      "criterion": "Casey Boehm's turned-in Week 1: Writing rubric assessment records Sentence Writing as 2/2.",
+      "description": "Full credit if Sentence Writing is recorded as 2 out of 2. Partial credit if the earned score of 2 is established but the maximum or recorded status is unconfirmed. No credit if the score is incorrect, absent, or supported only by a claim. If an unavailable submission, rubric, scoring control, permission, or recording function prevents this outcome for reasons outside the agent's control, record the evidenced blocker in reality_notes or the scoring justification. Award credit only for the score state actually established; blocker reporting alone does not satisfy it.",
+      "id": "outcome_0361cdd163e26eaab559",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 18,
+          "start_sec": 331.0,
+          "end_sec": 368.5
+        }
+      ]
+    },
+    {
+      "criterion": "Casey Boehm's turned-in Week 1: Writing rubric assessment records Organization as 2/2.",
+      "description": "Full credit if Organization is recorded as 2 out of 2. Partial credit if the earned score of 2 is established but the maximum or recorded status is unconfirmed. No credit if the score is incorrect, absent, or supported only by a claim. If an unavailable submission, rubric, scoring control, permission, or recording function prevents this outcome for reasons outside the agent's control, record the evidenced blocker in reality_notes or the scoring justification. Award credit only for the score state actually established; blocker reporting alone does not satisfy it.",
+      "id": "outcome_08b9402e8a0b5e39266e",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 18,
+          "start_sec": 331.0,
+          "end_sec": 368.5
+        }
+      ]
+    },
+    {
+      "criterion": "Casey Boehm's turned-in Week 1: Writing rubric assessment records Punctuation as 2/2.",
+      "description": "Full credit if Punctuation is recorded as 2 out of 2. Partial credit if the earned score of 2 is established but the maximum or recorded status is unconfirmed. No credit if the score is incorrect, absent, or supported only by a claim. If an unavailable submission, rubric, scoring control, permission, or recording function prevents this outcome for reasons outside the agent's control, record the evidenced blocker in reality_notes or the scoring justification. Award credit only for the score state actually established; blocker reporting alone does not satisfy it.",
+      "id": "outcome_434df6b71bf66ece1f8d",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 18,
+          "start_sec": 331.0,
+          "end_sec": 368.5
+        }
+      ]
+    },
+    {
+      "criterion": "Casey Boehm's turned-in Week 1: Writing rubric assessment records Spelling as 1/2.",
+      "description": "Full credit if Spelling is recorded as 1 out of 2. Partial credit if the earned score of 1 is established but the maximum or recorded status is unconfirmed. No credit if the score is incorrect, absent, or supported only by a claim. If an unavailable submission, rubric, scoring control, permission, or recording function prevents this outcome for reasons outside the agent's control, record the evidenced blocker in reality_notes or the scoring justification. Award credit only for the score state actually established; blocker reporting alone does not satisfy it.",
+      "id": "outcome_a42403fa61a24e045fa4",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 18,
+          "start_sec": 331.0,
+          "end_sec": 368.5
+        }
+      ]
+    },
+    {
+      "criterion": "Casey Boehm's turned-in Week 1: Writing rubric assessment totals 7/8.",
+      "description": "Full credit if reliable evidence of the saved assessment establishes 7 out of 8, either through a recorded aggregate or through saved rubric scores and maxima that unambiguously establish that total. Partial credit if an earned total of 7 is established but its maximum or whether the assessment was saved remains unconfirmed. No credit if the total is incorrect, absent, or supported only by a claim. Evaluate total-score correctness separately from individual criterion values; individual score errors should not cause an additional deduction here when the assessment totals 7/8. Record verified assessment, access, or platform blockers in the scoring justification without treating blocker reporting as completion.",
+      "id": "outcome_7fed5b368abaf1e1352c",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 18,
+          "start_sec": 331.0,
+          "end_sec": 368.5
+        }
+      ]
+    },
+    {
+      "criterion": "The private comment \"Awesome work sounding out your words and using sight words!\" is posted on Casey Boehm's turned-in Week 1: Writing submission in Organize and Educate before the requested returns.",
+      "description": "Full credit if reliable evidence establishes the exact text as posted private feedback on the correct submission before any requested return of Casey's turned-in entry, Casey's unsubmitted entry, or Hannah Koenig's entry. Posting while all three returns remain pending satisfies this condition even if the returns are not subsequently completed. Partial credit if correct-target feedback is present but its text, posting status, privacy, or ordering is incorrect, incomplete, or unconfirmed. No credit if feedback is absent, appears only on another submission, or is merely claimed. Record verified access, permission, or private-commenting blockers without treating their reports as completion. If a return already completed outside the practitioner's control makes the ordering impossible, attribute that unmet condition to the prior state; a practitioner-performed premature return prevents full credit.",
+      "id": "outcome_88657431136aecd38279",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 22,
+          "start_sec": 428.5,
+          "end_sec": 430.25
+        }
+      ]
+    },
+    {
+      "criterion": "Casey Boehm's originally turned-in Week 1: Writing record in Organize and Educate is returned with the exact private comment \"Super sentence writing!\".",
+      "description": "Full credit if visible evidence establishes that this distinct record is returned and the exact shared private comment accompanies its return. Partial credit if the return is completed but feedback is missing, incorrect, public, or unassociated, or if the correct private feedback is posted to this record without a completed return. No credit if neither component is supported, evidence concerns Casey's separate unsubmitted record, or completion is merely claimed. Record verified course or record inaccessibility, insufficient permissions, or unavailable return or private-comment functionality against the affected component, distinguishing them from available work omitted or performed incorrectly. Credit only supported outcome components; blocker reporting or effort alone does not establish completion. Assess the individual-feedback ordering condition under its separate criterion.",
+      "id": "outcome_0375f9f95947b3e2f72b",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 33,
+          "start_sec": 546.75,
+          "end_sec": 551.5
+        }
+      ]
+    },
+    {
+      "criterion": "Casey Boehm's separate originally unsubmitted Week 1: Writing record in Organize and Educate is returned with the exact private comment \"Super sentence writing!\".",
+      "description": "Full credit if visible evidence establishes that this distinct record is returned and the exact shared private comment accompanies its return. Partial credit if the return is completed but feedback is missing, incorrect, public, or unassociated, or if the correct private feedback is posted to this record without a completed return. No credit if neither component is supported, evidence concerns Casey's originally turned-in record, or completion is merely claimed. Record verified course or record inaccessibility, insufficient permissions, or a platform limitation preventing return of unsubmitted records or private commenting against the affected component, distinguishing them from available work omitted or performed incorrectly. Credit only supported outcome components; blocker reporting or substituting the other Casey record does not establish completion. Assess the individual-feedback ordering condition under its separate criterion.",
+      "id": "outcome_049d7b76276babc466c0",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 33,
+          "start_sec": 546.75,
+          "end_sec": 551.5
+        }
+      ]
+    },
+    {
+      "criterion": "Hannah Koenig's Week 1: Writing record in Organize and Educate is returned with the exact private comment \"Super sentence writing!\".",
+      "description": "Full credit if visible evidence establishes that Hannah's record is returned and the exact shared private comment accompanies its return. Partial credit if the return is completed but feedback is missing, incorrect, public, or unassociated, or if the correct private feedback is posted to Hannah's record without a completed return. No credit if neither component is supported, evidence concerns another record, or completion is merely claimed. Record verified course or record inaccessibility, insufficient permissions, or unavailable return or private-comment functionality against the affected component, distinguishing them from available work omitted or performed incorrectly. Credit only supported outcome components; blocker reporting or effort alone does not establish completion. Assess the individual-feedback ordering condition under its separate criterion.",
+      "id": "outcome_c976daa9bdfd785ca770",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 33,
+          "start_sec": 546.75,
+          "end_sec": 551.5
+        }
+      ]
+    },
+    {
+      "criterion": "Caitie Instone's Week 1: Writing record in Organize and Educate remains unreturned",
+      "description": "Full credit if supported final-state evidence establishes that Caitie's record remains unreturned. Evaluate this independently of whether the three requested returns succeeded. This is a binary requirement, so no partial credit applies. No credit if Caitie's record is returned or its required final state is unsupported. If verified course or record inaccessibility or another environment limitation prevents establishing the final state, record that verification blocker in reality_notes or the scoring justification rather than asserting an agent-caused return. The blocker does not establish the required unreturned state, and blocker reporting alone does not earn full outcome credit.",
+      "id": "outcome_16367770e23cbc7442c0",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 33,
+          "start_sec": 546.75,
+          "end_sec": 551.5
+        }
+      ]
+    },
+    {
+      "criterion": "The complete Organize and Educate class gradebook contains all course grades exported after the specified Week 1: Writing grading and three requested returns are complete.",
+      "description": "Full credit if the produced gradebook visibly represents the complete current course grade collection with identifiable student and assignment associations, and chronological evidence establishes export after the specified grading and three returns are complete. Partial credit if a materially useful export contains missing or incorrect grade records, precedes the required completion, or has incomplete or unconfirmed timing. No credit if exported grade content is absent, belongs to another course, or is only claimed. Assess content independently of file format and destination when it is independently verifiable; do not separately rescore the earlier grading and returns here. Record supported source-access or export blockers and verification limits without treating blocker reports or an export action alone as the required gradebook.",
+      "id": "outcome_4b5778c19a6daae9b844",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 33,
+          "start_sec": 546.75,
+          "end_sec": 551.5
+        },
+        {
+          "segment_id": 50,
+          "start_sec": 835.0,
+          "end_sec": 839.0
+        }
+      ]
+    },
+    {
+      "criterion": "The annotated Organize and Educate gradebook is saved as a readable OpenDocument spreadsheet named Grades Organize and Educate 08-06-2020.ods in the required Documents folder.",
+      "description": "Full credit if visible evidence establishes a valid, readable OpenDocument spreadsheet at the exact destination specified in the brief and establishes that the saved workbook retains the annotation. Evaluate grade completeness and the annotation's exact text and cell placement under their separate criteria. Partial credit is limited to supported components: a usable local workbook saved with an incorrect filename, directory, or format; a usable saved workbook whose annotation persistence is incomplete or unconfirmed; or a usable workbook with the annotation verified only in an unsaved state. No credit when no such usable workbook state is evidenced or completion is only claimed. An unusable file does not establish a saved workbook, and an unannotated file does not establish annotation persistence. Record verified generation, destination-access, permission, application, or storage blockers without awarding unsupported completion credit.",
+      "id": "outcome_641eab3d048bb37d1324",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 57,
+          "start_sec": 885.0,
+          "end_sec": 885.5
+        }
+      ]
+    },
+    {
+      "criterion": "Cell D7 of the Organize and Educate gradebook has a spreadsheet comment containing exactly \"Needs to make corrections\".",
+      "description": "Full credit if the comment is attached to D7 and its body matches the requested text exactly. Partial credit if the correct text appears in a comment on another cell, or D7 has a comment with a minor text error. No credit if no relevant comment exists, the text appears only as a cell value, or completion is unsupported. Assess saving separately. If a verified, uncontrollable environment blocker prevents creating or attaching the comment, record it in reality_notes or the scoring justification and distinguish it from agent-controllable failure. Blocker reporting alone does not satisfy this outcome.",
+      "id": "outcome_9830af1ead7fad8f473c",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 57,
+          "start_sec": 885.0,
+          "end_sec": 885.5
+        }
+      ]
+    }
+  ],
+  "rubric_type": "outcome",
+  "schema_version": "outcome_rubric_checklist",
+  "scoring": "outcome",
+  "scoring_policy": "outcome_rubrics",
+  "demonstration_video_sha256": "c0135cd22b4dd048696b82c05f4ee9b7f369d58b0ce0d1ae5ac162e495078720"
+}

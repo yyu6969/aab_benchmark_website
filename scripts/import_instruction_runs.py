@@ -42,18 +42,36 @@ def solver_metrics(result):
     return metrics
 
 
-def import_trial(trial, task, previous=None):
+def import_trial(trial, task, previous=None, *, condition=None):
     config = read(trial / "config.json")
-    if config.get("extra_instruction_paths") or config.get("agent", {}).get("kwargs", {}).get("extra_instruction_paths"):
-        raise ValueError(f"Expected instruction-only trial: {trial.name}")
+    kwargs = config["agent"].get("kwargs") or {}
+    extras = config.get("extra_instruction_paths") or kwargs.get("extra_instruction_paths") or []
+    if condition == "transcript":
+        matches = len(extras) == 1 and Path(extras[0]).suffix.lower() == ".vtt" and not kwargs.get("reference_video")
+    elif condition == "video":
+        matches = bool(kwargs.get("reference_video")) and not extras
+    else:
+        matches = condition is None and not extras and not kwargs.get("reference_video")
+    if not matches:
+        raise ValueError(f"Input condition mismatch for {trial.name}")
     package = Path(config["task"]["path"])
     instruction = package.joinpath("instruction.md").read_bytes()
     checklist = read(package / "environment/verifier/checklist.json")["items"]
     expected = {row["id"]: row["criterion"] for row in task["rubrics"]}
-    if expected != {item["id"]: item["criterion"] for item in checklist}:
+    actual = {item["id"]: item["criterion"] for item in checklist}
+    def scoring_text(rubrics):
+        return [(r["id"], r["criterion"], r.get("description")) for r in rubrics]
+    historical = condition is not None and scoring_text(task["rubrics"]) != scoring_text(checklist)
+    if historical:
+        expected = actual
+    if expected != actual:
         raise ValueError(f"Published criterion differs from the trial package: {task['slug']}")
-    rt = read(trial / "agent/pi_runtime.json")
     result = read(trial / "result.json") if (trial / "result.json").exists() else {}
+    if condition and not result.get("agent_execution") and result.get("environment_setup") and result.get("exception_info"):
+        return {"job": trial.parent.name, "trial": trial.name, "condition": condition, "status": "Setup failed",
+                "model": config["agent"]["model_name"], "thinking": kwargs["thinking_level"],
+                "instruction_sha256": hashlib.sha256(instruction).hexdigest()}
+    rt = read(trial / "agent/pi_runtime.json")
     verifier = trial / "verifier"
     judge = read(verifier / "live-judge.json") if (verifier / "live-judge.json").exists() else {}
     instruction_hash = hashlib.sha256(instruction).hexdigest()
@@ -68,6 +86,14 @@ def import_trial(trial, task, previous=None):
            "instruction_sha256": instruction_hash, "judge_model": judge.get("model"), "judge_effort": judge.get("reasoning_effort"),
            "status": "Graded" if judge.get("decided") else "No final verdict",
            "rows": {}, "evidence": {}}
+    if condition:
+        run["condition"] = condition
+        if historical:
+            run["graded_rubrics"] = [dict(id=r["id"], criterion=r["criterion"], number=n)
+                                     for n, r in enumerate(checklist, 1)]
+        if items and not judge.get("decided"):
+            run["status"] = "Partially graded"
+            run["harbor_exception"] = (result.get("exception_info") or {}).get("exception_type")
     for item in items:
         score = item["rating"]
         if score is not None and (type(score) is not int or score not in (0, 1)):

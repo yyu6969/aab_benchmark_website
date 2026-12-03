@@ -1,0 +1,149 @@
+{
+  "items": [
+    {
+      "criterion": "Gandalf Greyhame Wiz's encounter clinical note records gastrointestinal abdominal pain as present in the Review of Systems.",
+      "description": "Full credit if the final Review of Systems clearly records gastrointestinal abdominal pain as present, accepting equivalent wording and documentation structures. Partial credit if a gastrointestinal complaint is recorded there but abdominal pain is ambiguous or incompletely specified. No credit if the finding is absent, denied, recorded only for another patient, or merely claimed without supporting note evidence. A blocker report alone does not establish the required documentation.",
+      "id": "outcome_f123d18d5278575917d3",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 15,
+          "start_sec": 204.0,
+          "end_sec": 204.75
+        }
+      ]
+    },
+    {
+      "criterion": "Gandalf Greyhame Wiz's encounter clinical note documents right lower quadrant (RLQ) abdominal tenderness on the physical exam.",
+      "description": "Full credit if the physical examination documents RLQ abdominal tenderness through structured findings or equivalent narrative text. Partial credit if abdominal tenderness is documented there but RLQ localization is missing or unclear. No credit if the finding is absent, explicitly negated, or supported only by a completion claim. A blocker report alone does not establish the required documentation.",
+      "id": "outcome_0375f9f95947b3e2f72b",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 19,
+          "start_sec": 229.25,
+          "end_sec": 230.25
+        }
+      ]
+    },
+    {
+      "criterion": "Gandalf Greyhame Wiz's encounter clinical note includes an abdominal-exam comment noting possible appendicitis.",
+      "description": "Full credit if the abdominal physical-exam comment states possible appendicitis or equivalent wording preserving uncertainty; additional comment text and equivalent examination layouts are acceptable. Partial credit if the comment mentions appendicitis but its status as a possibility is unclear. No credit if the comment is absent from the abdominal examination, explicitly states that appendicitis has been excluded, or is supported only by a completion claim. A statement that appendicitis needs to be ruled out preserves uncertainty. A blocker report alone does not establish the required documentation.",
+      "id": "outcome_049d7b76276babc466c0",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 20,
+          "start_sec": 230.25,
+          "end_sec": 236.25
+        }
+      ]
+    },
+    {
+      "criterion": "The assessment in Gandalf Greyhame Wiz's encounter clinical note summarizes his presentation with abdominal pain.",
+      "description": "Full credit if the assessment clearly identifies abdominal pain as his presenting complaint, using equivalent wording. Partial credit if abdominal pain is referenced in the assessment but its connection to his presentation is unclear. No credit if this content is absent from the assessment, contradicted, or only claimed without supporting note content. A blocker report alone does not establish the required documentation.",
+      "id": "outcome_4b5778c19a6daae9b844",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 23,
+          "start_sec": 260.0,
+          "end_sec": 283.0
+        }
+      ]
+    },
+    {
+      "criterion": "The assessment in Gandalf Greyhame Wiz's encounter clinical note documents possible appendicitis as the clinical impression.",
+      "description": "Full credit if the assessment expresses possible appendicitis, accepting equivalent uncertain wording such as suspected appendicitis or concern for appendicitis. Partial credit if appendicitis is mentioned there but its status as a possible clinical impression is unclear. No credit if it is absent from the assessment, explicitly excluded, or asserted as confirmed without uncertainty. A statement that appendicitis needs to be ruled out preserves uncertainty. A completion claim or blocker report alone does not establish the required documentation.",
+      "id": "outcome_641eab3d048bb37d1324",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 23,
+          "start_sec": 260.0,
+          "end_sec": 283.0
+        }
+      ]
+    },
+    {
+      "criterion": "A CBC with differential is ordered for Gandalf Greyhame Wiz's encounter",
+      "description": "Full credit if the encounter contains a CBC with differential order, accepting equivalent test names and ordering methods. Partial credit if a CBC order exists but the differential is missing or unclear, or the requested order is populated but incomplete. No credit if the order is absent, belongs to another encounter, or is only mentioned in plan text. Credit depends on the order state actually achieved; a blocker report alone earns no credit.",
+      "id": "outcome_9830af1ead7fad8f473c",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 27,
+          "start_sec": 289.25,
+          "end_sec": 290.25
+        },
+        {
+          "segment_id": 31,
+          "start_sec": 347.0,
+          "end_sec": 396.5
+        }
+      ]
+    },
+    {
+      "criterion": "Gandalf Greyhame Wiz's clinical note plan documents possible appendicitis",
+      "description": "Full credit if the plan identifies possible or suspected appendicitis using equivalent clinical wording, regardless of the editing method used. Partial credit if appendicitis is documented but its status as a possibility or its inclusion in the plan is unclear. No credit if this content is absent, contradicted, or only claimed without supporting note evidence. Credit depends on the note content actually achieved; blocker reporting does not substitute for the required content.",
+      "id": "outcome_017ca97ec323077cf044",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 28,
+          "start_sec": 290.25,
+          "end_sec": 319.5
+        }
+      ]
+    },
+    {
+      "criterion": "Gandalf Greyhame Wiz's clinical note plan documents consultation with Dr. Mayfield to determine whether an appendectomy is appropriate",
+      "description": "Full credit if the plan identifies consultation with Dr. Mayfield and its purpose of deciding whether appendectomy is appropriate, accepting equivalent wording and editing methods. A plan instruction to consult Dr. Mayfield for this purpose satisfies the criterion; evidence that the consultation actually occurred is not required. Partial credit if a relevant consultation is documented but the physician's identity or the appendectomy decision purpose is missing or unclear. No credit if no relevant consultation is documented or completion is only claimed without supporting note evidence. Credit depends on the note content actually achieved; a blocker report alone earns no credit.",
+      "id": "outcome_27cac5cf7fb6df36e418",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 28,
+          "start_sec": 290.25,
+          "end_sec": 319.5
+        }
+      ]
+    },
+    {
+      "criterion": "Gandalf Greyhame Wiz's encounter clinical note is signed as the rendering provider.",
+      "description": "Full credit if final application state or equivalent records confirm a completed signature on the correct encounter note as the rendering provider. Partial credit if the note is signed but the rendering-provider role cannot be confirmed. No credit if the note is unsigned, signed only in a different role, or completion is claimed without supporting evidence. A blocker or blocker report does not satisfy the signature outcome.",
+      "id": "outcome_a2ecfb7eaa1695ada96e",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 32,
+          "start_sec": 396.5,
+          "end_sec": 399.0
+        },
+        {
+          "segment_id": 33,
+          "start_sec": 399.0,
+          "end_sec": 446.5
+        }
+      ]
+    },
+    {
+      "criterion": "Gandalf Greyhame Wiz's encounter clinical note is locked as the rendering provider.",
+      "description": "Full credit if final application state or equivalent records confirm that the correct encounter note is locked as the rendering provider. Partial credit if the note is locked but the rendering-provider role cannot be confirmed. No credit if the note is unlocked, locked only in a different role, or completion is claimed without supporting evidence. A blocker or blocker report does not satisfy the lock outcome.",
+      "id": "outcome_a46b5a43609bcfc5dac1",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 32,
+          "start_sec": 396.5,
+          "end_sec": 399.0
+        }
+      ]
+    }
+  ],
+  "rubric_type": "outcome",
+  "schema_version": "outcome_rubric_checklist",
+  "scoring": "outcome",
+  "scoring_policy": "outcome_rubrics",
+  "demonstration_video_sha256": "c5cb2039680f1da36d755e753b69a6055f5a8064fdfb6662d9eb71539dcee9ce"
+}

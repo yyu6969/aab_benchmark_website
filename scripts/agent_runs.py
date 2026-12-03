@@ -6,9 +6,15 @@ from html import escape
 from materials import file_size, file_url
 
 
+CONDITIONS = {"transcript": "Task instruction + transcript", "video": "Task instruction + video"}
+
+
 def load_agent_runs(tasks, root):
     instruction_runs = json.loads((root / "instruction-runs.json").read_text(encoding="utf-8"))
     prior_runs = json.loads((root / "prior-instruction-runs.json").read_text(encoding="utf-8"))
+    additional = json.loads((root / "reference-runs.json").read_text(encoding="utf-8"))
+    if additional.keys() - instruction_runs.keys():
+        raise ValueError("Unknown task in reference runs")
     if prior_runs.keys() - instruction_runs.keys():
         raise ValueError("An earlier trial must belong to a task with a current trial")
     if set(instruction_runs) - {t["slug"] for t in tasks if "id" in t["rubrics"][0]}:
@@ -19,6 +25,11 @@ def load_agent_runs(tasks, root):
             task["instruction_run"] = instruction_runs[slug]
             if slug in prior_runs:
                 task["prior_instruction_runs"] = prior_runs[slug]
+        if slug in additional:
+            task["reference_runs"] = additional[slug]
+            conditions = [r["condition"] for r in additional[slug]]
+            if len(set(conditions)) != len(conditions) or set(conditions) - CONDITIONS.keys():
+                raise ValueError(f"Invalid input conditions for {slug}")
         runs = task_runs(task)
         if len({run["trial"] for run in runs}) != len(runs):
             raise ValueError(f"Duplicate trial for {slug}")
@@ -27,7 +38,7 @@ def load_agent_runs(tasks, root):
             ids = {r["id"] for r in graded}
             if len(ids) != len(graded) or [r["number"] for r in graded] != list(range(1, len(graded) + 1)):
                 raise ValueError(f"Invalid criterion order or repeated criterion in trial for {slug}")
-            if run["status"] == "Recorded":
+            if run["status"] in {"Recorded", "Setup failed"}:
                 if {"rows", "evidence", "graded_rubrics", "reverification"} & run.keys():
                     raise ValueError(f"Unexpected grading data on a recording for {slug}")
             elif run["rows"].keys() - ids or (run["status"] == "Graded" and run["rows"].keys() != ids):
@@ -37,7 +48,11 @@ def load_agent_runs(tasks, root):
 def task_runs(task):
     if "instruction_run" not in task:
         return []
-    return [*task.get("prior_instruction_runs", []), task["instruction_run"]]
+    return [*task.get("prior_instruction_runs", []), task["instruction_run"], *task.get("reference_runs", [])]
+
+
+def run_condition(run, index):
+    return run.get("condition") or (f"instruction-only-{index}" if index else "instruction-only")
 
 
 def render_outputs(files, directory, condition):
@@ -204,7 +219,7 @@ def render_solver_metrics(run):
 
 
 def render_instruction_run(task, run, index, prefix, inline):
-    condition = f"instruction-only-{index}" if index else "instruction-only"
+    condition = run_condition(run, index)
     namespace = f"run-{index}-" if index else ""
     directory = prefix + f'assets/agent-runs/{task["slug"]}/{run["trial"]}/'
     rows = []
@@ -264,8 +279,16 @@ def render_instruction_run(task, run, index, prefix, inline):
         review_info += (f'<p><a class="text-link" href="{directory}{file_url(run["run_instruction"])}">'
                         'Read the task instruction used for this run</a></p>')
     heading = f"Run-{index} ({escape(run['model'])} w {escape(run['thinking'])})"
-    if historical:
+    if run.get("condition"):
+        heading = f"{CONDITIONS[condition]} ({escape(run['model'])} w {escape(run['thinking'])})"
+        if run["status"] == "Setup failed":
+            review_info += "<p>Environment setup failed before solver execution. No score was recorded.</p>"
+        elif run.get("graded_rubrics"):
+            review_info += f'<p><a class="text-link" href="{directory}checklist.json">Checklist used for this run ({len(graded)} criteria)</a></p>'
+    elif historical:
         heading += " · earlier rubric"
+    elif task.get("reference_runs"):
+        heading += " · Task instruction only"
     table = (f'<h4>{status}</h4>'
             '<div class="rubric-table-wrapper" role="region" aria-label="Agent run scores" tabindex="0">'
             f'<table class="rubric-table run-results"><caption class="sr-only">{heading} results</caption>'

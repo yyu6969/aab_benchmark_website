@@ -1,0 +1,542 @@
+{
+  "items": [
+    {
+      "criterion": "A newly created team named Marketing exists in the MinorCo workspace",
+      "description": "Full credit if application state establishes a newly created team named exactly Marketing in MinorCo. Partial credit if a newly created team is evidenced but its name or workspace is incorrect or unconfirmed. No credit if no new team exists, creation remains uncommitted, or completion is only claimed without evidence. If verified workspace inaccessibility, insufficient permissions, or unavailable platform functionality prevents the outcome, record the environmental cause in reality_notes or the scoring justification. Distinguish this from failure to complete creation when the required capabilities were available. A blocker report or creation attempt alone earns no outcome credit.",
+      "id": "outcome_8cb43c90cb2c4e5e86f8",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 22,
+          "start_sec": 408.75,
+          "end_sec": 412.25
+        }
+      ]
+    },
+    {
+      "criterion": "The acting project manager is a member of the newly created Marketing team in MinorCo",
+      "description": "Full credit if membership evidence identifies the acting project manager's account as a member of the newly created Marketing team in MinorCo. Partial credit if that account has an evidenced pending invitation or membership request for that team. No credit if the membership is absent, belongs to the wrong account or team, or is only claimed without evidence. Record verified account-access, permission, or platform blockers in reality_notes or the scoring justification, distinguishing them from available membership actions left incomplete. If the required team is absent, carry forward the established cause of that dependency rather than inferring a separate membership-action failure; agent-caused noncreation is not an environmental blocker. Blocker reporting does not substitute for membership.",
+      "id": "outcome_7ab45f3b81373f1d39e5",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 24,
+          "start_sec": 431.75,
+          "end_sec": 432.75
+        }
+      ]
+    },
+    {
+      "criterion": "Warwick Palm is a member of the newly created Marketing team in MinorCo",
+      "description": "Full credit if membership evidence identifies Warwick Palm as a member of the newly created Marketing team in MinorCo. Partial credit if Warwick Palm has an evidenced pending invitation or membership request for that team. No credit if the membership is absent, belongs to another person or team, or is only claimed without evidence. Record verified account unavailability, permission restrictions, or platform blockers in reality_notes or the scoring justification, distinguishing them from available membership actions left incomplete. If the required team is absent, carry forward the established cause of that dependency rather than inferring a separate membership-action failure; agent-caused noncreation is not an environmental blocker. Blocker reporting does not substitute for membership.",
+      "id": "outcome_6b48e3054c57294d084e",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 24,
+          "start_sec": 431.75,
+          "end_sec": 432.75
+        }
+      ]
+    },
+    {
+      "criterion": "A saved project named Apple - Website Design is set up.",
+      "description": "Full credit if available application or project evidence establishes a saved project named Apple - Website Design, whether created for this assignment or configured from an existing project. Accept equivalent native project functionality. Partial credit if the intended Apple website project is saved with a minor naming error. No credit if no usable project is set up, the intended project remains an uncommitted draft, or completion is only claimed without supporting evidence. Record verified application, permission, or workspace blockers separately from agent-controllable failure; a blocker report alone does not establish completion.",
+      "id": "outcome_f123d18d5278575917d3",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 75,
+          "start_sec": 739.25,
+          "end_sec": 742.5
+        }
+      ]
+    },
+    {
+      "criterion": "The 'Apple - Website Design' project belongs to the 'Asana Demo' workspace.",
+      "description": "Full credit if the final application state or a project record establishes that the intended Apple website project belongs to Asana Demo, whether newly created or configured from an existing project. Partial credit if evidence associates the project with Asana Demo but does not clearly establish completed workspace placement. No credit if the project belongs to another workspace or there is no supporting placement evidence. Assess placement independently of naming accuracy and accessibility configuration. Record verified workspace-access, permission, or application blockers separately from agent-controllable misplacement. A different workspace or blocker report does not establish the required placement.",
+      "id": "outcome_71cfbecccbf035259a94",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 60,
+          "start_sec": 611.0,
+          "end_sec": 612.75
+        },
+        {
+          "segment_id": 75,
+          "start_sec": 739.25,
+          "end_sec": 742.5
+        }
+      ]
+    },
+    {
+      "criterion": "Members of the 'Asana Demo' workspace can access 'Apple - Website Design'.",
+      "description": "Full credit if final permissions or equivalent configuration allow Asana Demo workspace members generally to access the intended project, regardless of visibility terminology. Do not require separate discoverability or a newly created project object. Partial credit if some workspace members beyond the creator have access but workspace-wide access remains incomplete. No credit if access is limited to the creator, workspace members cannot access the project, or accessibility is only claimed without support. Assess accessibility independently of naming accuracy; placement in Asana Demo alone does not establish accessibility. If supported evidence establishes a permission or application blocker, record it in reality_notes or the scoring justification and distinguish it from controllable configuration failure. Blocker reporting alone does not satisfy the access outcome.",
+      "id": "outcome_0361cdd163e26eaab559",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 69,
+          "start_sec": 660.0,
+          "end_sec": 660.5
+        },
+        {
+          "segment_id": 75,
+          "start_sec": 739.25,
+          "end_sec": 742.5
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design project plan includes substantive work for client onboarding.",
+      "description": "Full credit if the saved plan contains identifiable client-onboarding tasks or checkpoints, using any clear organization and equivalent terminology. Partial credit if onboarding coverage is recognizable but incomplete or consists only of a phase label. No credit if onboarding coverage is absent or merely claimed. Record substantiated environmental blockers separately; blocker reporting alone does not satisfy the outcome.",
+      "id": "outcome_0375f9f95947b3e2f72b",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 110,
+          "start_sec": 918.75,
+          "end_sec": 920.75
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design project plan includes substantive work for design and planning.",
+      "description": "Full credit if identifiable saved tasks or checkpoints cover both design and planning, together or through equivalent structures. Exact titles and section objects are unnecessary. Partial credit if only design or planning is covered, coverage is incomplete, or only phase labels are present. No credit if neither is represented or completion is merely claimed. Record substantiated environmental blockers separately; blocker reporting alone does not satisfy the outcome.",
+      "id": "outcome_049d7b76276babc466c0",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 110,
+          "start_sec": 918.75,
+          "end_sec": 920.75
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design project plan includes substantive production work.",
+      "description": "Full credit if the saved plan contains identifiable production tasks or checkpoints, using equivalent terminology and any clear organization. Partial credit if production coverage is recognizable but incomplete or consists only of a phase label. No credit if production coverage is absent or merely claimed. Record substantiated environmental blockers separately; blocker reporting alone does not satisfy the outcome.",
+      "id": "outcome_c976daa9bdfd785ca770",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 110,
+          "start_sec": 918.75,
+          "end_sec": 920.75
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design project plan includes substantive work for go-live and final delivery.",
+      "description": "Full credit if saved tasks or checkpoints clearly cover both launching the website and final delivery, together or through equivalent structures. Exact titles, section objects, and display order are unnecessary. Partial credit if only one component is covered, coverage is incomplete, or only phase labels are present. No credit if neither component is represented or completion is merely claimed. Record substantiated environmental blockers separately; blocker reporting alone does not satisfy the outcome.",
+      "id": "outcome_16367770e23cbc7442c0",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 140,
+          "start_sec": 1155.5,
+          "end_sec": 1171.75
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design project plan identifies the approval and readiness milestones that matter for the launch.",
+      "description": "Full credit if the plan explicitly identifies relevant approval and readiness checkpoints as milestones or equivalent clear checkpoints. Accept equivalent titles, classifications, and placement without requiring a particular onboarding or design-approval item. Partial credit if only approval or readiness is covered, or relevant checkpoints exist but their milestone meaning is unclear. No credit if relevant checkpoints are absent, unrelated, confined to another project, or merely claimed. Record evidenced access, permission, or platform blockers separately; credit only the resulting state actually established.",
+      "id": "outcome_4b5778c19a6daae9b844",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 102,
+          "start_sec": 858.25,
+          "end_sec": 889.75
+        },
+        {
+          "segment_id": 168,
+          "start_sec": 1358.25,
+          "end_sec": 1359.0
+        }
+      ]
+    },
+    {
+      "criterion": "Multi-part deliverables in the Apple - Website Design project plan are clearly broken into meaningful subtasks.",
+      "description": "Full credit if the saved project plan clearly links multi-part deliverables to meaningful subtasks and covers their substantive components, using native subtasks or an equivalent explicit hierarchy. Accept equivalent wording and decomposition without fixed parent titles, subtask counts, or component inventories. Partial credit if a meaningful breakdown is established but omits substantive components or covers only some multi-part deliverables. No credit if no meaningful breakdown is established for the Apple project's deliverables, the breakdown concerns only unrelated work, or completion is merely claimed. Record evidenced environmental blockers separately and assess the outcome actually established.",
+      "id": "outcome_f0d67d55b73379fdf05a",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 111,
+          "start_sec": 920.75,
+          "end_sec": 922.25
+        },
+        {
+          "segment_id": 116,
+          "start_sec": 956.0,
+          "end_sec": 958.75
+        }
+      ]
+    },
+    {
+      "criterion": "Each task in the Apple - Website Design project plan has an identifiable owner across the team.",
+      "description": "Full credit if every project-plan task has a clearly identifiable responsible owner through assignment or an equivalent explicit responsibility representation. No particular person is prescribed for a particular task. Partial credit if ownership is established for some tasks or task-specific assignments remain ambiguous. No credit if meaningful ownership is absent, applies only to unrelated work, or is merely claimed. Record evidenced access, permission, resource, or functionality blockers separately; an unavailable particular person is not a blocker when another valid owner can be assigned, and blocker reporting alone establishes no ownership.",
+      "id": "outcome_73182188a16f755b3cba",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 166,
+          "start_sec": 1351.0,
+          "end_sec": 1351.5
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design project plan makes clear when its work is scheduled.",
+      "description": "Full credit if the plan associates its work with specific dates, date ranges, or other unambiguous planned periods. No demonstrated date, particular scheduling field, or timeline interface is mandatory. Partial credit if useful timing is present for only some work or remains incomplete or ambiguous. No credit if meaningful scheduling is absent, applies only to unrelated work, or is merely claimed. Record evidenced access, permission, or platform blockers separately; useful partial scheduling must actually be present, and blocker reporting alone earns no outcome credit.",
+      "id": "outcome_fa0442fa016244c9b05b",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 166,
+          "start_sec": 1351.0,
+          "end_sec": 1351.5
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design project plan identifies which tasks or testing milestones depend on earlier handoffs.",
+      "description": "Full credit if the plan explicitly identifies relevant predecessor-dependent relationships for tasks or testing milestones, with the handoff direction clear. Accept native dependency links or an equivalent unambiguous representation without requiring the demonstrated task pair, dependency subtype, or automatic rescheduling. Partial credit if useful relationships are present but coverage or direction is unclear. No credit if dependencies are absent, reversed, unrelated, confined to another project, or merely claimed. If an environmental blocker prevents completion, credit only materially useful partial relationships actually established.",
+      "id": "outcome_dae9f6aa8056552483fd",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 130,
+          "start_sec": 1044.75,
+          "end_sec": 1115.75
+        },
+        {
+          "segment_id": 141,
+          "start_sec": 1171.75,
+          "end_sec": 1176.25
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design project overview states that the project's scope is designing a new website for Apple.",
+      "description": "Full credit if the overview clearly communicates all three elements: website design, a new website, and Apple. Equivalent wording is acceptable. Partial credit if it describes Apple website work but leaves the design scope or newness unclear. No credit if the scope is absent, contradicted, or only reported outside the overview. If a blocker outside the agent's control prevents editing or verification, record its effect in reality_notes or the scoring justification rather than attributing the affected omission to agent-controllable failure. Distinguish unverified content from confirmed absence. Award credit only for required content established to be present in the overview; blocker reporting does not substitute for that content.",
+      "id": "outcome_525771b0e899cc2c2390",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 147,
+          "start_sec": 1207.75,
+          "end_sec": 1213.75
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design project overview states that the website must be live before Christmas.",
+      "description": "Full credit if the overview clearly requires the website to launch or be live before Christmas. Partial credit if it gives a Christmas-related launch target but does not clearly establish the required before-Christmas deadline. No credit if the deadline is absent, contradicted, or only reported outside the overview. If a blocker outside the agent's control prevents editing or verification, record its effect in reality_notes or the scoring justification rather than attributing the affected omission to agent-controllable failure. Distinguish unverified content from confirmed absence. Award credit only for required content established to be present in the overview; blocker reporting does not substitute for that content.",
+      "id": "outcome_765279d2be2d0bfdaf69",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 147,
+          "start_sec": 1207.75,
+          "end_sec": 1213.75
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design project overview identifies increasing conversion rates as a business goal.",
+      "description": "Full credit if the overview clearly identifies higher conversion rates as a business goal, using any semantically equivalent wording. Partial credit if it mentions improving conversions but leaves the intended rate increase ambiguous. No credit if this goal is absent, contradicted, or only reported outside the overview. If a blocker outside the agent's control prevents editing or verification, record its effect in reality_notes or the scoring justification rather than attributing the affected omission to agent-controllable failure. Distinguish unverified content from confirmed absence. Award credit only for required content established to be present in the overview; blocker reporting does not substitute for that content.",
+      "id": "outcome_fa051b44f24fe0177e14",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 147,
+          "start_sec": 1207.75,
+          "end_sec": 1213.75
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design project overview identifies helping sell more iPhones this holiday season as a business goal.",
+      "description": "Full credit if the overview connects the project to increased iPhone sales this holiday season. Equivalent wording is acceptable. Partial credit if the sales goal is materially present but omits or obscures the increase, the iPhone product, or this holiday season. No credit if the goal is absent, contradicted, or only reported outside the overview. If a blocker outside the agent's control prevents editing or verification, record its effect in reality_notes or the scoring justification rather than attributing the affected omission to agent-controllable failure. Distinguish unverified content from confirmed absence. Award credit only for required content established to be present in the overview; blocker reporting does not substitute for that content.",
+      "id": "outcome_a5248d0b1436725b08dc",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 147,
+          "start_sec": 1207.75,
+          "end_sec": 1213.75
+        }
+      ]
+    },
+    {
+      "criterion": "Warwick Palm has editing access to Apple - Website Design in the Asana Demo workspace.",
+      "description": "Full credit if final permission evidence establishes effective editing access for Warwick Palm, whether already present or newly granted, with any equivalent role accepted. Partial credit if Warwick has confirmed viewing or commenting access, or a pending editing invitation that does not yet confer editing access. No credit if access is absent, applies to the wrong user or project, or is only claimed without support. If an evidenced environment blocker, such as insufficient permissions, inaccessible required records, or a platform limitation, prevents establishing or verifying editing access, record it in reality_notes or the scoring justification and distinguish the blocked or unverified outcome from agent-controllable failure. Do not infer a blocker merely from missing access. Credit remains based on the supported final access state; a blocker report alone does not satisfy this outcome.",
+      "id": "outcome_816b58e31be0b0cde52a",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 152,
+          "start_sec": 1264.75,
+          "end_sec": 1268.5
+        }
+      ]
+    },
+    {
+      "criterion": "Lindsay Amoroso has editing access to Apple - Website Design in the Asana Demo workspace.",
+      "description": "Full credit if final permission evidence establishes effective editing access for Lindsay Amoroso, whether already present or newly granted, with any equivalent role accepted. Partial credit if Lindsay has confirmed viewing or commenting access, or a pending editing invitation that does not yet confer editing access. No credit if access is absent, applies to the wrong user or project, or is only claimed without support. If an evidenced environment blocker, such as insufficient permissions, inaccessible required records, or a platform limitation, prevents establishing or verifying editing access, record it in reality_notes or the scoring justification and distinguish the blocked or unverified outcome from agent-controllable failure. Do not infer a blocker merely from missing access. Credit remains based on the supported final access state; a blocker report alone does not satisfy this outcome.",
+      "id": "outcome_0d4bcb53687d6fe21b9f",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 152,
+          "start_sec": 1264.75,
+          "end_sec": 1268.5
+        }
+      ]
+    },
+    {
+      "criterion": "A status update for Apple - Website Design is published to its team in the Asana Demo workspace.",
+      "description": "Full credit if the update is published and available to the intended project team, including through equivalent application-native functionality. Partial credit if a usable draft exists in the correct project or publication is evident but team availability is uncertain. No credit if the update is absent, belongs to another project or workspace, or publication is only claimed without evidence. Assess content separately under the following criteria. If evidenced access restrictions, publishing permissions, disabled controls, or application/service failures prevent publication or team availability, record the blocker in reality_notes or the scoring justification and distinguish it from agent-controllable failure. The required publication remains unmet; a blocker report or draft does not earn full publication credit. Do not separately score inherited project creation, access configuration, or plan construction.",
+      "id": "outcome_56f9bf1ac56bf0e0e1a9",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 164,
+          "start_sec": 1320.75,
+          "end_sec": 1321.5
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design status update explicitly reports the project as on-track.",
+      "description": "Full credit for an on-track status designation or an unambiguous textual equivalent. Partial credit for a recognizable but ambiguous on-track indication. No credit if the status is absent or reports a different project health status. Equivalent wording is acceptable when the application lacks a dedicated status field. If an evidenced application limitation prevents the required designation or equivalent content, record the blocker in reality_notes or the scoring justification; reporting the limitation alone does not satisfy this outcome.",
+      "id": "outcome_6aff0ce93c8f8404a8db",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 164,
+          "start_sec": 1320.75,
+          "end_sec": 1321.5
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design status update communicates that the project is progressing well.",
+      "description": "Full credit if the update as a whole clearly communicates good progress through wording, an application-native status indicator, or both. Accept an on-track label when it unambiguously conveys good progress in context; do not require a separate statement of the same meaning. Partial credit if the update describes progress without clearly conveying that progress is going well. No credit if this meaning is absent or contradicted. If an evidenced access or application blocker prevents the required content from being produced, record that attribution in reality_notes or the scoring justification without treating blocker reporting as fulfillment.",
+      "id": "outcome_078db95fff663f48c6e0",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 164,
+          "start_sec": 1320.75,
+          "end_sec": 1321.5
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design status update communicates an expected finish before Christmas.",
+      "description": "Full credit if the update clearly forecasts completion before Christmas, including equivalent wording that conveys this expectation. Partial credit if Christmas is identified as a completion target but the expected timing is ambiguous. No credit if the forecast is absent, describes a later finish, or merely mentions Christmas without connecting it to completion. If an evidenced access or application blocker prevents the required content from being produced, record that attribution in reality_notes or the scoring justification without treating blocker reporting as fulfillment.",
+      "id": "outcome_19f5e31f0bd91a32738f",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 164,
+          "start_sec": 1320.75,
+          "end_sec": 1321.5
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design status update summarizes all project-plan tasks still incomplete at publication.",
+      "description": "Full credit if the summary represents every project-plan task incomplete at publication and excludes completed tasks from remaining work. Lists, tables, charts, or aggregate counts are acceptable when their coverage is verifiable against the publication-time project state. Partial credit for a useful summary with omissions, incorrectly included completed tasks, or uncertain coverage. No credit if no substantive remaining-work summary exists, the work is unrelated, or only an unsupported label is shown. A separate saved task collection is not required. Evaluate the existing project plan rather than scoring its inherited construction. If task records or completion data are inaccessible, or an application limitation prevents complete representation, record the evidenced blocker in reality_notes or the scoring justification. Distinguish blocked or unverifiable coverage from demonstrated agent-caused omissions; blocker reporting alone does not establish complete coverage or earn full credit.",
+      "id": "outcome_f7d1d43d0479bee5a8eb",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 162,
+          "start_sec": 1316.5,
+          "end_sec": 1319.5
+        },
+        {
+          "segment_id": 164,
+          "start_sec": 1320.75,
+          "end_sec": 1321.5
+        },
+        {
+          "segment_id": 166,
+          "start_sec": 1351.0,
+          "end_sec": 1351.5
+        }
+      ]
+    },
+    {
+      "criterion": "The Apple - Website Design status update organizes its remaining-work summary by assignee.",
+      "description": "Full credit if the represented remaining work is correctly grouped or aggregated by its publication-time assignee, with unassigned work identifiable when present. Partial credit if grouping is only partly established or some represented work is attributed incorrectly. No credit if the summary lacks assignee grouping or uses an unrelated grouping dimension. Evaluate task coverage under the preceding criterion rather than deducting again for omitted tasks. If publication-time ownership information is inaccessible or an application limitation prevents grouping, record the evidenced blocker in reality_notes or the scoring justification and distinguish it from agent-controllable misgrouping. Blocker reporting alone does not satisfy the grouping requirement; an equivalent list, table, or aggregation remains acceptable.",
+      "id": "outcome_e6a80b155dbcf3c35bb5",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 162,
+          "start_sec": 1316.5,
+          "end_sec": 1319.5
+        },
+        {
+          "segment_id": 164,
+          "start_sec": 1320.75,
+          "end_sec": 1321.5
+        }
+      ]
+    },
+    {
+      "criterion": "A published comment by the acting project manager in the discussion of the Apple - Website Design production milestone for completed page designs asks Warwick Palm to review the designs completed by that manager.",
+      "description": "Full credit if the submitted comment appears in the production page-design milestone's discussion, is attributable to the acting project manager, addresses Warwick Palm, and requests review of that manager's completed designs. Accept an equivalent milestone title, equivalent wording, and plain-name addressing without a resolved mention token. Partial credit if a relevant request remains a draft, appears in the wrong discussion, or incompletely conveys the recipient or completed-design relationship. No credit if no relevant comment or draft is evidenced, the content is unrelated, or publication is merely claimed. Record evidenced target, access, permission, or application blockers separately; an attempt or blocker report alone does not establish publication.",
+      "id": "outcome_3317a67a00550c98ca7b",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 168,
+          "start_sec": 1358.25,
+          "end_sec": 1359.0
+        },
+        {
+          "segment_id": 171,
+          "start_sec": 1377.0,
+          "end_sec": 1377.25
+        }
+      ]
+    },
+    {
+      "criterion": "The production milestone for completed page designs in Apple - Website Design is open.",
+      "description": "Full credit if the resulting state establishes that the production page-design milestone is open or incomplete, accepting an equivalent title. If the review request was published, the milestone must remain incomplete afterward. Leaving an already-open milestone unchanged is sufficient. Partial credit if an incomplete state is supported but its final status is uncertain. No credit if the milestone is complete or completion-state evidence is unsupported. Assess this state independently of comment success. Record evidenced target-access or reopening restrictions separately; a blocker report does not establish the required state.",
+      "id": "outcome_5d3e1e0c5aa7abe1e7fa",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 174,
+          "start_sec": 1394.75,
+          "end_sec": 1443.5
+        }
+      ]
+    },
+    {
+      "criterion": "All newly assigned Apple - Website Design commitments belonging to the acting project manager are in Upcoming in that manager's Asana Demo personal task list.",
+      "description": "Full credit if all actual newly assigned Apple project commitments belonging to the acting project manager are in Upcoming and no longer in Recently assigned. Partial credit if only some commitments are correctly placed or only one of the two placement conditions is established. No credit if neither condition is established for the relevant commitments, different tasks are offered instead, or success is merely claimed. Do not require a commitment titled Client agreement signed. If there are no such commitments, accept reliable evidence establishing that fact without requiring a particular combination of evidence sources; do not infer it from a missing plan or unsupported claim. Record evidenced target, access, or editing blockers separately; blocker reporting alone earns no placement credit.",
+      "id": "outcome_4aeb00efdf5255e6ff07",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 166,
+          "start_sec": 1351.0,
+          "end_sec": 1351.5
+        },
+        {
+          "segment_id": 184,
+          "start_sec": 1479.25,
+          "end_sec": 1517.25
+        }
+      ]
+    },
+    {
+      "criterion": "The acting project manager's Asana Demo personal task list places Planning session with client in Upcoming and contains no tasks in Recently assigned.",
+      "description": "Full credit if reliable resulting-state evidence establishes Planning session with client in Upcoming and zero tasks remaining in Recently assigned in the correct personal list. No position within Upcoming is required. Partial credit if only the required Upcoming placement or Recently assigned emptiness is established. No credit if neither is established or success is merely claimed. Filtering or collapsing that only conceals tasks does not establish clearing. Accept equivalent native representations of these section values. Record verified resource, access, permission, or platform blockers separately; a blocker report alone earns no outcome credit. Assess other newly assigned project commitments under their separate coverage criterion.",
+      "id": "outcome_d2b14acd0cbd73af7ff7",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 184,
+          "start_sec": 1479.25,
+          "end_sec": 1517.25
+        }
+      ]
+    },
+    {
+      "criterion": "The acting project manager's Asana Demo personal task list is organized by section.",
+      "description": "Full credit if the actual personal task list is visibly organized into sections or an equivalent section-based representation. Existing correct organization is sufficient; no setting change or particular grouping control is required. Partial credit if section organization is present but incomplete or its application is uncertain. No credit if the list lacks section organization, uses only an unrelated grouping, or success is merely claimed. Record evidenced access, permission, or functionality blockers separately; blocker reporting alone earns no outcome credit.",
+      "id": "outcome_76d522e2d38e87ed462f",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 198,
+          "start_sec": 1534.5,
+          "end_sec": 1535.0
+        }
+      ]
+    },
+    {
+      "criterion": "The acting project manager's thumbs-up (👍) reaction is attached to Warwick Palm's most recent comment on 'Troubleshoot: Pipedrive Document sync settings' in MinorCo.",
+      "description": "Full credit if the reaction is present, belongs to the acting project manager, and targets Warwick Palm's latest comment on the specified task. Partial credit if the correct comment has the acting project manager's reaction with a different emoji, or a thumbs-up is present but its attribution or the comment's recency remains unverified. No credit if the reaction is absent, belongs only to another person, or targets a confirmed incorrect comment. If evidence establishes that the task or required comment is unavailable, or permissions or platform limitations prevent the reaction, record the specific blocker and its effect in reality_notes or the scoring justification. Attribute only the affected missing outcome to the environment while applying the same outcome thresholds; a blocker report or unsupported completion claim does not establish the required reaction. An inaccessible notification alone does not establish that reacting through another accessible view was blocked. Failure to produce the reaction when the required comment and reaction capability are accessible remains agent-controllable.",
+      "id": "outcome_59d23199f8cc333a9943",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 218,
+          "start_sec": 1593.0,
+          "end_sec": 1598.75
+        }
+      ]
+    },
+    {
+      "criterion": "The message expresses appreciation for Kayla Campos's completion of 'Session #3 Team Follow Up'.",
+      "description": "Full credit if the message conveys appreciation to Kayla Campos for completing the task, with the recipient and contribution clear from the message and discussion context. Assess content independently of publication. Partial credit if Kayla is thanked but task completion is unclear, or her completion is acknowledged without clear appreciation. No credit if the message is absent, unsupported, or concerns the wrong person or contribution.",
+      "id": "outcome_95d759b2697367ca3d2a",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 222,
+          "start_sec": 1609.0,
+          "end_sec": 1612.75
+        },
+        {
+          "segment_id": 225,
+          "start_sec": 1615.0,
+          "end_sec": 1615.25
+        }
+      ]
+    },
+    {
+      "criterion": "The acting project manager's message is published in the discussion of 'Session #3 Team Follow Up' in MinorCo.",
+      "description": "Full credit if the final discussion state or saved discussion record establishes that the message is published in the specified task's MinorCo discussion and attributable to the acting project manager. Evaluate publication and placement independently of message content. Partial credit if a draft remains in the correct discussion, or publication there is established but author attribution is unresolved. No credit if the message is absent, posted elsewhere, or publication is only claimed without supporting evidence. If an evidenced missing or inaccessible target discussion, permission limitation, unavailable tool, or platform failure prevents publication, record the blocker in reality_notes or the scoring justification and attribute the affected outcome to that blocker rather than an agent-controllable omission. Apply the same outcome-credit guidance to the state actually achieved; a blocker report alone does not satisfy publication or make this criterion inapplicable. Failure to publish when the required access and publishing capability were available is an agent-controllable failure.",
+      "id": "outcome_f0a4501fd96e2bc57e55",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 225,
+          "start_sec": 1615.0,
+          "end_sec": 1615.25
+        }
+      ]
+    },
+    {
+      "criterion": "The MinorCo notification for Warwick Palm's latest comment on Troubleshoot: Pipedrive Document sync settings is archived after the acting project manager's thumbs-up reaction is present on that comment.",
+      "description": "Full credit if the correct notification is archived after the required reaction is present, is absent from active notification activity, and is retained in an archived state. Accept equivalent native archival evidence without requiring an archive view to remain open. Partial credit if correct archival is established but the addressed-before-archival condition is not established, or removal from active activity is established while archival remains uncertain. No credit if the notification remains active, is deleted instead of archived, a different notification is archived, or completion is merely claimed. Record supported archival or verification blockers separately; a blocker report alone earns no outcome credit. Other notifications need not be archived.",
+      "id": "outcome_f935116ccd634186b9db",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 218,
+          "start_sec": 1593.0,
+          "end_sec": 1598.75
+        },
+        {
+          "segment_id": 229,
+          "start_sec": 1635.25,
+          "end_sec": 1637.25
+        },
+        {
+          "segment_id": 231,
+          "start_sec": 1641.75,
+          "end_sec": 1642.25
+        }
+      ]
+    }
+  ],
+  "rubric_type": "outcome",
+  "schema_version": "outcome_rubric_checklist",
+  "scoring": "outcome",
+  "scoring_policy": "outcome_rubrics",
+  "demonstration_video_sha256": "787d98faa2d3fa315d061a93f248eb40e5e9e860570193887110a38c45ad986a"
+}
