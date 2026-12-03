@@ -248,16 +248,7 @@ def render_instruction_run(task, run, index, prefix, inline):
         status = f"{sum(scored)} / {total}"
         if len(scored) < total:
             status += f" · {total - len(scored)} unresolved"
-        if review.get("original_review_checklist_sha256"):
-            reviewed = (f"The solver ran with an earlier task instruction. This table shows its recorded verdicts "
-                        f"for the {total} criteria retained in the published task.")
-        else:
-            reviewed = f"Codex regraded {review['changed']} criteria using evidence saved from this run."
-        if review["carried"]:
-            reviewed += f" {review['carried']} unchanged criteria retain their original verdicts."
-        summary_text = review.get("evidence_summary") or (reviewed + " Live environment records were captured before the original guest shut down.")
-        review_info = (f'<p>{escape(summary_text)}</p>'
-                       f'<p><a class="text-link" href="{directory}{file_url(review["results"])}" download>Download revised verification (ZIP)</a></p>')
+        review_info = f'<p><a class="text-link" href="{directory}{file_url(review["results"])}" download>Download revised verification (ZIP)</a></p>'
         if review.get("preview"):
             review_info += (f'<p><a class="text-link" href="{directory}{file_url(review["preview"])}">'
                             'Watch the review render of the saved project</a></p>')
