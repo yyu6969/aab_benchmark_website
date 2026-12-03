@@ -23,6 +23,7 @@ class Page(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.path = path
         self.links = []
+        self.mp4_sources = []
         self.ids = set()
         self.section_ids = []
         self.evidence_groups = {}
@@ -50,6 +51,8 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "source" and attrs.get("type") == "video/mp4":
+            self.mp4_sources.append(attrs["src"])
         classes = attrs.get("class", "").split()
         if "data-evidence-ids" in attrs:
             assert tag == "button" and self.score_row_id and attrs["aria-haspopup"] == "dialog"
@@ -193,6 +196,8 @@ def check():
         path = (OUTPUT / "tasks" / task["slug"] / "index.html").resolve()
         page = pages[path]
         video = task.get("tutorial") or task["recording"]
+        assert video["url"] in page.mp4_sources and page.links.count(video["url"]) == 2, f"Missing tutorial player or download in {path}"
+        assert f"../../assets/tutorial-posters/{task['slug']}.jpg" in page.links
         assert re.fullmatch(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}", video["source_url"])
         assert page.links.count(video["source_url"]) == 1, f"Missing or repeated original video link in {path}"
         expected = [[f"{r['number']:02d}", compact(plain_text(r["criterion"])), compact(plain_text(r["source"]))] for r in task["rubrics"]]

@@ -308,12 +308,10 @@ def tutorial_section(task: dict) -> str:
     facts = f'''<div><dt>Original software</dt><dd>{esc(video['original_software'])}</dd></div>
             <div><dt>Open-source software</dt><dd>{esc(video['open_source_software'])}</dd></div>
             <div><dt>Original video</dt><dd><a href="{esc(video['source_url'])}">Watch on YouTube</a></dd></div>'''
-    if "tutorial" not in task:
-        return f'<dl class="recording-facts">{facts}</dl>'
     minutes, seconds = divmod(int(video["duration_seconds"]), 60)
     hours, minutes = divmod(minutes, 60)
     duration = f"{hours}:{minutes:02}:{seconds:02}" if hours else f"{minutes}:{seconds:02}"
-    title = esc(video["title"])
+    title = esc(video["title"] if "title" in video else Path(video["filename"]).stem)
     url = esc(video["url"])
     return f'''<div class="tutorial-block">
       <figure class="tutorial">

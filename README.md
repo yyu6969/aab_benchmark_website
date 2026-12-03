@@ -10,7 +10,7 @@ Small originals and full-length 540p MP4 and WebM video previews are included in
 
 ## Publish on GitHub Pages
 
-Every task page links to the original YouTube video below its open-source software name. The `source_url` in `tutorial-videos.json` comes from the “Video URL” column of the benchmark video workbook. The first ten pages also include the measured duration and a player that streams the MP4 from the repository’s `tutorial-videos-v1` release.
+Every task page includes an inline player for the full tutorial, its measured duration, an MP4 download, and a link to the original YouTube video below the open-source software name. The `source_url` in `tutorial-videos.json` comes from the “Video URL” column of the benchmark video workbook. The player streams the MP4 at `url` from the repository’s `tutorial-videos-v1` or `tutorial-videos-v2` release.
 
 The public copies of the ten `reference_guidance.md` files are in `assets/tutorial-guidance/`, named by task slug. The Salesforce guide redacts the account-recovery answer.
 

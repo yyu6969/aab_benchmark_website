@@ -37584,7 +37584,8 @@
       "duration_seconds": 147.215,
       "original_software": "Microsoft Outlook",
       "open_source_software": "Mozilla Thunderbird",
-      "source_url": "https://www.youtube.com/watch?v=ik-opSWy3rk"
+      "source_url": "https://www.youtube.com/watch?v=ik-opSWy3rk",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/schedule-an-annual-meeting.mp4"
     },
     "checklist_path": "data/schedule-an-annual-meeting/checklist.json",
     "requirements_coverage": [
@@ -37833,7 +37834,8 @@
       "duration_seconds": 148.353,
       "original_software": "LibreOffice Writer",
       "open_source_software": "LibreOffice Writer",
-      "source_url": "https://www.youtube.com/watch?v=ZNYo1RhvXMw"
+      "source_url": "https://www.youtube.com/watch?v=ZNYo1RhvXMw",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/revise-a-document-with-tracked-changes.mp4"
     },
     "checklist_path": "data/revise-a-document-with-tracked-changes/checklist.json",
     "requirements_coverage": [
@@ -38167,7 +38169,8 @@
       "duration_seconds": 269.584,
       "original_software": "QuickBooks Online",
       "open_source_software": "GnuCash",
-      "source_url": "https://www.youtube.com/watch?v=Zno61I9jPs0"
+      "source_url": "https://www.youtube.com/watch?v=Zno61I9jPs0",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/reconcile-the-june-bank-statement.mp4"
     },
     "checklist_path": "data/reconcile-the-june-bank-statement/checklist.json",
     "requirements_coverage": [
@@ -38530,7 +38533,8 @@
       "duration_seconds": 299.213,
       "original_software": "GIMP",
       "open_source_software": "GIMP",
-      "source_url": "https://www.youtube.com/watch?v=hsnFGRrTaUM"
+      "source_url": "https://www.youtube.com/watch?v=hsnFGRrTaUM",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/customize-an-image-editing-workspace.mp4"
     },
     "checklist_path": "data/customize-an-image-editing-workspace/checklist.json",
     "requirements_coverage": [
@@ -39106,7 +39110,8 @@
       "duration_seconds": 299.677,
       "original_software": "Asana",
       "open_source_software": "OpenProject",
-      "source_url": "https://www.youtube.com/watch?v=1rjTYOPvbLk"
+      "source_url": "https://www.youtube.com/watch?v=1rjTYOPvbLk",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/set-up-a-website-redesign-project.mp4"
     },
     "checklist_path": "data/set-up-a-website-redesign-project/checklist.json",
     "requirements_coverage": [
@@ -39832,7 +39837,8 @@
       "duration_seconds": 362.859,
       "original_software": "Moodle",
       "open_source_software": "Moodle",
-      "source_url": "https://www.youtube.com/watch?v=jlyreKTccmw"
+      "source_url": "https://www.youtube.com/watch?v=jlyreKTccmw",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/create-and-grade-a-course-assignment.mp4"
     },
     "checklist_path": "data/create-and-grade-a-course-assignment/checklist.json",
     "requirements_coverage": [
@@ -40688,7 +40694,8 @@
       "duration_seconds": 424.81,
       "original_software": "Autodesk AutoCAD",
       "open_source_software": "LibreCAD",
-      "source_url": "https://www.youtube.com/watch?v=gB2bpXNmIEc"
+      "source_url": "https://www.youtube.com/watch?v=gB2bpXNmIEc",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/draw-a-four-room-floor-plan.mp4"
     },
     "checklist_path": "data/draw-a-four-room-floor-plan/checklist.json",
     "requirements_coverage": [
@@ -41516,7 +41523,8 @@
       "duration_seconds": 1024.72,
       "original_software": "Microsoft Excel",
       "open_source_software": "LibreOffice Calc",
-      "source_url": "https://www.youtube.com/watch?v=ohJWeqxMFwc"
+      "source_url": "https://www.youtube.com/watch?v=ohJWeqxMFwc",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/summarize-city-performance-by-state.mp4"
     },
     "checklist_path": "data/summarize-city-performance-by-state/checklist.json",
     "requirements_coverage": [
@@ -42709,7 +42717,8 @@
       "duration_seconds": 609.849,
       "original_software": "Power BI Desktop",
       "open_source_software": "Apache Superset",
-      "source_url": "https://www.youtube.com/watch?v=sUZal8IMw5M"
+      "source_url": "https://www.youtube.com/watch?v=sUZal8IMw5M",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/build-an-executive-sales-dashboard.mp4"
     },
     "checklist_path": "data/build-an-executive-sales-dashboard/checklist.json",
     "requirements_coverage": [
@@ -44107,7 +44116,8 @@
       "duration_seconds": 1750.297,
       "original_software": "Salesforce",
       "open_source_software": "SuiteCRM",
-      "source_url": "https://www.youtube.com/watch?v=jZoefiP1sTA"
+      "source_url": "https://www.youtube.com/watch?v=jZoefiP1sTA",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/set-up-a-sales-workspace-and-log-activities.mp4"
     },
     "checklist_path": "data/set-up-a-sales-workspace-and-log-activities/checklist.json",
     "requirements_coverage": [
@@ -45010,7 +45020,8 @@
       "duration_seconds": 1497.409,
       "original_software": "LibreOffice Writer",
       "open_source_software": "LibreOffice Writer",
-      "source_url": "https://www.youtube.com/watch?v=BznllVjDqqA"
+      "source_url": "https://www.youtube.com/watch?v=BznllVjDqqA",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/personalize-a-form-letter-for-climate-volunteers.mp4"
     },
     "checklist_path": "data/personalize-a-form-letter-for-climate-volunteers/checklist.json",
     "requirements_coverage": [
@@ -46506,7 +46517,8 @@
       "duration_seconds": 1671.071,
       "original_software": "LibreCAD",
       "open_source_software": "LibreCAD",
-      "source_url": "https://www.youtube.com/watch?v=fiUKmQ_xUow"
+      "source_url": "https://www.youtube.com/watch?v=fiUKmQ_xUow",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/draft-and-publish-a-residential-floor-plan.mp4"
     },
     "checklist_path": "data/draft-and-publish-a-residential-floor-plan/checklist.json",
     "requirements_coverage": [
@@ -48303,7 +48315,8 @@
       "duration_seconds": 1467.803,
       "original_software": "QGIS",
       "open_source_software": "QGIS",
-      "source_url": "https://www.youtube.com/watch?v=6OWtOBiO9MU"
+      "source_url": "https://www.youtube.com/watch?v=6OWtOBiO9MU",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/create-an-administrative-map-of-mamuju.mp4"
     },
     "checklist_path": "data/create-an-administrative-map-of-mamuju/checklist.json",
     "requirements_coverage": [
@@ -50191,7 +50204,8 @@
       "duration_seconds": 1737.248,
       "original_software": "Asana",
       "open_source_software": "OpenProject",
-      "source_url": "https://www.youtube.com/watch?v=FYcLgGU4xRA"
+      "source_url": "https://www.youtube.com/watch?v=FYcLgGU4xRA",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/manage-the-spring-campaign-launch.mp4"
     },
     "checklist_path": "data/manage-the-spring-campaign-launch/checklist.json",
     "requirements_coverage": [
@@ -52036,7 +52050,8 @@
       "duration_seconds": 1751.853,
       "original_software": "Kdenlive",
       "open_source_software": "Kdenlive",
-      "source_url": "https://www.youtube.com/watch?v=zYD0b8LpiQA"
+      "source_url": "https://www.youtube.com/watch?v=zYD0b8LpiQA",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/edit-and-export-a-promotional-video.mp4"
     },
     "checklist_path": "data/edit-and-export-a-promotional-video/checklist.json",
     "requirements_coverage": [
