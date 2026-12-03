@@ -10,6 +10,10 @@ def load_harbor_tasks(root, existing):
     directory = root / "harbor-tasks"
     entries = json.loads((directory / "catalog.json").read_text(encoding="utf-8"))
     slugs = {task["slug"] for task in existing}
+    previous = [entry["previous_slug"] for entry in entries if "previous_slug" in entry]
+    if (len(set(previous)) != len(previous) or set(previous) & (slugs | {e["slug"] for e in entries})
+            or any(not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", value) for value in previous)):
+        raise ValueError("Invalid or conflicting previous task URL")
     tasks = []
     for number, entry in enumerate(entries, len(existing) + 1):
         slug = entry["slug"]

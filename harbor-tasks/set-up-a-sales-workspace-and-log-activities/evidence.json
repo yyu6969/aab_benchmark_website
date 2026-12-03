@@ -1,0 +1,377 @@
+{
+  "recording": "Salesforce CRM Demo 2024 — The Social Guide.mp4",
+  "duration_seconds": 1750.297,
+  "materials": {},
+  "criteria": {
+    "outcome_97884da3da28b028da7e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Update Saim Yasin's user profile with the job title IT Manager and mobile phone number 03335489763.",
+          "references": [
+            "Update Saim Yasin's user profile with the job title IT Manager and mobile phone number 03335489763."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 15,
+          "start_sec": 734.0,
+          "end_sec": 738.0,
+          "label": "12:14–12:18",
+          "file": "assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-15.webm",
+          "observation": "On the Salesforce trial registration form for Saim Yasin, Job Title changes from a validation error to 'IT Manager'; Mobile already displays '03335489763'."
+        }
+      ]
+    },
+    "outcome_f123d18d5278575917d3": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In the Start Your CRM Journey onboarding project, mark all four orientation activities—Plan Your Pipeline, Close More Deals, Sell Smarter, and Sell Your Way—as completed.",
+          "references": [
+            "In the Start Your CRM Journey onboarding project, mark all four orientation activities—Plan Your Pipeline, Close More Deals, Sell Smarter, and Sell Your Way—as completed."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 95,
+          "start_sec": 1130.75,
+          "end_sec": 1131.75,
+          "label": "18:50.75–18:51.75",
+          "file": "assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-95.webm",
+          "observation": "The ending Journey dialog shows Plan Your Pipeline with a green completion checkmark and reports 4 / 4 tasks completed."
+        }
+      ]
+    },
+    "outcome_71cfbecccbf035259a94": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Review the associated pipeline, performance dashboards, customization tools, and the opportunity Acme - 140 Widgets (Sample) alongside its related contacts Howard Jones (Sample) and Jennifer Stamos (Sample).",
+          "references": [
+            "Review the associated pipeline, performance dashboards, customization tools, and the opportunity Acme - 140 Widgets (Sample) alongside its related contacts Howard Jones (Sample) and Jennifer Stamos (Sample)."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 43,
+          "start_sec": 853.75,
+          "end_sec": 876.0,
+          "label": "14:13.75–14:36",
+          "file": "assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-43.webm",
+          "observation": "The Opportunities Kanban displays populated Qualification, Needs Analysis, Negotiation, and Closed Won columns, opportunity cards, stage counts, and monetary totals."
+        }
+      ]
+    },
+    "outcome_0375f9f95947b3e2f72b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In the Start Your CRM Journey onboarding project, mark all four orientation activities—Plan Your Pipeline, Close More Deals, Sell Smarter, and Sell Your Way—as completed.",
+          "references": [
+            "In the Start Your CRM Journey onboarding project, mark all four orientation activities—Plan Your Pipeline, Close More Deals, Sell Smarter, and Sell Your Way—as completed."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 95,
+          "start_sec": 1130.75,
+          "end_sec": 1131.75,
+          "label": "18:50.75–18:51.75",
+          "file": "assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-95.webm",
+          "observation": "The ending Journey dialog shows Close More Deals with a green completion checkmark alongside the 4 / 4 tasks completed status."
+        }
+      ]
+    },
+    "outcome_049d7b76276babc466c0": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Review the associated pipeline, performance dashboards, customization tools, and the opportunity Acme - 140 Widgets (Sample) alongside its related contacts Howard Jones (Sample) and Jennifer Stamos (Sample).",
+          "references": [
+            "Review the associated pipeline, performance dashboards, customization tools, and the opportunity Acme - 140 Widgets (Sample) alongside its related contacts Howard Jones (Sample) and Jennifer Stamos (Sample)."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 73,
+          "start_sec": 1013.0,
+          "end_sec": 1014.0,
+          "label": "16:53–16:54",
+          "file": "assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-73.webm",
+          "observation": "The Acme - 140 Widgets (Sample) opportunity is open, and Howard Jones (Sample)'s contact preview loads from its Contact Roles panel."
+        },
+        {
+          "segment_id": 76,
+          "start_sec": 1021.0,
+          "end_sec": 1039.0,
+          "label": "17:01–17:19",
+          "file": "assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-76.webm",
+          "observation": "Jennifer Stamos (Sample)'s contact preview displays her details and loads related opportunities, including Acme - 140 Widgets (Sample)."
+        }
+      ]
+    },
+    "outcome_3fe5429d662feda6c3c1": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In the Start Your CRM Journey onboarding project, mark all four orientation activities—Plan Your Pipeline, Close More Deals, Sell Smarter, and Sell Your Way—as completed.",
+          "references": [
+            "In the Start Your CRM Journey onboarding project, mark all four orientation activities—Plan Your Pipeline, Close More Deals, Sell Smarter, and Sell Your Way—as completed."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 95,
+          "start_sec": 1130.75,
+          "end_sec": 1131.75,
+          "label": "18:50.75–18:51.75",
+          "file": "assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-95.webm",
+          "observation": "The ending Journey dialog shows Sell Smarter with a green completion checkmark and reports 4 / 4 tasks completed."
+        }
+      ]
+    },
+    "outcome_adaed0ed61864752ca1c": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Review the associated pipeline, performance dashboards, customization tools, and the opportunity Acme - 140 Widgets (Sample) alongside its related contacts Howard Jones (Sample) and Jennifer Stamos (Sample).",
+          "references": [
+            "Review the associated pipeline, performance dashboards, customization tools, and the opportunity Acme - 140 Widgets (Sample) alongside its related contacts Howard Jones (Sample) and Jennifer Stamos (Sample)."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 80,
+          "start_sec": 1057.0,
+          "end_sec": 1061.5,
+          "label": "17:37–17:41.5",
+          "file": "assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-80.webm",
+          "observation": "The performance view finishes loading a chart with Closed, Goal, and Closed + Open series, a Rs250,000 goal, and populated tasks, accounts, and assistant panels."
+        }
+      ]
+    },
+    "outcome_d7f6e5cc62a5f1d5ea2f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In the Start Your CRM Journey onboarding project, mark all four orientation activities—Plan Your Pipeline, Close More Deals, Sell Smarter, and Sell Your Way—as completed.",
+          "references": [
+            "In the Start Your CRM Journey onboarding project, mark all four orientation activities—Plan Your Pipeline, Close More Deals, Sell Smarter, and Sell Your Way—as completed."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 95,
+          "start_sec": 1130.75,
+          "end_sec": 1131.75,
+          "label": "18:50.75–18:51.75",
+          "file": "assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-95.webm",
+          "observation": "After the customization walkthrough closes, the Journey dialog shows Sell Your Way with a green completion checkmark."
+        }
+      ]
+    },
+    "outcome_beb2000ef2b66209fa0a": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Review the associated pipeline, performance dashboards, customization tools, and the opportunity Acme - 140 Widgets (Sample) alongside its related contacts Howard Jones (Sample) and Jennifer Stamos (Sample).",
+          "references": [
+            "Review the associated pipeline, performance dashboards, customization tools, and the opportunity Acme - 140 Widgets (Sample) alongside its related contacts Howard Jones (Sample) and Jennifer Stamos (Sample)."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 91,
+          "start_sec": 1121.75,
+          "end_sec": 1123.0,
+          "label": "18:41.75–18:43",
+          "file": "assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-91.webm",
+          "observation": "The customization presentation shows sales-stage choices including Prospecting, Demo, Negotiation, Closed Won, and Closed Lost, then advances to an AppExchange preview."
+        },
+        {
+          "segment_id": 93,
+          "start_sec": 1126.75,
+          "end_sec": 1127.5,
+          "label": "18:46.75–18:47.5",
+          "file": "assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-93.webm",
+          "observation": "The presentation advances from AppExchange to a loaded Schema Builder preview showing its object-and-field palette and relationship canvas."
+        }
+      ]
+    },
+    "outcome_a2ecfb7eaa1695ada96e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Log a follow-up task on the opportunity record Acme - 140 Widgets (Sample) assigned to Saim Yasin, specifying the subject `dasdasd` and due date `3/2/2023`.",
+          "references": [
+            "Log a follow-up task on the opportunity record Acme - 140 Widgets (Sample) assigned to Saim Yasin, specifying the subject `dasdasd` and due date `3/2/2023`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 153,
+          "start_sec": 1629.5,
+          "end_sec": 1630.5,
+          "label": "27:09.5–27:10.5",
+          "file": "assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-153.webm",
+          "observation": "The task form shows subject dasdasd, due date 3/2/2023, assignee Saim Yasin, and related opportunity Acme - 140 Widgets (Sample). After submission, the form closes and a green toast confirms Task \"dasdasd\" was created."
+        }
+      ]
+    },
+    "outcome_dfdc7179a1e99af5cb8f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Inspect the Adoption Dashboard to review workspace engagement and activity metrics, including Users Logged In, Total # of Active Users, and # Open Tasks.",
+          "references": [
+            "Inspect the Adoption Dashboard to review workspace engagement and activity metrics, including Users Logged In, Total # of Active Users, and # Open Tasks."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 171,
+          "start_sec": 1675.75,
+          "end_sec": 1682.0,
+          "label": "27:55.75–28:02",
+          "file": "assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-171.webm",
+          "observation": "Opening Adoption Dashboard leads through a loading frame to a populated Users Logged In gauge showing 1 and Total # of Active Users showing 1."
+        }
+      ]
+    },
+    "outcome_aba2cdd201bdd54a12c1": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Inspect the Adoption Dashboard to review workspace engagement and activity metrics, including Users Logged In, Total # of Active Users, and # Open Tasks.",
+          "references": [
+            "Inspect the Adoption Dashboard to review workspace engagement and activity metrics, including Users Logged In, Total # of Active Users, and # Open Tasks."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 171,
+          "start_sec": 1675.75,
+          "end_sec": 1682.0,
+          "label": "27:55.75–28:02",
+          "file": "assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-171.webm",
+          "observation": "The opened Adoption Dashboard displays the # Open Tasks table with Saim Yasin and a record count of 23."
+        }
+      ]
+    }
+  },
+  "requirements_coverage": [
+    {
+      "id": "requirement_01",
+      "requirement": "Update Saim Yasin's user profile with the job title IT Manager.",
+      "artifacts": [
+        "Saim Yasin's user profile"
+      ],
+      "rubric_ids": [
+        "outcome_97884da3da28b028da7e"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "Update Saim Yasin's user profile with the mobile phone number 03335489763.",
+      "artifacts": [
+        "Saim Yasin's user profile"
+      ],
+      "rubric_ids": [
+        "outcome_97884da3da28b028da7e"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "In the Start Your CRM Journey onboarding project, mark all four orientation activities—Plan Your Pipeline, Close More Deals, Sell Smarter, and Sell Your Way—as completed.",
+      "artifacts": [
+        "Start Your CRM Journey orientation activities"
+      ],
+      "rubric_ids": [
+        "outcome_f123d18d5278575917d3",
+        "outcome_0375f9f95947b3e2f72b",
+        "outcome_3fe5429d662feda6c3c1",
+        "outcome_d7f6e5cc62a5f1d5ea2f"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "Review the associated pipeline, performance dashboards, customization tools, and the opportunity Acme - 140 Widgets (Sample) alongside its related contacts Howard Jones (Sample) and Jennifer Stamos (Sample).",
+      "artifacts": [
+        "Start Your CRM Journey orientation activities",
+        "Acme - 140 Widgets (Sample) opportunity record"
+      ],
+      "rubric_ids": [
+        "outcome_71cfbecccbf035259a94",
+        "outcome_049d7b76276babc466c0",
+        "outcome_adaed0ed61864752ca1c",
+        "outcome_beb2000ef2b66209fa0a"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "Log the follow-up task on the opportunity record Acme - 140 Widgets (Sample).",
+      "artifacts": [
+        "Follow-up task on Acme - 140 Widgets (Sample)",
+        "Acme - 140 Widgets (Sample) opportunity record"
+      ],
+      "rubric_ids": [
+        "outcome_a2ecfb7eaa1695ada96e"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "Assign the follow-up task to Saim Yasin.",
+      "artifacts": [
+        "Follow-up task on Acme - 140 Widgets (Sample)",
+        "Saim Yasin's user profile"
+      ],
+      "rubric_ids": [
+        "outcome_a2ecfb7eaa1695ada96e"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "Specify the follow-up task subject as dasdasd.",
+      "artifacts": [
+        "Follow-up task on Acme - 140 Widgets (Sample)"
+      ],
+      "rubric_ids": [
+        "outcome_a2ecfb7eaa1695ada96e"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "Specify the follow-up task due date as 3/2/2023.",
+      "artifacts": [
+        "Follow-up task on Acme - 140 Widgets (Sample)"
+      ],
+      "rubric_ids": [
+        "outcome_a2ecfb7eaa1695ada96e"
+      ]
+    },
+    {
+      "id": "requirement_09",
+      "requirement": "Inspect the Adoption Dashboard to review workspace engagement and activity metrics, including Users Logged In, Total # of Active Users, and # Open Tasks.",
+      "artifacts": [
+        "Adoption Dashboard"
+      ],
+      "rubric_ids": [
+        "outcome_dfdc7179a1e99af5cb8f",
+        "outcome_aba2cdd201bdd54a12c1"
+      ]
+    }
+  ]
+}

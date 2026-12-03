@@ -166,13 +166,17 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--release-url", required=True, help="GitHub Releases download base URL")
     args = parser.parse_args()
+    if args.snapshots.resolve() == args.output.resolve():
+        raise ValueError("Use a separate directory for public ZIPs")
     args.output.mkdir(parents=True, exist_ok=True)
     manifest = ROOT / "instruction-runs.json"
     runs = json.loads(manifest.read_text())
+    catalog = json.loads((ROOT / "harbor-tasks/catalog.json").read_text())
+    named_downloads = {task["slug"] for task in catalog if task.get("previous_slug")}
     for slug, run in runs.items():
-        name = run["job"] + ".zip"
+        name = (slug if slug in named_downloads else run["job"]) + ".zip"
         output = args.output / name
-        snapshot = args.snapshots / name
+        snapshot = args.snapshots / (run["job"] + ".zip")
         if snapshot.resolve() == output.resolve():
             raise ValueError("Use a separate directory for public ZIPs")
         write_public_zip(snapshot, output, run, slug)

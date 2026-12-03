@@ -1,0 +1,836 @@
+{
+  "recording": "Power BI Dashboard - 2-hour challenge to create a dashboard.mp4",
+  "duration_seconds": 609.849,
+  "materials": {
+    "REPORT_BRIEF.md": "/home/ga/Documents/maquette_design_v0/REPORT_BRIEF.md",
+    "data_dictionary.csv": "/home/ga/Documents/maquette_design_v0/data_dictionary.csv",
+    "maquette_design_v0.sqlite": "/home/ga/Documents/maquette_design_v0/maquette_design_v0.sqlite"
+  },
+  "criteria": {
+    "outcome_8cb43c90cb2c4e5e86f8": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Place a header text block labeled `LOGO SOCIETE` in the upper-left branding area.",
+          "references": [
+            "Place a header text block labeled `LOGO SOCIETE` in the upper-left branding area."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 15,
+          "start_sec": 94.25,
+          "end_sec": 112.5,
+          "label": "1:34.25–1:52.5",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-15.webm",
+          "observation": "The text box containing 'LOGO SOCIETE' moves from the lower canvas to the upper-left sidebar branding area."
+        }
+      ]
+    },
+    "outcome_6b48e3054c57294d084e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Display four high-level KPI cards across the top container: `Chiffre d'Affaires` (sales revenue), `Marge Brute` (gross margin), `Volume Tonnage` (tonnage volume), and `Nombre de clients` (distinct client count).",
+          "references": [
+            "Display four high-level KPI cards across the top container: `Chiffre d'Affaires` (sales revenue), `Marge Brute` (gross margin), `Volume Tonnage` (tonnage volume), and `Nombre de clients` (distinct client count)."
+          ]
+        },
+        {
+          "name": "REPORT_BRIEF.md",
+          "locator": "document",
+          "note": "| Mesures | 001_CA_HT | SUM(ca_ht) |"
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 17,
+          "start_sec": 121.5,
+          "end_sec": 155.75,
+          "label": "2:01.5–2:35.75",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-17.webm",
+          "observation": "The end frame shows four cards across the top labeled 'Chiffre d'Affaires HT', 'Marge Brute', 'Volume Tonnage', and 'Nombre de clients'."
+        }
+      ]
+    },
+    "outcome_f123d18d5278575917d3": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Include a year filter control titled `Choix Année` bound to the calendar year, configured to filter the dashboard for the year `2021`.",
+          "references": [
+            "Include a year filter control titled `Choix Année` bound to the calendar year, configured to filter the dashboard for the year `2021`."
+          ]
+        },
+        {
+          "name": "REPORT_BRIEF.md",
+          "locator": "document",
+          "note": "| Calendrier | Daily calendar with Année, Mois, Annee_mois_aff and OrdreMois |"
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 19,
+          "start_sec": 161.0,
+          "end_sec": 167.0,
+          "label": "2:41–2:47",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-19.webm",
+          "observation": "The selected slicer is resized and repositioned. By the end, Calendrier.Année is checked and 'Année' appears in the slicer's field well."
+        }
+      ]
+    },
+    "outcome_71cfbecccbf035259a94": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Include a year filter control titled `Choix Année` bound to the calendar year, configured to filter the dashboard for the year `2021`.",
+          "references": [
+            "Include a year filter control titled `Choix Année` bound to the calendar year, configured to filter the dashboard for the year `2021`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 21,
+          "start_sec": 169.0,
+          "end_sec": 181.0,
+          "label": "2:49–3:01",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-21.webm",
+          "observation": "The range slicer becomes a compact dropdown visibly titled 'Choix Année', showing 2018 selected."
+        }
+      ]
+    },
+    "outcome_0375f9f95947b3e2f72b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Set up a sidebar navigation component listing the report sections: `Accueil`, `Finance`, `Commercial`, `Stocks`, and `? Centre Aide`.",
+          "references": [
+            "Set up a sidebar navigation component listing the report sections: `Accueil`, `Finance`, `Commercial`, `Stocks`, and `? Centre Aide`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 25,
+          "start_sec": 214.0,
+          "end_sec": 218.0,
+          "label": "3:34–3:38",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-25.webm",
+          "observation": "The initially obscured sidebar controls become visible, ending with five vertically arranged page-navigation buttons."
+        }
+      ]
+    },
+    "outcome_049d7b76276babc466c0": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Set up a sidebar navigation component listing the report sections: `Accueil`, `Finance`, `Commercial`, `Stocks`, and `? Centre Aide`.",
+          "references": [
+            "Set up a sidebar navigation component listing the report sections: `Accueil`, `Finance`, `Commercial`, `Stocks`, and `? Centre Aide`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 25,
+          "start_sec": 214.0,
+          "end_sec": 218.0,
+          "label": "3:34–3:38",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-25.webm",
+          "observation": "The revealed sidebar navigator displays 'Accueil', 'Finance', 'Commercial', 'Stocks', and a question-mark icon beside 'Centre Aide'."
+        }
+      ]
+    },
+    "outcome_c976daa9bdfd785ca770": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Visually indicate `Accueil` as the active section, ensuring layout and navigational consistency across the report pages.",
+          "references": [
+            "Visually indicate `Accueil` as the active section, ensuring layout and navigational consistency across the report pages."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 26,
+          "start_sec": 218.0,
+          "end_sec": 248.5,
+          "label": "3:38–4:08.5",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-26.webm",
+          "observation": "'Accueil' changes from a dark filled button to a blue button with white text, while the other navigation entries remain light."
+        }
+      ]
+    },
+    "outcome_4b5778c19a6daae9b844": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In a container titled `Evolution du Chiffre d'Affaires`, plot sales performance against the corresponding prior-year figures sorted chronologically across the calendar year. Provide both cumulative year-to-date and monthly comparative views with a toggle control to switch between them, setting the cumulative view as the default active state.",
+          "references": [
+            "In a container titled `Evolution du Chiffre d'Affaires`, plot sales performance against the corresponding prior-year figures sorted chronologically across the calendar year. Provide both cumulative year-to-date and monthly comparative views with a toggle control to switch between them, setting the cumulative view as the default active state."
+          ]
+        },
+        {
+          "name": "REPORT_BRIEF.md",
+          "locator": "document",
+          "note": "`ca_ytd` and `ca_ytd_n1` are running sales totals within their respective calendar years. `tonnage_ytd` and `tonnage_ytd_n1` are the equivalent running mass totals. These running totals are not additive across months."
+        },
+        {
+          "name": "maquette_design_v0.sqlite",
+          "locator": "Mesures monthly records, 2021",
+          "note": "{\"query\": \"SELECT * FROM Mesures WHERE Année=2021 ORDER BY Date\", \"columns\": [\"Date\", \"Année\", \"Mois\", \"Annee_mois_aff\", \"ca_ht\", \"ca_n1\", \"ca_ytd\", \"ca_ytd_n1\", \"marge_brute\", \"tonnage\", \"tonnage_ytd\", \"tonnage_ytd_n1\", \"nombre_clients\"], \"rows\": [[\"2021-01-01 00:00:00\", 2021, 1, \"2021-01\", 69498.8, 106918.63, 69498.8, 106918.63, 16079.520000000008, 16.16802299999999, 16.16802299999999, 25.109792999999993, 10], [\"2021-02-01 00:00:00\", 2021, 2, \"2021-02\", 119140.81, 110915.59, 188639.61, 217834.22, 27564.740000000045, 28.893729999999973, 45.06175299999997, 52.26443299999998, 10], [\"2021-03-01 00:00:00\", 2021, 3, \"2021-03\", 135026.25, 76941.45, 323665.86, 294775.67, 31240.02999999999, 34.811703999999956, 79.87345699999992, 72.28954699999998, 10], [\"2021-04-01 00:00:00\", 2021, 4, \"2021-04\", 129069.21, 71945.25, 452735.07, 366720.92, 29861.719999999976, 31.466074000000035, 111.33953099999995, 89.99591699999999, 10], [\"2021-05-01 00:00:00\", 2021, 5, \"2021-05\", 196582.33, 103920.92, 649317.4, 470641.83999999997, 45481.80999999997, 45.41940499999996, 156.75893599999992, 114.23455099999997, 10], [\"2021-06-01 00:00:00\", 2021, 6, \"2021-06\", 158854.41, 131899.62, 808171.81, 602541.46, 36752.90999999998, 36.955639999999974, 193.7145759999999, 145.21116099999995, 10], [\"2021-07-01 00:00:00\", 2021, 7, \"2021-07\", 315723.15, 191854.0, 1123894.96, 794395.46, 73046.46, 72.94640699999994, 266.6609829999999, 189.95948799999994, 10], [\"2021-08-01 00:00:00\", 2021, 8, \"2021-08\", 232324.58, 139893.54, 1356219.54, 934289.0, 53751.160000000025, 57.157290999999994, 323.81827399999986, 224.70368999999994, 10], [\"2021-09-01 00:00:00\", 2021, 9, \"2021-09\", 203532.21, 152883.66, 1559751.75, 1087172.66, 47089.65000000001, 47.154875999999945, 370.9731499999998, 260.46084899999994, 10], [\"2021-10-01 00:00:00\", 2021, 10, \"2021-10\", 226367.54, 164874.53, 1786119.29, 1252047.19, 52372.94000000003, 58.360879999999966, 429.33402999999976, 303.37198699999993, 10], [\"2021-11-01 00:00:00\", 2021, 11, \"2021-11\", 244238.66, 123905.71, 2030357.95, 1375952.9, 56507.63999999991, 59.54359600000004, 488.8776259999998, 333.8663829999999, 10], [\"2021-12-01 00:00:00\", 2021, 12, \"2021-12\", 49642.05, 163875.35, 2080000.0, 1539828.25, 11485.29999999998, 10.822374000000002, 499.6999999999998, 369.92892499999994, 10]]}"
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 30,
+          "start_sec": 305.5,
+          "end_sec": 318.5,
+          "label": "5:05.5–5:18.5",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-30.webm",
+          "observation": "The descending 2021 axis becomes January–December ascending at the midpoint. The end frame shows both cumulative sales series, ending near 2.08M and 1.54M, with the prior-year TOTALYTD/SAMEPERIODLASTYEAR formula visible."
+        }
+      ]
+    },
+    "outcome_9830af1ead7fad8f473c": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In a container titled `Evolution du Chiffre d'Affaires`, plot sales performance against the corresponding prior-year figures sorted chronologically across the calendar year.",
+          "references": [
+            "In a container titled `Evolution du Chiffre d'Affaires`, plot sales performance against the corresponding prior-year figures sorted chronologically across the calendar year."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 32,
+          "start_sec": 337.0,
+          "end_sec": 349.5,
+          "label": "5:37–5:49.5",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-32.webm",
+          "observation": "The text 'Evolution du Chiffre d'Affaires' moves from the center to the upper-left of the white area containing the comparative sales line chart."
+        }
+      ]
+    },
+    "outcome_017ca97ec323077cf044": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In a container titled `Evolution du Chiffre d'Affaires`, plot sales performance against the corresponding prior-year figures sorted chronologically across the calendar year. Provide both cumulative year-to-date and monthly comparative views with a toggle control to switch between them, setting the cumulative view as the default active state.",
+          "references": [
+            "In a container titled `Evolution du Chiffre d'Affaires`, plot sales performance against the corresponding prior-year figures sorted chronologically across the calendar year. Provide both cumulative year-to-date and monthly comparative views with a toggle control to switch between them, setting the cumulative view as the default active state."
+          ]
+        },
+        {
+          "name": "REPORT_BRIEF.md",
+          "locator": "document",
+          "note": "`Année` identifies the reporting year. `Annee_mois_aff` identifies a reporting month in `YYYY-MM` form. Current-year and prior-year fields in Mesures are aligned to the same reporting month; filtering Année selects the current reporting year for both series."
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 33,
+          "start_sec": 349.5,
+          "end_sec": 358.0,
+          "label": "5:49.5–5:58",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-33.webm",
+          "observation": "The duplicated line chart becomes monthly columns, initially showing one series at the midpoint and both red and cyan series at the end. The prior-year SAMEPERIODLASTYEAR calculation is visible. The slicer and January–December axis show 2020."
+        }
+      ]
+    },
+    "outcome_27cac5cf7fb6df36e418": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Provide both cumulative year-to-date and monthly comparative views with a toggle control to switch between them, setting the cumulative view as the default active state.",
+          "references": [
+            "Provide both cumulative year-to-date and monthly comparative views with a toggle control to switch between them, setting the cumulative view as the default active state."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 35,
+          "start_sec": 371.0,
+          "end_sec": 380.5,
+          "label": "6:11–6:20.5",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-35.webm",
+          "observation": "Monthly comparative bars are replaced by cumulative comparative lines, and 'Cumul' becomes highlighted. The panes show Mois/Cumul bookmarks and corresponding CA MOIS/CA YTD visibility states."
+        }
+      ]
+    },
+    "outcome_a2ecfb7eaa1695ada96e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Calculate the percentage variance of cumulative year-to-date sales compared to the prior year.",
+          "references": [
+            "Calculate the percentage variance of cumulative year-to-date sales compared to the prior year."
+          ]
+        },
+        {
+          "name": "REPORT_BRIEF.md",
+          "locator": "document",
+          "note": "The report's local data source is `maquette_design_v0.sqlite`."
+        },
+        {
+          "name": "maquette_design_v0.sqlite",
+          "locator": "Mesures monthly records, 2021",
+          "note": "[\"2021-12-01 00:00:00\", 2021, 12, \"2021-12\", 49642.05, 163875.35, 2080000.0, 1539828.25, 11485.29999999998, 10.822374000000002, 499.6999999999998, 369.92892499999994, 10]"
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 39,
+          "start_sec": 429.0,
+          "end_sec": 445.5,
+          "label": "7:09–7:25.5",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-39.webm",
+          "observation": "The year selector changes from 2020 to 2021, and the sales KPI changes from 1,54M with −24,06% to 2,08M with 35,08%."
+        }
+      ]
+    },
+    "outcome_a46b5a43609bcfc5dac1": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Apply conditional color formatting to the sales KPI card based on this variance, mapping positive growth to green and negative variance to red.",
+          "references": [
+            "Apply conditional color formatting to the sales KPI card based on this variance, mapping positive growth to green and negative variance to red."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 39,
+          "start_sec": 429.0,
+          "end_sec": 445.5,
+          "label": "7:09–7:25.5",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-39.webm",
+          "observation": "The midpoint shows the top sales KPI with red '-24,06 %' for 2020. After the year selection changes to 2021, it shows green '35,08 %'."
+        }
+      ]
+    },
+    "outcome_dfdc7179a1e99af5cb8f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In a visual titled `Evolution du Volume Tonnage`, plot monthly volume tonnage for the current year alongside the prior year in chronological order.",
+          "references": [
+            "In a visual titled `Evolution du Volume Tonnage`, plot monthly volume tonnage for the current year alongside the prior year in chronological order."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 40,
+          "start_sec": 445.5,
+          "end_sec": 470.0,
+          "label": "7:25.5–7:50",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-40.webm",
+          "observation": "The initially empty right-hand area becomes a populated line chart titled 'Evolution du Volume Tonnage'."
+        }
+      ]
+    },
+    "outcome_aba2cdd201bdd54a12c1": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In a visual titled `Evolution du Volume Tonnage`, plot monthly volume tonnage for the current year alongside the prior year in chronological order.",
+          "references": [
+            "In a visual titled `Evolution du Volume Tonnage`, plot monthly volume tonnage for the current year alongside the prior year in chronological order."
+          ]
+        },
+        {
+          "name": "REPORT_BRIEF.md",
+          "locator": "document",
+          "note": "`Quantity` is recorded in kilograms, while `Tonnage` and the tonnage measures are in tonnes. Gross margin is a monetary amount."
+        },
+        {
+          "name": "maquette_design_v0.sqlite",
+          "locator": "Mesures monthly records, 2021",
+          "note": "[\"2021-01-01 00:00:00\", 2021, 1, \"2021-01\", 69498.8, 106918.63, 69498.8, 106918.63, 16079.520000000008, 16.16802299999999, 16.16802299999999, 25.109792999999993, 10]"
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 40,
+          "start_sec": 445.5,
+          "end_sec": 470.0,
+          "label": "7:25.5–7:50",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-40.webm",
+          "observation": "A chart titled 'Evolution du Volume Tonnage' appears with January–December 2021 ordered chronologically. Its selected fields are 'Tonnage N' and 'Chiffre d’Affaires N-1'; the rising lines use a million-scale axis, with the current series ending near 2.08M."
+        }
+      ]
+    },
+    "outcome_a4a65c38d61ff689062b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In a visual titled `Evolution du Volume Tonnage`, plot monthly volume tonnage for the current year alongside the prior year in chronological order.",
+          "references": [
+            "In a visual titled `Evolution du Volume Tonnage`, plot monthly volume tonnage for the current year alongside the prior year in chronological order."
+          ]
+        },
+        {
+          "name": "REPORT_BRIEF.md",
+          "locator": "document",
+          "note": "`Quantity` is recorded in kilograms, while `Tonnage` and the tonnage measures are in tonnes. Gross margin is a monetary amount."
+        },
+        {
+          "name": "maquette_design_v0.sqlite",
+          "locator": "Mesures monthly records, 2021",
+          "note": "{\"query\": \"SELECT * FROM Mesures WHERE Année=2021 ORDER BY Date\", \"columns\": [\"Date\", \"Année\", \"Mois\", \"Annee_mois_aff\", \"ca_ht\", \"ca_n1\", \"ca_ytd\", \"ca_ytd_n1\", \"marge_brute\", \"tonnage\", \"tonnage_ytd\", \"tonnage_ytd_n1\", \"nombre_clients\"], \"rows\": [[\"2021-01-01 00:00:00\", 2021, 1, \"2021-01\", 69498.8, 106918.63, 69498.8, 106918.63, 16079.520000000008, 16.16802299999999, 16.16802299999999, 25.109792999999993, 10], [\"2021-02-01 00:00:00\", 2021, 2, \"2021-02\", 119140.81, 110915.59, 188639.61, 217834.22, 27564.740000000045, 28.893729999999973, 45.06175299999997, 52.26443299999998, 10], [\"2021-03-01 00:00:00\", 2021, 3, \"2021-03\", 135026.25, 76941.45, 323665.86, 294775.67, 31240.02999999999, 34.811703999999956, 79.87345699999992, 72.28954699999998, 10], [\"2021-04-01 00:00:00\", 2021, 4, \"2021-04\", 129069.21, 71945.25, 452735.07, 366720.92, 29861.719999999976, 31.466074000000035, 111.33953099999995, 89.99591699999999, 10], [\"2021-05-01 00:00:00\", 2021, 5, \"2021-05\", 196582.33, 103920.92, 649317.4, 470641.83999999997, 45481.80999999997, 45.41940499999996, 156.75893599999992, 114.23455099999997, 10], [\"2021-06-01 00:00:00\", 2021, 6, \"2021-06\", 158854.41, 131899.62, 808171.81, 602541.46, 36752.90999999998, 36.955639999999974, 193.7145759999999, 145.21116099999995, 10], [\"2021-07-01 00:00:00\", 2021, 7, \"2021-07\", 315723.15, 191854.0, 1123894.96, 794395.46, 73046.46, 72.94640699999994, 266.6609829999999, 189.95948799999994, 10], [\"2021-08-01 00:00:00\", 2021, 8, \"2021-08\", 232324.58, 139893.54, 1356219.54, 934289.0, 53751.160000000025, 57.157290999999994, 323.81827399999986, 224.70368999999994, 10], [\"2021-09-01 00:00:00\", 2021, 9, \"2021-09\", 203532.21, 152883.66, 1559751.75, 1087172.66, 47089.65000000001, 47.154875999999945, 370.9731499999998, 260.46084899999994, 10], [\"2021-10-01 00:00:00\", 2021, 10, \"2021-10\", 226367.54, 164874.53, 1786119.29, 1252047.19, 52372.94000000003, 58.360879999999966, 429.33402999999976, 303.37198699999993, 10], [\"2021-11-01 00:00:00\", 2021, 11, \"2021-11\", 244238.66, 123905.71, 2030357.95, 1375952.9, 56507.63999999991, 59.54359600000004, 488.8776259999998, 333.8663829999999, 10], [\"2021-12-01 00:00:00\", 2021, 12, \"2021-12\", 49642.05, 163875.35, 2080000.0, 1539828.25, 11485.29999999998, 10.822374000000002, 499.6999999999998, 369.92892499999994, 10]]}"
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 41,
+          "start_sec": 470.0,
+          "end_sec": 501.0,
+          "label": "7:50–8:21",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-41.webm",
+          "observation": "The volume chart initially uses 'Tonnage N' and 'Chiffre d'Affaires N-1'. By the end its legend reads 'Tonnage N' and 'Tonnage N-1', but the curves still rise cumulatively on a millions-scale axis, ending near 2.08M and 1.54M."
+        }
+      ]
+    },
+    "outcome_39af0f27c2677e637b6c": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Build a ranking chart titled `TOP10 Produits` displaying the top 10 products by quantity sold.",
+          "references": [
+            "Build a ranking chart titled `TOP10 Produits` displaying the top 10 products by quantity sold."
+          ]
+        },
+        {
+          "name": "REPORT_BRIEF.md",
+          "locator": "document",
+          "note": "| Ventes | Quantity | SUM(Quantity) |"
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 41,
+          "start_sec": 470.0,
+          "end_sec": 501.0,
+          "label": "7:50–8:21",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-41.webm",
+          "observation": "The initially empty lower-left container becomes 'TOP10 Produits', with ten descending product columns. The final field wells show Dscription and Quantity, and the filter specifies Top 10 Dscription by Quantity while Choix Année displays 2021."
+        }
+      ]
+    },
+    "outcome_d146d1057b4367cea557": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Build a ranking chart titled `TOP10 Clients` displaying the top 10 clients or client categories by volume.",
+          "references": [
+            "Build a ranking chart titled `TOP10 Clients` displaying the top 10 clients or client categories by volume."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 41,
+          "start_sec": 470.0,
+          "end_sec": 501.0,
+          "label": "7:50–8:21",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-41.webm",
+          "observation": "The bottom-right area's title changes from 'Nombre de Clients' to 'TOP10 Clients', while the area remains empty."
+        }
+      ]
+    },
+    "outcome_b482a63c342b2adbc4e0": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Build a ranking chart titled `TOP10 Clients` displaying the top 10 clients or client categories by volume.",
+          "references": [
+            "Build a ranking chart titled `TOP10 Clients` displaying the top 10 clients or client categories by volume."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 42,
+          "start_sec": 501.0,
+          "end_sec": 518.5,
+          "label": "8:21–8:38.5",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-42.webm",
+          "observation": "The empty 'TOP10 Clients' area becomes a populated column chart labeled with categories including A.2, C.2, D.2, D.3, E.2, E.3, LYON, NANTES, NICE, and TOURS."
+        }
+      ]
+    },
+    "outcome_05055cc4d7a6674b5655": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Build a ranking chart titled `TOP10 Clients` displaying the top 10 clients or client categories by volume.",
+          "references": [
+            "Build a ranking chart titled `TOP10 Clients` displaying the top 10 clients or client categories by volume."
+          ]
+        },
+        {
+          "name": "REPORT_BRIEF.md",
+          "locator": "document",
+          "note": "`Volume clients` counts distinct invoice headers for a client category."
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 42,
+          "start_sec": 501.0,
+          "end_sec": 518.5,
+          "label": "8:21–8:38.5",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-42.webm",
+          "observation": "The empty 'TOP10 Clients' container is populated. The midpoint shows an intermediate configuration using Price and AliasName; the end shows ten categories with bars around 12–36, ordered A.2 through TOURS rather than by descending height."
+        }
+      ]
+    },
+    "outcome_3868d9266265ec278733": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Display four high-level KPI cards across the top container: `Chiffre d'Affaires` (sales revenue), `Marge Brute` (gross margin), `Volume Tonnage` (tonnage volume), and `Nombre de clients` (distinct client count).",
+          "references": [
+            "Display four high-level KPI cards across the top container: `Chiffre d'Affaires` (sales revenue), `Marge Brute` (gross margin), `Volume Tonnage` (tonnage volume), and `Nombre de clients` (distinct client count)."
+          ]
+        },
+        {
+          "name": "maquette_design_v0.sqlite",
+          "locator": "Mesures monthly records, 2021",
+          "note": "{\"query\": \"SELECT * FROM Mesures WHERE Année=2021 ORDER BY Date\", \"columns\": [\"Date\", \"Année\", \"Mois\", \"Annee_mois_aff\", \"ca_ht\", \"ca_n1\", \"ca_ytd\", \"ca_ytd_n1\", \"marge_brute\", \"tonnage\", \"tonnage_ytd\", \"tonnage_ytd_n1\", \"nombre_clients\"], \"rows\": [[\"2021-01-01 00:00:00\", 2021, 1, \"2021-01\", 69498.8, 106918.63, 69498.8, 106918.63, 16079.520000000008, 16.16802299999999, 16.16802299999999, 25.109792999999993, 10], [\"2021-02-01 00:00:00\", 2021, 2, \"2021-02\", 119140.81, 110915.59, 188639.61, 217834.22, 27564.740000000045, 28.893729999999973, 45.06175299999997, 52.26443299999998, 10], [\"2021-03-01 00:00:00\", 2021, 3, \"2021-03\", 135026.25, 76941.45, 323665.86, 294775.67, 31240.02999999999, 34.811703999999956, 79.87345699999992, 72.28954699999998, 10], [\"2021-04-01 00:00:00\", 2021, 4, \"2021-04\", 129069.21, 71945.25, 452735.07, 366720.92, 29861.719999999976, 31.466074000000035, 111.33953099999995, 89.99591699999999, 10], [\"2021-05-01 00:00:00\", 2021, 5, \"2021-05\", 196582.33, 103920.92, 649317.4, 470641.83999999997, 45481.80999999997, 45.41940499999996, 156.75893599999992, 114.23455099999997, 10], [\"2021-06-01 00:00:00\", 2021, 6, \"2021-06\", 158854.41, 131899.62, 808171.81, 602541.46, 36752.90999999998, 36.955639999999974, 193.7145759999999, 145.21116099999995, 10], [\"2021-07-01 00:00:00\", 2021, 7, \"2021-07\", 315723.15, 191854.0, 1123894.96, 794395.46, 73046.46, 72.94640699999994, 266.6609829999999, 189.95948799999994, 10], [\"2021-08-01 00:00:00\", 2021, 8, \"2021-08\", 232324.58, 139893.54, 1356219.54, 934289.0, 53751.160000000025, 57.157290999999994, 323.81827399999986, 224.70368999999994, 10], [\"2021-09-01 00:00:00\", 2021, 9, \"2021-09\", 203532.21, 152883.66, 1559751.75, 1087172.66, 47089.65000000001, 47.154875999999945, 370.9731499999998, 260.46084899999994, 10], [\"2021-10-01 00:00:00\", 2021, 10, \"2021-10\", 226367.54, 164874.53, 1786119.29, 1252047.19, 52372.94000000003, 58.360879999999966, 429.33402999999976, 303.37198699999993, 10], [\"2021-11-01 00:00:00\", 2021, 11, \"2021-11\", 244238.66, 123905.71, 2030357.95, 1375952.9, 56507.63999999991, 59.54359600000004, 488.8776259999998, 333.8663829999999, 10], [\"2021-12-01 00:00:00\", 2021, 12, \"2021-12\", 49642.05, 163875.35, 2080000.0, 1539828.25, 11485.29999999998, 10.822374000000002, 499.6999999999998, 369.92892499999994, 10]]}"
+        },
+        {
+          "name": "REPORT_BRIEF.md",
+          "locator": "document",
+          "note": "`Quantity` is recorded in kilograms, while `Tonnage` and the tonnage measures are in tonnes. Gross margin is a monetary amount. The client-count field in Mesures repeats the reporting year's distinct-client count across its monthly records, so it is not additive across months. `Volume clients` counts distinct invoice headers for a client category."
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 17,
+          "start_sec": 121.5,
+          "end_sec": 155.75,
+          "label": "2:01.5–2:35.75",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-17.webm",
+          "observation": "A single red 001_CA_HT card displaying 31.77M becomes four white cards labeled Chiffre d'Affaires HT, Marge Brute, Volume Tonnage and Nombre de clients. All four still display 31.77M."
+        }
+      ]
+    },
+    "outcome_03b889ee32132303cdb5": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Set up a sidebar navigation component listing the report sections: `Accueil`, `Finance`, `Commercial`, `Stocks`, and `? Centre Aide`. Visually indicate `Accueil` as the active section, ensuring layout and navigational consistency across the report pages.",
+          "references": [
+            "Set up a sidebar navigation component listing the report sections: `Accueil`, `Finance`, `Commercial`, `Stocks`, and `? Centre Aide`. Visually indicate `Accueil` as the active section, ensuring layout and navigational consistency across the report pages."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 43,
+          "start_sec": 518.5,
+          "end_sec": 530.75,
+          "label": "8:38.5–8:50.75",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-43.webm",
+          "observation": "The populated Accueil dashboard gives way to a blank Finance page, with Finance highlighted and the sidebar navigation, branding, divider, and year control retained."
+        },
+        {
+          "segment_id": 44,
+          "start_sec": 530.75,
+          "end_sec": 544.5,
+          "label": "8:50.75–9:04.5",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-44.webm",
+          "observation": "The Finance page gives way to the populated Accueil dashboard, with Accueil highlighted and the same sidebar layout restored."
+        }
+      ]
+    },
+    "outcome_2451914cb2d027db188d": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Include a year filter control titled `Choix Année` bound to the calendar year, configured to filter the dashboard for the year `2021`.",
+          "references": [
+            "Include a year filter control titled `Choix Année` bound to the calendar year, configured to filter the dashboard for the year `2021`."
+          ]
+        },
+        {
+          "name": "REPORT_BRIEF.md",
+          "locator": "document",
+          "note": "`Année` identifies the reporting year. `Annee_mois_aff` identifies a reporting month in `YYYY-MM` form. Current-year and prior-year fields in Mesures are aligned to the same reporting month; filtering Année selects the current reporting year for both series."
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 29,
+          "start_sec": 280.75,
+          "end_sec": 305.5,
+          "label": "4:40.75–5:05.5",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-29.webm",
+          "observation": "Choix Année changes from 2022 to 2021. The four cards change from 999.48 to 2.08M, and the cumulative sales chart changes from 2022 months to 2021 months."
+        },
+        {
+          "segment_id": 39,
+          "start_sec": 429.0,
+          "end_sec": 445.5,
+          "label": "7:09–7:25.5",
+          "file": "assets/rubric-clips/build-an-executive-sales-dashboard/segment-39.webm",
+          "observation": "Choix Année changes from 2020 to 2021, updating the cards from 1.54M to 2.08M and their variance to green 35.08%. The visible monthly sales chart still displays January–December 2020."
+        }
+      ]
+    },
+    "outcome_05a1569e443dad541073": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Save the completed dashboard in the workspace so that all visuals, navigation states, and the `2021` year filter selection are properly applied.",
+          "references": [
+            "Save the completed dashboard in the workspace so that all visuals, navigation states, and the `2021` year filter selection are properly applied."
+          ]
+        }
+      ],
+      "clips": []
+    }
+  },
+  "requirements_coverage": [
+    {
+      "id": "requirement_01",
+      "requirement": "Conform to the dataset structures, reporting calendar periods, and metric calculations conventions specified in /home/ga/Documents/maquette_design_v0/REPORT_BRIEF.md.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_f123d18d5278575917d3",
+        "outcome_4b5778c19a6daae9b844",
+        "outcome_017ca97ec323077cf044",
+        "outcome_a2ecfb7eaa1695ada96e",
+        "outcome_aba2cdd201bdd54a12c1",
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_39af0f27c2677e637b6c",
+        "outcome_05055cc4d7a6674b5655",
+        "outcome_3868d9266265ec278733",
+        "outcome_2451914cb2d027db188d"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "Place a header text block labeled LOGO SOCIETE in the upper-left branding area of the dashboard.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "Set up a sidebar navigation component listing the report sections: Accueil, Finance, Commercial, Stocks, and ? Centre Aide, visually indicating Accueil as the active section and ensuring layout and navigational consistency across report pages.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_0375f9f95947b3e2f72b",
+        "outcome_049d7b76276babc466c0",
+        "outcome_c976daa9bdfd785ca770",
+        "outcome_03b889ee32132303cdb5"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "Include a year filter control titled Choix Année bound to the calendar year, configured to filter the dashboard for the year 2021.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_f123d18d5278575917d3",
+        "outcome_71cfbecccbf035259a94",
+        "outcome_4b5778c19a6daae9b844",
+        "outcome_017ca97ec323077cf044",
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_39af0f27c2677e637b6c",
+        "outcome_05055cc4d7a6674b5655",
+        "outcome_3868d9266265ec278733",
+        "outcome_2451914cb2d027db188d",
+        "outcome_05a1569e443dad541073"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "Display four high-level KPI cards across the top container: Chiffre d'Affaires (sales revenue), Marge Brute (gross margin), Volume Tonnage (tonnage volume), and Nombre de clients (distinct client count).",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_6b48e3054c57294d084e",
+        "outcome_3868d9266265ec278733"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "Calculate the percentage variance of cumulative year-to-date sales compared to the prior year, and apply conditional color formatting to the Chiffre d'Affaires KPI card based on this variance, mapping positive growth to green and negative variance to red.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_a2ecfb7eaa1695ada96e",
+        "outcome_a46b5a43609bcfc5dac1"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "In a container titled Evolution du Chiffre d'Affaires, plot sales performance against corresponding prior-year figures sorted chronologically across the calendar year, providing both cumulative year-to-date and monthly comparative views with a toggle control to switch between them, and setting the cumulative view as the default active state.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_4b5778c19a6daae9b844",
+        "outcome_9830af1ead7fad8f473c",
+        "outcome_017ca97ec323077cf044",
+        "outcome_27cac5cf7fb6df36e418",
+        "outcome_2451914cb2d027db188d",
+        "outcome_05a1569e443dad541073"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "In a visual titled Evolution du Volume Tonnage, plot monthly volume tonnage for the current year alongside the prior year in chronological order.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_dfdc7179a1e99af5cb8f",
+        "outcome_aba2cdd201bdd54a12c1",
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_2451914cb2d027db188d"
+      ]
+    },
+    {
+      "id": "requirement_09",
+      "requirement": "Build a ranking chart titled TOP10 Produits displaying the top 10 products by quantity sold.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_39af0f27c2677e637b6c",
+        "outcome_2451914cb2d027db188d"
+      ]
+    },
+    {
+      "id": "requirement_10",
+      "requirement": "Build a ranking chart titled TOP10 Clients displaying the top 10 clients or client categories by volume.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_d146d1057b4367cea557",
+        "outcome_b482a63c342b2adbc4e0",
+        "outcome_05055cc4d7a6674b5655",
+        "outcome_2451914cb2d027db188d"
+      ]
+    },
+    {
+      "id": "requirement_11",
+      "requirement": "Save the completed dashboard in the maquette_design_v0 workspace so that all visuals, navigation states, and the 2021 year filter selection are properly applied.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_05a1569e443dad541073"
+      ]
+    },
+    {
+      "id": "requirement_12",
+      "requirement": "For accueil_dashboard, follow the brief's dataset roles and record grains, including monthly Mesures, invoice-line Ventes, the daily calendar, dimensions and transaction tables, and the five documented relationship keys.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_f123d18d5278575917d3",
+        "outcome_4b5778c19a6daae9b844",
+        "outcome_017ca97ec323077cf044",
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_39af0f27c2677e637b6c",
+        "outcome_05055cc4d7a6674b5655",
+        "outcome_3868d9266265ec278733",
+        "outcome_2451914cb2d027db188d"
+      ]
+    },
+    {
+      "id": "requirement_13",
+      "requirement": "Use Année as the reporting year and Annee_mois_aff as the YYYY-MM reporting month. Interpret Mesures current-year and prior-year fields as aligned to the same reporting month, with Année filtering the current reporting year for both series.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_f123d18d5278575917d3",
+        "outcome_4b5778c19a6daae9b844",
+        "outcome_017ca97ec323077cf044",
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_2451914cb2d027db188d"
+      ]
+    },
+    {
+      "id": "requirement_14",
+      "requirement": "Interpret ca_ytd, ca_ytd_n1, tonnage_ytd and tonnage_ytd_n1 as running totals within their respective calendar years. Do not sum these running totals across months; follow the documented within-month MAX aggregations.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_4b5778c19a6daae9b844",
+        "outcome_017ca97ec323077cf044",
+        "outcome_a2ecfb7eaa1695ada96e",
+        "outcome_aba2cdd201bdd54a12c1",
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_3868d9266265ec278733"
+      ]
+    },
+    {
+      "id": "requirement_15",
+      "requirement": "Interpret Quantity in kilograms, Tonnage and tonnage measures in tonnes, and gross margin as a monetary amount when calculating and labeling accueil_dashboard metrics.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_aba2cdd201bdd54a12c1",
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_39af0f27c2677e637b6c",
+        "outcome_3868d9266265ec278733"
+      ]
+    },
+    {
+      "id": "requirement_16",
+      "requirement": "Treat Mesures.nombre_clients as a repeated annual distinct-client count that is nonadditive across months. Interpret Volume clients as distinct invoice headers for a client category.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_05055cc4d7a6674b5655",
+        "outcome_3868d9266265ec278733"
+      ]
+    },
+    {
+      "id": "requirement_17",
+      "requirement": "Follow the source aggregations documented for all 13 existing saved metrics in the brief's Existing Saved Metrics table, including the absolute-difference definition of 004_EC_CA_YTD_VS_N-1.",
+      "artifacts": [
+        "Executive Landing Dashboard (Accueil)"
+      ],
+      "rubric_ids": [
+        "outcome_4b5778c19a6daae9b844",
+        "outcome_017ca97ec323077cf044",
+        "outcome_a2ecfb7eaa1695ada96e",
+        "outcome_aba2cdd201bdd54a12c1",
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_39af0f27c2677e637b6c",
+        "outcome_05055cc4d7a6674b5655",
+        "outcome_3868d9266265ec278733"
+      ]
+    }
+  ]
+}

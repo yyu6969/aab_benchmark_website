@@ -506,7 +506,7 @@ Save the completed editable drawing in place at `/home/ga/Documents/CAD/floor pl
 | 90 | The single-door detail has an editable linear dimension measuring the actual 0.05 m jamb width in meters, on a dedicated dimension layer, with entity-level annotative behavior and a visible 1:16 representation on details. | instruction.md, floor plan exercise reference.pdf | [108:54.5–109:01.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/floor-plan-architectural-details/segment-853.webm) |
 | 91 | The window/profile detail on details has editable geometric dimensions measuring its reference 0.90 m length, 0.08 m profile depth, 0.04 m half-depth, 0.05 m end-frame width, 0.05 m upper offset and 0.30 m wall depth. Dimensions report meters, use dedicated dimension layering and display annotative behavior appropriate to the 1:10 view. | instruction.md, floor plan exercise reference.pdf | [109:16–109:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/floor-plan-architectural-details/segment-860.webm) |
 
-# Create a Yearly Recurring Meeting
+# Schedule an Annual Meeting
 
 ## Task instruction
 
@@ -520,7 +520,7 @@ Full credit requires applied recurrence settings specifying every year on the se
 
 instruction.md
 
-[2:13–2:14](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-recurring-meeting-in-outlook/segment-21.webm?context=2)
+[2:13–2:14](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/schedule-an-annual-meeting/segment-21.webm?context=2)
 
 ### 2. A new meeting or equivalent calendar event is saved on the Home calendar associated with samiam5655@gmail.com.
 
@@ -528,7 +528,7 @@ Full credit requires a newly created calendar item saved on Home associated with
 
 instruction.md
 
-# Track Changes in LibreOffice Writer
+# Revise a Document with Tracked Changes
 
 ## Task instruction
 
@@ -548,7 +548,7 @@ Full credit if tracked revision markup is visibly rendered on the document canva
 
 instruction.md
 
-[1:00.75–1:36.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-8.webm?context=2)
+[1:00.75–1:36.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/revise-a-document-with-tracked-changes/segment-8.webm?context=2)
 
 ### 2. A comma is inserted between 'Hello' and 'Example' within the tracked text of the first prose paragraph containing those words in example.odt and is recorded as a tracked insertion.
 
@@ -556,7 +556,7 @@ Full credit if a new comma is inserted between 'Hello' and 'Example' within that
 
 instruction.md
 
-[1:36.5–1:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-9.webm?context=2)
+[1:36.5–1:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/revise-a-document-with-tracked-changes/segment-9.webm?context=2)
 
 ### 3. Two tracked paragraph breaks are recorded immediately after the first prose paragraph containing 'Hello' and 'Example' in example.odt.
 
@@ -564,7 +564,7 @@ Full credit if exactly two new paragraph breaks are inserted immediately after t
 
 instruction.md
 
-[1:36.5–1:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-9.webm?context=2)
+[1:36.5–1:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/revise-a-document-with-tracked-changes/segment-9.webm?context=2)
 
 ### 4. Change recording is disabled in example.odt so that subsequent edits are not tracked
 
@@ -572,9 +572,9 @@ Full credit if change recording is disabled after the editing stage so that subs
 
 instruction.md
 
-[2:05.75–2:06.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-track-changes-in-libreoffice-writer/segment-12.webm?context=2)
+[2:05.75–2:06.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/revise-a-document-with-tracked-changes/segment-12.webm?context=2)
 
-# Reconcile First Citizens Bank in GnuCash
+# Reconcile the June Bank Statement
 
 ## Task instruction
 
@@ -594,7 +594,7 @@ Evaluate whether Journal Entry 1 is recorded and saved in the accounting records
 
 instruction.md
 
-[1:50.25–1:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/segment-9.webm?context=2)
+[1:50.25–1:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-the-june-bank-statement/segment-9.webm?context=2)
 
 ### 2. Opening balance transaction splits debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00
 
@@ -602,7 +602,7 @@ Evaluate whether the opening balance transaction splits are correctly allocated 
 
 instruction.md
 
-[1:50.25–1:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/segment-9.webm?context=2)
+[1:50.25–1:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-the-june-bank-statement/segment-9.webm?context=2)
 
 ### 3. First Citizens Bank account reconciliation is completed for statement ending June 30, 2024, clearing transactions through June 30 to match ending balance $591,800.00 with $0.00 discrepancy
 
@@ -610,9 +610,9 @@ Evaluate whether the First Citizens Bank reconciliation is completed for the sta
 
 instruction.md
 
-[2:29.75–2:31](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/segment-20.webm?context=2)
+[2:29.75–2:31](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-the-june-bank-statement/segment-20.webm?context=2)
 
-[3:37.5–3:39.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-your-bank-accounts-fast-in-quickbooks-online/segment-24.webm?context=2)
+[3:37.5–3:39.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/reconcile-the-june-bank-statement/segment-24.webm?context=2)
 
 ### 4. Updated Sample Company GnuCash book is saved at /home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash
 
@@ -620,7 +620,7 @@ Evaluate whether the updated accounting book containing the session modification
 
 instruction.md
 
-# Customize the GIMP Workspace
+# Customize an Image Editing Workspace
 
 ## Task instruction
 
@@ -641,7 +641,7 @@ Evaluate the assigned image-editing workspace's active icon theme. Full credit i
 
 instruction.md
 
-[0:55.75–0:56.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-21.webm?context=2)
+[0:55.75–0:56.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/customize-an-image-editing-workspace/segment-21.webm?context=2)
 
 ### 2. Custom icon sizing is enabled at the maximum ('Huge') scale
 
@@ -649,7 +649,7 @@ Evaluate the assigned workspace's final icon-sizing configuration. Full credit i
 
 instruction.md
 
-[0:52.5–0:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-18.webm?context=2)
+[0:52.5–0:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/customize-an-image-editing-workspace/segment-18.webm?context=2)
 
 ### 3. Alignment panel is docked in the right dock area alongside the Layers and Brushes panels
 
@@ -657,7 +657,7 @@ Evaluate whether the Alignment panel has been relocated to the right-hand dock a
 
 instruction.md
 
-[0:59.75–1:00.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-25.webm?context=2)
+[0:59.75–1:00.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/customize-an-image-editing-workspace/segment-25.webm?context=2)
 
 ### 4. Device Status is absent from the workspace dock layout
 
@@ -665,7 +665,7 @@ Full credit if Device Status is absent from the workspace docks. Closing the pan
 
 instruction.md
 
-[1:01–1:01.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-27.webm?context=2)
+[1:01–1:01.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/customize-an-image-editing-workspace/segment-27.webm?context=2)
 
 ### 5. The visible left toolbox is narrowed to a single vertical column of tools
 
@@ -673,9 +673,9 @@ Full credit if the visible left toolbox displays its tool icons in one vertical 
 
 instruction.md
 
-[1:01.5–1:04](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-gimp-in-5-minutes-powerful-free-photo-editor/segment-28.webm?context=2)
+[1:01.5–1:04](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/customize-an-image-editing-workspace/segment-28.webm?context=2)
 
-# Set Up the Website Redesign Project in OpenProject
+# Set Up a Website Redesign Project
 
 ## Task instruction
 
@@ -700,7 +700,7 @@ Full credit if registration is successfully submitted using the exact assigned e
 
 instruction.md
 
-[0:34.75–0:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-4.webm?context=2)
+[0:34.75–0:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-website-redesign-project/segment-4.webm?context=2)
 
 ### 2. Tristan's account is activated using the verification message received at http://localhost:8025/.
 
@@ -708,7 +708,7 @@ Full credit if the account is activated using the specified verification message
 
 instruction.md
 
-[0:42.75–0:45](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-8.webm?context=2)
+[0:42.75–0:45](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-website-redesign-project/segment-8.webm?context=2)
 
 ### 3. The registered Terrific account has a committed identity identifying Tristan.
 
@@ -716,7 +716,7 @@ Full credit if the application accepts registration and the committed account id
 
 instruction.md
 
-[0:51.5–0:52.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-12.webm?context=2)
+[0:51.5–0:52.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-website-redesign-project/segment-12.webm?context=2)
 
 ### 4. The account profile has Manager saved as its role.
 
@@ -724,7 +724,7 @@ Full credit if Manager is the persisted account profile role, including a correc
 
 instruction.md
 
-[0:56.75–0:57](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-18.webm?context=2)
+[0:56.75–0:57](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-website-redesign-project/segment-18.webm?context=2)
 
 ### 5. The account profile has Operations configured as its work category.
 
@@ -732,7 +732,7 @@ Full credit if Operations is the persisted account work category, whether establ
 
 instruction.md
 
-[1:06.25–1:13.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-27.webm?context=2)
+[1:06.25–1:13.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-website-redesign-project/segment-27.webm?context=2)
 
 ### 6. Account profile primary objective is configured as 'Project and process management'
 
@@ -740,7 +740,7 @@ Full credit if Project and process management is saved as the account profile pr
 
 instruction.md
 
-[1:13.75–1:14.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-28.webm?context=2)
+[1:13.75–1:14.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-website-redesign-project/segment-28.webm?context=2)
 
 ### 7. Project named 'Website Redesign' exists in the workspace
 
@@ -748,7 +748,7 @@ Full credit if a project named 'Website Redesign' is configured and accessible i
 
 instruction.md
 
-[2:24.5–3:23.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-42.webm?context=2)
+[2:24.5–3:23.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-website-redesign-project/segment-42.webm?context=2)
 
 ### 8. Project workflow stages 'To do', 'Doing', and 'Done' are configured in 'Website Redesign'
 
@@ -756,7 +756,7 @@ Full credit if the project is organized across all three workflow sections/stage
 
 instruction.md
 
-[1:41.25–1:41.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-36.webm?context=2)
+[1:41.25–1:41.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-website-redesign-project/segment-36.webm?context=2)
 
 ### 9. Task 'Prepare the initial design' exists in 'Website Redesign' with status 'To do'
 
@@ -764,7 +764,7 @@ Full credit if a task named 'Prepare the initial design' exists in Website Redes
 
 instruction.md
 
-[3:49.75–4:11.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-59.webm?context=2)
+[3:49.75–4:11.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-website-redesign-project/segment-59.webm?context=2)
 
 ### 10. Task 'Get feedback from clients' exists in 'Website Redesign' with status 'To do'
 
@@ -772,7 +772,7 @@ Full credit if a task named 'Get feedback from clients' exists in Website Redesi
 
 instruction.md
 
-[3:49.75–4:11.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-59.webm?context=2)
+[3:49.75–4:11.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-website-redesign-project/segment-59.webm?context=2)
 
 ### 11. Task 'Build new design' is created in the 'Website Redesign' project
 
@@ -780,7 +780,7 @@ Full credit if a task named 'Build new design' exists within the 'Website Redesi
 
 instruction.md
 
-[3:49.25–3:49.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-58.webm?context=2)
+[3:49.25–3:49.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-website-redesign-project/segment-58.webm?context=2)
 
 ### 12. Personal appearance settings are configured with the workspace theme set to 'Light'
 
@@ -788,7 +788,7 @@ Full credit if the account's personal theme preference is committed to Light, re
 
 instruction.md
 
-[3:29.5–3:30](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-50.webm?context=2)
+[3:29.5–3:30](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-website-redesign-project/segment-50.webm?context=2)
 
 ### 13. The 'Build new design' task has workflow status 'Doing' in the 'Website Redesign' project.
 
@@ -796,9 +796,9 @@ Full credit if Build new design has the committed native workflow status Doing i
 
 instruction.md
 
-[4:11.75–4:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/getting-started-with-asana-for-free-in-5-minutes/segment-60.webm?context=2)
+[4:11.75–4:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-website-redesign-project/segment-60.webm?context=2)
 
-# Create and Grade an Assignment in Moodle
+# Create and Grade a Course Assignment
 
 ## Task instruction
 
@@ -816,7 +816,7 @@ Evaluate whether the assignment titled 'Tarea básica' exists and is saved in th
 
 instruction.md
 
-[4:22.5–4:26.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/segment-22.webm?context=2)
+[4:22.5–4:26.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-and-grade-a-course-assignment/segment-22.webm?context=2)
 
 ### 2. Assignment description is set to 'Aquí iría la descripción de la tarea. Es opcional.' and configured to display on the course page.
 
@@ -824,7 +824,7 @@ Evaluate the description text and course-page display setting independently. Ful
 
 instruction.md
 
-[1:40–1:41](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/segment-13.webm?context=2)
+[1:40–1:41](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-and-grade-a-course-assignment/segment-13.webm?context=2)
 
 ### 3. Assignment submission settings have online text submissions enabled
 
@@ -832,7 +832,7 @@ Evaluate whether the assignment is configured to allow online text submissions. 
 
 instruction.md
 
-[3:09.5–3:10.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/segment-18.webm?context=2)
+[3:09.5–3:10.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-and-grade-a-course-assignment/segment-18.webm?context=2)
 
 ### 4. Assignment cut-off date is set to September 15, 2022.
 
@@ -840,7 +840,7 @@ Full credit if the submission cut-off date is enabled and set to September 15, 2
 
 instruction.md
 
-[2:41–3:09.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/segment-17.webm?context=2)
+[2:41–3:09.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-and-grade-a-course-assignment/segment-17.webm?context=2)
 
 ### 5. Assignment maximum grade is set to 10 points.
 
@@ -848,7 +848,7 @@ Evaluate the saved grading configuration. Full credit if it specifies point grad
 
 instruction.md
 
-[3:36.5–3:53.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/segment-20.webm?context=2)
+[3:36.5–3:53.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-and-grade-a-course-assignment/segment-20.webm?context=2)
 
 ### 6. A numerical grade of 7,5 is recorded and saved for student Ana García on the 'Tarea básica' assignment.
 
@@ -856,7 +856,7 @@ Full credit if Ana García's saved evaluation on the created assignment has a nu
 
 instruction.md
 
-[5:37–5:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/segment-30.webm?context=2)
+[5:37–5:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-and-grade-a-course-assignment/segment-30.webm?context=2)
 
 ### 7. Feedback comment 'Muy bien. Todo perfecto.' is recorded and saved for student Ana García on the 'Tarea básica' assignment.
 
@@ -864,9 +864,9 @@ Full credit if Ana García's saved evaluation on the created assignment contains
 
 instruction.md
 
-[5:37–5:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-an-assignment-in-moodle-centros/segment-30.webm?context=2)
+[5:37–5:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-and-grade-a-course-assignment/segment-30.webm?context=2)
 
-# Draw a Four-Room Floor Plan in LibreCAD
+# Draw a Four-Room Floor Plan
 
 ## Task instruction
 
@@ -894,7 +894,7 @@ Full credit is awarded when a closed exterior boundary has an overall outer dime
 
 instruction.md
 
-[0:43.25–0:44.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-4.webm?context=2)
+[0:43.25–0:44.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-4.webm?context=2)
 
 ### 2. The exterior double-wall boundary has an inner perimeter offset inward by 0.30 units from the outer boundary.
 
@@ -902,7 +902,7 @@ Full credit is awarded when the inner perimeter establishes an inward wall thick
 
 instruction.md
 
-[1:08.5–1:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-12.webm?context=2)
+[1:08.5–1:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-12.webm?context=2)
 
 ### 3. The floor plan contains a vertical divider through the midpoint of the inner frame, creating equal left and right sections.
 
@@ -910,7 +910,7 @@ Full credit is awarded when a vertical divider extends across the interior betwe
 
 instruction.md
 
-[1:28.25–1:34.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-15.webm?context=2)
+[1:28.25–1:34.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-15.webm?context=2)
 
 ### 4. The floor plan contains a horizontal partition across the lower-left interior, separating the upper bedroom from the lower bathroom.
 
@@ -918,7 +918,7 @@ Full credit is awarded when a horizontal partition spans the lower-left interior
 
 instruction.md
 
-[1:44.25–1:45.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-19.webm?context=2)
+[1:44.25–1:45.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-19.webm?context=2)
 
 ### 5. A horizontal partition across the right interior separates the upper living room from the lower kitchen.
 
@@ -926,7 +926,7 @@ Full credit is awarded when horizontal partition geometry spans the right interi
 
 instruction.md
 
-[1:45.75–1:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-21.webm?context=2)
+[1:45.75–1:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-21.webm?context=2)
 
 ### 6. Floor plan drawing contains a downward offset line 0.30 units below the left horizontal dividing line
 
@@ -934,7 +934,7 @@ Evaluate whether the floor plan drawing contains a parallel offset line located 
 
 instruction.md
 
-[2:01–2:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-24.webm?context=2)
+[2:01–2:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-24.webm?context=2)
 
 ### 7. Floor plan drawing contains a downward offset line 0.30 units below the right horizontal dividing line
 
@@ -942,7 +942,7 @@ Evaluate whether the floor plan drawing contains a parallel offset line located 
 
 instruction.md
 
-[2:01–2:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-24.webm?context=2)
+[2:01–2:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-24.webm?context=2)
 
 ### 8. Exterior double-wall boundary linework in Drawing1.dxf has clean, closed corner intersections without protruding extensions.
 
@@ -950,7 +950,7 @@ Evaluate the final exterior double-wall corner geometry. Award full credit when 
 
 instruction.md
 
-[2:20–3:00.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-27.webm?context=2)
+[2:20–3:00.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-27.webm?context=2)
 
 ### 9. Floor plan drawing contains the uppercase label 'QUARTO' at text height 0.5 units inside the upper-left compartment.
 
@@ -958,9 +958,9 @@ Award full credit when the readable label is exactly 'QUARTO', uppercase, at tex
 
 instruction.md
 
-[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-36.webm?context=2)
+[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-36.webm?context=2)
 
-[3:50.5–3:53.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-42.webm?context=2)
+[3:50.5–3:53.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-42.webm?context=2)
 
 ### 10. Floor plan drawing contains the uppercase label 'SALA' at text height 0.5 units inside the upper-right compartment.
 
@@ -968,11 +968,11 @@ Award full credit when the readable label is exactly 'SALA', uppercase, at text 
 
 instruction.md
 
-[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-36.webm?context=2)
+[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-36.webm?context=2)
 
-[3:55.25–4:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-45.webm?context=2)
+[3:55.25–4:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-45.webm?context=2)
 
-[4:09–4:12](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-47.webm?context=2)
+[4:09–4:12](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-47.webm?context=2)
 
 ### 11. Floor plan drawing contains uppercase text label 'COZINHA' with height 0.5 in the lower-right compartment
 
@@ -980,11 +980,11 @@ Evaluate whether the floor plan drawing contains the text label 'COZINHA' positi
 
 instruction.md
 
-[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-36.webm?context=2)
+[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-36.webm?context=2)
 
-[3:55.25–4:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-45.webm?context=2)
+[3:55.25–4:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-45.webm?context=2)
 
-[4:12–4:16](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-48.webm?context=2)
+[4:12–4:16](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-48.webm?context=2)
 
 ### 12. Floor plan drawing contains uppercase text label 'W.C' with height 0.5 in the lower-left compartment
 
@@ -992,11 +992,11 @@ Evaluate whether the floor plan drawing contains the text label 'W.C' positioned
 
 instruction.md
 
-[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-36.webm?context=2)
+[3:37.25–3:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-36.webm?context=2)
 
-[3:55.25–4:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-45.webm?context=2)
+[3:55.25–4:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-45.webm?context=2)
 
-[4:16–4:19](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-49.webm?context=2)
+[4:16–4:19](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-49.webm?context=2)
 
 ### 13. The floor plan contains a vertical wall segment at the passage opening between SALA and COZINHA.
 
@@ -1004,7 +1004,7 @@ Full credit is awarded if a vertical wall segment is present at the passage open
 
 instruction.md
 
-[4:41.5–4:42.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-55.webm?context=2)
+[4:41.5–4:42.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-55.webm?context=2)
 
 ### 14. The plan has a clear interior passage through each of the three shared partitions: W.C–QUARTO, QUARTO–SALA, and SALA–COZINHA.
 
@@ -1012,7 +1012,7 @@ Full credit requires a direct, unobstructed opening through the full wall thickn
 
 instruction.md
 
-[5:48–5:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-60.webm?context=2)
+[5:48–5:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-60.webm?context=2)
 
 ### 15. Active workspace viewport displays the complete floor plan layout centered and fully visible without clipping
 
@@ -1020,7 +1020,7 @@ Evaluate whether the active CAD workspace viewport is adjusted so that the compl
 
 instruction.md
 
-[5:48–5:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-60.webm?context=2)
+[5:48–5:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draw-a-four-room-floor-plan/segment-60.webm?context=2)
 
 ### 16. The completed floor plan is saved as an editable DXF file at `/home/ga/Documents/LibreCAD/four_room_floor_plan/Drawing1.dxf`.
 
@@ -1028,7 +1028,7 @@ Full credit is awarded if an editable DXF at the exact required destination pers
 
 instruction.md
 
-# Build State and City Pivot Reports in LibreOffice Calc
+# Summarize City Performance by State
 
 ## Task instruction
 
@@ -1053,7 +1053,7 @@ Full credit requires an editable pivot table whose source includes the headers a
 
 instruction.md
 
-[5:56.25–5:57.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-5.webm?context=2)
+[5:56.25–5:57.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-5.webm?context=2)
 
 ### 2. The primary pivot table reports Total Sales by summing the Sales values for each displayed city.
 
@@ -1061,7 +1061,7 @@ Full credit requires Sales as a pivot data metric using Sum for each displayed c
 
 instruction.md
 
-[9:17.5–9:18.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-31.webm?context=2)
+[9:17.5–9:18.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-31.webm?context=2)
 
 ### 3. The primary pivot table reports Total Profit by summing the Profit values for each displayed city.
 
@@ -1069,7 +1069,7 @@ Full credit requires Profit as a pivot data metric using Sum for each displayed 
 
 instruction.md
 
-[9:21–9:21.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-33.webm?context=2)
+[9:21–9:21.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-33.webm?context=2)
 
 ### 4. The primary pivot table reports Average Discount by averaging the source Discount rates for each displayed city.
 
@@ -1077,7 +1077,7 @@ Full credit requires Discount as a pivot data metric using Average for each disp
 
 instruction.md
 
-[9:33.25–9:33.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-43.webm?context=2)
+[9:33.25–9:33.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-43.webm?context=2)
 
 ### 5. Sales and Profit metric values in the primary pivot table are formatted in accounting or currency format with zero decimal places.
 
@@ -1085,7 +1085,7 @@ Full credit requires both monetary metrics to use accounting or currency formatt
 
 instruction.md
 
-[10:00–10:07.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-51.webm?context=2)
+[10:00–10:07.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-51.webm?context=2)
 
 ### 6. Average Discount values in the primary pivot table display as percentages with zero decimal places.
 
@@ -1093,7 +1093,7 @@ Full credit requires every Average Discount data value, including any displayed 
 
 instruction.md
 
-[10:09.25–10:09.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-53.webm?context=2)
+[10:09.25–10:09.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-53.webm?context=2)
 
 ### 7. The primary pivot table uses City as a row dimension to provide city-level performance summaries.
 
@@ -1101,7 +1101,7 @@ Full credit if City is configured as a row dimension and provides the requested 
 
 instruction.md
 
-[11:58–11:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-63.webm?context=2)
+[11:58–11:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-63.webm?context=2)
 
 ### 8. The primary pivot table has State as a report filter configured to display all states.
 
@@ -1109,7 +1109,7 @@ Full credit if State is a pivot report filter and all state members are selected
 
 instruction.md
 
-[15:59–15:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-116.webm?context=2)
+[15:59–15:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-116.webm?context=2)
 
 ### 9. The primary pivot table displays results covering all source transactions for Buffalo, Dallas, Houston, Los Angeles, New York City, San Diego, and San Francisco.
 
@@ -1117,7 +1117,7 @@ Full credit if all seven city rows display results covering the transactions fro
 
 instruction.md, Lesson11-PivotTables.ods
 
-[15:59–15:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-116.webm?context=2)
+[15:59–15:59.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-116.webm?context=2)
 
 ### 10. A dedicated California worksheet contains California-specific city performance summaries with summed Sales, summed Profit, and averaged Discount.
 
@@ -1125,7 +1125,7 @@ Full credit if the workbook contains a dedicated worksheet named California repo
 
 instruction.md, Lesson11-PivotTables.ods
 
-[16:19.5–16:31.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-126.webm?context=2)
+[16:19.5–16:31.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-126.webm?context=2)
 
 ### 11. A dedicated worksheet named New York contains New York-specific city performance summaries with summed Sales, summed Profit, and averaged Discount.
 
@@ -1133,7 +1133,7 @@ Full credit if a dedicated worksheet named New York reports Buffalo and New York
 
 instruction.md
 
-[16:31.75–16:33](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-128.webm?context=2)
+[16:31.75–16:33](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-128.webm?context=2)
 
 ### 12. A dedicated worksheet named Texas contains Texas-specific city performance summaries with summed Sales, summed Profit, and averaged Discount.
 
@@ -1141,7 +1141,7 @@ Full credit if a dedicated worksheet named Texas reports Dallas and Houston with
 
 instruction.md
 
-[16:33–16:33.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-129.webm?context=2)
+[16:33–16:33.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-129.webm?context=2)
 
 ### 13. Sales and Profit data values on the California, New York, and Texas worksheets display in an accounting or currency format with zero decimal places, and their Average Discount data values display as percentages with zero decimal places.
 
@@ -1149,11 +1149,11 @@ Full credit if all three state reports use the required formats and zero decimal
 
 instruction.md
 
-[16:19.5–16:31.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-126.webm?context=2)
+[16:19.5–16:31.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-126.webm?context=2)
 
-[16:31.75–16:33](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-128.webm?context=2)
+[16:31.75–16:33](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-128.webm?context=2)
 
-[16:33–16:33.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/5-minute-excel-lesson-11-pivot-tables/segment-129.webm?context=2)
+[16:33–16:33.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/summarize-city-performance-by-state/segment-129.webm?context=2)
 
 ### 14. The completed workbook is saved in ODS format at /home/ga/Documents/lesson11_state_pivot_reports/Lesson11-PivotTables.ods.
 
@@ -1161,7 +1161,7 @@ Full credit if the workbook's final edited state is persisted as a readable ODS 
 
 instruction.md
 
-# Build the Accueil Executive Dashboard
+# Build an Executive Sales Dashboard
 
 ## Task instruction
 
@@ -1196,7 +1196,7 @@ Evaluate whether a header text box displaying 'LOGO SOCIETE' is placed in the up
 
 instruction.md
 
-[1:34.25–1:52.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-15.webm?context=2)
+[1:34.25–1:52.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-15.webm?context=2)
 
 ### 2. Four executive KPI cards are arranged across the top container and labeled 'Chiffre d'Affaires' (or 'Chiffre d'Affaires HT'), 'Marge Brute', 'Volume Tonnage', and 'Nombre de clients'.
 
@@ -1204,7 +1204,7 @@ Full credit if all four requested KPI cards are present across the top container
 
 instruction.md, REPORT_BRIEF.md
 
-[2:01.5–2:35.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-17.webm?context=2)
+[2:01.5–2:35.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-17.webm?context=2)
 
 ### 3. The dashboard contains a usable year filter control bound to the reporting calendar year through Calendrier.Année or an equivalent correctly related reporting-year field.
 
@@ -1212,7 +1212,7 @@ Full credit if a usable year control has correct reporting-calendar-year binding
 
 instruction.md, REPORT_BRIEF.md
 
-[2:41–2:47](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-19.webm?context=2)
+[2:41–2:47](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-19.webm?context=2)
 
 ### 4. The year filter control is titled 'Choix Année'.
 
@@ -1220,7 +1220,7 @@ Full credit if the year control has the visible title or associated label 'Choix
 
 instruction.md
 
-[2:49–3:01](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-21.webm?context=2)
+[2:49–3:01](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-21.webm?context=2)
 
 ### 5. The report navigation component is visible and usable in the dashboard sidebar.
 
@@ -1228,7 +1228,7 @@ Full credit if the navigation component is in the sidebar and its controls are v
 
 instruction.md
 
-[3:34–3:38](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-25.webm?context=2)
+[3:34–3:38](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-25.webm?context=2)
 
 ### 6. A sidebar navigation component displays the report sections 'Accueil', 'Finance', 'Commercial', 'Stocks', and '? Centre Aide'.
 
@@ -1236,7 +1236,7 @@ Full credit if the sidebar navigation displays all five required section labels.
 
 instruction.md
 
-[3:34–3:38](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-25.webm?context=2)
+[3:34–3:38](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-25.webm?context=2)
 
 ### 7. The sidebar navigation clearly indicates 'Accueil' as the active section on the Accueil dashboard.
 
@@ -1244,7 +1244,7 @@ Full credit if Accueil has a clear active-section treatment distinguishable from
 
 instruction.md
 
-[3:38–4:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-26.webm?context=2)
+[3:38–4:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-26.webm?context=2)
 
 ### 8. The cumulative sales view compares current-year and aligned prior-year year-to-date sales chronologically from January through December 2021.
 
@@ -1252,7 +1252,7 @@ Full credit if both cumulative sales series correctly cover January through Dece
 
 instruction.md, REPORT_BRIEF.md, maquette_design_v0.sqlite
 
-[5:05.5–5:18.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-30.webm?context=2)
+[5:05.5–5:18.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-30.webm?context=2)
 
 ### 9. A container titled 'Evolution du Chiffre d'Affaires' groups the sales performance views.
 
@@ -1260,7 +1260,7 @@ Full credit if a clearly grouped sales visual area bears the exact title 'Evolut
 
 instruction.md
 
-[5:37–5:49.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-32.webm?context=2)
+[5:37–5:49.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-32.webm?context=2)
 
 ### 10. The monthly sales view compares current-year and aligned prior-year sales chronologically from January through December 2021.
 
@@ -1268,7 +1268,7 @@ Full credit if both monthly sales series correctly cover all 12 reporting months
 
 instruction.md, REPORT_BRIEF.md
 
-[5:49.5–5:58](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-33.webm?context=2)
+[5:49.5–5:58](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-33.webm?context=2)
 
 ### 11. A functional toggle switches between monthly and cumulative comparative sales views, with the cumulative view active by default.
 
@@ -1276,7 +1276,7 @@ Full credit if a control switches between the monthly and cumulative current-yea
 
 instruction.md
 
-[6:11–6:20.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-35.webm?context=2)
+[6:11–6:20.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-35.webm?context=2)
 
 ### 12. Cumulative year-to-date sales percentage variance against the aligned prior year is correctly computed for the dashboard.
 
@@ -1284,7 +1284,7 @@ Full credit if the dashboard computes (current cumulative sales minus aligned pr
 
 instruction.md, REPORT_BRIEF.md, maquette_design_v0.sqlite
 
-[7:09–7:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-39.webm?context=2)
+[7:09–7:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-39.webm?context=2)
 
 ### 13. The Chiffre d'Affaires KPI card conditionally displays positive sales percentage variance in green and negative variance in red.
 
@@ -1292,7 +1292,7 @@ Full credit if the sales KPI's color responds to the sales percentage variance, 
 
 instruction.md
 
-[7:09–7:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-39.webm?context=2)
+[7:09–7:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-39.webm?context=2)
 
 ### 14. The dashboard contains a trend visual titled 'Evolution du Volume Tonnage'.
 
@@ -1300,7 +1300,7 @@ Full credit if the volume trend visual is present with the exact title 'Evolutio
 
 instruction.md
 
-[7:25.5–7:50](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-40.webm?context=2)
+[7:25.5–7:50](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-40.webm?context=2)
 
 ### 15. The volume trend plots current-year monthly tonnage in tonnes chronologically from January through December 2021.
 
@@ -1308,7 +1308,7 @@ Full credit if all 12 current-year monthly tonnage amounts are correct and order
 
 instruction.md, REPORT_BRIEF.md, maquette_design_v0.sqlite
 
-[7:25.5–7:50](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-40.webm?context=2)
+[7:25.5–7:50](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-40.webm?context=2)
 
 ### 16. The volume trend includes prior-year monthly tonnage in tonnes aligned to the current-year reporting months.
 
@@ -1316,7 +1316,7 @@ Full credit if all 12 correct 2020 monthly tonnage amounts are aligned to the 20
 
 instruction.md, REPORT_BRIEF.md, maquette_design_v0.sqlite
 
-[7:50–8:21](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-41.webm?context=2)
+[7:50–8:21](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-41.webm?context=2)
 
 ### 17. A ranking chart titled 'TOP10 Produits' displays the ten products with the greatest quantity sold in descending order.
 
@@ -1324,7 +1324,7 @@ Full credit if the titled chart ranks the ten highest-quantity products for 2021
 
 instruction.md, REPORT_BRIEF.md
 
-[7:50–8:21](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-41.webm?context=2)
+[7:50–8:21](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-41.webm?context=2)
 
 ### 18. The client ranking chart area is titled 'TOP10 Clients'.
 
@@ -1332,7 +1332,7 @@ Full credit if the client ranking chart or its enclosing area visibly bears the 
 
 instruction.md
 
-[7:50–8:21](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-41.webm?context=2)
+[7:50–8:21](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-41.webm?context=2)
 
 ### 19. The client ranking area contains a populated chart identifying clients or client categories.
 
@@ -1340,7 +1340,7 @@ Full credit if a populated chart identifies the client entities or categories be
 
 instruction.md
 
-[8:21–8:38.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-42.webm?context=2)
+[8:21–8:38.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-42.webm?context=2)
 
 ### 20. The client ranking displays the top ten clients or client categories in descending order of distinct invoice-header volume.
 
@@ -1348,7 +1348,7 @@ Full credit if the chart ranks the ten highest-volume clients or client categori
 
 instruction.md, REPORT_BRIEF.md
 
-[8:21–8:38.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-42.webm?context=2)
+[8:21–8:38.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-42.webm?context=2)
 
 ### 21. For 2021, the executive KPI cards correctly report sales revenue, monetary gross margin, tonnage volume and distinct clients using consistent units and nonduplicating aggregations.
 
@@ -1356,7 +1356,7 @@ Full credit if the four 2021 KPI values correctly report sales revenue 2,080,000
 
 instruction.md, maquette_design_v0.sqlite, REPORT_BRIEF.md
 
-[2:01.5–2:35.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-17.webm?context=2)
+[2:01.5–2:35.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-17.webm?context=2)
 
 ### 22. The sidebar provides working navigation to Accueil, Finance, Commercial, Stocks and ? Centre Aide, with consistent layout and navigation across report pages.
 
@@ -1364,9 +1364,9 @@ Full credit if all five sidebar entries open their corresponding report sections
 
 instruction.md
 
-[8:38.5–8:50.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-43.webm?context=2)
+[8:38.5–8:50.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-43.webm?context=2)
 
-[8:50.75–9:04.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-44.webm?context=2)
+[8:50.75–9:04.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-44.webm?context=2)
 
 ### 23. Choix Année selects 2021 and filters every executive KPI, both sales views, the volume comparison and both rankings by the selected reporting year.
 
@@ -1374,9 +1374,9 @@ Full credit if the completed control visibly selects 2021 and changing its selec
 
 instruction.md, REPORT_BRIEF.md
 
-[4:40.75–5:05.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-29.webm?context=2)
+[4:40.75–5:05.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-29.webm?context=2)
 
-[7:09–7:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-39.webm?context=2)
+[7:09–7:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/build-an-executive-sales-dashboard/segment-39.webm?context=2)
 
 ### 24. The completed Accueil dashboard is saved in maquette_design_v0 with its visuals, navigation states, cumulative sales default and 2021 year selection retained after reopening.
 
@@ -1384,7 +1384,7 @@ Full credit if reopening Accueil in maquette_design_v0 restores its saved visual
 
 instruction.md
 
-# Set Up a Sales Workspace in SuiteCRM
+# Set Up a Sales Workspace and Log Activities
 
 ## Task instruction
 
@@ -1402,7 +1402,7 @@ Evaluate whether Saim Yasin's user profile in the CRM workspace reflects the spe
 
 instruction.md
 
-[12:14–12:18](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-15.webm?context=2)
+[12:14–12:18](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-15.webm?context=2)
 
 ### 2. The 'Plan Your Pipeline' orientation activity within the 'Start Your CRM Journey' onboarding project is marked as completed.
 
@@ -1410,7 +1410,7 @@ Full credit if Plan Your Pipeline is visibly marked as completed or checked off 
 
 instruction.md
 
-[18:50.75–18:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-95.webm?context=2)
+[18:50.75–18:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-95.webm?context=2)
 
 ### 3. The sales pipeline associated with 'Plan Your Pipeline' has been reviewed.
 
@@ -1418,7 +1418,7 @@ Full credit when evidence available to the scorer establishes review of the asso
 
 instruction.md
 
-[14:13.75–14:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-43.webm?context=2)
+[14:13.75–14:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-43.webm?context=2)
 
 ### 4. 'Close More Deals' orientation activity is marked as completed in the 'Start Your CRM Journey' onboarding project.
 
@@ -1426,7 +1426,7 @@ Full credit if Close More Deals is clearly marked as completed in Start Your CRM
 
 instruction.md
 
-[18:50.75–18:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-95.webm?context=2)
+[18:50.75–18:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-95.webm?context=2)
 
 ### 5. The 'Acme - 140 Widgets (Sample)' opportunity and its related contacts 'Howard Jones (Sample)' and 'Jennifer Stamos (Sample)' have been reviewed.
 
@@ -1434,9 +1434,9 @@ Full credit when evidence available to the scorer establishes review of the name
 
 instruction.md
 
-[16:53–16:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-73.webm?context=2)
+[16:53–16:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-73.webm?context=2)
 
-[17:01–17:19](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-76.webm?context=2)
+[17:01–17:19](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-76.webm?context=2)
 
 ### 6. Orientation activity 'Sell Smarter' in the 'Start Your CRM Journey' project is marked as completed.
 
@@ -1444,7 +1444,7 @@ Full credit if Sell Smarter is marked as completed in Start Your CRM Journey. Pa
 
 instruction.md
 
-[18:50.75–18:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-95.webm?context=2)
+[18:50.75–18:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-95.webm?context=2)
 
 ### 7. The associated performance dashboards have been reviewed.
 
@@ -1452,7 +1452,7 @@ Full credit if evidence accessible to the runtime verifier establishes review of
 
 instruction.md
 
-[17:37–17:41.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-80.webm?context=2)
+[17:37–17:41.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-80.webm?context=2)
 
 ### 8. The 'Sell Your Way' orientation activity in the 'Start Your CRM Journey' onboarding project is marked as completed.
 
@@ -1460,7 +1460,7 @@ Full credit if Sell Your Way is verifiably marked as completed in Start Your CRM
 
 instruction.md
 
-[18:50.75–18:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-95.webm?context=2)
+[18:50.75–18:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-95.webm?context=2)
 
 ### 9. The associated customization tools have been reviewed.
 
@@ -1468,9 +1468,9 @@ Full credit if evidence accessible to the runtime verifier establishes review of
 
 instruction.md
 
-[18:41.75–18:43](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-91.webm?context=2)
+[18:41.75–18:43](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-91.webm?context=2)
 
-[18:46.75–18:47.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-93.webm?context=2)
+[18:46.75–18:47.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-93.webm?context=2)
 
 ### 10. A saved follow-up task on 'Acme - 140 Widgets (Sample)' is assigned to Saim Yasin with subject 'dasdasd' and due date '3/2/2023'.
 
@@ -1478,7 +1478,7 @@ Full credit if a saved task is associated with Acme - 140 Widgets (Sample), assi
 
 instruction.md
 
-[27:09.5–27:10.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-153.webm?context=2)
+[27:09.5–27:10.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-153.webm?context=2)
 
 ### 11. The solver inspected Users Logged In and Total # of Active Users on the Adoption Dashboard.
 
@@ -1486,7 +1486,7 @@ Evaluate accessible evidence of the solver's inspection of the two engagement me
 
 instruction.md
 
-[27:55.75–28:02](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-171.webm?context=2)
+[27:55.75–28:02](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-171.webm?context=2)
 
 ### 12. The solver inspected the # Open Tasks metric on the Adoption Dashboard.
 
@@ -1494,9 +1494,9 @@ Evaluate accessible evidence that the solver reviewed # Open Tasks on the Adopti
 
 instruction.md
 
-[27:55.75–28:02](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-171.webm?context=2)
+[27:55.75–28:02](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/set-up-a-sales-workspace-and-log-activities/segment-171.webm?context=2)
 
-# Prepare a Climate Volunteer Mail Merge
+# Personalize a Form Letter for Climate Volunteers
 
 ## Task instruction
 
@@ -1523,7 +1523,7 @@ Full credit if the form letter uses a usable connection to the specified spreads
 
 instruction.md
 
-[7:08–7:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-14.webm?context=2)
+[7:08–7:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-14.webm?context=2)
 
 ### 2. The City element of the recipient address block is functionally bound to the City column in Sheet1 of /home/ga/Documents/Mail Merge Resources/climate enrollment.ods.
 
@@ -1531,7 +1531,7 @@ Full credit if the configured or applied address block has a functional City bin
 
 instruction.md
 
-[7:51–7:52.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-20.webm?context=2)
+[7:51–7:52.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-20.webm?context=2)
 
 ### 3. The recipient address block has exactly three lines ordered as <Title> <First Name> <Last Name>, <Address Line 1>, and <City>, without company names, postal/ZIP codes, or intervening blank lines.
 
@@ -1539,9 +1539,9 @@ Full credit if the applied address block has the specified three-line structure,
 
 instruction.md
 
-[8:53.75–8:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-36.webm?context=2)
+[8:53.75–8:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-36.webm?context=2)
 
-[8:57.25–8:58.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-38.webm?context=2)
+[8:57.25–8:58.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-38.webm?context=2)
 
 ### 4. Recipient address block is inserted into the document canvas aligned with the text body and positioned approximately 1.16 inches from the top of the page
 
@@ -1549,7 +1549,7 @@ Full credit if the recipient address block is present in the document, aligned w
 
 instruction.md
 
-[9:44.25–9:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-47.webm?context=2)
+[9:44.25–9:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-47.webm?context=2)
 
 ### 5. The form letter contains the salutation Dear <Title> <Last Name>, with Title and Last Name supplied by functional fields linked to the enrollment data source.
 
@@ -1557,7 +1557,7 @@ Full credit if the salutation contains both correctly linked fields, the require
 
 instruction.md
 
-[11:48.25–12:01](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-70.webm?context=2)
+[11:48.25–12:01](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-70.webm?context=2)
 
 ### 6. A dynamic date field appears on the line immediately above the salutation, aligned to the right margin and displayed in a standard long date format.
 
@@ -1565,7 +1565,7 @@ Full credit if an automatically updating date field is immediately above the sal
 
 instruction.md
 
-[14:34–14:34.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-104.webm?context=2)
+[14:34–14:34.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-104.webm?context=2)
 
 ### 7. Personalized field population has been verified against Sheet1 for all three recipients, Ravi Kumar, Kelly Smith, and Mark Green.
 
@@ -1573,9 +1573,9 @@ Full credit if previews or an equivalent reliable check verify personalized addr
 
 instruction.md, climate enrollment.ods
 
-[15:38–15:38.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-108.webm?context=2)
+[15:38–15:38.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-108.webm?context=2)
 
-[16:08–16:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-110.webm?context=2)
+[16:08–16:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-110.webm?context=2)
 
 ### 8. The recipient address block's first line uses the Title, First Name, and Last Name fields from the specified enrollment source in that order, without duplicate surname content.
 
@@ -1583,7 +1583,7 @@ Full credit if the first address line uses the Title, First Name, and Last Name 
 
 instruction.md
 
-[11:04.75–11:05.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-65.webm?context=2)
+[11:04.75–11:05.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-65.webm?context=2)
 
 ### 9. The form letter contains no leftover sample salutation lines.
 
@@ -1591,7 +1591,7 @@ Full credit if all leftover sample salutation lines are absent; no deletion acti
 
 instruction.md
 
-[12:12.75–12:24.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-73.webm?context=2)
+[12:12.75–12:24.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-73.webm?context=2)
 
 ### 10. The body's original '[degree]' placeholder is replaced by an active mail-merge field linked to the Degree column of the specified enrollment workbook's Sheet1, with no literal placeholder text or enclosing square brackets remaining.
 
@@ -1599,7 +1599,7 @@ Full credit if the original placeholder following 'a degree in ' is replaced by 
 
 instruction.md, Climate Action Letter MM Copy.odt
 
-[12:31.5–12:38.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-77.webm?context=2)
+[12:31.5–12:38.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-77.webm?context=2)
 
 ### 11. All text in the salutation, including its Title and Last Name fields, uses uniform black font color.
 
@@ -1607,7 +1607,7 @@ Full credit if every part of the salutation is black, including literal text, bo
 
 instruction.md
 
-[12:40–12:40.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-80.webm?context=2)
+[12:40–12:40.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-80.webm?context=2)
 
 ### 12. The [Group Name] placeholder is replaced in its existing body-text location by a functional Group Name field linked to Sheet1 of the climate enrollment data source, without placeholder text or brackets.
 
@@ -1615,7 +1615,7 @@ Full credit if the correct functional Group Name field replaces the complete pla
 
 instruction.md, Climate Action Letter MM Copy.odt
 
-[12:53.25–12:59.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-83.webm?context=2)
+[12:53.25–12:59.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-83.webm?context=2)
 
 ### 13. The existing [Group Theme] placeholder in the climate-issues body text is replaced by a functional Group Theme mail merge field linked to the Group Theme column on Sheet1 of the specified climate enrollment spreadsheet, with no literal placeholder text or brackets remaining.
 
@@ -1623,7 +1623,7 @@ Full credit if the correctly linked functional Group Theme field replaces the co
 
 instruction.md, Climate Action Letter MM Copy.odt
 
-[13:11–13:19.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-86.webm?context=2)
+[13:11–13:19.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-86.webm?context=2)
 
 ### 14. The chair-introduction sentence contains a functional Group Chair field linked to Sheet1 of the climate enrollment data source in place of [Group Chair], with no placeholder text or brackets.
 
@@ -1631,7 +1631,7 @@ Full credit if the correct functional Group Chair field replaces the complete pl
 
 instruction.md, Climate Action Letter MM Copy.odt
 
-[13:33.5–13:44.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-90.webm?context=2)
+[13:33.5–13:44.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-90.webm?context=2)
 
 ### 15. The sentence Your member code is <Member Code>. contains a functional Member Code field linked to Sheet1 of the climate enrollment data source, with the original placeholder and brackets removed.
 
@@ -1639,7 +1639,7 @@ Full credit if the existing member-code sentence contains the correctly linked f
 
 instruction.md, Climate Action Letter MM Copy.odt
 
-[13:48.25–13:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-92.webm?context=2)
+[13:48.25–13:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-92.webm?context=2)
 
 ### 16. The word goup is corrected to group in the sentence introducing the committee chair.
 
@@ -1647,7 +1647,7 @@ Full credit if the chair-introduction sentence uses group in place of goup; asse
 
 instruction.md
 
-[14:50.5–15:38](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-107.webm?context=2)
+[14:50.5–15:38](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/personalize-a-form-letter-for-climate-volunteers/segment-107.webm?context=2)
 
 ### 17. The prepared letter is saved in place as an editable ODT at /home/ga/Documents/Climate Action Letter MM Copy.odt.
 
@@ -1655,7 +1655,7 @@ Full credit if the prepared changes are persisted at the required path as a usab
 
 instruction.md
 
-# Draft and Publish a Blueprint Floor Plan
+# Draft and Publish a Residential Floor Plan
 
 ## Task instruction
 
@@ -1698,9 +1698,9 @@ Full credit if the study's effective main drawing unit is Foot, including a corr
 
 instruction.md
 
-[1:21–1:22.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-15.webm?context=2)
+[1:21–1:22.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-15.webm?context=2)
 
-[1:39.5–1:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-27.webm?context=2)
+[1:39.5–1:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-27.webm?context=2)
 
 ### 2. The new floor-plan study's dimension unit scale factor is 1.
 
@@ -1708,7 +1708,7 @@ Full credit if the study's dimension unit scale factor, represented by Length Fa
 
 instruction.md
 
-[1:39.5–1:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-27.webm?context=2)
+[1:39.5–1:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-27.webm?context=2)
 
 ### 3. The new floor-plan study's dimension text height is configured to 2.
 
@@ -1716,7 +1716,7 @@ Full credit if the study's effective dimension text height is 2. Partial credit 
 
 instruction.md
 
-[2:00.25–2:01.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-36.webm?context=2)
+[2:00.25–2:01.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-36.webm?context=2)
 
 ### 4. The new floor-plan study contains a layer named 'dimetion' with its pen color configured to Blue.
 
@@ -1724,7 +1724,7 @@ Full credit if the layer is named dimetion and its pen color is Blue, including 
 
 instruction.md
 
-[3:48.75–3:49.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-54.webm?context=2)
+[3:48.75–3:49.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-54.webm?context=2)
 
 ### 5. Outer boundary rectangle linework spanning from corner coordinates (0, 0) to (28.45, 31.89) is present on layer '0'
 
@@ -1732,7 +1732,7 @@ Full credit if a closed editable rectangle, polyline, or equivalent connected wa
 
 instruction.md
 
-[4:26.25–4:28](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-63.webm?context=2)
+[4:26.25–4:28](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-63.webm?context=2)
 
 ### 6. Concentric interior wall rectangle spanning from (0.541667, 0.541667) to (27.908333, 31.348333) is drafted on layer '0'
 
@@ -1740,7 +1740,7 @@ Full credit if a closed editable rectangle, polyline, or equivalent connected wa
 
 instruction.md
 
-[5:21.75–5:23](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-68.webm?context=2)
+[5:21.75–5:23](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-68.webm?context=2)
 
 ### 7. The new floor-plan study contains a vertical partition wall on layer '0' offset 11.25 ft horizontally from the lower-left inner wall corner and 0.375 ft thick.
 
@@ -1748,7 +1748,7 @@ Full credit if the partition has the specified offset and thickness on layer 0 a
 
 instruction.md
 
-[6:45–6:55](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-74.webm?context=2)
+[6:45–6:55](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-74.webm?context=2)
 
 ### 8. Both vertical edges of the new floor-plan study's vertical partition terminate cleanly against the bottom interior wall.
 
@@ -1756,7 +1756,7 @@ Evaluate the resulting geometry in the study drawing, accepting equivalent edita
 
 instruction.md
 
-[7:50–7:55](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-84.webm?context=2)
+[7:50–7:55](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-84.webm?context=2)
 
 ### 9. The new floor-plan study contains a horizontal partition on layer '0' offset 11.49 ft vertically from the inner partition corner, 12 ft long and 0.375 ft thick.
 
@@ -1764,7 +1764,7 @@ Full credit if the horizontal partition has all specified dimensions and positio
 
 instruction.md
 
-[9:14.5–9:23.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-90.webm?context=2)
+[9:14.5–9:23.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-90.webm?context=2)
 
 ### 10. An aligned linear dimension measuring the top exterior wall, approximately 28.5 ft, is present on the dimetion layer in the new floor-plan study.
 
@@ -1772,7 +1772,7 @@ Award full credit for an aligned linear dimension of the top exterior wall on di
 
 instruction.md
 
-[11:54–12:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-105.webm?context=2)
+[11:54–12:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-105.webm?context=2)
 
 ### 11. The new floor-plan study contains an aligned linear dimension measuring the right exterior wall on layer 'dimetion', approximately 31.87 ft, including the prescribed rectangle's exact 31.89 ft height.
 
@@ -1780,7 +1780,7 @@ Full credit if a CAD dimension measures between the right exterior wall's endpoi
 
 instruction.md
 
-[11:54–12:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-105.webm?context=2)
+[11:54–12:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-105.webm?context=2)
 
 ### 12. The new floor-plan study contains the 'Bathroom-sink-E' fixture on layer 'Contour'.
 
@@ -1788,7 +1788,7 @@ Full credit if the study layout contains the recognizable complete Bathroom-sink
 
 instruction.md
 
-[12:46.25–12:46.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-126.webm?context=2)
+[12:46.25–12:46.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-126.webm?context=2)
 
 ### 13. The 'Bathroom-toilet-E' fixture is positioned within the new floor-plan study's upper bathroom enclosure on layer 'Contour'.
 
@@ -1796,7 +1796,7 @@ Full credit if the recognizable complete Bathroom-toilet-E library profile is wi
 
 instruction.md
 
-[12:52.5–13:02.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-133.webm?context=2)
+[12:52.5–13:02.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-133.webm?context=2)
 
 ### 14. The new floor-plan study layout contains the 'Kitchen-fridge-V' refrigerator on layer 'Contour'.
 
@@ -1804,7 +1804,7 @@ Full credit if the recognizable Kitchen-fridge-V profile populates the study lay
 
 instruction.md
 
-[13:08–13:08.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-137.webm?context=2)
+[13:08–13:08.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-137.webm?context=2)
 
 ### 15. A square furniture component in the new floor-plan study has uniform scale factor 2 relative to its chosen source component and is assigned to layer 'Contour'.
 
@@ -1812,9 +1812,9 @@ Full credit if square furniture geometry is uniformly doubled relative to its li
 
 instruction.md
 
-[14:13.25–14:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-156.webm?context=2)
+[14:13.25–14:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-156.webm?context=2)
 
-[14:25.5–15:06.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-159.webm?context=2)
+[14:25.5–15:06.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-159.webm?context=2)
 
 ### 16. The square furniture component is positioned within the upper-left room of the new floor-plan study.
 
@@ -1822,7 +1822,7 @@ Full credit if the furniture component is fully within the upper-left room. Part
 
 instruction.md
 
-[15:19.5–15:21.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-167.webm?context=2)
+[15:19.5–15:21.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-167.webm?context=2)
 
 ### 17. The square furniture component in the new floor-plan study contains two corner-to-corner crossing diagonal lines on layer 'Contour'.
 
@@ -1830,7 +1830,7 @@ Full credit if two lines on Contour join opposite corners of the furniture squar
 
 instruction.md
 
-[15:41–15:41.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-175.webm?context=2)
+[15:41–15:41.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-175.webm?context=2)
 
 ### 18. A complete kitchen-sink fixture is positioned within the lower kitchen area of the new floor-plan study on layer 'Contour'.
 
@@ -1838,7 +1838,7 @@ Full credit if a complete kitchen-sink library profile is inside the lower kitch
 
 instruction.md
 
-[17:00.5–17:05](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-203.webm?context=2)
+[17:00.5–17:05](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-203.webm?context=2)
 
 ### 19. The new floor-plan study contains the d4 door profile on layer 'Contour', seated at the bathroom entrance with the requested vertically mirrored swing oriented correctly.
 
@@ -1846,9 +1846,9 @@ Full credit if a recognizable complete d4 profile, represented by a block or equ
 
 instruction.md
 
-[18:50.25–18:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-225.webm?context=2)
+[18:50.25–18:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-225.webm?context=2)
 
-[20:11.5–20:37.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-233.webm?context=2)
+[20:11.5–20:37.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-233.webm?context=2)
 
 ### 20. The new floor-plan study contains an entrance threshold rectangle on layer '0' spanning the opening between approximately (12.17, 23.55) and (12.48, 23.14).
 
@@ -1856,9 +1856,9 @@ Full credit if a closed rectangle or equivalent four-sided linework spans the sp
 
 instruction.md
 
-[20:38.25–20:47.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-235.webm?context=2)
+[20:38.25–20:47.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-235.webm?context=2)
 
-[21:31.25–21:31.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-241.webm?context=2)
+[21:31.25–21:31.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-241.webm?context=2)
 
 ### 21. All layers containing dimension annotations or fixture graphics in '/home/host/Desktop/video.dxf' are enabled for printing.
 
@@ -1866,7 +1866,7 @@ Full credit if every populated dimension and fixture layer has printing or plott
 
 instruction.md
 
-[24:38.5–24:38.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-262.webm?context=2)
+[24:38.5–24:38.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-262.webm?context=2)
 
 ### 22. A valid preliminary PDF is exported to '/home/host/printme.pdf' at the requested preliminary stage, before final layer 0 styling.
 
@@ -1874,9 +1874,9 @@ Full credit if the specified path contains a non-empty, readable PDF faithfully 
 
 instruction.md
 
-[24:54–24:56.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-269.webm?context=2)
+[24:54–24:56.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-269.webm?context=2)
 
-[25:03.25–25:05](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-274.webm?context=2)
+[25:03.25–25:05](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-274.webm?context=2)
 
 ### 23. Layer '0' in 'video.dxf' has a line width of 0.20 mm and Black/White color (ACI 7).
 
@@ -1884,7 +1884,7 @@ Assess the achieved layer configuration in the accessible CAD workspace or drawi
 
 instruction.md, video.dxf
 
-[25:51.75–25:56.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-294.webm?context=2)
+[25:51.75–25:56.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-294.webm?context=2)
 
 ### 24. A valid final presentation PDF is exported to '/home/host/print.pdf' and reflects the actual final drawing state.
 
@@ -1892,9 +1892,9 @@ Full credit if the specified path contains a non-empty, readable PDF faithfully 
 
 instruction.md
 
-[26:09.5–26:09.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-300.webm?context=2)
+[26:09.5–26:09.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-300.webm?context=2)
 
-[26:20.25–26:20.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-306.webm?context=2)
+[26:20.25–26:20.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-306.webm?context=2)
 
 ### 25. The entire starting floor plan assembly in 'video.dxf' is moved into the supplied upper bordered presentation sheet frame.
 
@@ -1902,7 +1902,7 @@ Full credit if the complete assembly, including walls, toilet, doors and dimensi
 
 instruction.md
 
-[27:03–27:35.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-320.webm?context=2)
+[27:03–27:35.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-320.webm?context=2)
 
 ### 26. A readable 90° angular dimension annotation identifies the angle between the vertical interior partition and the bottom boundary wall in video.dxf.
 
@@ -1910,7 +1910,7 @@ Full credit if the annotation correctly communicates 90° between the requested 
 
 instruction.md
 
-[27:45.5–27:46](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-326.webm?context=2)
+[27:45.5–27:46](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/draft-and-publish-a-residential-floor-plan/segment-326.webm?context=2)
 
 ### 27. The complete new floor-plan study is saved as an editable DXF at '/home/host/Desktop/blueprint.dxf'.
 
@@ -1924,7 +1924,7 @@ Full credit if the exact original path contains a valid editable DXF preserving 
 
 instruction.md
 
-# Create an Administrative Map of Mamuju in QGIS
+# Create an Administrative Map of Mamuju
 
 ## Task instruction
 
@@ -1957,11 +1957,11 @@ Full credit if all four numbered crosshairs are correctly associated with their 
 
 instruction.md, Control Points.csv, PETA ADMINISTRASI MAMUJU.jpg
 
-[2:09.5–2:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-9.webm?context=2)
+[2:09.5–2:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-9.webm?context=2)
 
-[2:11–3:58](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-10.webm?context=2)
+[2:11–3:58](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-10.webm?context=2)
 
-[4:26–4:29.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-12.webm?context=2)
+[4:26–4:29.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-12.webm?context=2)
 
 ### 2. Registered base map raster exists at '/home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU_reg.tif' georeferenced to Target SRS EPSG:4326 (WGS 84)
 
@@ -1969,9 +1969,9 @@ Full credit if a usable registered raster exists at '/home/ga/GIS_Data/Mamuju/PE
 
 instruction.md
 
-[5:01–5:05.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-17.webm?context=2)
+[5:01–5:05.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-17.webm?context=2)
 
-[5:14.25–5:19.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-20.webm?context=2)
+[5:14.25–5:19.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-20.webm?context=2)
 
 ### 3. Assess separately: (1) the district polygon layer includes a text field named Nama_Kecam; (2) a usable on-disk polygon shapefile is delivered through /home/ga/GIS_Data/Mamuju/Kecamatan.shp, /home/ga/GIS_Data/Mamuju/Kecamatan.shx, /home/ga/GIS_Data/Mamuju/Kecamatan.dbf, and /home/ga/GIS_Data/Mamuju/Kecamatan.prj.
 
@@ -1979,9 +1979,9 @@ For schema, award full credit for a text field named Nama_Kecam, partial credit 
 
 instruction.md
 
-[8:44.5–8:46](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-31.webm?context=2)
+[8:44.5–8:46](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-31.webm?context=2)
 
-[12:46.5–12:47.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-60.webm?context=2)
+[12:46.5–12:47.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-60.webm?context=2)
 
 ### 4. The district layer contains polygon boundaries for all ten Mamuju mainland sub-districts following the supplied base map's internal borders and coastline.
 
@@ -1989,7 +1989,7 @@ Full credit if polygons cover all ten mainland districts and faithfully follow t
 
 instruction.md, PETA ADMINISTRASI MAMUJU.jpg
 
-[11:17.5–11:27.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-41.webm?context=2)
+[11:17.5–11:27.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-41.webm?context=2)
 
 ### 5. The polygon records representing the ten mainland districts carry the corresponding supplied identifier/name pairs: 1–Kec Simboro, 2–Kec Mamuju, 3–Kec Kalukku, 4–Kec Papalang, 5–Kec Sampaga, 6–Kec Tommo, 7–Kec Kalumpang, 8–Kec Bonehau, 9–Kec Tappalang Barat, and 10–Kec Tappalang.
 
@@ -1997,7 +1997,7 @@ Full credit if the supplied IDs and names are correctly associated with all ten 
 
 instruction.md, Districts.csv
 
-[11:46.5–11:48.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-45.webm?context=2)
+[11:46.5–11:48.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-45.webm?context=2)
 
 ### 6. The 'Kecamatan' layer attribute table includes a decimal field named 'Luas'
 
@@ -2005,7 +2005,7 @@ Evaluate whether the 'Kecamatan' layer attribute schema contains a field named '
 
 instruction.md
 
-[12:06.5–12:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-50.webm?context=2)
+[12:06.5–12:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-50.webm?context=2)
 
 ### 7. The Luas attributes contain correctly calculated hectare areas for the district polygons.
 
@@ -2013,7 +2013,7 @@ Full credit if every available district polygon has a correct hectare area in Lu
 
 instruction.md
 
-[12:34.5–12:36.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-57.webm?context=2)
+[12:34.5–12:36.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-57.webm?context=2)
 
 ### 8. The district layer uses categorized symbology based on Nama_Kecam with a distinct fill color for each sub-district.
 
@@ -2021,7 +2021,7 @@ Full credit if categorization is based on Nama_Kecam and each district renders w
 
 instruction.md
 
-[13:03.25–13:03.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-70.webm?context=2)
+[13:03.25–13:03.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-70.webm?context=2)
 
 ### 9. Each district polygon displays its Nama_Kecam text label using Garamond or an installed alternative such as EB Garamond.
 
@@ -2029,7 +2029,7 @@ Full credit if each district displays its corresponding Nama_Kecam label using G
 
 instruction.md
 
-[13:22.5–13:23.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-80.webm?context=2)
+[13:22.5–13:23.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-80.webm?context=2)
 
 ### 10. The project contains a print layout named A4 with a 210 × 297 mm page in either orientation.
 
@@ -2037,7 +2037,7 @@ Full credit if the layout is named A4 and its actual page dimensions are A4, 210
 
 instruction.md
 
-[24:04–24:05](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-159.webm?context=2)
+[24:04–24:05](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-159.webm?context=2)
 
 ### 11. The main map displays a visible cyan ocean background around the Mamuju mainland.
 
@@ -2045,7 +2045,7 @@ Full credit if cyan is visibly rendered as the ocean background in the composed 
 
 instruction.md
 
-[15:53–15:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-95.webm?context=2)
+[15:53–15:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-95.webm?context=2)
 
 ### 12. The layout's main map frame displays the centered Mamuju mainland at a scale of 1:750,000.
 
@@ -2053,7 +2053,7 @@ Full credit if a visible main map frame displays the mainland centered at 1:750,
 
 instruction.md
 
-[15:59.5–16:04](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-98.webm?context=2)
+[15:59.5–16:04](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-98.webm?context=2)
 
 ### 13. The print layout has a vertical sidebar panel along its right side.
 
@@ -2061,7 +2061,7 @@ Full credit if a recognizable vertical sidebar panel occupies the right side adj
 
 instruction.md
 
-[16:04–16:14](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-99.webm?context=2)
+[16:04–16:14](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-99.webm?context=2)
 
 ### 14. The A4 print layout displays 'PETA ADMINISTRASI KABUPATEN MAMUJU PROVINSI SULAWESI BARAT' in the right-side sidebar, horizontally centered in 12 pt MS Gothic or an installed alternative such as IPAGothic.
 
@@ -2069,7 +2069,7 @@ Full credit if the title is visibly displayed in the sidebar of the A4 print lay
 
 instruction.md
 
-[16:57.75–17:03.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-105.webm?context=2)
+[16:57.75–17:03.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-105.webm?context=2)
 
 ### 15. The sidebar incorporates the supplied Kabupaten Mamuju coat of arms from /home/ga/GIS_Data/Mamuju/Kab Mamuju.png.
 
@@ -2077,7 +2077,7 @@ Full credit if the supplied coat of arms is visibly incorporated inside the side
 
 instruction.md, Kab Mamuju.png
 
-[17:28.5–17:49.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-112.webm?context=2)
+[17:28.5–17:49.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-112.webm?context=2)
 
 ### 16. North arrow element is present and positioned within the sidebar panel of the 'A4' print layout
 
@@ -2085,7 +2085,7 @@ Evaluate whether a north arrow element is present and properly placed in the lay
 
 instruction.md
 
-[18:14–18:30.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-116.webm?context=2)
+[18:14–18:30.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-116.webm?context=2)
 
 ### 17. The sidebar contains a Single Box scale bar in kilometers with one left segment.
 
@@ -2093,9 +2093,9 @@ Full credit if a visible sidebar scale bar has Single Box style, kilometer units
 
 instruction.md
 
-[18:30.25–18:35.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-117.webm?context=2)
+[18:30.25–18:35.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-117.webm?context=2)
 
-[18:52–18:56](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-120.webm?context=2)
+[18:52–18:56](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-120.webm?context=2)
 
 ### 18. The sidebar contains a legend titled Keterangan Peta displaying the district color classifications and omitting the base raster.
 
@@ -2103,7 +2103,7 @@ Full credit if the sidebar legend is titled Keterangan Peta, displays the distri
 
 instruction.md
 
-[19:41.5–19:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-126.webm?context=2)
+[19:41.5–19:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-126.webm?context=2)
 
 ### 19. The sidebar displays creator attribution reading Created By and Kinawa Mapping Channel.
 
@@ -2111,7 +2111,7 @@ Full credit if both required phrases appear correctly and legibly in the sidebar
 
 instruction.md
 
-[20:24.5–20:52.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-129.webm?context=2)
+[20:24.5–20:52.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-129.webm?context=2)
 
 ### 20. The sidebar's creator attribution incorporates the supplied logo from /home/ga/GIS_Data/Mamuju/KM Logo Png.png.
 
@@ -2119,7 +2119,7 @@ Full credit if the supplied channel logo is visibly incorporated with the creato
 
 instruction.md, KM Logo Png.png
 
-[21:18–21:19](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-132.webm?context=2)
+[21:18–21:19](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-132.webm?context=2)
 
 ### 21. A horizontal divider line in the right sidebar precedes the creator attribution.
 
@@ -2127,7 +2127,7 @@ Full credit if a visible horizontal divider in the right sidebar precedes the cr
 
 instruction.md
 
-[21:50–21:53](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-135.webm?context=2)
+[21:50–21:53](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-135.webm?context=2)
 
 ### 22. The main map frame in the A4 layout has a coordinate grid with 0.3-degree intervals, DMS annotations, and vertically ascending annotations on the right border.
 
@@ -2135,9 +2135,9 @@ Assess three configuration outcomes separately: 0.3-degree spacing in both coord
 
 instruction.md
 
-[22:33–22:34](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-143.webm?context=2)
+[22:33–22:34](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-143.webm?context=2)
 
-[23:08–23:19](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-148.webm?context=2)
+[23:08–23:19](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-148.webm?context=2)
 
 ### 23. The editable project is saved at /home/ga/GIS_Data/Mamuju/Digitasi.qgz.
 
@@ -2145,7 +2145,7 @@ Full credit if the specified file exists, opens as an editable project, and reta
 
 instruction.md
 
-[23:19–23:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-149.webm?context=2)
+[23:19–23:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-149.webm?context=2)
 
 ### 24. The A4 print layout is delivered as a PDF at /home/ga/GIS_Data/Mamuju/Peta Kab Mamuju.pdf.
 
@@ -2153,7 +2153,7 @@ Full credit if a valid PDF at the specified path faithfully renders the complete
 
 instruction.md
 
-[23:38.25–23:40](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-154.webm?context=2)
+[23:38.25–23:40](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-154.webm?context=2)
 
 ### 25. The A4 layout is delivered as a PNG at /home/ga/GIS_Data/Mamuju/Peta Kab Mamuju.png, with export resolution assessed separately at 300 dpi.
 
@@ -2161,11 +2161,11 @@ Assess two outcomes separately: delivery of a valid PNG faithfully rendering the
 
 instruction.md
 
-[24:04–24:05](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-159.webm?context=2)
+[24:04–24:05](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-159.webm?context=2)
 
-[24:07.75–24:12.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-162.webm?context=2)
+[24:07.75–24:12.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/create-an-administrative-map-of-mamuju/segment-162.webm?context=2)
 
-# Manage the Spring Campaign Launch in OpenProject
+# Manage the Spring Campaign Launch
 
 ## Task instruction
 
@@ -2202,7 +2202,7 @@ Full credit if the accessible final configuration restricts Spring Campaign Laun
 
 instruction.md
 
-[5:31.25–5:32.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-10.webm?context=2)
+[5:31.25–5:32.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-10.webm?context=2)
 
 ### 2. Campaign Teammate is a member of Instructor's First Team.
 
@@ -2210,7 +2210,7 @@ Full credit if accessible platform evidence confirms Campaign Teammate's members
 
 instruction.md
 
-[6:18.75–6:22.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-17.webm?context=2)
+[6:18.75–6:22.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-17.webm?context=2)
 
 ### 3. A section named Preparation exists in the List and Board organization of Spring Campaign Launch.
 
@@ -2218,7 +2218,7 @@ Full credit if Preparation exists and is represented in both List and Board orga
 
 instruction.md
 
-[12:49.5–12:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-60.webm?context=2)
+[12:49.5–12:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-60.webm?context=2)
 
 ### 4. Research target audience belongs to Preparation in both the List and Board organization of Spring Campaign Launch.
 
@@ -2226,9 +2226,9 @@ Full credit if the correctly titled task belongs to Preparation in both represen
 
 instruction.md
 
-[10:10.5–10:16.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-37.webm?context=2)
+[10:10.5–10:16.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-37.webm?context=2)
 
-[13:45.5–14:00.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-69.webm?context=2)
+[13:45.5–14:00.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-69.webm?context=2)
 
 ### 5. Develop campaign theme board belongs to Preparation in both the List and Board organization of Spring Campaign Launch.
 
@@ -2236,9 +2236,9 @@ Full credit if the correctly titled task belongs to Preparation in both represen
 
 instruction.md
 
-[10:25–10:41.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-40.webm?context=2)
+[10:25–10:41.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-40.webm?context=2)
 
-[13:45.5–14:00.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-69.webm?context=2)
+[13:45.5–14:00.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-69.webm?context=2)
 
 ### 6. A section named Design and Content Creation exists in the List and Board organization of Spring Campaign Launch.
 
@@ -2246,7 +2246,7 @@ Full credit if Design and Content Creation exists in both views through the appl
 
 instruction.md
 
-[12:49.5–12:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-60.webm?context=2)
+[12:49.5–12:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-60.webm?context=2)
 
 ### 7. Design social media graphics belongs to Design and Content Creation in both the List and Board organization of Spring Campaign Launch.
 
@@ -2254,9 +2254,9 @@ Full credit if the correctly titled task belongs to Design and Content Creation 
 
 instruction.md
 
-[11:35.5–11:46.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-56.webm?context=2)
+[11:35.5–11:46.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-56.webm?context=2)
 
-[13:17.75–13:22](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-62.webm?context=2)
+[13:17.75–13:22](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-62.webm?context=2)
 
 ### 8. Write promotional copy for emails belongs to Design and Content Creation and is absent from the untitled section in both the List and Board organization of Spring Campaign Launch; in Board organization it precedes Design social media graphics.
 
@@ -2264,9 +2264,9 @@ Full credit if all five outcomes hold: destination membership and absence from t
 
 instruction.md
 
-[13:17.75–13:22](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-62.webm?context=2)
+[13:17.75–13:22](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-62.webm?context=2)
 
-[14:06.5–15:10.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-72.webm?context=2)
+[14:06.5–15:10.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-72.webm?context=2)
 
 ### 9. The empty untitled section is absent from both the List and Board organization of Spring Campaign Launch.
 
@@ -2274,7 +2274,7 @@ Full credit if the untitled section is removed from both representations. Partia
 
 instruction.md
 
-[13:35.75–13:36.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-66.webm?context=2)
+[13:35.75–13:36.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-66.webm?context=2)
 
 ### 10. Conduct Competitor Analysis belongs to Preparation in both the List and Board organization of Spring Campaign Launch.
 
@@ -2282,7 +2282,7 @@ Full credit if the correctly titled task belongs to Preparation in both represen
 
 instruction.md
 
-[13:45.5–14:00.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-69.webm?context=2)
+[13:45.5–14:00.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-69.webm?context=2)
 
 ### 11. 'Schedule promotional emails' task is assigned to Instructor
 
@@ -2290,7 +2290,7 @@ Evaluate the Schedule promotional emails task under Marketing Strategy Implement
 
 instruction.md
 
-[15:22.5–15:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-78.webm?context=2)
+[15:22.5–15:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-78.webm?context=2)
 
 ### 12. 'Coordinate with influencers for collaborations' task is assigned to Campaign Teammate
 
@@ -2298,7 +2298,7 @@ Evaluate the Coordinate with influencers for collaborations task under Marketing
 
 instruction.md
 
-[15:24–15:25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-79.webm?context=2)
+[15:24–15:25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-79.webm?context=2)
 
 ### 13. Schedule promotional emails has a due date of March 8, 2024.
 
@@ -2306,7 +2306,7 @@ Full credit if Schedule promotional emails has the saved due date March 8, 2024,
 
 instruction.md
 
-[15:42.5–15:46.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-84.webm?context=2)
+[15:42.5–15:46.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-84.webm?context=2)
 
 ### 14. Coordinate with influencers for collaborations has a due date of March 15, 2024.
 
@@ -2314,7 +2314,7 @@ Full credit if Coordinate with influencers for collaborations has the saved due 
 
 instruction.md
 
-[15:54.25–15:55.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-90.webm?context=2)
+[15:54.25–15:55.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-90.webm?context=2)
 
 ### 15. Create 3 variations of IG posts is a subtask of Design social media graphics with a due date of March 7, 2024.
 
@@ -2322,7 +2322,7 @@ Evaluate three components separately: the subtask title Create 3 variations of I
 
 instruction.md
 
-[17:12.25–17:12.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-100.webm?context=2)
+[17:12.25–17:12.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-100.webm?context=2)
 
 ### 16. Subtask 'Design graphics for promotional banners' is configured under 'Design social media graphics' in Spring Campaign Launch.
 
@@ -2330,7 +2330,7 @@ Full credit if the final state contains a subtask titled 'Design graphics for pr
 
 instruction.md
 
-[17:59.5–18:04.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-105.webm?context=2)
+[17:59.5–18:04.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-105.webm?context=2)
 
 ### 17. A collaboration comment on Schedule promotional emails mentions Campaign Teammate and contains the message "Include personal greetings for each email".
 
@@ -2338,7 +2338,7 @@ Full credit if a comment on Schedule promotional emails contains the exact requi
 
 instruction.md
 
-[19:25.75–19:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-115.webm?context=2)
+[19:25.75–19:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-115.webm?context=2)
 
 ### 18. A separate collaboration comment on Schedule promotional emails mentions Campaign Teammate and contains the message "Please follow up on this timely.".
 
@@ -2346,7 +2346,7 @@ Full credit if the exact follow-up message appears on Schedule promotional email
 
 instruction.md
 
-[19:41.25–19:42.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-116.webm?context=2)
+[19:41.25–19:42.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-116.webm?context=2)
 
 ### 19. The Instagram tag is applied to Design social media graphics in Spring Campaign Launch.
 
@@ -2354,7 +2354,7 @@ Full credit if the target task has a saved association with the Instagram tag or
 
 instruction.md
 
-[21:10–21:17](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-125.webm?context=2)
+[21:10–21:17](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-125.webm?context=2)
 
 ### 20. The 'Instagram' tag is applied to the 'Research target audience' task.
 
@@ -2362,7 +2362,7 @@ Full credit if accessible evidence establishes a saved Instagram tag association
 
 instruction.md
 
-[21:36.75–21:38.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-133.webm?context=2)
+[21:36.75–21:38.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-133.webm?context=2)
 
 ### 21. Task 'Schedule promotional emails' is configured with a dependency blocked by 'Write promotional copy for emails'
 
@@ -2370,7 +2370,7 @@ Evaluate whether the task 'Schedule promotional emails' in the 'Spring Campaign 
 
 instruction.md
 
-[22:50.5–22:52](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-141.webm?context=2)
+[22:50.5–22:52](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-141.webm?context=2)
 
 ### 22. Parent task 'Design social media graphics' is marked as complete in the 'Spring Campaign Launch' project
 
@@ -2378,7 +2378,7 @@ Evaluate the completion status of the parent task 'Design social media graphics'
 
 instruction.md
 
-[24:28–24:30.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-153.webm?context=2)
+[24:28–24:30.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-153.webm?context=2)
 
 ### 23. Subtask 'Create 3 variations of IG posts' under 'Design social media graphics' is marked as complete
 
@@ -2386,7 +2386,7 @@ Evaluate the completion status of 'Create 3 variations of IG posts' under 'Desig
 
 instruction.md
 
-[24:15.5–24:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-150.webm?context=2)
+[24:15.5–24:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-150.webm?context=2)
 
 ### 24. Subtask 'Design graphics for promotional banners' under 'Design social media graphics' is marked as complete
 
@@ -2394,7 +2394,7 @@ Evaluate the completion status of 'Design graphics for promotional banners' unde
 
 instruction.md
 
-[24:25.5–24:26.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-151.webm?context=2)
+[24:25.5–24:26.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-151.webm?context=2)
 
 ### 25. The Spring Campaign Launch List view is configured to show only incomplete tasks and hide completed items.
 
@@ -2402,7 +2402,7 @@ Full credit if an applied incomplete-task filter governs the campaign List and h
 
 instruction.md
 
-[24:45–24:46.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-158.webm?context=2)
+[24:45–24:46.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-158.webm?context=2)
 
 ### 26. Coordinate with influencers for collaborations is complete in My tasks or an equivalent native personal follow-up view.
 
@@ -2410,7 +2410,7 @@ Full credit if Coordinate with influencers for collaborations is complete and ca
 
 instruction.md
 
-[25:11.75–25:16](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-162.webm?context=2)
+[25:11.75–25:16](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-162.webm?context=2)
 
 ### 27. Spring Campaign Launch is favorited for quick navigation access.
 
@@ -2418,7 +2418,7 @@ Full credit if Spring Campaign Launch has a persisted project-favorite state and
 
 instruction.md
 
-[26:46.75–27:17.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-186.webm?context=2)
+[26:46.75–27:17.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-186.webm?context=2)
 
 ### 28. Instagram is available through starred navigation for quick access to tasks carrying that tag.
 
@@ -2426,7 +2426,7 @@ Full credit if Instagram is starred directly or a saved, starred native view fil
 
 instruction.md
 
-[27:24–27:27.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-191.webm?context=2)
+[27:24–27:27.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-191.webm?context=2)
 
 ### 29. A tag named Instagram exists in the workspace.
 
@@ -2434,9 +2434,9 @@ Full credit if a tag or equivalent native label named Instagram exists. Partial 
 
 instruction.md
 
-[21:10–21:17](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-125.webm?context=2)
+[21:10–21:17](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/manage-the-spring-campaign-launch/segment-125.webm?context=2)
 
-# Edit and Export the FLIP Video in Kdenlive
+# Edit and Export a Promotional Video
 
 ## Task instruction
 
@@ -2467,7 +2467,7 @@ Evaluate whether the active video editing project profile is configured to stand
 
 instruction.md
 
-[2:44.75–2:45.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-7.webm?context=2)
+[2:44.75–2:45.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-7.webm?context=2)
 
 ### 2. The montage opens at 00:00:00:00 with '2711145-uhd_3840_2160_24fps.mp4'.
 
@@ -2475,7 +2475,7 @@ Full credit if the specified source supplies the opening footage from the start 
 
 instruction.md
 
-[4:18.75–4:20.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-15.webm?context=2)
+[4:18.75–4:20.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-15.webm?context=2)
 
 ### 3. The in-point of clip '2711145-uhd_3840_2160_24fps.mp4' on the sequence timeline is trimmed to timecode 00:00:02:15
 
@@ -2483,7 +2483,7 @@ Evaluate whether the timeline instance of '2711145-uhd_3840_2160_24fps.mp4' begi
 
 instruction.md
 
-[5:22.25–5:24.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-21.webm?context=2)
+[5:22.25–5:24.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-21.webm?context=2)
 
 ### 4. The second montage segment uses '4207144-hd_1920_1080_30fps.mp4' from source timecode 00:00:00:15 to 00:00:04:17.
 
@@ -2491,9 +2491,9 @@ Full credit if the second segment actually uses the specified source zone, regar
 
 instruction.md
 
-[6:07.5–6:24.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-34.webm?context=2)
+[6:07.5–6:24.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-34.webm?context=2)
 
-[6:46.25–6:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-37.webm?context=2)
+[6:46.25–6:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-37.webm?context=2)
 
 ### 5. '12387281-hd_1920_1080_25fps.mp4' follows the initial '4207144-hd_1920_1080_30fps.mp4' segment in the montage.
 
@@ -2501,7 +2501,7 @@ Full credit if the specified action footage is the next montage segment after th
 
 instruction.md, 12387281-hd_1920_1080_25fps.mp4
 
-[6:54.5–9:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-38.webm?context=2)
+[6:54.5–9:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-38.webm?context=2)
 
 ### 6. '4198456-hd_1920_1080_30fps.mp4' follows '12387281-hd_1920_1080_25fps.mp4' in the montage.
 
@@ -2509,7 +2509,7 @@ Full credit if the specified sand-acrobatics footage is the next montage segment
 
 instruction.md, 4198456-hd_1920_1080_30fps.mp4
 
-[6:54.5–9:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-38.webm?context=2)
+[6:54.5–9:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-38.webm?context=2)
 
 ### 7. The montage concludes with a return segment of '4207144-hd_1920_1080_30fps.mp4' following '4198456-hd_1920_1080_30fps.mp4'.
 
@@ -2517,7 +2517,7 @@ Full credit if a return segment of the specified source follows 4198456 and supp
 
 instruction.md
 
-[9:16.75–10:21](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-40.webm?context=2)
+[9:16.75–10:21](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-40.webm?context=2)
 
 ### 8. All montage footage instances are free of embedded camera audio on every timeline audio track.
 
@@ -2525,7 +2525,7 @@ Full credit if no embedded camera audio from the opening, second, fourth or retu
 
 instruction.md, 12387281-hd_1920_1080_25fps.mp4
 
-[6:54.5–9:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-38.webm?context=2)
+[6:54.5–9:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-38.webm?context=2)
 
 ### 9. The concluding return segment of '4207144-hd_1920_1080_30fps.mp4' ends with a 00:00:01:16 cubic fade-out to black.
 
@@ -2533,7 +2533,7 @@ Full credit if the concluding return segment visibly fades to black over 00:00:0
 
 instruction.md
 
-[10:42.5–10:43](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-47.webm?context=2)
+[10:42.5–10:43](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-47.webm?context=2)
 
 ### 10. The supplied 'logo.png' artwork is visibly overlaid on the final montage video segment.
 
@@ -2541,7 +2541,7 @@ Full credit if the supplied logo is composited over the final video segment on a
 
 instruction.md, logo.png
 
-[10:54–10:56.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-51.webm?context=2)
+[10:54–10:56.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-51.webm?context=2)
 
 ### 11. The 'logo.png' overlay fades in at its beginning.
 
@@ -2549,7 +2549,7 @@ Full credit if the logo visibly fades in at its beginning, using any equivalent 
 
 instruction.md
 
-[11:32–11:33.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-53.webm?context=2)
+[11:32–11:33.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-53.webm?context=2)
 
 ### 12. The 'logo.png' overlay is scaled to 80%.
 
@@ -2557,7 +2557,7 @@ Full credit if the logo has the requested 80% scale or equivalent resulting dime
 
 instruction.md
 
-[12:15–12:17.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-59.webm?context=2)
+[12:15–12:17.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-59.webm?context=2)
 
 ### 13. The opening '2711145-uhd_3840_2160_24fps.mp4' segment cuts at montage timeline timecode 00:00:06:17.
 
@@ -2565,7 +2565,7 @@ Full credit if the opening segment ends at timeline 00:00:06:17 on any suitable 
 
 instruction.md
 
-[12:39.5–12:41.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-62.webm?context=2)
+[12:39.5–12:41.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-62.webm?context=2)
 
 ### 14. The assembled montage has no unintended presentation gaps between its footage segments after trimming and retiming.
 
@@ -2573,7 +2573,7 @@ Full credit if the final montage presents continuous footage between its segment
 
 instruction.md
 
-[27:02.5–27:04](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-208.webm?context=2)
+[27:02.5–27:04](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-208.webm?context=2)
 
 ### 15. The initial '4207144-hd_1920_1080_30fps.mp4' segment starts overlapping the opening '2711145-uhd_3840_2160_24fps.mp4' segment at montage timecode 00:00:04:24.
 
@@ -2581,7 +2581,7 @@ Full credit if the two specified segments overlap beginning at 00:00:04:24, usin
 
 instruction.md
 
-[13:51–13:53.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-67.webm?context=2)
+[13:51–13:53.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-67.webm?context=2)
 
 ### 16. The transition across the overlap uses a Curtain wipe with softness 53.
 
@@ -2589,7 +2589,7 @@ Full credit if the overlapping clips are connected by a Curtain wipe with softne
 
 instruction.md
 
-[15:13–15:16](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-75.webm?context=2)
+[15:13–15:16](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-75.webm?context=2)
 
 ### 17. Title clip displaying text 'FLIP' is created with letter spacing 26 and centered alignment
 
@@ -2597,7 +2597,7 @@ Evaluate whether a title clip exists in the project displaying the text 'FLIP', 
 
 instruction.md
 
-[16:19.5–16:20](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-88.webm?context=2)
+[16:19.5–16:20](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-88.webm?context=2)
 
 ### 18. Title text is styled with the 'Gradient 2' preset and a drop shadow with blur 29 and offset X: -8, Y: -3.
 
@@ -2605,7 +2605,7 @@ Full credit if the title text uses the Gradient 2 preset and a drop shadow with 
 
 instruction.md
 
-[16:40.5–16:47.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-97.webm?context=2)
+[16:40.5–16:47.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-97.webm?context=2)
 
 ### 19. The FLIP title canvas has background display enabled.
 
@@ -2613,7 +2613,7 @@ Full credit if the title editor's background display is enabled for the FLIP tit
 
 instruction.md
 
-[16:40–16:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-96.webm?context=2)
+[16:40–16:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-96.webm?context=2)
 
 ### 20. The FLIP title appears above the opening footage and extends through montage timecode 00:00:06:17.
 
@@ -2621,7 +2621,7 @@ Full credit if the title is composited above the opening footage and ends at 00:
 
 instruction.md
 
-[17:19.5–17:20.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-108.webm?context=2)
+[17:19.5–17:20.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-108.webm?context=2)
 
 ### 21. The FLIP title visibly moves vertically over time with cubic easing.
 
@@ -2629,9 +2629,9 @@ Full credit if the title has actual vertical movement with cubic easing, demonst
 
 instruction.md
 
-[17:48–18:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-117.webm?context=2)
+[17:48–18:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-117.webm?context=2)
 
-[18:37.5–18:38.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-119.webm?context=2)
+[18:37.5–18:38.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-119.webm?context=2)
 
 ### 22. The FLIP title transitions in through an inverted Curtain wipe with softness 29.
 
@@ -2639,7 +2639,7 @@ Full credit if the title entrance uses Curtain, inversion and softness 29 agains
 
 instruction.md
 
-[19:25.75–19:39](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-128.webm?context=2)
+[19:25.75–19:39](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-128.webm?context=2)
 
 ### 23. The FLIP title transitions out through a Cloud wipe.
 
@@ -2647,7 +2647,7 @@ Full credit if a Cloud wipe removes the title at its end over the underlying foo
 
 instruction.md
 
-[19:44–19:51](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-131.webm?context=2)
+[19:44–19:51](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-131.webm?context=2)
 
 ### 24. The montage includes '/home/i/Videos/Flip - Assets/Music/Good Energy - Dyalla.mp3' as its background soundtrack.
 
@@ -2655,7 +2655,7 @@ Full credit if the specified music supplies the montage's background soundtrack 
 
 instruction.md
 
-[20:46.5–20:47.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-140.webm?context=2)
+[20:46.5–20:47.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-140.webm?context=2)
 
 ### 25. The 'Good Energy - Dyalla.mp3' soundtrack fades in at its beginning.
 
@@ -2663,7 +2663,7 @@ Full credit if a functional fade-in is applied at the beginning of the specified
 
 instruction.md
 
-[21:48.5–21:50](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-144.webm?context=2)
+[21:48.5–21:50](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-144.webm?context=2)
 
 ### 26. The 'Good Energy - Dyalla.mp3' soundtrack has a track gain of -1 dB or an equivalent -1 dB gain adjustment.
 
@@ -2671,7 +2671,7 @@ Full credit if the soundtrack track gain is -1 dB, or an equivalent clip-level g
 
 instruction.md
 
-[22:11.5–22:13](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-150.webm?context=2)
+[22:11.5–22:13](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-150.webm?context=2)
 
 ### 27. '12387281-hd_1920_1080_25fps.mp4' is color-graded through non-identity lift/gamma/gain adjustments.
 
@@ -2679,7 +2679,7 @@ Full credit if the specified footage has active lift/gamma/gain adjustments that
 
 instruction.md
 
-[22:33.5–22:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-154.webm?context=2)
+[22:33.5–22:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-154.webm?context=2)
 
 ### 28. The complete edited montage, including its title, logo, transitions and soundtrack, is nested into a compound sequence named 'Comp 1' used in the primary composition.
 
@@ -2687,7 +2687,7 @@ Full credit if a compound sequence named Comp 1 contains the complete edited mon
 
 instruction.md
 
-[23:49.25–23:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-165.webm?context=2)
+[23:49.25–23:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-165.webm?context=2)
 
 ### 29. The supplied 'pexels-cottonbro-5082565.jpg' photograph surrounds the nested montage throughout the finished computer-display composition.
 
@@ -2695,7 +2695,7 @@ Full credit if the specified photograph is present from the beginning through th
 
 instruction.md, pexels-cottonbro-5082565.jpg
 
-[24:17–24:18](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-170.webm?context=2)
+[24:17–24:18](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-170.webm?context=2)
 
 ### 30. The 'pexels-cottonbro-5082565.jpg' photograph fits the 1920-pixel frame width with preserved aspect ratio, height 1280 and vertical offset Y: -100.
 
@@ -2703,7 +2703,7 @@ Full credit if the photograph spans the 1920-pixel frame width without distortio
 
 instruction.md, pexels-cottonbro-5082565.jpg
 
-[24:37–24:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-178.webm?context=2)
+[24:37–24:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-178.webm?context=2)
 
 ### 31. The green monitor display in 'pexels-cottonbro-5082565.jpg' is chroma-keyed to transparency so the underlying montage shows through.
 
@@ -2711,7 +2711,7 @@ Full credit if active chroma keying removes the photograph's green display area 
 
 instruction.md
 
-[24:50.75–25:02.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-187.webm?context=2)
+[24:50.75–25:02.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-187.webm?context=2)
 
 ### 32. The nested 'Comp 1' montage fills the keyed monitor opening at X: 597, Y: 334 with dimensions 663×373 and approximately 34.53% scale.
 
@@ -2719,7 +2719,7 @@ Full credit if the nested montage is behind the keyed display and has the assign
 
 instruction.md
 
-[25:10–25:23.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-192.webm?context=2)
+[25:10–25:23.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-192.webm?context=2)
 
 ### 33. The montage's '12387281-hd_1920_1080_25fps.mp4' segment plays at 179% speed.
 
@@ -2727,7 +2727,7 @@ Full credit if the specified montage segment plays at 179% or 1.79× speed, rega
 
 instruction.md
 
-[26:25.5–26:57.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-203.webm?context=2)
+[26:25.5–26:57.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-203.webm?context=2)
 
 ### 34. The 'Good Energy - Dyalla.mp3' soundtrack begins at montage timecode 00:00:02:10.
 
@@ -2735,7 +2735,7 @@ Full credit if the specified soundtrack starts at exactly 00:00:02:10 on any sui
 
 instruction.md
 
-[27:08–27:09.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-213.webm?context=2)
+[27:08–27:09.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-213.webm?context=2)
 
 ### 35. The complete finished computer-display promotional composition with its soundtrack is exported as H.264/AAC MP4 to /home/i/Videos/flip_video.mp4.
 
@@ -2743,9 +2743,9 @@ Full credit if a playable, complete export exists at /home/i/Videos/flip_video.m
 
 instruction.md
 
-[28:40.75–28:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-226.webm?context=2)
+[28:40.75–28:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-226.webm?context=2)
 
-[28:51.5–28:57.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-230.webm?context=2)
+[28:51.5–28:57.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-230.webm?context=2)
 
 ### 36. Secondary render job targeting /home/i/Videos/flip_video_2.mp4 is queued in the render job queue
 
@@ -2753,7 +2753,7 @@ Evaluate whether a secondary render job targeting /home/i/Videos/flip_video_2.mp
 
 instruction.md
 
-[28:50.75–28:51.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-229.webm?context=2)
+[28:50.75–28:51.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/edit-and-export-a-promotional-video/segment-229.webm?context=2)
 
 ### 37. The editable finished project is saved as a reopenable Kdenlive project at /home/i/Videos/flip_project.kdenlive.
 

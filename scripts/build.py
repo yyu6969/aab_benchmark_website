@@ -515,6 +515,17 @@ def build_task(task: dict, tasks: list[dict]) -> str:
     return page(f"{task['title']} | AAB Benchmark", task["summary"], content, prefix, task_count=len(tasks))
 
 
+def write_previous_page(path: Path, target: str, title: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>{esc(title)}</title>
+<link rel="canonical" href="{esc(target)}">
+<script>location.replace(document.querySelector('link[rel=canonical]').href + location.search + location.hash);</script>
+<meta http-equiv="refresh" content="0;url={esc(target)}"></head>
+<body><a href="{esc(target)}">{esc(title)}</a></body></html>
+''', encoding="utf-8")
+
+
 def build() -> list[dict]:
     tasks = load_tasks()
     load_materials(tasks, ROOT)
@@ -537,6 +548,10 @@ def build() -> list[dict]:
         directory = OUTPUT / "tasks" / task["slug"]
         directory.mkdir(parents=True, exist_ok=True)
         (directory / "index.html").write_text(build_task(task, tasks), encoding="utf-8")
+        previous = task.get("previous_slug")
+        if previous:
+            write_previous_page(OUTPUT / "tasks" / previous / "index.html",
+                                f"../{task['slug']}/index.html", task["title"])
         (OUTPUT / "data" / f"{task['slug']}.md").write_text(task["markdown"], encoding="utf-8")
         if checklist := task.get("checklist_path"):
             target = OUTPUT / checklist
@@ -546,6 +561,9 @@ def build() -> list[dict]:
             destination = OUTPUT / material["page"]
             destination.parent.mkdir(parents=True, exist_ok=True)
             destination.write_text(build_material_page(material, task, ROOT, partial(page, task_count=len(tasks)), inline, prose), encoding="utf-8")
+            if previous:
+                write_previous_page(destination.parent.parent / previous / destination.name,
+                                    f"../{task['slug']}/{destination.name}", material["name"])
     public_tasks = [{k: v for k, v in task.items() if k != "markdown"} for task in tasks]
     (OUTPUT / "data" / "tasks.json").write_text(json.dumps(public_tasks, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Built {len(tasks)} tasks, {sum(len(t['rubrics']) for t in tasks)} rubric criteria, "

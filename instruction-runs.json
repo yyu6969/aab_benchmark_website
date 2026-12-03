@@ -7695,7 +7695,7 @@
       "sha256": "cb0a762d7bd386331e76fe2d78f6e55ec5e047be74422221c5558003f8074d4b"
     }
   },
-  "5-minute-excel-lesson-11-pivot-tables": {
+  "summarize-city-performance-by-state": {
     "job": "5-minute-excel-lesson-11-pivot-tables_20261202_161255_11363618",
     "trial": "libreoffice_calc_env__lesson11_s__WNMw5XS",
     "model": "gpt-6.2-sol",
@@ -7973,12 +7973,12 @@
     ],
     "action_count": 53,
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/5-minute-excel-lesson-11-pivot-tables_20261202_161255_11363618.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/summarize-city-performance-by-state.zip",
       "bytes": 505434,
       "sha256": "15460670ff4bb772f867b7899680712eafe4027cd1ce3641766c6cc7ef1638dd"
     }
   },
-  "getting-started-with-asana-for-free-in-5-minutes": {
+  "set-up-a-website-redesign-project": {
     "job": "getting-started-with-asana-for-free-in-5-minutes_20261202_161255_11363619",
     "trial": "openproject_env__onboard_website__ULZ4uEM",
     "model": "gpt-6.2-sol",
@@ -8322,12 +8322,12 @@
     "output_files": [],
     "action_count": 68,
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/getting-started-with-asana-for-free-in-5-minutes_20261202_161255_11363619.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/set-up-a-website-redesign-project.zip",
       "bytes": 457367,
       "sha256": "6048140d7ca0d4fc135e759c6903dbfa0bb021db900d55ad90b2b539ea2d3b93"
     }
   },
-  "how-to-create-a-recurring-meeting-in-outlook": {
+  "schedule-an-annual-meeting": {
     "job": "how-to-create-a-recurring-meeting-in-outlook_20261202_161255_11363620",
     "trial": "mozilla_thunderbird_env__yearly__vD9iKeJ",
     "model": "gpt-6.2-sol",
@@ -8399,12 +8399,12 @@
     "output_files": [],
     "action_count": 12,
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/how-to-create-a-recurring-meeting-in-outlook_20261202_161255_11363620.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/schedule-an-annual-meeting.zip",
       "bytes": 414433,
       "sha256": "fad7dc01f9d3789c7748f13b86bae33bb0959c51b3737c0acc80a1bf101fca12"
     }
   },
-  "how-to-create-an-assignment-in-moodle-centros": {
+  "create-and-grade-a-course-assignment": {
     "job": "how-to-create-an-assignment-in-moodle-centros_20261202_161716_11363621",
     "trial": "moodle_env__create_and_grade_bas__3YNptub",
     "model": "gpt-6.2-sol",
@@ -8595,12 +8595,12 @@
     "output_files": [],
     "action_count": 46,
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/how-to-create-an-assignment-in-moodle-centros_20261202_161716_11363621.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/create-and-grade-a-course-assignment.zip",
       "bytes": 211898,
       "sha256": "f143ac89af3f6b3e0fac5c5c45603acbb48594a1e260edb3b012e838638ceb07"
     }
   },
-  "how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes": {
+  "draw-a-four-room-floor-plan": {
     "job": "how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes_20261202_223739_11366514",
     "trial": "librecad_env__four_room_floor_pl__ikDz5Pj",
     "model": "gpt-6.2-sol",
@@ -8833,12 +8833,12 @@
     ],
     "action_count": 23,
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes_20261202_223739_11366514.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/draw-a-four-room-floor-plan.zip",
       "bytes": 166437,
       "sha256": "9941be80caa7117478b6161c9a4608456e43d5d921a7719f2bea30f497710fae"
     }
   },
-  "how-to-track-changes-in-libreoffice-writer": {
+  "revise-a-document-with-tracked-changes": {
     "job": "how-to-track-changes-in-libreoffice-writer_20261202_162545_11363623",
     "trial": "libreoffice_writer_env__track_ch__3xD6VRw",
     "model": "gpt-6.2-sol",
@@ -8971,12 +8971,12 @@
     ],
     "action_count": 42,
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/how-to-track-changes-in-libreoffice-writer_20261202_162545_11363623.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/revise-a-document-with-tracked-changes.zip",
       "bytes": 321497,
       "sha256": "329462fb8c2d77d20aaa751c4ef7f7641cdba4b6288170c9a2969717267b07ad"
     }
   },
-  "learn-gimp-in-5-minutes-powerful-free-photo-editor": {
+  "customize-an-image-editing-workspace": {
     "job": "learn-gimp-in-5-minutes-powerful-free-photo-editor_20261202_162829_11363624",
     "trial": "example.gimp_env__symbolic_icons__J3GRbbX",
     "model": "gpt-6.2-sol",
@@ -9102,12 +9102,12 @@
     "output_files": [],
     "action_count": 24,
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/learn-gimp-in-5-minutes-powerful-free-photo-editor_20261202_162829_11363624.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/customize-an-image-editing-workspace.zip",
       "bytes": 139153,
       "sha256": "f9e3a413d3c05e50164e251d5690327ac9299a5135f3af217d710713c2304afe"
     }
   },
-  "reconcile-your-bank-accounts-fast-in-quickbooks-online": {
+  "reconcile-the-june-bank-statement": {
     "job": "reconcile-your-bank-accounts-fast-in-quickbooks-online_20261202_163117_11363625",
     "trial": "gnucash_env__reconcile_first_cit__WzvYYcb",
     "model": "gpt-6.2-sol",
@@ -9224,12 +9224,12 @@
     ],
     "action_count": 42,
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/reconcile-your-bank-accounts-fast-in-quickbooks-online_20261202_163117_11363625.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/reconcile-the-june-bank-statement.zip",
       "bytes": 148844,
       "sha256": "446f24e68879ea6ed8944eeb15ac1de2ccddf27bd13156e1335dd3886e424654"
     }
   },
-  "power-bi-dashboard-2-hour-challenge-to-create-a-dashboard": {
+  "build-an-executive-sales-dashboard": {
     "job": "power-bi-dashboard-2-hour-challenge-to-create-a-dashboard_20261202_190927_11364805",
     "trial": "apache_superset_env__build_accue__m8e2sys",
     "model": "gpt-6.2-sol",
@@ -9977,12 +9977,12 @@
     "output_files": [],
     "action_count": 130,
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard_20261202_190927_11364805.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/build-an-executive-sales-dashboard.zip",
       "bytes": 531660,
       "sha256": "f430d35871ad1c74e2f2e405be92c91cef9df17484775cfb56bab3b27a513f9f"
     }
   },
-  "salesforce-crm-demo-2024-the-social-guide": {
+  "set-up-a-sales-workspace-and-log-activities": {
     "job": "salesforce-crm-demo-2024-the-social-guide_20261202_211048_11365755",
     "trial": "suite_crm_env__sales_workspace_o__oH7Mkw9",
     "model": "gpt-6.2-sol",
@@ -10239,12 +10239,12 @@
     "output_files": [],
     "action_count": 101,
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/salesforce-crm-demo-2024-the-social-guide_20261202_211048_11365755.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/set-up-a-sales-workspace-and-log-activities.zip",
       "bytes": 1221526,
       "sha256": "64fe3f946a4edb65b7e112d626b692e34c51d9baa9b4b94738781f3b23ad8ad2"
     }
   },
-  "libreoffice-writer-using-mail-merge-chinmaya-rathore": {
+  "personalize-a-form-letter-for-climate-volunteers": {
     "job": "libreoffice-writer-using-mail-merge-chinmaya-rathore_20261202_201718_11365506",
     "trial": "libreoffice_writer_env__climate__m3VjFA9",
     "model": "gpt-6.2-sol",
@@ -10745,12 +10745,12 @@
     ],
     "action_count": 49,
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/libreoffice-writer-using-mail-merge-chinmaya-rathore_20261202_201718_11365506.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/personalize-a-form-letter-for-climate-volunteers.zip",
       "bytes": 385169,
       "sha256": "6f712b429d9f628393d41cfe81436ed79387adc39912cba92791d968e7a5ef9c"
     }
   },
-  "librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan": {
+  "draft-and-publish-a-residential-floor-plan": {
     "job": "librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan_20261202_204110_11365627",
     "trial": "librecad_env__blueprint_floor_pl__z4eTgut",
     "model": "gpt-6.2-sol",
@@ -11363,12 +11363,12 @@
     ],
     "action_count": 109,
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan_20261202_204110_11365627.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/draft-and-publish-a-residential-floor-plan.zip",
       "bytes": 410463,
       "sha256": "02c36f313de25ba92d3299a70d2605c82b18abfade6fb503c903ea9ff0b2777d"
     }
   },
-  "how-to-create-a-map-in-qgis": {
+  "create-an-administrative-map-of-mamuju": {
     "job": "how-to-create-a-map-in-qgis_20261202_223739_11366509",
     "trial": "qgis_env__mamuju_administrative__VHkiLKD",
     "model": "gpt-6.2-sol",
@@ -12087,12 +12087,12 @@
     ],
     "action_count": 81,
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/how-to-create-a-map-in-qgis_20261202_223739_11366509.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/create-an-administrative-map-of-mamuju.zip",
       "bytes": 3158496,
       "sha256": "85721fa26ba3bdfb9292463488ddbcfeb55d03b94b7262918e6528386f130500"
     }
   },
-  "asana-tutorial-project-management-for-beginners-simon-sez-it": {
+  "manage-the-spring-campaign-launch": {
     "job": "asana-tutorial-project-management-for-beginners-simon-sez-it_20261202_224445_11366568",
     "trial": "openproject_env__manage_spring_c__UaVgK9Q",
     "model": "gpt-6.2-sol",
@@ -12603,12 +12603,12 @@
     "output_files": [],
     "action_count": 173,
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/asana-tutorial-project-management-for-beginners-simon-sez-it_20261202_224445_11366568.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/manage-the-spring-campaign-launch.zip",
       "bytes": 840225,
       "sha256": "e5406714158aa35d360ca12941f276a030f217b533f922eed3e49d3b47052c21"
     }
   },
-  "learn-kdenlive-in-30-minutes-nuxttux-creative-studio": {
+  "edit-and-export-a-promotional-video": {
     "job": "learn-kdenlive-in-30-minutes-nuxttux-creative-studio_20261203_004519_11366955",
     "trial": "kdenlive_env__flip_compositing_e__itFicDJ",
     "model": "gpt-6.2-sol",
@@ -13474,7 +13474,7 @@
     "action_count": 178,
     "harbor_exception": "Live judge left unresolved criteria; see live-judge.json",
     "archive": {
-      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/learn-kdenlive-in-30-minutes-nuxttux-creative-studio_20261203_004519_11366955.zip",
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/edit-and-export-a-promotional-video.zip",
       "bytes": 31481617,
       "sha256": "fe3751f06a72ee26b29e433273d5afcda7bef693ea26a4717fb4deacb89ff5b7"
     }

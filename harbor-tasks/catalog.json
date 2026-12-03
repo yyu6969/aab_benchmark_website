@@ -1,77 +1,92 @@
 [
   {
-    "slug": "how-to-create-a-recurring-meeting-in-outlook",
-    "title": "Create a Yearly Recurring Meeting",
-    "category": "Calendar"
+    "slug": "schedule-an-annual-meeting",
+    "title": "Schedule an Annual Meeting",
+    "category": "Calendar",
+    "previous_slug": "how-to-create-a-recurring-meeting-in-outlook"
   },
   {
-    "slug": "how-to-track-changes-in-libreoffice-writer",
-    "title": "Track Changes in LibreOffice Writer",
-    "category": "Documents"
+    "slug": "revise-a-document-with-tracked-changes",
+    "title": "Revise a Document with Tracked Changes",
+    "category": "Documents",
+    "previous_slug": "how-to-track-changes-in-libreoffice-writer"
   },
   {
-    "slug": "reconcile-your-bank-accounts-fast-in-quickbooks-online",
-    "title": "Reconcile First Citizens Bank in GnuCash",
-    "category": "Accounting"
+    "slug": "reconcile-the-june-bank-statement",
+    "title": "Reconcile the June Bank Statement",
+    "category": "Accounting",
+    "previous_slug": "reconcile-your-bank-accounts-fast-in-quickbooks-online"
   },
   {
-    "slug": "learn-gimp-in-5-minutes-powerful-free-photo-editor",
-    "title": "Customize the GIMP Workspace",
-    "category": "Image editing"
+    "slug": "customize-an-image-editing-workspace",
+    "title": "Customize an Image Editing Workspace",
+    "category": "Image editing",
+    "previous_slug": "learn-gimp-in-5-minutes-powerful-free-photo-editor"
   },
   {
-    "slug": "getting-started-with-asana-for-free-in-5-minutes",
-    "title": "Set Up the Website Redesign Project in OpenProject",
-    "category": "Project management"
+    "slug": "set-up-a-website-redesign-project",
+    "title": "Set Up a Website Redesign Project",
+    "category": "Project management",
+    "previous_slug": "getting-started-with-asana-for-free-in-5-minutes"
   },
   {
-    "slug": "how-to-create-an-assignment-in-moodle-centros",
-    "title": "Create and Grade an Assignment in Moodle",
-    "category": "Education"
+    "slug": "create-and-grade-a-course-assignment",
+    "title": "Create and Grade a Course Assignment",
+    "category": "Education",
+    "previous_slug": "how-to-create-an-assignment-in-moodle-centros"
   },
   {
-    "slug": "how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes",
-    "title": "Draw a Four-Room Floor Plan in LibreCAD",
-    "category": "CAD & architecture"
+    "slug": "draw-a-four-room-floor-plan",
+    "title": "Draw a Four-Room Floor Plan",
+    "category": "CAD & architecture",
+    "previous_slug": "how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes"
   },
   {
-    "slug": "5-minute-excel-lesson-11-pivot-tables",
-    "title": "Build State and City Pivot Reports in LibreOffice Calc",
-    "category": "Data analysis"
+    "slug": "summarize-city-performance-by-state",
+    "title": "Summarize City Performance by State",
+    "category": "Data analysis",
+    "previous_slug": "5-minute-excel-lesson-11-pivot-tables"
   },
   {
-    "slug": "power-bi-dashboard-2-hour-challenge-to-create-a-dashboard",
-    "title": "Build the Accueil Executive Dashboard",
-    "category": "Business intelligence"
+    "slug": "build-an-executive-sales-dashboard",
+    "title": "Build an Executive Sales Dashboard",
+    "category": "Business intelligence",
+    "previous_slug": "power-bi-dashboard-2-hour-challenge-to-create-a-dashboard"
   },
   {
-    "slug": "salesforce-crm-demo-2024-the-social-guide",
-    "title": "Set Up a Sales Workspace in SuiteCRM",
-    "category": "Sales operations"
+    "slug": "set-up-a-sales-workspace-and-log-activities",
+    "title": "Set Up a Sales Workspace and Log Activities",
+    "category": "Sales operations",
+    "previous_slug": "salesforce-crm-demo-2024-the-social-guide"
   },
   {
-    "slug": "libreoffice-writer-using-mail-merge-chinmaya-rathore",
-    "title": "Prepare a Climate Volunteer Mail Merge",
-    "category": "Documents"
+    "slug": "personalize-a-form-letter-for-climate-volunteers",
+    "title": "Personalize a Form Letter for Climate Volunteers",
+    "category": "Documents",
+    "previous_slug": "libreoffice-writer-using-mail-merge-chinmaya-rathore"
   },
   {
-    "slug": "librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan",
-    "title": "Draft and Publish a Blueprint Floor Plan",
-    "category": "CAD & architecture"
+    "slug": "draft-and-publish-a-residential-floor-plan",
+    "title": "Draft and Publish a Residential Floor Plan",
+    "category": "CAD & architecture",
+    "previous_slug": "librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan"
   },
   {
-    "slug": "how-to-create-a-map-in-qgis",
-    "title": "Create an Administrative Map of Mamuju in QGIS",
-    "category": "Cartography"
+    "slug": "create-an-administrative-map-of-mamuju",
+    "title": "Create an Administrative Map of Mamuju",
+    "category": "Cartography",
+    "previous_slug": "how-to-create-a-map-in-qgis"
   },
   {
-    "slug": "asana-tutorial-project-management-for-beginners-simon-sez-it",
-    "title": "Manage the Spring Campaign Launch in OpenProject",
-    "category": "Project management"
+    "slug": "manage-the-spring-campaign-launch",
+    "title": "Manage the Spring Campaign Launch",
+    "category": "Project management",
+    "previous_slug": "asana-tutorial-project-management-for-beginners-simon-sez-it"
   },
   {
-    "slug": "learn-kdenlive-in-30-minutes-nuxttux-creative-studio",
-    "title": "Edit and Export the FLIP Video in Kdenlive",
-    "category": "Video editing"
+    "slug": "edit-and-export-a-promotional-video",
+    "title": "Edit and Export a Promotional Video",
+    "category": "Video editing",
+    "previous_slug": "learn-kdenlive-in-30-minutes-nuxttux-creative-studio"
   }
 ]

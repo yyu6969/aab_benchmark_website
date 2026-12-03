@@ -47,7 +47,7 @@ Each instruction-run ZIP on GitHub Releases opens directly. It includes public H
 
 Refresh the instruction-only results from the Harbor jobs directory with `python3 scripts/import_instruction_runs.py /path/to/agent_run_v1/task_instructions`, then run the build and check commands. Add a purpose and observed result to the explanation field for newly cited text records when reviewing them for deployment. Reimport keeps those descriptions when the trial, verdicts and cited records still match. Importing reviewed screenshot crops requires Pillow. The static site build uses only the Python standard library.
 
-The fifteen v2 instruction-only trial archives are published in the `v2-instruction-runs-20261203` release. Each includes the assigned instruction, scored checklist, original verifier verdicts, and collected deliverables. The task page reports any unresolved criterion separately.
+The fifteen v2 instruction-only trial archives are published in the `v2-instruction-runs-20261203` release. The task page and ZIP use the task’s purpose-based slug from `harbor-tasks/catalog.json`. The catalog’s `previous_slug` keeps older page links working. Each ZIP includes the assigned instruction, scored checklist, original verifier verdicts, and collected deliverables under their recorded run identifiers. The task page reports any unresolved criterion separately.
 
 An **Output files** subsection links the deliverables Harbor collected for that specific trial. The importer selects the approved guest paths from its artifact manifest and records a SHA-256 hash for each download. Runs without collected deliverables omit the subsection.
 The Google Classroom gradebook is excluded from the public downloads.

@@ -1,52 +1,6 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Open the support material REPORT_BRIEF.md for Build the Accueil Executive Dashboard.">
-  <meta property="og:title" content="REPORT_BRIEF.md | AAB Benchmark">
-  <meta property="og:description" content="Open the support material REPORT_BRIEF.md for Build the Accueil Executive Dashboard.">
-  <meta property="og:type" content="website">
-  <title>REPORT_BRIEF.md | AAB Benchmark</title>
-  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="../../assets/fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/styles.css?v=d411606cfc8cb907">
-  <script src="../../assets/theme.js"></script>
-  <script src="../../assets/app.js?v=a1309a9a2fdd537e" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="header-inner" aria-label="Main navigation">
-      <a class="wordmark" href="../../index.html" aria-label="AAB Benchmark home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>AAB<span class="wordmark-tail"> BENCHMARK</span></a>
-      <div class="header-links">
-        <a class="nav-link active" href="../../index.html#tasks" >Tasks <span class="nav-count">25</span></a>
-        <a class="nav-link source-link" href="../../data/collection.md" download>Source</a>
-        <span class="nav-divider" aria-hidden="true"></span>
-        <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme" hidden><svg class="icon sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="icon moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg></button>
-      </div>
-    </nav>
-  </header>
-  <main id="main" class="container material-page" tabindex="-1">
-      <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html#tasks">Tasks</a></li><li><a href="../../tasks/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/index.html#support-materials">Task 19 · Support materials</a></li><li aria-current="page">REPORT_BRIEF.md</li></ol></nav>
-      <header class="material-hero"><p class="eyebrow"><span class="accent-line" aria-hidden="true"></span> SUPPORT MATERIAL</p><h1>REPORT_BRIEF.md</h1><p class="material-detail">MD · 2.9 KB original file</p><code class="material-original-path">/home/ga/Documents/maquette_design_v0/REPORT_BRIEF.md</code><div class="material-toolbar"><a class="button primary-button" href="../../assets/materials/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/REPORT_BRIEF.md" download>Download original</a><a class="button" href="../../tasks/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/index.html#support-materials">Back to task</a></div></header>
-      <p class="material-preview-note">Rendered from the original Markdown support material.</p><div class="material-preview"><article class="document-preview prose" aria-label="Markdown preview"><h2>maquette_design_v0 — Data Model Notes</h2>
-
-<h3>Source Structure</h3>
-<p>The report&#x27;s local data source is <code>maquette_design_v0.sqlite</code>. The following datasets are registered in Apache Superset. <code>data_dictionary.csv</code> lists their source columns and types.</p>
-<p>| Dataset | Record unit and role | | --- | --- | | Mesures | One row per reporting month, with sales, prior-year comparisons, running totals, gross margin, tonnage and client counts | | Ventes | Invoice-line detail joined to the product, client and calendar dimensions | | Calendrier | Daily calendar with Année, Mois, Annee_mois_aff and OrdreMois | | Articles | Product identifiers, descriptions, families and units | | Clients, Adresses | Client identifiers, categories, cities and address records | | Factures, Factures_detaillees | Invoice headers and their product lines | | Avoirs, Avoirs_detailles | Credit-note headers and lines; no credit-note records are present in this dataset |</p>
-<p>The relationship keys are:</p>
-<ul><li><code>Factures_detaillees.DocEntry</code> → <code>Factures.DocEntry</code></li><li><code>Factures.Date</code> → <code>Calendrier.Date</code></li><li><code>Factures.CardCode</code> → <code>Clients.CardCode</code></li><li><code>Factures_detaillees.ItemCode</code> → <code>Articles.ItemCode</code></li><li><code>Adresses.CardCode</code> → <code>Clients.CardCode</code></li></ul>
-<p><code>Ventes</code> provides the invoice-line join for analysis by product, client and reporting month.</p>
-<h3>Time and Quantity Conventions</h3>
-<p><code>Année</code> identifies the reporting year. <code>Annee_mois_aff</code> identifies a reporting month in <code>YYYY-MM</code> form. Current-year and prior-year fields in Mesures are aligned to the same reporting month; filtering Année selects the current reporting year for both series.</p>
-<p><code>ca_ytd</code> and <code>ca_ytd_n1</code> are running sales totals within their respective calendar years. <code>tonnage_ytd</code> and <code>tonnage_ytd_n1</code> are the equivalent running mass totals. These running totals are not additive across months.</p>
-<p><code>Quantity</code> is recorded in kilograms, while <code>Tonnage</code> and the tonnage measures are in tonnes. Gross margin is a monetary amount. The client-count field in Mesures repeats the reporting year&#x27;s distinct-client count across its monthly records, so it is not additive across months. <code>Volume clients</code> counts distinct invoice headers for a client category.</p>
-<h3>Existing Saved Metrics</h3>
-<p>| Dataset | Saved metric | Source aggregation | | --- | --- | --- | | Mesures | 001_CA_HT | SUM(ca_ht) | | Mesures | 001b_CA_N-1_HT | SUM(ca_n1) | | Mesures | 002_CA_YTD_HT | MAX(ca_ytd) within each reporting month | | Mesures | 003_CA_YTD_N-1_HT | MAX(ca_ytd_n1) within each reporting month | | Mesures | 004_EC_CA_YTD_VS_N-1 | SUM(ca_ht) − SUM(ca_n1) | | Mesures | Marge Brute | SUM(marge_brute) | | Mesures | Volume Tonnage | SUM(tonnage) | | Mesures | Nombre de clients | MAX(nombre_clients) | | Mesures | Tonnage N | MAX(tonnage_ytd) within each reporting month | | Mesures | Tonnage N-1 | MAX(tonnage_ytd_n1) within each reporting month | | Ventes | Quantity | SUM(Quantity) | | Ventes | Volume clients | COUNT(DISTINCT DocEntry) | | Ventes | Clients distincts | COUNT(DISTINCT CardCode) |</p></article></div>
-      <section class="related-materials" aria-labelledby="related-title"><div class="section-heading"><h2 id="related-title">Materials for this task</h2><span class="section-meta">3 files</span></div><ul><li><a href="../../materials/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/report-brief-md.html" aria-current=page>REPORT_BRIEF.md</a></li><li><a href="../../materials/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/data-dictionary-csv.html" >data_dictionary.csv</a></li><li><a href="../../materials/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/maquette-design-v0-sqlite.html" >maquette_design_v0.sqlite</a></li></ul></section>
-    </main>
-  <div class="toast" role="status" aria-live="polite"></div>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><title>REPORT_BRIEF.md</title>
+<link rel="canonical" href="../build-an-executive-sales-dashboard/report-brief-md.html">
+<script>location.replace(document.querySelector('link[rel=canonical]').href + location.search + location.hash);</script>
+<meta http-equiv="refresh" content="0;url=../build-an-executive-sales-dashboard/report-brief-md.html"></head>
+<body><a href="../build-an-executive-sales-dashboard/report-brief-md.html">REPORT_BRIEF.md</a></body></html>

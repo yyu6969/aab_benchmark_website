@@ -1,0 +1,78 @@
+{
+  "recording": "How to Create a Recurring Meeting in Outlook.mp4",
+  "duration_seconds": 147.215,
+  "materials": {},
+  "criteria": {
+    "outcome_97884da3da28b028da7e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "On the Home calendar associated with samiam5655@gmail.com, create a new meeting series configured to recur yearly on the second Saturday of July with no end date.",
+          "references": [
+            "On the Home calendar associated with samiam5655@gmail.com, create a new meeting series configured to recur yearly on the second Saturday of July with no end date."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 21,
+          "start_sec": 133.0,
+          "end_sec": 134.0,
+          "label": "2:13–2:14",
+          "file": "assets/rubric-clips/schedule-an-annual-meeting/segment-21.webm",
+          "observation": "The recurrence dialog shows Yearly, every 1 year, the second Saturday of July, and No end date selected. The midpoint and end frames show the dialog closed, the editor titled 'Meeting Series,' and the applied summary 'Occurs the second Saturday of July effective 2024/07/13 from 19:30 to 20:00.'"
+        }
+      ]
+    },
+    "outcome_bd84943528393b454975": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "On the Home calendar associated with samiam5655@gmail.com, create a new meeting series configured to recur yearly on the second Saturday of July with no end date.",
+          "references": [
+            "On the Home calendar associated with samiam5655@gmail.com, create a new meeting series configured to recur yearly on the second Saturday of July with no end date."
+          ]
+        }
+      ],
+      "clips": []
+    }
+  },
+  "review": {
+    "report_sha256": "7f3df55762a00178f112689524d6886e253d412e4986bf84d3566791b968b28d",
+    "checklist_sha256": "8f84014eba5de36d9a0f07841872f839d17e29e73f5a5c619bc071b93cbacad0",
+    "published_checklist_sha256": "8f84014eba5de36d9a0f07841872f839d17e29e73f5a5c619bc071b93cbacad0"
+  },
+  "requirements_coverage": [
+    {
+      "id": "requirement_01",
+      "requirement": "The meeting series must be created on the Home calendar associated with samiam5655@gmail.com.",
+      "artifacts": [
+        "Home calendar",
+        "Meeting series"
+      ],
+      "rubric_ids": [
+        "outcome_bd84943528393b454975"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "The meeting series must be configured to recur yearly on the second Saturday of July.",
+      "artifacts": [
+        "Meeting series"
+      ],
+      "rubric_ids": [
+        "outcome_97884da3da28b028da7e"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "The meeting series must be configured to have no end date.",
+      "artifacts": [
+        "Meeting series"
+      ],
+      "rubric_ids": [
+        "outcome_97884da3da28b028da7e"
+      ]
+    }
+  ]
+}

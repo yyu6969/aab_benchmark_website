@@ -154,11 +154,24 @@ def check():
     exported = json.loads((OUTPUT / "data/tasks.json").read_text(encoding="utf-8"))
     assert exported == [{k: v for k, v in task.items() if k != "markdown"} for task in tasks], "JSON differs from source"
     pages = {path.resolve(): Page(path) for path in OUTPUT.rglob("*.html")}
-    expected_pages = len(tasks) + 1 + len(manifest["files"])
+    redirects = {}
+    for task in tasks:
+        if previous := task.get("previous_slug"):
+            targets = [OUTPUT / "tasks" / task["slug"] / "index.html",
+                       *(OUTPUT / m["page"] for m in task["material_files"])]
+            for target in targets:
+                redirects[(target.parent.parent / previous / target.name).resolve()] = target.resolve()
+    expected_pages = len(tasks) + 1 + len(manifest["files"]) + len(redirects)
     assert len(pages) == expected_pages, f"Expected {expected_pages} HTML pages, found {len(pages)}"
     asset_versions = {name: sha256(OUTPUT / "assets" / name)[:16] for name in ("app.js", "styles.css")}
     checked_links = 0
     for path, page in pages.items():
+        if path in redirects:
+            target = redirects[path]
+            assert target in pages and target not in redirects
+            assert page.links and all((path.parent / url).resolve() == target for url in page.links)
+            checked_links += len(page.links)
+            continue
         for name, version in asset_versions.items():
             links = [urlsplit(link) for link in page.links if urlsplit(link).path.endswith(f"/assets/{name}")]
             assert len(links) == 1 and links[0].query == f"v={version}", f"Stale {name} URL in {path}"
@@ -268,7 +281,8 @@ def check():
                     for img in {e["file"] for e in run["evidence"].values() if "file" in e}:
                         assert bundle.read(img) == (OUTPUT / folder / img).read_bytes()
             if archive := run.get("archive"):
-                assert archive["url"].endswith("/" + run["job"] + ".zip")
+                archive_name = task["slug"] if task.get("previous_slug") else run["job"]
+                assert archive["url"].endswith("/" + archive_name + ".zip")
                 assert archive["bytes"] > 0 and re.fullmatch(r"[0-9a-f]{64}", archive["sha256"])
                 assert page.links.count(archive["url"]) == 1
             actual = page.scores["instruction-only"]
