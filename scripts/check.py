@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from zipfile import ZipFile
 
-from agent_runs import EVIDENCE_TYPES, load_agent_runs, task_runs
+from agent_runs import EVIDENCE_TYPES, evidence_group, load_agent_runs, task_runs
 from build import OUTPUT, ROOT, SOURCE, load_tasks, load_tutorials, plain_text
 from materials import file_url, load_materials, sha256
 
@@ -311,7 +311,7 @@ def check():
                     evidence = run["evidence"][ref]
                     if rubric["id"] in evidence.get("hidden_for_criteria", []):
                         continue
-                    kind = evidence["kind"]
+                    kind = evidence_group(evidence)
                     expected_groups.setdefault(kind, []).append(namespace + ref)
                     assert "evidence-" + namespace + ref in page.ids
                     if evidence.get("file"):

@@ -69,13 +69,22 @@ def render_agent_runs(task, prefix, inline):
 
 
 EVIDENCE_TYPES = {"screenshots": "Screenshots", "tools": "Tool calls and results",
-                  "environment": "Live environment records", "analysis": "Verification evidence"}
+                  "environment": "Live environment records"}
+
+
+def evidence_group(item):
+    """Group the displayed evidence by what the reader can inspect, retaining its recorded origin."""
+    if item.get("python_check"):
+        return "tools"
+    if item["kind"] == "analysis":
+        return "screenshots" if item.get("file") and "record" not in item else "tools"
+    return item["kind"]
 
 
 def evidence_links(ids, evidence, number, namespace):
     links = []
     for kind, title in EVIDENCE_TYPES.items():
-        refs = [ref for ref in ids if evidence[ref]["kind"] == kind]
+        refs = [ref for ref in ids if evidence_group(evidence[ref]) == kind]
         if refs:
             links.append(f'<li><button type="button" class="evidence-link" aria-haspopup="dialog" '
                          f'data-evidence-ids="{escape(" ".join(namespace + ref for ref in refs))}" data-criterion="{number}" '
@@ -93,6 +102,11 @@ def evidence_code(value):
 def evidence_template(ref, item, directory, namespace):
     label = escape(item["label"])
     blocks = []
+    origin = item["source"]
+    if origin in {"archived_file_check", "archive_analysis"}:
+        blocks.append('<p class="evidence-meta">Verifier checked saved run artifacts after the run.</p>')
+    elif item.get("python_check"):
+        blocks.append('<p class="evidence-meta">Verifier ran this check in the live environment.</p>')
     if item.get("inspection"):
         check = item["inspection"]
         args = json.dumps(check["view"])
@@ -116,9 +130,9 @@ def evidence_template(ref, item, directory, namespace):
         if item.get("file"):
             src = directory + file_url(item["file"])
             blocks.append(f'<a href="{src}"><img src="{src}" alt="Comparison image returned by {label}"></a>')
-            blocks.append('<details><summary>Original inspection result</summary>' + evidence_code(item["record"]) + '</details>')
+            blocks.append('<details><summary>Tool result</summary>' + evidence_code(item["record"]) + '</details>')
         else:
-            blocks.append('<h5>Original inspection result</h5>' + evidence_code(item["record"]))
+            blocks.append('<h5>Tool result</h5>' + evidence_code(item["record"]))
     elif item.get("availability"):
         blocks.append('<p>' + escape(item["availability"]) + '</p>')
     elif item.get("file"):
@@ -127,7 +141,7 @@ def evidence_template(ref, item, directory, namespace):
             label += " · cropped"
         blocks.append(f'<a href="{src}" aria-label="Open {label} at full size"><img src="{src}" alt="{label}"></a>')
         if item["kind"] == "analysis" and "record" in item:
-            blocks.append('<h5>Analysis result</h5>' + evidence_code(item["record"]))
+            blocks.append('<h5>Tool result</h5>' + evidence_code(item["record"]))
     elif item["kind"] == "tools" and isinstance(item["record"], dict) and "tool_calls" in item["record"]:
         step = item["record"]
         blocks.append('<p class="evidence-meta">' + escape(" · ".join(filter(None, [step.get("timestamp"), step.get("status")]))) + '</p>')
@@ -147,7 +161,7 @@ def evidence_template(ref, item, directory, namespace):
             if "call_id" in result:
                 blocks.append('<p class="evidence-meta">' + escape(result["call_id"]) + '</p>')
     else:
-        title = {"environment": "Original inspection result", "analysis": "Analysis result", "tools": "Original tool record"}[item["kind"]]
+        title = {"environment": "Original inspection result", "analysis": "Tool result", "tools": "Original tool record"}[item["kind"]]
         blocks.append(f'<h5>{title}</h5>')
         blocks.append(evidence_code(item["record"]))
     return (f'<template id="evidence-{namespace}{escape(ref)}"><section class="evidence-record"><h4>{label}</h4>'
