@@ -174,24 +174,39 @@ def evidence_dialog():
             '<button class="button" autofocus>Close</button></form></div><div class="evidence-body"></div></dialog>')
 
 
+def render_solver_metrics(run):
+    missing = "Not recorded"
+    verifier = f"Codex · {run['judge_model']} · {run['judge_effort']}" if run.get("judge_model") else missing
+    runtime = missing
+    if run.get("runtime_seconds") is not None:
+        minutes, seconds = divmod(run["runtime_seconds"], 60)
+        hours, minutes = divmod(minutes, 60)
+        runtime = f"{hours}:{minutes:02}:{seconds:02}"
+    fields = [
+        ("Solver", f"Pi · {run['model']} · {run['thinking']}", ""),
+        ("Verifier", verifier, ""),
+        ("Runtime", runtime, "Solver execution time"),
+    ]
+    for label, key, hint in (
+        ("Cached Input Tokens", "cached_input_tokens", "Solver input tokens counted by Harbor as cache reads or writes"),
+        ("Input Tokens", "input_tokens", "All solver input tokens, including cached input"),
+        ("Total Tokens", "total_tokens", "All solver input and output tokens"),
+    ):
+        value = run.get(key)
+        fields.append((label, f"{value:,}" if value is not None else missing, hint))
+    cost = run.get("cost_usd")
+    fields.append(("Costs ($)", f"${cost:,.2f}" if cost is not None else missing, "Solver cost reported by Pi, in USD"))
+    rows = []
+    for label, value, hint in fields:
+        title = f' title="{escape(hint)}"' if hint else ""
+        rows.append(f"<div><dt{title}>{label}</dt><dd>{escape(value)}</dd></div>")
+    return '<dl class="run-metrics">' + "".join(rows) + "</dl>"
+
+
 def render_instruction_run(task, run, index, prefix, inline):
     condition = f"instruction-only-{index}" if index else "instruction-only"
     namespace = f"run-{index}-" if index else ""
     directory = prefix + f'assets/agent-runs/{task["slug"]}/{run["trial"]}/'
-    summary = [("Solver", "Pi · " + run["model"] + " · " + run["thinking"])]
-    if run.get("judge_model"):
-        summary.append(("Verifier", "Codex · " + run["judge_model"] + " · " + run["judge_effort"]))
-    if "runtime_seconds" in run:
-        mins, sec = divmod(run["runtime_seconds"], 60)
-        hours, mins = divmod(mins, 60)
-        summary.append(("Solver runtime" if "job_runtime_seconds" in run else "Runtime", f"{hours}:{mins:02}:{sec:02}"))
-    if "job_runtime_seconds" in run:
-        mins, sec = divmod(run["job_runtime_seconds"], 60)
-        hours, mins = divmod(mins, 60)
-        summary.append(("Harbor runtime", f"{hours}:{mins:02}:{sec:02}"))
-    if "total_tokens" in run:
-        summary.append(("Total tokens", f"{run['total_tokens']:,}"))
-    metrics = "".join(f"<div><dt>{key}</dt><dd>{escape(value)}</dd></div>" for key, value in summary)
     rows = []
     historical = "graded_rubrics" in run
     graded = run.get("graded_rubrics", task["rubrics"]) if "rows" in run else []
@@ -267,6 +282,6 @@ def render_instruction_run(task, run, index, prefix, inline):
             '<th scope="col">Reason</th><th scope="col">Evidence</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div>') if rows else ""
     return (f'<article class="agent-run instruction-run" id="run-{condition}"><details><summary>{heading}</summary>'
-            f'<dl class="run-metrics">{metrics}</dl>{archive_link}{review_info}{table}'
+            f'{render_solver_metrics(run)}{archive_link}{review_info}{table}'
             f'{render_outputs(run.get("output_files", []), directory, condition)}</details></article>'
             + "".join(evidence_template(ref, item, directory, namespace) for ref, item in run.get("evidence", {}).items()))

@@ -430,7 +430,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/instruction-run-archives-20261125/word_pi_20261124_065906_11264167.zip",
       "bytes": 296505,
       "sha256": "da8b0fa8a77492314dbc7fb5af140123acc1f6c08b484162ff6f5167be545af4"
-    }
+    },
+    "cached_input_tokens": 2614370,
+    "input_tokens": 2826452,
+    "cost_usd": 0.42866925
   },
   "schedule-calendar-events": {
     "job": "outlook_pi_20261124_121840_11267497",
@@ -629,7 +632,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/instruction-run-archives-20261125/outlook_pi_20261124_121840_11267497.zip",
       "bytes": 377202,
       "sha256": "4645bc2430b49181f57a868007ab472e8477e541e4585168c004ff1e7200c21d"
-    }
+    },
+    "cached_input_tokens": 14217291,
+    "input_tokens": 14944194,
+    "cost_usd": 1.797897825
   },
   "reconcile-business-bank-account": {
     "job": "quickbooks_pi_20261124_124704_11267497",
@@ -793,7 +799,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/instruction-run-archives-20261125/quickbooks_pi_20261124_124704_11267497.zip",
       "bytes": 492123,
       "sha256": "08db03192e24582c8625e3a65342489b8a782bbebd58e6ac70a70d67b03e689d"
-    }
+    },
+    "cached_input_tokens": 22059633,
+    "input_tokens": 22667795,
+    "cost_usd": 2.307585224999998
   },
   "complete-sign-clinical-note": {
     "job": "drchrono_pi_20261124_203057_11269929",
@@ -1101,7 +1110,10 @@
       "changed": 10,
       "carried": 0,
       "results": "reverification.zip"
-    }
+    },
+    "cached_input_tokens": 25883761,
+    "input_tokens": 26519462,
+    "cost_usd": 2.621686575
   },
   "update-class-gradebook": {
     "job": "google-classroom_pi_20261124_203830_11269930",
@@ -1455,7 +1467,10 @@
       "original_review_checklist_sha256": "f6867ea582c98af1724cc48d272709d3c6c4f73b0ddf10cd85870c3ce806ee5d",
       "published_instruction_sha256": "3a81884d27ca95d781396d74cf21378061491d2b7f6503f1a5ed27b3876f0e87"
     },
-    "subsequent_instruction_sha256": "af95a33aae76e32d05bed4040865a1773a02e29a6f31d09fc7c7fe3a4766f09a"
+    "subsequent_instruction_sha256": "af95a33aae76e32d05bed4040865a1773a02e29a6f31d09fc7c7fe3a4766f09a",
+    "cached_input_tokens": 61444799,
+    "input_tokens": 62422041,
+    "cost_usd": 5.628215174999997
   },
   "survey-data-frequency-analyses": {
     "job": "spss_pi_20261124_214031_11269933",
@@ -2018,7 +2033,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/instruction-run-archives-20261125/spss_pi_20261124_214031_11269933.zip",
       "bytes": 565506,
       "sha256": "814d3cd03265ae6753f17bb6a66327fbb5d308c249a452a512591e4544d546b9"
-    }
+    },
+    "cached_input_tokens": 14422837,
+    "input_tokens": 14831486,
+    "cost_usd": 1.6055082749999996
   },
   "edit-youtube-video": {
     "job": "premiere-pro_pi_20261124_220941_11271540",
@@ -4132,7 +4150,10 @@
       "carried": 4,
       "results": "reverification.zip",
       "preview": "review-preview.mp4"
-    }
+    },
+    "cached_input_tokens": 276451697,
+    "input_tokens": 278673918,
+    "cost_usd": 23.427548025
   },
   "plan-website-launch": {
     "job": "asana_pi_20261124_191013_11269928",
@@ -5145,7 +5166,10 @@
       "changed": 34,
       "carried": 3,
       "results": "reverification.zip"
-    }
+    },
+    "cached_input_tokens": 66210866,
+    "input_tokens": 67351130,
+    "cost_usd": 6.208290449999999
   },
   "sales-leads-revenue-dashboards": {
     "job": "salesforce_pi_20261124_212231_11269932",
@@ -6123,7 +6147,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/instruction-run-archives-20261125/salesforce_pi_20261124_212231_11269932.zip",
       "bytes": 2042814,
       "sha256": "80ae784e6b9b4b2bd38ffe747920732b7ba6ff0391be1f67ffad37e41c303004"
-    }
+    },
+    "cached_input_tokens": 109939999,
+    "input_tokens": 111896713,
+    "cost_usd": 10.125070425000006
   },
   "floor-plan-architectural-details": {
     "job": "autocad_pi_astra_max_91_20261201_224319_11355178",
@@ -7693,7 +7720,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/instruction-run-archives-20261125/autocad_pi_astra_max_91_20261201_224319_11355178.zip",
       "bytes": 1047522,
       "sha256": "cb0a762d7bd386331e76fe2d78f6e55ec5e047be74422221c5558003f8074d4b"
-    }
+    },
+    "cached_input_tokens": 11976534,
+    "input_tokens": 11976876,
+    "cost_usd": 8.625696799999998
   },
   "summarize-city-performance-by-state": {
     "job": "5-minute-excel-lesson-11-pivot-tables_20261202_161255_11363618",
@@ -7976,7 +8006,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/summarize-city-performance-by-state.zip",
       "bytes": 505434,
       "sha256": "15460670ff4bb772f867b7899680712eafe4027cd1ce3641766c6cc7ef1638dd"
-    }
+    },
+    "cached_input_tokens": 1668245,
+    "input_tokens": 1668407,
+    "cost_usd": 0.5178364999999999
   },
   "set-up-a-website-redesign-project": {
     "job": "getting-started-with-asana-for-free-in-5-minutes_20261202_161255_11363619",
@@ -8325,7 +8358,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/set-up-a-website-redesign-project.zip",
       "bytes": 457367,
       "sha256": "6048140d7ca0d4fc135e759c6903dbfa0bb021db900d55ad90b2b539ea2d3b93"
-    }
+    },
+    "cached_input_tokens": 2977304,
+    "input_tokens": 2977511,
+    "cost_usd": 0.5336371999999999
   },
   "schedule-an-annual-meeting": {
     "job": "how-to-create-a-recurring-meeting-in-outlook_20261202_161255_11363620",
@@ -8402,7 +8438,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/schedule-an-annual-meeting.zip",
       "bytes": 414433,
       "sha256": "fad7dc01f9d3789c7748f13b86bae33bb0959c51b3737c0acc80a1bf101fca12"
-    }
+    },
+    "cached_input_tokens": 125944,
+    "input_tokens": 125983,
+    "cost_usd": 0.0586304
   },
   "create-and-grade-a-course-assignment": {
     "job": "how-to-create-an-assignment-in-moodle-centros_20261202_161716_11363621",
@@ -8598,7 +8637,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/create-and-grade-a-course-assignment.zip",
       "bytes": 211898,
       "sha256": "f143ac89af3f6b3e0fac5c5c45603acbb48594a1e260edb3b012e838638ceb07"
-    }
+    },
+    "cached_input_tokens": 1404592,
+    "input_tokens": 1404733,
+    "cost_usd": 0.2988684
   },
   "draw-a-four-room-floor-plan": {
     "job": "how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes_20261202_223739_11366514",
@@ -8836,7 +8878,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/draw-a-four-room-floor-plan.zip",
       "bytes": 166437,
       "sha256": "9941be80caa7117478b6161c9a4608456e43d5d921a7719f2bea30f497710fae"
-    }
+    },
+    "cached_input_tokens": 400369,
+    "input_tokens": 400435,
+    "cost_usd": 0.23935170000000003
   },
   "revise-a-document-with-tracked-changes": {
     "job": "how-to-track-changes-in-libreoffice-writer_20261202_162545_11363623",
@@ -8974,7 +9019,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/revise-a-document-with-tracked-changes.zip",
       "bytes": 321497,
       "sha256": "329462fb8c2d77d20aaa751c4ef7f7641cdba4b6288170c9a2969717267b07ad"
-    }
+    },
+    "cached_input_tokens": 1147596,
+    "input_tokens": 1147725,
+    "cost_usd": 0.2663168
   },
   "customize-an-image-editing-workspace": {
     "job": "learn-gimp-in-5-minutes-powerful-free-photo-editor_20261202_162829_11363624",
@@ -9105,7 +9153,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/customize-an-image-editing-workspace.zip",
       "bytes": 139153,
       "sha256": "f9e3a413d3c05e50164e251d5690327ac9299a5135f3af217d710713c2304afe"
-    }
+    },
+    "cached_input_tokens": 389274,
+    "input_tokens": 389349,
+    "cost_usd": 0.12745499999999998
   },
   "reconcile-the-june-bank-statement": {
     "job": "reconcile-your-bank-accounts-fast-in-quickbooks-online_20261202_163117_11363625",
@@ -9227,7 +9278,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/reconcile-the-june-bank-statement.zip",
       "bytes": 148844,
       "sha256": "446f24e68879ea6ed8944eeb15ac1de2ccddf27bd13156e1335dd3886e424654"
-    }
+    },
+    "cached_input_tokens": 1184778,
+    "input_tokens": 1184907,
+    "cost_usd": 0.2580154
   },
   "build-an-executive-sales-dashboard": {
     "job": "power-bi-dashboard-2-hour-challenge-to-create-a-dashboard_20261202_190927_11364805",
@@ -9980,7 +10034,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/build-an-executive-sales-dashboard.zip",
       "bytes": 531660,
       "sha256": "f430d35871ad1c74e2f2e405be92c91cef9df17484775cfb56bab3b27a513f9f"
-    }
+    },
+    "cached_input_tokens": 7126406,
+    "input_tokens": 7126604,
+    "cost_usd": 1.6320454000000002
   },
   "set-up-a-sales-workspace-and-log-activities": {
     "job": "salesforce-crm-demo-2024-the-social-guide_20261202_211048_11365755",
@@ -10242,7 +10299,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/set-up-a-sales-workspace-and-log-activities.zip",
       "bytes": 1221526,
       "sha256": "64fe3f946a4edb65b7e112d626b692e34c51d9baa9b4b94738781f3b23ad8ad2"
-    }
+    },
+    "cached_input_tokens": 6408752,
+    "input_tokens": 6409058,
+    "cost_usd": 0.9744047999999998
   },
   "personalize-a-form-letter-for-climate-volunteers": {
     "job": "libreoffice-writer-using-mail-merge-chinmaya-rathore_20261202_201718_11365506",
@@ -10748,7 +10808,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/personalize-a-form-letter-for-climate-volunteers.zip",
       "bytes": 385169,
       "sha256": "6f712b429d9f628393d41cfe81436ed79387adc39912cba92791d968e7a5ef9c"
-    }
+    },
+    "cached_input_tokens": 1696038,
+    "input_tokens": 1696188,
+    "cost_usd": 0.47604740000000006
   },
   "draft-and-publish-a-residential-floor-plan": {
     "job": "librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan_20261202_204110_11365627",
@@ -11366,7 +11429,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/draft-and-publish-a-residential-floor-plan.zip",
       "bytes": 410463,
       "sha256": "02c36f313de25ba92d3299a70d2605c82b18abfade6fb503c903ea9ff0b2777d"
-    }
+    },
+    "cached_input_tokens": 10989200,
+    "input_tokens": 10989512,
+    "cost_usd": 1.8126140000000002
   },
   "create-an-administrative-map-of-mamuju": {
     "job": "how-to-create-a-map-in-qgis_20261202_223739_11366509",
@@ -12090,7 +12156,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/create-an-administrative-map-of-mamuju.zip",
       "bytes": 3158496,
       "sha256": "85721fa26ba3bdfb9292463488ddbcfeb55d03b94b7262918e6528386f130500"
-    }
+    },
+    "cached_input_tokens": 4094059,
+    "input_tokens": 4094245,
+    "cost_usd": 1.0893739000000005
   },
   "manage-the-spring-campaign-launch": {
     "job": "asana-tutorial-project-management-for-beginners-simon-sez-it_20261202_224445_11366568",
@@ -12606,7 +12675,10 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/manage-the-spring-campaign-launch.zip",
       "bytes": 840225,
       "sha256": "e5406714158aa35d360ca12941f276a030f217b533f922eed3e49d3b47052c21"
-    }
+    },
+    "cached_input_tokens": 15435109,
+    "input_tokens": 15435631,
+    "cost_usd": 2.032024900000001
   },
   "edit-and-export-a-promotional-video": {
     "job": "learn-kdenlive-in-30-minutes-nuxttux-creative-studio_20261203_004519_11366955",
@@ -13477,6 +13549,9 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-instruction-runs-20261203/edit-and-export-a-promotional-video.zip",
       "bytes": 31481617,
       "sha256": "fe3751f06a72ee26b29e433273d5afcda7bef693ea26a4717fb4deacb89ff5b7"
-    }
+    },
+    "cached_input_tokens": 13719575,
+    "input_tokens": 13719989,
+    "cost_usd": 2.2303555000000004
   }
 }

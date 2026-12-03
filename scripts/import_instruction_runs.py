@@ -26,6 +26,22 @@ def action_records(trajectory):
             yield action
 
 
+def solver_metrics(result):
+    """Read solver execution time and Pi usage from Harbor's trial result."""
+    metrics = {}
+    execution = result.get("agent_execution") or {}
+    if execution.get("finished_at") and execution.get("started_at"):
+        start, end = [datetime.fromisoformat(execution[k].replace("Z", "+00:00")) for k in ("started_at", "finished_at")]
+        metrics["runtime_seconds"] = round((end - start).total_seconds())
+    usage = result.get("agent_result") or {}
+    for key, source in (("cached_input_tokens", "n_cache_tokens"), ("input_tokens", "n_input_tokens"), ("cost_usd", "cost_usd")):
+        if usage.get(source) is not None:
+            metrics[key] = usage[source]
+    if usage.get("n_input_tokens") is not None and usage.get("n_output_tokens") is not None:
+        metrics["total_tokens"] = usage["n_input_tokens"] + usage["n_output_tokens"]
+    return metrics
+
+
 def import_trial(trial, task, previous=None):
     config = read(trial / "config.json")
     if config.get("extra_instruction_paths") or config.get("agent", {}).get("kwargs", {}).get("extra_instruction_paths"):
@@ -70,13 +86,7 @@ def import_trial(trial, task, previous=None):
             if job.get("finished_at") and job.get("started_at") and job.get("n_total_trials") == 1:
                 start, end = [datetime.fromisoformat(job[k]) for k in ("started_at", "finished_at")]
                 run["job_runtime_seconds"] = int((end - start).total_seconds())
-        runtime = result["agent_execution"]
-        if runtime.get("finished_at") and runtime.get("started_at"):
-            start, end = [datetime.fromisoformat(runtime[k].replace("Z", "+00:00")) for k in ("started_at", "finished_at")]
-            run["runtime_seconds"] = round((end - start).total_seconds())
-        usage = result.get("agent_result") or {}
-        if usage.get("n_input_tokens") is not None and usage.get("n_output_tokens") is not None:
-            run["total_tokens"] = usage["n_input_tokens"] + usage["n_output_tokens"]
+        run.update(solver_metrics(result))
         run["output_files"] = import_outputs(trial, task["slug"], folder)
     trajectory = trial / "agent/trajectory.json"
     actions = {}

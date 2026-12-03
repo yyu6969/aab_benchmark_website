@@ -1590,7 +1590,10 @@
         "results": "reverification.zip",
         "checklist_sha256": "084a9bfcef452ff8730eed44306fe1b34baf4421c148ddbd423641d2829133e8",
         "evidence_summary": "Codex regraded all 91 criteria using the saved DWG, PDF, trajectory, screenshots and records from the original CAD session. New Python checks ran on read-only copies of the archived files. The download includes the original assignment and the brief used for this regrade."
-      }
+      },
+      "cached_input_tokens": 84030187,
+      "input_tokens": 85072980,
+      "cost_usd": 7.888212524999999
     }
   ]
 }
