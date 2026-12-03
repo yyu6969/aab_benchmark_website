@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from zipfile import ZipFile
 
-from agent_runs import EVIDENCE_TYPES, load_agent_runs
+from agent_runs import EVIDENCE_TYPES, load_agent_runs, task_runs
 from build import OUTPUT, ROOT, SOURCE, load_tasks, load_tutorials, plain_text
 from materials import file_url, load_materials, sha256
 
@@ -56,7 +56,7 @@ class Page(HTMLParser):
         classes = attrs.get("class", "").split()
         if "data-evidence-ids" in attrs:
             assert tag == "button" and self.score_row_id and attrs["aria-haspopup"] == "dialog"
-            group = self.evidence_groups.setdefault(self.score_row_id, {})
+            group = self.evidence_groups.setdefault((self.run_condition, self.score_row_id), {})
             kind = attrs["data-kind"]
             assert kind in EVIDENCE_TYPES and kind not in group
             group[kind] = attrs["data-evidence-ids"].split()
@@ -255,12 +255,15 @@ def check():
                     f"{index:02d}", req["requirement"], ", ".join(req["artifacts"]), refs or "—"
                 ]
         assert "agent_runs" not in task
-        assert set(page.scores) == ({"instruction-only"} if "instruction_run" in task else set())
+        runs = task_runs(task)
+        conditions = ["instruction-only" if i == 0 else f"instruction-only-{i}" for i in range(len(runs))]
+        assert list(page.scores) == conditions
         assert ("#agent-run" in page.links) == ("instruction_run" in task)
         if "instruction_run" in task:
             previous = "support-materials" if "support-materials" in ordered else "rubrics"
             assert ordered.index("agent-run") == ordered.index(previous) + 1
-            run = task["instruction_run"]
+        for index, (condition, run) in enumerate(zip(conditions, runs, strict=True)):
+            namespace = f"run-{index}-" if index else ""
             if review := run.get("reverification"):
                 folder = Path("assets/agent-runs") / task["slug"] / run["trial"]
                 with ZipFile(OUTPUT / folder / review["results"]) as bundle:
@@ -293,7 +296,7 @@ def check():
                 assert archive["url"].endswith("/" + archive_name + ".zip")
                 assert archive["bytes"] > 0 and re.fullmatch(r"[0-9a-f]{64}", archive["sha256"])
                 assert page.links.count(archive["url"]) == 1
-            actual = page.scores["instruction-only"]
+            actual = page.scores[condition]
             graded = [] if run["status"] == "Recorded" else run.get("graded_rubrics", task["rubrics"])
             assert len(actual) == len(graded)
             for rubric, cells in zip(graded, actual):
@@ -309,13 +312,13 @@ def check():
                     if rubric["id"] in evidence.get("hidden_for_criteria", []):
                         continue
                     kind = evidence["kind"]
-                    expected_groups.setdefault(kind, []).append(ref)
-                    assert "evidence-" + ref in page.ids
+                    expected_groups.setdefault(kind, []).append(namespace + ref)
+                    assert "evidence-" + namespace + ref in page.ids
                     if evidence.get("file"):
                         assert f"../../assets/agent-runs/{task['slug']}/{run['trial']}/{evidence['file']}" in page.links
                     else:
                         assert "record" in evidence or evidence.get("availability")
-                assert page.evidence_groups.get(rubric["id"], {}) == expected_groups
+                assert page.evidence_groups.get((condition, rubric["id"]), {}) == expected_groups
                 for kind, refs in expected_groups.items():
                     assert f"{EVIDENCE_TYPES[kind]} ({len(refs)})" in cells[5]
             for item in run.get("output_files", []):

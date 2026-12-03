@@ -375,7 +375,7 @@
   const evidenceDialog = document.querySelector('dialog.run-evidence');
   if (evidenceDialog) {
     const body = evidenceDialog.querySelector('.evidence-body');
-    document.querySelector('.run-results').addEventListener('click', event => {
+    document.getElementById('agent-run').addEventListener('click', event => {
       const trigger = event.target.closest('button[data-evidence-ids]');
       if (!trigger) return;
       const records = trigger.dataset.evidenceIds.split(' ').map(id =>

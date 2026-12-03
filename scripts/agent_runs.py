@@ -8,12 +8,21 @@ from materials import file_size, file_url
 
 def load_agent_runs(tasks, root):
     instruction_runs = json.loads((root / "instruction-runs.json").read_text(encoding="utf-8"))
+    prior_runs = json.loads((root / "prior-instruction-runs.json").read_text(encoding="utf-8"))
+    if prior_runs.keys() - instruction_runs.keys():
+        raise ValueError("An earlier trial must belong to a task with a current trial")
     if set(instruction_runs) - {t["slug"] for t in tasks if "id" in t["rubrics"][0]}:
         raise ValueError("An instruction-only run must refer to a task with a reviewed rubric")
     for task in tasks:
         slug = task["slug"]
         if slug in instruction_runs:
-            run = instruction_runs[slug]
+            task["instruction_run"] = instruction_runs[slug]
+            if slug in prior_runs:
+                task["prior_instruction_runs"] = prior_runs[slug]
+        runs = task_runs(task)
+        if len({run["trial"] for run in runs}) != len(runs):
+            raise ValueError(f"Duplicate trial for {slug}")
+        for run in runs:
             graded = run.get("graded_rubrics", task["rubrics"])
             ids = {r["id"] for r in graded}
             if len(ids) != len(graded) or [r["number"] for r in graded] != list(range(1, len(graded) + 1)):
@@ -23,7 +32,12 @@ def load_agent_runs(tasks, root):
                     raise ValueError(f"Unexpected grading data on a recording for {slug}")
             elif run["rows"].keys() - ids or (run["status"] == "Graded" and run["rows"].keys() != ids):
                 raise ValueError(f"Instruction-only verdicts differ from the rubric for {slug}")
-            task["instruction_run"] = run
+
+
+def task_runs(task):
+    if "instruction_run" not in task:
+        return []
+    return [*task.get("prior_instruction_runs", []), task["instruction_run"]]
 
 
 def render_outputs(files, directory, condition):
@@ -45,9 +59,12 @@ def render_outputs(files, directory, condition):
 def render_agent_runs(task, prefix, inline):
     if "instruction_run" not in task:
         return ""
+    runs = task_runs(task)
+    articles = "".join(render_instruction_run(task, run, index, prefix, inline) for index, run in enumerate(runs))
+    dialog = evidence_dialog() if any(run.get("evidence") for run in runs) else ""
     return f'''<section id="agent-run" class="task-section" aria-labelledby="agent-run-title">
             <div class="section-heading"><h2 id="agent-run-title">Agent run</h2></div>
-            {render_instruction_run(task, prefix, inline)}
+            {articles}{dialog}
           </section>'''
 
 
@@ -55,13 +72,13 @@ EVIDENCE_TYPES = {"screenshots": "Screenshots", "tools": "Tool calls and results
                   "environment": "Live environment records", "analysis": "Verification evidence"}
 
 
-def evidence_links(ids, evidence, number):
+def evidence_links(ids, evidence, number, namespace):
     links = []
     for kind, title in EVIDENCE_TYPES.items():
         refs = [ref for ref in ids if evidence[ref]["kind"] == kind]
         if refs:
             links.append(f'<li><button type="button" class="evidence-link" aria-haspopup="dialog" '
-                         f'data-evidence-ids="{escape(" ".join(refs))}" data-criterion="{number}" '
+                         f'data-evidence-ids="{escape(" ".join(namespace + ref for ref in refs))}" data-criterion="{number}" '
                          f'data-kind="{kind}">{title} ({len(refs)})</button></li>')
     return '<ul class="run-citations">' + "".join(links) + '</ul>'
 
@@ -73,7 +90,7 @@ def evidence_code(value):
     return '<pre tabindex="0"><code>' + encoded + '</code></pre>'
 
 
-def evidence_template(ref, item, directory):
+def evidence_template(ref, item, directory, namespace):
     label = escape(item["label"])
     blocks = []
     if item.get("inspection"):
@@ -133,21 +150,19 @@ def evidence_template(ref, item, directory):
         title = {"environment": "Original inspection result", "analysis": "Analysis result", "tools": "Original tool record"}[item["kind"]]
         blocks.append(f'<h5>{title}</h5>')
         blocks.append(evidence_code(item["record"]))
-    return (f'<template id="evidence-{escape(ref)}"><section class="evidence-record"><h4>{label}</h4>'
+    return (f'<template id="evidence-{namespace}{escape(ref)}"><section class="evidence-record"><h4>{label}</h4>'
             f'<p class="evidence-meta">{escape(ref)}</p>{"".join(blocks)}</section></template>')
 
 
-def evidence_viewer(evidence, directory):
-    if not evidence:
-        return ""
-    templates = "".join(evidence_template(ref, item, directory) for ref, item in evidence.items())
-    return (templates + '<dialog class="run-evidence" aria-labelledby="evidence-heading">'
+def evidence_dialog():
+    return ('<dialog class="run-evidence" aria-labelledby="evidence-heading">'
             '<div class="clip-toolbar"><h3 id="evidence-heading">Evidence</h3><form method="dialog">'
             '<button class="button" autofocus>Close</button></form></div><div class="evidence-body"></div></dialog>')
 
 
-def render_instruction_run(task, prefix, inline):
-    run = task["instruction_run"]
+def render_instruction_run(task, run, index, prefix, inline):
+    condition = f"instruction-only-{index}" if index else "instruction-only"
+    namespace = f"run-{index}-" if index else ""
     directory = prefix + f'assets/agent-runs/{task["slug"]}/{run["trial"]}/'
     summary = [("Solver", "Pi · " + run["model"] + " · " + run["thinking"])]
     if run.get("judge_model"):
@@ -179,7 +194,7 @@ def render_instruction_run(task, prefix, inline):
         reason = re.sub(r'\bobs_\w+\b', lambda m: evidence.get(m[0], {}).get("label", m[0]), reason)
         if not reason:
             reason = "Awaiting a verifier verdict." if not record else "No reason recorded."
-        refs = evidence_links(ids, evidence, number) if ids else (
+        refs = evidence_links(ids, evidence, number, namespace) if ids else (
             "No evidence cited yet." if not record else "No evidence cited.")
         value = "null" if score is None else str(score)
         carried = ' <small>(Original verdict retained.)</small>' if record.get("origin") == "carried_forward" else ""
@@ -228,7 +243,7 @@ def render_instruction_run(task, prefix, inline):
     if run.get("run_instruction"):
         review_info += (f'<p><a class="text-link" href="{directory}{file_url(run["run_instruction"])}">'
                         'Read the task instruction used for this run</a></p>')
-    heading = f"Run-0 ({escape(run['model'])} w {escape(run['thinking'])})"
+    heading = f"Run-{index} ({escape(run['model'])} w {escape(run['thinking'])})"
     if historical:
         heading += " · earlier rubric"
     table = (f'<h4>{status}</h4>'
@@ -237,7 +252,7 @@ def render_instruction_run(task, prefix, inline):
             '<thead><tr><th scope="col">#</th><th scope="col">Outcome criterion</th><th scope="col">Score</th>'
             '<th scope="col">Reason</th><th scope="col">Evidence</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div>') if rows else ""
-    return (f'<article class="agent-run instruction-run" id="run-instruction-only"><details><summary>{heading}</summary>'
+    return (f'<article class="agent-run instruction-run" id="run-{condition}"><details><summary>{heading}</summary>'
             f'<dl class="run-metrics">{metrics}</dl>{archive_link}{review_info}{table}'
-            f'{render_outputs(run.get("output_files", []), directory, "instruction-only")}</details></article>'
-            + (evidence_viewer(run["evidence"], directory) if "evidence" in run else ""))
+            f'{render_outputs(run.get("output_files", []), directory, condition)}</details></article>'
+            + "".join(evidence_template(ref, item, directory, namespace) for ref, item in run.get("evidence", {}).items()))
