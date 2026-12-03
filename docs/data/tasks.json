@@ -693,6 +693,7 @@
       "original_software": "Microsoft Word",
       "open_source_software": "ONLYOFFICE Desktop Editors",
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/finalize-document-tracked-changes.mp4",
+      "source_url": "https://www.youtube.com/watch?v=FrAVFDNHfWA",
       "guidance_path": "assets/tutorial-guidance/finalize-document-tracked-changes.md"
     },
     "instruction_run": {
@@ -1964,6 +1965,7 @@
       "original_software": "Microsoft Outlook",
       "open_source_software": "Mozilla Thunderbird",
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/schedule-calendar-events.mp4",
+      "source_url": "https://www.youtube.com/watch?v=zqtEu-VG0OE",
       "guidance_path": "assets/tutorial-guidance/schedule-calendar-events.md"
     },
     "instruction_run": {
@@ -3308,6 +3310,7 @@
       "original_software": "QuickBooks Online",
       "open_source_software": "KMyMoney",
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/reconcile-business-bank-account.mp4",
+      "source_url": "https://www.youtube.com/watch?v=mrPpRV3GCn8",
       "guidance_path": "assets/tutorial-guidance/reconcile-business-bank-account.md"
     },
     "instruction_run": {
@@ -4256,6 +4259,7 @@
       "original_software": "DrChrono",
       "open_source_software": "OpenEMR",
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/complete-sign-clinical-note.mp4",
+      "source_url": "https://www.youtube.com/watch?v=Gba7iNVvrVo",
       "guidance_path": "assets/tutorial-guidance/complete-sign-clinical-note.md"
     },
     "instruction_run": {
@@ -5613,6 +5617,7 @@
       "original_software": "Google Classroom",
       "open_source_software": "Moodle",
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/update-class-gradebook.mp4",
+      "source_url": "https://www.youtube.com/watch?v=reVl8mqwnfI",
       "guidance_path": "assets/tutorial-guidance/update-class-gradebook.md"
     },
     "instruction_run": {
@@ -9392,6 +9397,7 @@
       "original_software": "IBM SPSS Statistics",
       "open_source_software": "GNU PSPP",
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/survey-data-frequency-analyses.mp4",
+      "source_url": "https://www.youtube.com/watch?v=yjnaxBz-r2o",
       "guidance_path": "assets/tutorial-guidance/survey-data-frequency-analyses.md"
     },
     "instruction_run": {
@@ -13973,6 +13979,7 @@
       "original_software": "Adobe Premiere Pro",
       "open_source_software": "Kdenlive",
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/edit-youtube-video.mp4",
+      "source_url": "https://www.youtube.com/watch?v=ihHwLfIg_Dk",
       "guidance_path": "assets/tutorial-guidance/edit-youtube-video.md"
     },
     "instruction_run": {
@@ -18518,6 +18525,7 @@
       "original_software": "Asana",
       "open_source_software": "OpenProject",
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/plan-website-launch.mp4",
+      "source_url": "https://www.youtube.com/watch?v=Z5WT6TUxopw",
       "guidance_path": "assets/tutorial-guidance/plan-website-launch.md"
     },
     "instruction_run": {
@@ -22826,6 +22834,7 @@
       "original_software": "Salesforce",
       "open_source_software": "SuiteCRM",
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/sales-leads-revenue-dashboards.mp4",
+      "source_url": "https://www.youtube.com/watch?v=5YVt94grN3Y",
       "guidance_path": "assets/tutorial-guidance/sales-leads-revenue-dashboards.md"
     },
     "instruction_run": {
@@ -35940,6 +35949,7 @@
       "original_software": "Autodesk AutoCAD",
       "open_source_software": "Open CAD Studio",
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/floor-plan-architectural-details.mp4",
+      "source_url": "https://www.youtube.com/watch?v=s21KfdONMN8",
       "guidance_path": "assets/tutorial-guidance/floor-plan-architectural-details.md"
     },
     "instruction_run": {
@@ -37571,7 +37581,10 @@
     "materials": [],
     "recording": {
       "filename": "How to Create a Recurring Meeting in Outlook.mp4",
-      "duration_seconds": 147.215
+      "duration_seconds": 147.215,
+      "original_software": "Microsoft Outlook",
+      "open_source_software": "Mozilla Thunderbird",
+      "source_url": "https://www.youtube.com/watch?v=ik-opSWy3rk"
     },
     "checklist_path": "data/schedule-an-annual-meeting/checklist.json",
     "requirements_coverage": [
@@ -37817,7 +37830,10 @@
     ],
     "recording": {
       "filename": "How to Track Changes in LibreOffice Writer.mp4",
-      "duration_seconds": 148.353
+      "duration_seconds": 148.353,
+      "original_software": "LibreOffice Writer",
+      "open_source_software": "LibreOffice Writer",
+      "source_url": "https://www.youtube.com/watch?v=ZNYo1RhvXMw"
     },
     "checklist_path": "data/revise-a-document-with-tracked-changes/checklist.json",
     "requirements_coverage": [
@@ -38148,7 +38164,10 @@
     "materials": [],
     "recording": {
       "filename": "Reconcile Your Bank Accounts FAST in QuickBooks Online.mp4",
-      "duration_seconds": 269.584
+      "duration_seconds": 269.584,
+      "original_software": "QuickBooks Online",
+      "open_source_software": "GnuCash",
+      "source_url": "https://www.youtube.com/watch?v=Zno61I9jPs0"
     },
     "checklist_path": "data/reconcile-the-june-bank-statement/checklist.json",
     "requirements_coverage": [
@@ -38508,7 +38527,10 @@
     "materials": [],
     "recording": {
       "filename": "Learn GIMP in 5 Minutes - POWERFUL Free Photo Editor.mp4",
-      "duration_seconds": 299.213
+      "duration_seconds": 299.213,
+      "original_software": "GIMP",
+      "open_source_software": "GIMP",
+      "source_url": "https://www.youtube.com/watch?v=hsnFGRrTaUM"
     },
     "checklist_path": "data/customize-an-image-editing-workspace/checklist.json",
     "requirements_coverage": [
@@ -39081,7 +39103,10 @@
     "materials": [],
     "recording": {
       "filename": "Getting Started with Asana for Free (in 5 Minutes).mp4",
-      "duration_seconds": 299.677
+      "duration_seconds": 299.677,
+      "original_software": "Asana",
+      "open_source_software": "OpenProject",
+      "source_url": "https://www.youtube.com/watch?v=1rjTYOPvbLk"
     },
     "checklist_path": "data/set-up-a-website-redesign-project/checklist.json",
     "requirements_coverage": [
@@ -39804,7 +39829,10 @@
     "materials": [],
     "recording": {
       "filename": "How to Create an ASSIGNMENT in Moodle Centros.mp4",
-      "duration_seconds": 362.859
+      "duration_seconds": 362.859,
+      "original_software": "Moodle",
+      "open_source_software": "Moodle",
+      "source_url": "https://www.youtube.com/watch?v=jlyreKTccmw"
     },
     "checklist_path": "data/create-and-grade-a-course-assignment/checklist.json",
     "requirements_coverage": [
@@ -40657,7 +40685,10 @@
     "materials": [],
     "recording": {
       "filename": "How to Draw a FLOOR PLAN in AutoCAD in JUST 5 MINUTES!.mp4",
-      "duration_seconds": 424.81
+      "duration_seconds": 424.81,
+      "original_software": "Autodesk AutoCAD",
+      "open_source_software": "LibreCAD",
+      "source_url": "https://www.youtube.com/watch?v=gB2bpXNmIEc"
     },
     "checklist_path": "data/draw-a-four-room-floor-plan/checklist.json",
     "requirements_coverage": [
@@ -41482,7 +41513,10 @@
     ],
     "recording": {
       "filename": "5-Minute Excel Lesson 11 - Pivot Tables.mp4",
-      "duration_seconds": 1024.72
+      "duration_seconds": 1024.72,
+      "original_software": "Microsoft Excel",
+      "open_source_software": "LibreOffice Calc",
+      "source_url": "https://www.youtube.com/watch?v=ohJWeqxMFwc"
     },
     "checklist_path": "data/summarize-city-performance-by-state/checklist.json",
     "requirements_coverage": [
@@ -42672,7 +42706,10 @@
     ],
     "recording": {
       "filename": "Power BI Dashboard - 2-hour challenge to create a dashboard.mp4",
-      "duration_seconds": 609.849
+      "duration_seconds": 609.849,
+      "original_software": "Power BI Desktop",
+      "open_source_software": "Apache Superset",
+      "source_url": "https://www.youtube.com/watch?v=sUZal8IMw5M"
     },
     "checklist_path": "data/build-an-executive-sales-dashboard/checklist.json",
     "requirements_coverage": [
@@ -44067,7 +44104,10 @@
     "materials": [],
     "recording": {
       "filename": "Salesforce CRM Demo 2024 — The Social Guide.mp4",
-      "duration_seconds": 1750.297
+      "duration_seconds": 1750.297,
+      "original_software": "Salesforce",
+      "open_source_software": "SuiteCRM",
+      "source_url": "https://www.youtube.com/watch?v=jZoefiP1sTA"
     },
     "checklist_path": "data/set-up-a-sales-workspace-and-log-activities/checklist.json",
     "requirements_coverage": [
@@ -44967,7 +45007,10 @@
     ],
     "recording": {
       "filename": "LibreOffice Writer - Using Mail Merge — Chinmaya Rathore.mp4",
-      "duration_seconds": 1497.409
+      "duration_seconds": 1497.409,
+      "original_software": "LibreOffice Writer",
+      "open_source_software": "LibreOffice Writer",
+      "source_url": "https://www.youtube.com/watch?v=BznllVjDqqA"
     },
     "checklist_path": "data/personalize-a-form-letter-for-climate-volunteers/checklist.json",
     "requirements_coverage": [
@@ -46460,7 +46503,10 @@
     ],
     "recording": {
       "filename": "LibreCAD Tutorial in Less Than 30 Minutes — Blueprint Floor Plan.mp4",
-      "duration_seconds": 1671.071
+      "duration_seconds": 1671.071,
+      "original_software": "LibreCAD",
+      "open_source_software": "LibreCAD",
+      "source_url": "https://www.youtube.com/watch?v=fiUKmQ_xUow"
     },
     "checklist_path": "data/draft-and-publish-a-residential-floor-plan/checklist.json",
     "requirements_coverage": [
@@ -48254,7 +48300,10 @@
     ],
     "recording": {
       "filename": "How to Create a Map in QGIS.mp4",
-      "duration_seconds": 1467.803
+      "duration_seconds": 1467.803,
+      "original_software": "QGIS",
+      "open_source_software": "QGIS",
+      "source_url": "https://www.youtube.com/watch?v=6OWtOBiO9MU"
     },
     "checklist_path": "data/create-an-administrative-map-of-mamuju/checklist.json",
     "requirements_coverage": [
@@ -50139,7 +50188,10 @@
     "materials": [],
     "recording": {
       "filename": "Asana Tutorial — Project Management for Beginners (Simon Sez IT).mp4",
-      "duration_seconds": 1737.248
+      "duration_seconds": 1737.248,
+      "original_software": "Asana",
+      "open_source_software": "OpenProject",
+      "source_url": "https://www.youtube.com/watch?v=FYcLgGU4xRA"
     },
     "checklist_path": "data/manage-the-spring-campaign-launch/checklist.json",
     "requirements_coverage": [
@@ -51981,7 +52033,10 @@
     ],
     "recording": {
       "filename": "Learn Kdenlive in 30 Minutes — Nuxttux Creative Studio.mp4",
-      "duration_seconds": 1751.853
+      "duration_seconds": 1751.853,
+      "original_software": "Kdenlive",
+      "open_source_software": "Kdenlive",
+      "source_url": "https://www.youtube.com/watch?v=zYD0b8LpiQA"
     },
     "checklist_path": "data/edit-and-export-a-promotional-video/checklist.json",
     "requirements_coverage": [

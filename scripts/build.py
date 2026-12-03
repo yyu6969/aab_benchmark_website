@@ -288,13 +288,14 @@ def build_catalog(tasks: list[dict]) -> str:
 
 def load_tutorials(tasks: list[dict]) -> None:
     videos = json.loads((ROOT / "tutorial-videos.json").read_text(encoding="utf-8"))
-    required = {t["slug"] for t in tasks if "checklist_path" not in t}
-    if required - videos.keys() or videos.keys() - {t["slug"] for t in tasks}:
-        raise ValueError("Missing tutorial for a reviewed task or unknown tutorial slug")
+    if videos.keys() != {t["slug"] for t in tasks}:
+        raise ValueError("The tutorial manifest must cover every task")
     for task in tasks:
-        if task["slug"] not in videos:
+        video = videos[task["slug"]]
+        if "recording" in task:
+            task["recording"].update(video)
             continue
-        task["tutorial"] = videos[task["slug"]]
+        task["tutorial"] = video
         task["tutorial"]["guidance_path"] = f"assets/tutorial-guidance/{task['slug']}.md"
         for rubric in task["rubrics"]:
             for clip in rubric.get("clips", []):
@@ -302,8 +303,13 @@ def load_tutorials(tasks: list[dict]) -> None:
                     clip, task["tutorial"]["duration_seconds"])
 
 
-def tutorial_player(task: dict) -> str:
-    video = task["tutorial"]
+def tutorial_section(task: dict) -> str:
+    video = task.get("tutorial") or task["recording"]
+    facts = f'''<div><dt>Original software</dt><dd>{esc(video['original_software'])}</dd></div>
+            <div><dt>Open-source software</dt><dd>{esc(video['open_source_software'])}</dd></div>
+            <div><dt>Original video</dt><dd><a href="{esc(video['source_url'])}">Watch on YouTube</a></dd></div>'''
+    if "tutorial" not in task:
+        return f'<dl class="recording-facts">{facts}</dl>'
     minutes, seconds = divmod(int(video["duration_seconds"]), 60)
     hours, minutes = divmod(minutes, 60)
     duration = f"{hours}:{minutes:02}:{seconds:02}" if hours else f"{minutes}:{seconds:02}"
@@ -318,8 +324,7 @@ def tutorial_player(task: dict) -> str:
           <h2 id="tutorial-title">{title}</h2>
           <dl>
             <div><dt>Video duration</dt><dd><time datetime="PT{video['duration_seconds']}S">{duration}</time></dd></div>
-            <div><dt>Original software</dt><dd>{esc(video['original_software'])}</dd></div>
-            <div><dt>Open-source software</dt><dd>{esc(video['open_source_software'])}</dd></div>
+            {facts}
           </dl>
           <a class="text-link" href="{url}" download>{icon("download")} Download video</a>
         </figcaption>
@@ -492,7 +497,7 @@ def build_task(task: dict, tasks: list[dict]) -> str:
         <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html#tasks">Tasks</a></li><li>{esc(task['category'])}</li><li aria-current="page">Task {task['id']:02d}</li></ol></nav>
         <p class="eyebrow"><span class="accent-line" aria-hidden="true"></span> TASK {task['id']:02d} / {len(tasks)}</p>
         <h1>{esc(task['title'])}</h1>
-{tutorial_player(task) if "tutorial" in task else ""}
+{tutorial_section(task)}
         <div class="task-badges"><span class="badge category-badge">{esc(task['category'])}</span><a class="badge" href="#rubrics">{len(task['rubrics'])} outcome criteria</a>{materials_badge}</div>
       </header>
       <div class="detail-layout">

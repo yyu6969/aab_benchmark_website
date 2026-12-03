@@ -4,69 +4,154 @@
     "duration_seconds": 328.075,
     "original_software": "Microsoft Word",
     "open_source_software": "ONLYOFFICE Desktop Editors",
-    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/finalize-document-tracked-changes.mp4"
+    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/finalize-document-tracked-changes.mp4",
+    "source_url": "https://www.youtube.com/watch?v=FrAVFDNHfWA"
   },
   "schedule-calendar-events": {
     "title": "Outlook 2016 - Schedule Appointments and Events",
     "duration_seconds": 334.461,
     "original_software": "Microsoft Outlook",
     "open_source_software": "Mozilla Thunderbird",
-    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/schedule-calendar-events.mp4"
+    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/schedule-calendar-events.mp4",
+    "source_url": "https://www.youtube.com/watch?v=zqtEu-VG0OE"
   },
   "reconcile-business-bank-account": {
     "title": "QuickBooks Online Bank Reconciliation",
     "duration_seconds": 367.387,
     "original_software": "QuickBooks Online",
     "open_source_software": "KMyMoney",
-    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/reconcile-business-bank-account.mp4"
+    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/reconcile-business-bank-account.mp4",
+    "source_url": "https://www.youtube.com/watch?v=mrPpRV3GCn8"
   },
   "complete-sign-clinical-note": {
     "title": "Tutorial-Clinical Documentation",
     "duration_seconds": 449.817,
     "original_software": "DrChrono",
     "open_source_software": "OpenEMR",
-    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/complete-sign-clinical-note.mp4"
+    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/complete-sign-clinical-note.mp4",
+    "source_url": "https://www.youtube.com/watch?v=Gba7iNVvrVo"
   },
   "update-class-gradebook": {
     "title": "Grading Tips for Google Classroom",
     "duration_seconds": 901.422,
     "original_software": "Google Classroom",
     "open_source_software": "Moodle",
-    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/update-class-gradebook.mp4"
+    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/update-class-gradebook.mp4",
+    "source_url": "https://www.youtube.com/watch?v=reVl8mqwnfI"
   },
   "survey-data-frequency-analyses": {
     "title": "SPSS for Beginners",
     "duration_seconds": 1513.361,
     "original_software": "IBM SPSS Statistics",
     "open_source_software": "GNU PSPP",
-    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/survey-data-frequency-analyses.mp4"
+    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/survey-data-frequency-analyses.mp4",
+    "source_url": "https://www.youtube.com/watch?v=yjnaxBz-r2o"
   },
   "edit-youtube-video": {
     "title": "Adobe Premiere Pro Tutorial for Beginners",
     "duration_seconds": 1781.366,
     "original_software": "Adobe Premiere Pro",
     "open_source_software": "Kdenlive",
-    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/edit-youtube-video.mp4"
+    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/edit-youtube-video.mp4",
+    "source_url": "https://www.youtube.com/watch?v=ihHwLfIg_Dk"
   },
   "plan-website-launch": {
     "title": "Asana Project Management Tutorial for Beginners",
     "duration_seconds": 1784.988,
     "original_software": "Asana",
     "open_source_software": "OpenProject",
-    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/plan-website-launch.mp4"
+    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/plan-website-launch.mp4",
+    "source_url": "https://www.youtube.com/watch?v=Z5WT6TUxopw"
   },
   "sales-leads-revenue-dashboards": {
     "title": "Salesforce CRM Training for Sales Reps",
     "duration_seconds": 3140.801,
     "original_software": "Salesforce",
     "open_source_software": "SuiteCRM",
-    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/sales-leads-revenue-dashboards.mp4"
+    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/sales-leads-revenue-dashboards.mp4",
+    "source_url": "https://www.youtube.com/watch?v=5YVt94grN3Y"
   },
   "floor-plan-architectural-details": {
     "title": "AutoCAD Care Home Floor Plan Exercise",
     "duration_seconds": 6665.312,
     "original_software": "Autodesk AutoCAD",
     "open_source_software": "Open CAD Studio",
-    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/floor-plan-architectural-details.mp4"
+    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v1/floor-plan-architectural-details.mp4",
+    "source_url": "https://www.youtube.com/watch?v=s21KfdONMN8"
+  },
+  "schedule-an-annual-meeting": {
+    "original_software": "Microsoft Outlook",
+    "open_source_software": "Mozilla Thunderbird",
+    "source_url": "https://www.youtube.com/watch?v=ik-opSWy3rk"
+  },
+  "revise-a-document-with-tracked-changes": {
+    "original_software": "LibreOffice Writer",
+    "open_source_software": "LibreOffice Writer",
+    "source_url": "https://www.youtube.com/watch?v=ZNYo1RhvXMw"
+  },
+  "reconcile-the-june-bank-statement": {
+    "original_software": "QuickBooks Online",
+    "open_source_software": "GnuCash",
+    "source_url": "https://www.youtube.com/watch?v=Zno61I9jPs0"
+  },
+  "customize-an-image-editing-workspace": {
+    "original_software": "GIMP",
+    "open_source_software": "GIMP",
+    "source_url": "https://www.youtube.com/watch?v=hsnFGRrTaUM"
+  },
+  "set-up-a-website-redesign-project": {
+    "original_software": "Asana",
+    "open_source_software": "OpenProject",
+    "source_url": "https://www.youtube.com/watch?v=1rjTYOPvbLk"
+  },
+  "create-and-grade-a-course-assignment": {
+    "original_software": "Moodle",
+    "open_source_software": "Moodle",
+    "source_url": "https://www.youtube.com/watch?v=jlyreKTccmw"
+  },
+  "draw-a-four-room-floor-plan": {
+    "original_software": "Autodesk AutoCAD",
+    "open_source_software": "LibreCAD",
+    "source_url": "https://www.youtube.com/watch?v=gB2bpXNmIEc"
+  },
+  "summarize-city-performance-by-state": {
+    "original_software": "Microsoft Excel",
+    "open_source_software": "LibreOffice Calc",
+    "source_url": "https://www.youtube.com/watch?v=ohJWeqxMFwc"
+  },
+  "build-an-executive-sales-dashboard": {
+    "original_software": "Power BI Desktop",
+    "open_source_software": "Apache Superset",
+    "source_url": "https://www.youtube.com/watch?v=sUZal8IMw5M"
+  },
+  "set-up-a-sales-workspace-and-log-activities": {
+    "original_software": "Salesforce",
+    "open_source_software": "SuiteCRM",
+    "source_url": "https://www.youtube.com/watch?v=jZoefiP1sTA"
+  },
+  "personalize-a-form-letter-for-climate-volunteers": {
+    "original_software": "LibreOffice Writer",
+    "open_source_software": "LibreOffice Writer",
+    "source_url": "https://www.youtube.com/watch?v=BznllVjDqqA"
+  },
+  "draft-and-publish-a-residential-floor-plan": {
+    "original_software": "LibreCAD",
+    "open_source_software": "LibreCAD",
+    "source_url": "https://www.youtube.com/watch?v=fiUKmQ_xUow"
+  },
+  "create-an-administrative-map-of-mamuju": {
+    "original_software": "QGIS",
+    "open_source_software": "QGIS",
+    "source_url": "https://www.youtube.com/watch?v=6OWtOBiO9MU"
+  },
+  "manage-the-spring-campaign-launch": {
+    "original_software": "Asana",
+    "open_source_software": "OpenProject",
+    "source_url": "https://www.youtube.com/watch?v=FYcLgGU4xRA"
+  },
+  "edit-and-export-a-promotional-video": {
+    "original_software": "Kdenlive",
+    "open_source_software": "Kdenlive",
+    "source_url": "https://www.youtube.com/watch?v=zYD0b8LpiQA"
   }
 }

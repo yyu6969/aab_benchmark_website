@@ -192,6 +192,9 @@ def check():
     for task in tasks:
         path = (OUTPUT / "tasks" / task["slug"] / "index.html").resolve()
         page = pages[path]
+        video = task.get("tutorial") or task["recording"]
+        assert re.fullmatch(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}", video["source_url"])
+        assert page.links.count(video["source_url"]) == 1, f"Missing or repeated original video link in {path}"
         expected = [[f"{r['number']:02d}", compact(plain_text(r["criterion"])), compact(plain_text(r["source"]))] for r in task["rubrics"]]
         boxes = []
         for r in task["rubrics"]:

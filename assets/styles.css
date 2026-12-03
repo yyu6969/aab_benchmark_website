@@ -240,9 +240,14 @@ code{font-family:var(--mono);font-size:.85em;border:1px solid var(--border);padd
 .tutorial dl { display: grid; gap: .85rem; margin: 1.25rem 0; }
 .tutorial dt { color: var(--muted); font-size: .8125rem; }
 .tutorial dd { font: 500 1rem/1.5 var(--sans); }
+.recording-facts { display: grid; gap: .4rem; margin: 1.5rem 0; }
+.recording-facts > div { display: grid; grid-template-columns: 12em minmax(0, 1fr); align-items: baseline; }
+.recording-facts dt { color: var(--muted); font-size: .8125rem; }
+.recording-facts dd { margin: 0; font: 500 1rem/1.5 var(--sans); }
+.recording-facts a, .tutorial dd a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 760px) {
   .tutorial { grid-template-columns: minmax(0, 1fr); }
-  .tutorial dl { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
+  .recording-facts > div { grid-template-columns: minmax(0, 9rem) minmax(0, 1fr); }
 }
 @media print {
   .tutorial { display: block; }
