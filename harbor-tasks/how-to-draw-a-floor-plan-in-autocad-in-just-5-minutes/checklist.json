@@ -28,7 +28,7 @@
     },
     {
       "criterion": "The floor plan contains a vertical divider through the midpoint of the inner frame, creating equal left and right sections.",
-      "description": "Full credit is awarded when a vertical divider extends across the interior between the top and bottom inner boundaries at the inner frame's midpoint and creates equal left and right sections. Accept equivalent CAD geometry without prescribing an entity type or construction method. Partial credit is awarded for a recognizable vertical division that is off-center, produces unequal sections or has endpoint gaps or overshoots. No credit is awarded when no meaningful vertical division is present, including when only a horizontal divider exists. Score observable geometry; blocker reporting alone does not satisfy the outcome, and unavailable execution history must not affect credit.",
+      "description": "Full credit is awarded when a vertical divider extends across the interior between the top and bottom inner boundaries at the inner frame's midpoint and creates equal left and right sections. Accept equivalent CAD geometry without prescribing an entity type or construction method. Partial credit is awarded for a recognizable vertical division that is off-center, produces unequal sections or has endpoint gaps or overshoots. No credit is awarded when no meaningful vertical division is present, including when only a horizontal divider exists. Score observable geometry; blocker reporting alone does not satisfy the outcome, and unavailable execution history must not affect credit. Assess this partition by its overall alignment and extent. The intended passage can interrupt the wall. Score whether the passage is clear under the room-connectivity criterion.",
       "id": "outcome_f123d18d5278575917d3",
       "source": "instruction.md",
       "demonstration_clips": [
@@ -41,7 +41,7 @@
     },
     {
       "criterion": "The floor plan contains a horizontal partition across the lower-left interior, separating the upper bedroom from the lower bathroom.",
-      "description": "Full credit is awarded when a horizontal partition spans the lower-left interior overall between the left inner boundary and the central divider and establishes the upper-bedroom/lower-bathroom separation. Accept equivalent CAD geometry and openings that preserve the recognizable room separation. Do not impose an exact vertical coordinate within the lower section. Partial credit is awarded for a recognizable partition with orientation defects, unintended connection gaps, overshoots, incomplete extent or missing or misaligned reference geometry. No credit is awarded when no meaningful lower-left partition exists or the partition is entirely elsewhere. Assess the 0.30-unit downward wall thickness separately. Score observable geometry without requiring runtime-blocker evidence or reporting.",
+      "description": "Full credit is awarded when a horizontal partition spans the lower-left interior overall between the left inner boundary and the central divider and establishes the upper-bedroom/lower-bathroom separation. Accept equivalent CAD geometry and openings that preserve the recognizable room separation. Do not impose an exact vertical coordinate within the lower section. Partial credit is awarded for a recognizable partition with orientation defects, unintended connection gaps, overshoots, incomplete extent or missing or misaligned reference geometry. No credit is awarded when no meaningful lower-left partition exists or the partition is entirely elsewhere. Assess the 0.30-unit downward wall thickness separately. Score observable geometry without requiring runtime-blocker evidence or reporting. Assess this partition by its overall alignment and extent. The intended passage can interrupt the wall. Score whether the passage is clear under the room-connectivity criterion.",
       "id": "outcome_0375f9f95947b3e2f72b",
       "source": "instruction.md",
       "demonstration_clips": [
@@ -53,8 +53,8 @@
       ]
     },
     {
-      "criterion": "The floor plan contains a horizontal partition across the right interior section separating the upper living room from the lower kitchen, while allowing the assigned passage opening.",
-      "description": "Full credit is awarded when horizontal partition geometry spans the right interior overall between the central divider and the right inner boundary and establishes the upper-living-room/lower-kitchen separation. Allow the passage opening and equivalent segmented CAD geometry; do not require an uninterrupted line, exact partition elevation or exact opening width. Partial credit is awarded for a recognizable partition with unintended gaps, overshoots, incomplete extent or deviations from horizontal. No credit is awarded when no meaningful right-side horizontal partition exists or the geometry is entirely elsewhere. Do not treat the passage opening as missing partition geometry. Assess the 0.30-unit downward thickness and vertical passage-wall segment as separate outcomes. Score observable geometry without requiring runtime-blocker evidence or reporting.",
+      "criterion": "A horizontal partition across the right interior separates the upper living room from the lower kitchen.",
+      "description": "Full credit is awarded when horizontal partition geometry spans the right interior overall between the central divider and the right inner boundary and establishes the upper-living-room/lower-kitchen separation. Allow the passage opening and equivalent segmented CAD geometry; do not require an uninterrupted line, exact partition elevation or exact opening width. Partial credit is awarded for a recognizable partition with unintended gaps, overshoots, incomplete extent or deviations from horizontal. No credit is awarded when no meaningful right-side horizontal partition exists or the geometry is entirely elsewhere. Do not treat the passage opening as missing partition geometry. Assess the 0.30-unit downward thickness and vertical passage-wall segment as separate outcomes. Score observable geometry without requiring runtime-blocker evidence or reporting. Assess this partition by its overall alignment and extent. The intended passage can interrupt the wall. Score whether the passage is clear under the room-connectivity criterion.",
       "id": "outcome_3fe5429d662feda6c3c1",
       "source": "instruction.md",
       "demonstration_clips": [
@@ -193,7 +193,7 @@
     },
     {
       "criterion": "The floor plan contains a vertical wall segment at the passage opening between SALA and COZINHA.",
-      "description": "Full credit is awarded if a vertical wall segment is present at the passage opening between the upper-right living room and lower-right kitchen. The brief does not prescribe an exact opening coordinate, segment length, or pair of endpoints. Partial credit is awarded if the segment is recognizably at that opening but has minor attachment gaps, overshoots, or a slight deviation from vertical. No credit is awarded if the segment is absent, horizontal, or located away from the passage between those rooms. Record any environment blocker in the scoring justification; reporting a blocker does not substitute for the required geometry.",
+      "description": "Full credit is awarded if a vertical wall segment is present at the passage opening between the upper-right living room and lower-right kitchen. The brief does not prescribe an exact opening coordinate, segment length, or pair of endpoints. Partial credit is awarded if the segment is recognizably at that opening but has minor attachment gaps, overshoots, or a slight deviation from vertical. No credit is awarded if the segment is absent, horizontal, or located away from the passage between those rooms. Record any environment blocker in the scoring justification; reporting a blocker does not substitute for the required geometry. Assess the vertical segment here and the clear route through all three openings under the room-connectivity criterion.",
       "id": "outcome_dfdc7179a1e99af5cb8f",
       "source": "instruction.md",
       "demonstration_clips": [
@@ -201,6 +201,19 @@
           "segment_id": 55,
           "start_sec": 281.5,
           "end_sec": 282.25
+        }
+      ]
+    },
+    {
+      "id": "outcome_82c52ce29b14d413c0e9",
+      "criterion": "The plan has a clear interior passage through each of the three shared partitions: W.C–QUARTO, QUARTO–SALA, and SALA–COZINHA.",
+      "description": "Full credit requires a direct, unobstructed opening through the full wall thickness for each named pair, so the three passages form a continuous interior route. The rooms must remain distinguishable on opposite sides of each opening. Accept any opening position or width that provides the connection. A line still spanning the passage on either wall face closes that connection. Award partial credit when one or two of the three passages are present and no credit when none is present.",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 60,
+          "start_sec": 348.0,
+          "end_sec": 350.5
         }
       ]
     },

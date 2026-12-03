@@ -99,14 +99,9 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "- Place a horizontal partition across the right section to separate the upper living room and lower kitchen, also with a wall thickness of 0.30 units offset downward, and establish a vertical wall segment at the passage opening connecting the two rooms.",
+          "highlight": "Separate the upper living room from the lower kitchen with a horizontal partition 0.30 units thick, offset downward.",
           "references": [
-            "- Place a horizontal partition across the right section to separate the upper living room and lower kitchen, also with a wall thickness of 0.30 units offset downward, and establish a vertical wall segment at the passage opening connecting the two rooms.",
-            "Place a horizontal partition across the right section to separate the upper living room and lower kitchen",
-            "Place a horizontal partition across the right section to separate the upper living room and lower kitchen, also with a wall thickness of 0.30 units offset downward, and establish a vertical wall segment at the passage opening connecting the two rooms.",
-            "Divide the interior space down the center with a vertical divider through the midpoint of the inner frame to create two equal left and right sections.",
-            "and establish a vertical wall segment at the passage opening connecting the two rooms.",
-            "Place a horizontal partition across the right section to separate the upper living room and lower kitchen, also with a wall thickness of 0.30 units offset downward"
+            "Separate the upper living room from the lower kitchen with a horizontal partition 0.30 units thick, offset downward."
           ]
         }
       ],
@@ -146,9 +141,9 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "- Place a horizontal partition across the right section to separate the upper living room and lower kitchen, also with a wall thickness of 0.30 units offset downward, and establish a vertical wall segment at the passage opening connecting the two rooms.",
+          "highlight": "Separate the upper living room from the lower kitchen with a horizontal partition 0.30 units thick, offset downward.",
           "references": [
-            "- Place a horizontal partition across the right section to separate the upper living room and lower kitchen, also with a wall thickness of 0.30 units offset downward, and establish a vertical wall segment at the passage opening connecting the two rooms."
+            "Separate the upper living room from the lower kitchen with a horizontal partition 0.30 units thick, offset downward."
           ]
         }
       ],
@@ -342,14 +337,9 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "- Place a horizontal partition across the right section to separate the upper living room and lower kitchen, also with a wall thickness of 0.30 units offset downward, and establish a vertical wall segment at the passage opening connecting the two rooms.",
+          "highlight": "Include a vertical wall segment at the SALA–COZINHA passage.",
           "references": [
-            "- Place a horizontal partition across the right section to separate the upper living room and lower kitchen, also with a wall thickness of 0.30 units offset downward, and establish a vertical wall segment at the passage opening connecting the two rooms.",
-            "establish a vertical wall segment at the passage opening connecting the two rooms.",
-            "Place a horizontal partition across the right section to separate the upper living room and lower kitchen, also with a wall thickness of 0.30 units offset downward, and establish a vertical wall segment at the passage opening connecting the two rooms.",
-            "- Upper-Right: `SALA`\n- Lower-Left: `W.C`\n- Lower-Right: `COZINHA`",
-            "establish a vertical wall segment",
-            "at the passage opening connecting the two rooms."
+            "Include a vertical wall segment at the SALA–COZINHA passage."
           ]
         }
       ],
@@ -399,11 +389,123 @@
         }
       ],
       "clips": []
+    },
+    "outcome_82c52ce29b14d413c0e9": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Leave passage openings between W.C and QUARTO, between QUARTO and SALA, and between SALA and COZINHA so that all four rooms are reachable from one another.",
+          "references": [
+            "Leave passage openings between W.C and QUARTO, between QUARTO and SALA, and between SALA and COZINHA so that all four rooms are reachable from one another."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 60,
+          "start_sec": 348.0,
+          "end_sec": 350.5,
+          "label": "5:48–5:50.5",
+          "file": "assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-60.webm",
+          "observation": "The centered final view shows openings through the W.C–QUARTO, QUARTO–SALA, and SALA–COZINHA partitions."
+        }
+      ]
     }
   },
   "review": {
     "report_sha256": "d9b818eda36f1d8378f559992db71ef012c7b694a8561335295e0d302e1f2e4c",
     "checklist_sha256": "920c5af4db6373a6d98c9ccb581e22c31f95a851578da6b73a12b52e2623339f",
-    "published_checklist_sha256": "920c5af4db6373a6d98c9ccb581e22c31f95a851578da6b73a12b52e2623339f"
-  }
+    "published_checklist_sha256": "5214f48fc270e6018a7bf5302014c033fa43cf5637586098e35b1ed162800b1a",
+    "manual_revision": "Added the three room connections from the final demonstration and aligned the partition and passage criteria."
+  },
+  "requirements_coverage": [
+    {
+      "id": "requirement_01",
+      "requirement": "Save the completed floor plan layout in /home/ga/Documents/LibreCAD/four_room_floor_plan/Drawing1.dxf.",
+      "artifacts": [
+        "Drawing1.dxf"
+      ],
+      "rubric_ids": [
+        "outcome_191bc93980c7edf6fd44"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "Construct an exterior double-wall boundary with an outer dimension of 15 units and an inward wall thickness of 0.30 units, ensuring clean corner intersections.",
+      "artifacts": [
+        "Drawing1.dxf"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8",
+        "outcome_97884da3da28b028da7e",
+        "outcome_4b5778c19a6daae9b844"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "Divide the interior space down the center with a vertical divider through the midpoint of the inner frame to create two equal left and right sections.",
+      "artifacts": [
+        "Drawing1.dxf"
+      ],
+      "rubric_ids": [
+        "outcome_f123d18d5278575917d3"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "Place a horizontal partition across the lower section of the left side to separate the upper bedroom and lower bathroom, with a wall thickness of 0.30 units offset downward.",
+      "artifacts": [
+        "Drawing1.dxf"
+      ],
+      "rubric_ids": [
+        "outcome_0375f9f95947b3e2f72b",
+        "outcome_d7f6e5cc62a5f1d5ea2f"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "Separate the upper living room from the lower kitchen with a horizontal partition 0.30 units thick, offset downward. Include a vertical wall segment at the SALA–COZINHA passage.",
+      "artifacts": [
+        "Drawing1.dxf"
+      ],
+      "rubric_ids": [
+        "outcome_3fe5429d662feda6c3c1",
+        "outcome_beb2000ef2b66209fa0a",
+        "outcome_dfdc7179a1e99af5cb8f"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "Leave passage openings between W.C and QUARTO, between QUARTO and SALA, and between SALA and COZINHA so that all four rooms are reachable from one another.",
+      "artifacts": [
+        "Drawing1.dxf"
+      ],
+      "rubric_ids": [
+        "outcome_82c52ce29b14d413c0e9"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "Label each of the four compartments with uppercase text sized to a height of 0.5 units placed inside its respective space: Upper-Left as 'QUARTO', Upper-Right as 'SALA', Lower-Left as 'W.C', and Lower-Right as 'COZINHA'.",
+      "artifacts": [
+        "Drawing1.dxf"
+      ],
+      "rubric_ids": [
+        "outcome_a2ecfb7eaa1695ada96e",
+        "outcome_084d272ce2f7a0191091",
+        "outcome_1dce2605e0c935aad415",
+        "outcome_2c702b3cdd9046f9ff3c"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "Ensure the entire floor plan layout—including all exterior walls, partitions, and text labels—is centered and fully visible within the workspace view.",
+      "artifacts": [
+        "Drawing1.dxf"
+      ],
+      "rubric_ids": [
+        "outcome_a4a65c38d61ff689062b"
+      ]
+    }
+  ]
 }

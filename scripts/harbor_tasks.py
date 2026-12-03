@@ -54,4 +54,6 @@ def load_harbor_tasks(root, existing):
                       "rubrics": rubrics, "materials": list(evidence["materials"].values()),
                       "recording": {"filename": evidence["recording"], "duration_seconds": evidence["duration_seconds"]}, "markdown": "\n\n".join(markdown) + "\n",
                       "checklist_path": f"data/{slug}/checklist.json"})
+        if "requirements_coverage" in evidence:
+            tasks[-1]["requirements_coverage"] = evidence["requirements_coverage"]
     return tasks

@@ -875,7 +875,8 @@ You are an architectural drafter preparing a four-room residential floor plan in
 Construct an exterior double-wall boundary with an outer dimension of 15 units and an inward wall thickness of 0.30 units, ensuring clean corner intersections. Partition the interior layout as follows:
 - Divide the interior space down the center with a vertical divider through the midpoint of the inner frame to create two equal left and right sections.
 - Place a horizontal partition across the lower section of the left side to separate the upper bedroom and lower bathroom, with a wall thickness of 0.30 units offset downward.
-- Place a horizontal partition across the right section to separate the upper living room and lower kitchen, also with a wall thickness of 0.30 units offset downward, and establish a vertical wall segment at the passage opening connecting the two rooms.
+- Separate the upper living room from the lower kitchen with a horizontal partition 0.30 units thick, offset downward.
+- Leave passage openings between W.C and QUARTO, between QUARTO and SALA, and between SALA and COZINHA so that all four rooms are reachable from one another. Include a vertical wall segment at the SALA–COZINHA passage.
 
 Label each of the four compartments with uppercase text sized to a height of 0.5 units placed inside its respective space:
 - Upper-Left: `QUARTO`
@@ -905,7 +906,7 @@ instruction.md
 
 ### 3. The floor plan contains a vertical divider through the midpoint of the inner frame, creating equal left and right sections.
 
-Full credit is awarded when a vertical divider extends across the interior between the top and bottom inner boundaries at the inner frame's midpoint and creates equal left and right sections. Accept equivalent CAD geometry without prescribing an entity type or construction method. Partial credit is awarded for a recognizable vertical division that is off-center, produces unequal sections or has endpoint gaps or overshoots. No credit is awarded when no meaningful vertical division is present, including when only a horizontal divider exists. Score observable geometry; blocker reporting alone does not satisfy the outcome, and unavailable execution history must not affect credit.
+Full credit is awarded when a vertical divider extends across the interior between the top and bottom inner boundaries at the inner frame's midpoint and creates equal left and right sections. Accept equivalent CAD geometry without prescribing an entity type or construction method. Partial credit is awarded for a recognizable vertical division that is off-center, produces unequal sections or has endpoint gaps or overshoots. No credit is awarded when no meaningful vertical division is present, including when only a horizontal divider exists. Score observable geometry; blocker reporting alone does not satisfy the outcome, and unavailable execution history must not affect credit. Assess this partition by its overall alignment and extent. The intended passage can interrupt the wall. Score whether the passage is clear under the room-connectivity criterion.
 
 instruction.md
 
@@ -913,15 +914,15 @@ instruction.md
 
 ### 4. The floor plan contains a horizontal partition across the lower-left interior, separating the upper bedroom from the lower bathroom.
 
-Full credit is awarded when a horizontal partition spans the lower-left interior overall between the left inner boundary and the central divider and establishes the upper-bedroom/lower-bathroom separation. Accept equivalent CAD geometry and openings that preserve the recognizable room separation. Do not impose an exact vertical coordinate within the lower section. Partial credit is awarded for a recognizable partition with orientation defects, unintended connection gaps, overshoots, incomplete extent or missing or misaligned reference geometry. No credit is awarded when no meaningful lower-left partition exists or the partition is entirely elsewhere. Assess the 0.30-unit downward wall thickness separately. Score observable geometry without requiring runtime-blocker evidence or reporting.
+Full credit is awarded when a horizontal partition spans the lower-left interior overall between the left inner boundary and the central divider and establishes the upper-bedroom/lower-bathroom separation. Accept equivalent CAD geometry and openings that preserve the recognizable room separation. Do not impose an exact vertical coordinate within the lower section. Partial credit is awarded for a recognizable partition with orientation defects, unintended connection gaps, overshoots, incomplete extent or missing or misaligned reference geometry. No credit is awarded when no meaningful lower-left partition exists or the partition is entirely elsewhere. Assess the 0.30-unit downward wall thickness separately. Score observable geometry without requiring runtime-blocker evidence or reporting. Assess this partition by its overall alignment and extent. The intended passage can interrupt the wall. Score whether the passage is clear under the room-connectivity criterion.
 
 instruction.md
 
 [1:44.25–1:45.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-19.webm?context=2)
 
-### 5. The floor plan contains a horizontal partition across the right interior section separating the upper living room from the lower kitchen, while allowing the assigned passage opening.
+### 5. A horizontal partition across the right interior separates the upper living room from the lower kitchen.
 
-Full credit is awarded when horizontal partition geometry spans the right interior overall between the central divider and the right inner boundary and establishes the upper-living-room/lower-kitchen separation. Allow the passage opening and equivalent segmented CAD geometry; do not require an uninterrupted line, exact partition elevation or exact opening width. Partial credit is awarded for a recognizable partition with unintended gaps, overshoots, incomplete extent or deviations from horizontal. No credit is awarded when no meaningful right-side horizontal partition exists or the geometry is entirely elsewhere. Do not treat the passage opening as missing partition geometry. Assess the 0.30-unit downward thickness and vertical passage-wall segment as separate outcomes. Score observable geometry without requiring runtime-blocker evidence or reporting.
+Full credit is awarded when horizontal partition geometry spans the right interior overall between the central divider and the right inner boundary and establishes the upper-living-room/lower-kitchen separation. Allow the passage opening and equivalent segmented CAD geometry; do not require an uninterrupted line, exact partition elevation or exact opening width. Partial credit is awarded for a recognizable partition with unintended gaps, overshoots, incomplete extent or deviations from horizontal. No credit is awarded when no meaningful right-side horizontal partition exists or the geometry is entirely elsewhere. Do not treat the passage opening as missing partition geometry. Assess the 0.30-unit downward thickness and vertical passage-wall segment as separate outcomes. Score observable geometry without requiring runtime-blocker evidence or reporting. Assess this partition by its overall alignment and extent. The intended passage can interrupt the wall. Score whether the passage is clear under the room-connectivity criterion.
 
 instruction.md
 
@@ -999,13 +1000,21 @@ instruction.md
 
 ### 13. The floor plan contains a vertical wall segment at the passage opening between SALA and COZINHA.
 
-Full credit is awarded if a vertical wall segment is present at the passage opening between the upper-right living room and lower-right kitchen. The brief does not prescribe an exact opening coordinate, segment length, or pair of endpoints. Partial credit is awarded if the segment is recognizably at that opening but has minor attachment gaps, overshoots, or a slight deviation from vertical. No credit is awarded if the segment is absent, horizontal, or located away from the passage between those rooms. Record any environment blocker in the scoring justification; reporting a blocker does not substitute for the required geometry.
+Full credit is awarded if a vertical wall segment is present at the passage opening between the upper-right living room and lower-right kitchen. The brief does not prescribe an exact opening coordinate, segment length, or pair of endpoints. Partial credit is awarded if the segment is recognizably at that opening but has minor attachment gaps, overshoots, or a slight deviation from vertical. No credit is awarded if the segment is absent, horizontal, or located away from the passage between those rooms. Record any environment blocker in the scoring justification; reporting a blocker does not substitute for the required geometry. Assess the vertical segment here and the clear route through all three openings under the room-connectivity criterion.
 
 instruction.md
 
 [4:41.5–4:42.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-55.webm?context=2)
 
-### 14. Active workspace viewport displays the complete floor plan layout centered and fully visible without clipping
+### 14. The plan has a clear interior passage through each of the three shared partitions: W.C–QUARTO, QUARTO–SALA, and SALA–COZINHA.
+
+Full credit requires a direct, unobstructed opening through the full wall thickness for each named pair, so the three passages form a continuous interior route. The rooms must remain distinguishable on opposite sides of each opening. Accept any opening position or width that provides the connection. A line still spanning the passage on either wall face closes that connection. Award partial credit when one or two of the three passages are present and no credit when none is present.
+
+instruction.md
+
+[5:48–5:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-60.webm?context=2)
+
+### 15. Active workspace viewport displays the complete floor plan layout centered and fully visible without clipping
 
 Evaluate whether the active CAD workspace viewport is adjusted so that the complete floor plan layout—including exterior double walls, interior partitions, and room labels (QUARTO, SALA, W.C, and COZINHA)—is centered horizontally and vertically and fully visible without clipping. Full credit is awarded if the layout is positioned centrally in the workspace viewport with balanced margins and all present elements are fully visible without boundary clipping. Partial credit is awarded if the layout is fully visible but noticeably offset or skewed toward one edge or quadrant of the viewport, or if the layout is centered but minor clipping occurs at the outer boundaries or text labels. No credit is awarded if the layout is positioned off-screen, substantially clipped, or remains unadjusted at the initial blank viewport state. If any structural geometry or labels were omitted or incomplete due to upstream drafting failures, evaluate view centering and visibility relative to the drafted elements actually present on the canvas, and record the missing upstream elements in reality_notes or the scoring justification rather than penalizing this node. If an uncontrollable environment blocker (such as an application crash, frozen window, or unresponsive interface) prevents adjusting the viewport, award no credit and record the blocker in reality_notes or the scoring justification, as blocker reporting is not an accepted substitute for the final viewport state.
 
@@ -1013,7 +1022,7 @@ instruction.md
 
 [5:48–5:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-draw-a-floor-plan-in-autocad-in-just-5-minutes/segment-60.webm?context=2)
 
-### 15. The completed floor plan is saved as an editable DXF file at `/home/ga/Documents/LibreCAD/four_room_floor_plan/Drawing1.dxf`.
+### 16. The completed floor plan is saved as an editable DXF file at `/home/ga/Documents/LibreCAD/four_room_floor_plan/Drawing1.dxf`.
 
 Full credit is awarded if an editable DXF at the exact required destination persistently contains the final drafted state. Partial credit is awarded if the final state is saved as an editable DXF under an incorrect filename or directory, or if the required file contains an earlier drafted state that omits subsequent changes. No credit is awarded if the work exists only in the active session, only the unchanged blank starter remains saved, or no readable editable DXF is produced. Assess geometry, labels, and workspace composition under their existing outcomes rather than deducting for those defects again here.
 
