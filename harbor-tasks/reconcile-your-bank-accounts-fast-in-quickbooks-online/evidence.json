@@ -101,5 +101,81 @@
     "report_sha256": "4d01b0e0b8c4b6fe862f465085da8d255a5f26150b97365794445a6c1335dcd4",
     "checklist_sha256": "ef89856a1aa3f2cfb263f8bb0c5225ae2be3ce00f0da6d43b767e0044072f770",
     "published_checklist_sha256": "ef89856a1aa3f2cfb263f8bb0c5225ae2be3ce00f0da6d43b767e0044072f770"
-  }
+  },
+  "requirements_coverage": [
+    {
+      "id": "requirement_01",
+      "requirement": "The updated accounting book must be saved at /home/ga/Documents/Bank_Reconciliation/Sample Company.gnucash.",
+      "artifacts": [
+        "Sample Company GnuCash book"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8",
+        "outcome_7ab45f3b81373f1d39e5",
+        "outcome_b8ac6ff3fd2f7f7f6ac1"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "Record the opening balance for the First Citizens Bank account as of June 1, 2024, under Journal Entry 1 with the description \"Opening Balance\".",
+      "artifacts": [
+        "Opening balance journal entry"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8",
+        "outcome_7ab45f3b81373f1d39e5"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "The opening balance entry must debit First Citizens Bank for $1,007,800.00 and credit Opening Balance Equity for $1,007,800.00.",
+      "artifacts": [
+        "Opening balance journal entry"
+      ],
+      "rubric_ids": [
+        "outcome_7ab45f3b81373f1d39e5"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "Reconcile the First Citizens Bank account for the statement period ending June 30, 2024, starting from a beginning balance of $0.00 against the statement ending balance of $591,800.00.",
+      "artifacts": [
+        "First Citizens Bank reconciliation"
+      ],
+      "rubric_ids": [
+        "outcome_97884da3da28b028da7e"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "Clear the June 1 opening balance and all account transactions through June 30, 2024.",
+      "artifacts": [
+        "First Citizens Bank reconciliation",
+        "Opening balance journal entry"
+      ],
+      "rubric_ids": [
+        "outcome_97884da3da28b028da7e"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "Ensure the cleared balance matches the statement ending balance of $591,800.00 with no discrepancy.",
+      "artifacts": [
+        "First Citizens Bank reconciliation"
+      ],
+      "rubric_ids": [
+        "outcome_97884da3da28b028da7e"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "Complete the reconciliation for the First Citizens Bank account.",
+      "artifacts": [
+        "First Citizens Bank reconciliation"
+      ],
+      "rubric_ids": [
+        "outcome_97884da3da28b028da7e"
+      ]
+    }
+  ]
 }

@@ -237,7 +237,8 @@ def check():
         assert set(page.scores) == ({"instruction-only"} if "instruction_run" in task else set())
         assert ("#agent-run" in page.links) == ("instruction_run" in task)
         if "instruction_run" in task:
-            assert ordered.index("agent-run") == ordered.index("support-materials") + 1
+            previous = "support-materials" if "support-materials" in ordered else "rubrics"
+            assert ordered.index("agent-run") == ordered.index(previous) + 1
             run = task["instruction_run"]
             if review := run.get("reverification"):
                 folder = Path("assets/agent-runs") / task["slug"] / run["trial"]

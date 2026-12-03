@@ -1,0 +1,391 @@
+{
+  "items": [
+    {
+      "criterion": "The new floor-plan study drawing uses feet as its main drawing unit.",
+      "description": "Full credit if the study's effective main drawing unit is Foot, including a correct default or inherited setting, regardless of which document is active. Partial credit if accessible document-specific settings show Foot selected but not yet applied. Otherwise, no credit for an incorrect effective unit. Do not distinguish identical document states using unavailable preference-edit history. Changes only to application defaults or video.dxf do not satisfy this outcome unless the study itself effectively uses feet.",
+      "id": "outcome_8cb43c90cb2c4e5e86f8",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 15,
+          "start_sec": 81.0,
+          "end_sec": 82.25
+        },
+        {
+          "segment_id": 27,
+          "start_sec": 99.5,
+          "end_sec": 100.5
+        }
+      ]
+    },
+    {
+      "criterion": "The new floor-plan study's dimension unit scale factor is 1.",
+      "description": "Full credit if the study's dimension unit scale factor, represented by Length Factor or an equivalent unit multiplier, is 1. Partial credit if 1 is entered but remains unapplied. No credit if the applied unit scale factor is incorrect or unconfigured. General Scale and text height are not scored here.",
+      "id": "outcome_7ab45f3b81373f1d39e5",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 27,
+          "start_sec": 99.5,
+          "end_sec": 100.5
+        }
+      ]
+    },
+    {
+      "criterion": "The new floor-plan study's dimension text height is configured to 2.",
+      "description": "Full credit if the study's effective dimension text height is 2. Partial credit for observable incomplete satisfaction, such as a document-specific settings dialog showing an unapplied height of 2, or only some study dimensions configured with the requested height. No credit if no observable satisfaction of the height-2 requirement is present. Do not distinguish identical document states based on unavailable adjustment history. Earlier exploratory values do not reduce credit once the requested configuration is complete.",
+      "id": "outcome_b2e6be0d16a888b6ba8c",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 36,
+          "start_sec": 120.25,
+          "end_sec": 121.25
+        }
+      ]
+    },
+    {
+      "criterion": "The new floor-plan study contains a layer named 'dimetion' with its pen color configured to Blue.",
+      "description": "Full credit if the layer is named dimetion and its pen color is Blue, including standard CAD blue or color index 5. Partial credit if the intended annotation layer has a naming variation, an incorrect color, or an unapplied blue selection. No credit if no identifiable annotation layer exists. Annotation placement, text height, and unit scale are scored separately.",
+      "id": "outcome_28690fafa7f145a5f3f2",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 54,
+          "start_sec": 228.75,
+          "end_sec": 229.5
+        }
+      ]
+    },
+    {
+      "criterion": "Outer boundary rectangle linework spanning from corner coordinates (0, 0) to (28.45, 31.89) is present on layer '0'",
+      "description": "Full credit if a closed editable rectangle, polyline, or equivalent connected wall segments span the specified opposite corners on layer 0. Partial credit if the boundary has minor coordinate deviations, a missing perimeter segment, or an incorrect layer. No credit if the exterior boundary is absent or fundamentally incorrect.",
+      "id": "outcome_dbe63bc1681477a2fbbd",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 63,
+          "start_sec": 266.25,
+          "end_sec": 268.0
+        }
+      ]
+    },
+    {
+      "criterion": "Concentric interior wall rectangle spanning from (0.541667, 0.541667) to (27.908333, 31.348333) is drafted on layer '0'",
+      "description": "Full credit if a closed editable rectangle, polyline, or equivalent connected wall segments form the specified inner perimeter on layer 0. Partial credit if the perimeter has minor coordinate deviations, incomplete edges, or an incorrect layer. No credit if the inner perimeter is absent or fundamentally misplaced.",
+      "id": "outcome_10ab23a597b5cb14bca6",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 68,
+          "start_sec": 321.75,
+          "end_sec": 323.0
+        }
+      ]
+    },
+    {
+      "criterion": "The new floor-plan study contains a vertical partition wall on layer '0' offset 11.25 ft horizontally from the lower-left inner wall corner and 0.375 ft thick.",
+      "description": "Full credit if the partition has the specified offset and thickness on layer 0 and spans the interior vertically, whether represented by lines or an equivalent editable outline. Partial credit if it has a minor offset or thickness error, the wrong layer, or insufficient interior extent. No credit if absent, arbitrarily positioned, or fundamentally missized. Clean bottom termination is scored only under outcome_13f414d9d071afc7480b; an untrimmed intermediate rectangle is not required here.",
+      "id": "outcome_b61584ab9564e696da3a",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 74,
+          "start_sec": 405.0,
+          "end_sec": 415.0
+        }
+      ]
+    },
+    {
+      "criterion": "Both vertical edges of the new floor-plan study's vertical partition terminate cleanly against the bottom interior wall.",
+      "description": "Evaluate the resulting geometry in the study drawing, accepting equivalent editable wall edges and ordinary CAD numerical precision. Award full credit when both edges meet the bottom interior wall without meaningful gaps or protrusions. Award partial credit when only one edge meets cleanly, or when the edges approach the correct boundary but retain limited gaps or overshoots. Award no credit when the required wall edges are absent or their bottom termination is fundamentally incorrect. Do not require an active workspace, a particular editing command or evidence of an attempted operation.",
+      "id": "outcome_13f414d9d071afc7480b",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 84,
+          "start_sec": 470.0,
+          "end_sec": 475.0
+        }
+      ]
+    },
+    {
+      "criterion": "The new floor-plan study contains a horizontal partition on layer '0' offset 11.49 ft vertically from the inner partition corner, 12 ft long and 0.375 ft thick.",
+      "description": "Full credit if the horizontal partition has all specified dimensions and position on layer 0, using any equivalent editable geometry. Partial credit if the offset is correct but dimensions are inaccurate, the dimensions are correct but the offset is inaccurate, or the partition is on another layer. No credit if it is absent, incorrectly oriented, or fundamentally incorrect.",
+      "id": "outcome_e253792ed46091771d0f",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 90,
+          "start_sec": 554.5,
+          "end_sec": 563.5
+        }
+      ]
+    },
+    {
+      "criterion": "An aligned linear dimension measuring the top exterior wall, approximately 28.5 ft, is present on the dimetion layer in the new floor-plan study.",
+      "description": "Award full credit for an aligned linear dimension of the top exterior wall on dimetion. Accept the accurate 28.45 ft measurement implied by the specified exterior rectangle, reasonable rounding such as 28.5 ft, ordinary CAD numerical precision, and equivalent CAD dimension representations aligned with the wall. Allow a legible dimension-line offset from the wall; do not require an exact display string or unassigned placement coordinate. Award partial credit for an incorrect layer, a meaningful but limited alignment or endpoint error, or incomplete dimension geometry. Award no credit when no recognizable top exterior wall dimension is present. Assess the available drawing outcome without requiring runtime history or blocker-report fields.",
+      "id": "outcome_765fd3ac213c5d4a4d1c",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 105,
+          "start_sec": 714.0,
+          "end_sec": 728.5
+        }
+      ]
+    },
+    {
+      "criterion": "The new floor-plan study contains an aligned linear dimension measuring the right exterior wall on layer 'dimetion', approximately 31.87 ft, including the prescribed rectangle's exact 31.89 ft height.",
+      "description": "Full credit if a CAD dimension measures between the right exterior wall's endpoints, is aligned with that wall, and is assigned to dimetion. Accept 31.89 ft for the prescribed rectangle, approximately 31.87 ft with reasonable drafting precision, equivalent dimension representations, numeric formatting, and readable annotation offsets. Partial credit for an approximately correct right-wall dimension on another layer, or for an actual endpoint, measurement, or placement error that leaves the intended dimension identifiable. Do not reduce credit merely because the correct prescribed geometry measures 31.89 ft. No credit if no dimension measuring the right exterior wall is present. Judge the available drawing outcome; application failures or missing execution records do not independently determine credit.",
+      "id": "outcome_76af38258576f39e152e",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 105,
+          "start_sec": 714.0,
+          "end_sec": 728.5
+        }
+      ]
+    },
+    {
+      "criterion": "The new floor-plan study contains the 'Bathroom-sink-E' fixture on layer 'Contour'.",
+      "description": "Full credit if the study layout contains the recognizable complete Bathroom-sink-E library profile assigned to Contour, whether represented as a block or equivalent constituent geometry. Partial credit if it is on another layer, remains only outside the layout, or is an incomplete or alternative bathroom-sink profile. No credit if no bathroom-sink fixture is present. Do not require scale 1.0, rotation 0.0, an exact entity count, a staging operation, or Contour to remain active.",
+      "id": "outcome_112c71ccaef9c0da5347",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 126,
+          "start_sec": 766.25,
+          "end_sec": 766.5
+        }
+      ]
+    },
+    {
+      "criterion": "The 'Bathroom-toilet-E' fixture is positioned within the new floor-plan study's upper bathroom enclosure on layer 'Contour'.",
+      "description": "Full credit if the recognizable complete Bathroom-toilet-E library profile is within the upper bathroom enclosure with effective layer assignment to Contour. Accept suitable scales, rotations, and equivalent block or primitive representations without requiring exact coordinates, wall alignment, or entity counts. Partial credit if the requested profile is on another layer, overlaps enclosure walls, is in another room, or remains only in staging; also award partial credit for an identifiable incomplete or alternative toilet profile. No credit if no identifiable toilet fixture is present in the study. Retained staging copies do not independently reduce credit.",
+      "id": "outcome_69ae41a25b7b9d82cf42",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 133,
+          "start_sec": 772.5,
+          "end_sec": 782.5
+        }
+      ]
+    },
+    {
+      "criterion": "The new floor-plan study layout contains the 'Kitchen-fridge-V' refrigerator on layer 'Contour'.",
+      "description": "Full credit if the recognizable Kitchen-fridge-V profile populates the study layout on Contour, using any suitable scale, orientation, or equivalent editable representation. Partial credit if on another layer, left only in staging, or replaced by another refrigerator profile. No credit if absent. No particular room coordinates, position below the toilet, or viewport zoom is required.",
+      "id": "outcome_6d7f7331fa31e94756bb",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 137,
+          "start_sec": 788.0,
+          "end_sec": 788.75
+        }
+      ]
+    },
+    {
+      "criterion": "A square furniture component in the new floor-plan study has uniform scale factor 2 relative to its chosen source component and is assigned to layer 'Contour'.",
+      "description": "Full credit if square furniture geometry is uniformly doubled relative to its library source and effectively assigned to Contour, whether inserted at scale 2, scaled in place, or represented by equivalent editable constituent geometry. Partial credit for nonuniform resizing, an incorrect factor, or correct doubled geometry on another layer. No credit if the component is absent or remains at its source size. Do not require a particular furniture filename, execution history, or removal of an unscaled source copy; room placement and diagonal detail are scored separately.",
+      "id": "outcome_93aa1d5769b8ee73ca7d",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 156,
+          "start_sec": 853.25,
+          "end_sec": 853.5
+        },
+        {
+          "segment_id": 159,
+          "start_sec": 865.5,
+          "end_sec": 906.5
+        }
+      ]
+    },
+    {
+      "criterion": "The square furniture component is positioned within the upper-left room of the new floor-plan study.",
+      "description": "Full credit if the furniture component is fully within the upper-left room. Partial credit if it is in another room or partly intersects the room's walls. No credit if missing from the plan or left solely in staging. Evaluate size and outline-layer membership only under outcome_93aa1d5769b8ee73ca7d; an upstream size or layer error does not reduce placement credit again. Any placement method and retained staging copies are acceptable.",
+      "id": "outcome_63c0af2bd13a33e3b957",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 167,
+          "start_sec": 919.5,
+          "end_sec": 921.5
+        }
+      ]
+    },
+    {
+      "criterion": "The square furniture component in the new floor-plan study contains two corner-to-corner crossing diagonal lines on layer 'Contour'.",
+      "description": "Full credit if two lines on Contour join opposite corners of the furniture square and form an X. Partial credit if only one diagonal is present, endpoints miss the corners, or diagonal linework is on another layer. No credit if neither diagonal exists or the lines are unrelated to the component. Do not deduct again for the component's room location or size, which are separately scored.",
+      "id": "outcome_4d987a159f5b055ebc9b",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 175,
+          "start_sec": 941.0,
+          "end_sec": 941.5
+        }
+      ]
+    },
+    {
+      "criterion": "A complete kitchen-sink fixture is positioned within the lower kitchen area of the new floor-plan study on layer 'Contour'.",
+      "description": "Full credit if a complete kitchen-sink library profile is inside the lower kitchen area on Contour, allowing equivalent block or constituent geometry and suitable orientation. Partial credit if it is on another layer, slightly overlaps the enclosure walls, or is incomplete but recognizable. No credit if missing from the kitchen, left solely in staging, or corrupted beyond recognition. Do not require an exact primitive count or removal of staging copies.",
+      "id": "outcome_4740a5fc5acc1c291293",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 203,
+          "start_sec": 1020.5,
+          "end_sec": 1025.0
+        }
+      ]
+    },
+    {
+      "criterion": "The new floor-plan study contains the d4 door profile on layer 'Contour', seated at the bathroom entrance with the requested vertically mirrored swing oriented correctly.",
+      "description": "Full credit if a recognizable complete d4 profile, represented by a block or equivalent constituent geometry, is on Contour and aligned with the bathroom entrance, with the requested vertically mirrored swing oriented correctly for that opening. Do not impose reflection across a specifically vertical line: the instruction does not define the reflection axis. Partial credit if an identifiable bathroom-entry door is present but its alignment, swing, layer, or profile is incomplete or incorrect. No credit if the bathroom-entry door is absent or the linework is unrelated to that opening. Accept any method producing the required final state; staging and deletion of extra staging copies are not required.",
+      "id": "outcome_e0e762fa096391828a08",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 225,
+          "start_sec": 1130.25,
+          "end_sec": 1130.5
+        },
+        {
+          "segment_id": 233,
+          "start_sec": 1211.5,
+          "end_sec": 1237.25
+        }
+      ]
+    },
+    {
+      "criterion": "The new floor-plan study contains an entrance threshold rectangle on layer '0' spanning the opening between approximately (12.17, 23.55) and (12.48, 23.14).",
+      "description": "Full credit if a closed rectangle or equivalent four-sided linework spans the specified approximate opening on layer 0. Partial credit if it is slightly misaligned, incomplete, entirely on another layer, or only partly assigned to layer 0. No credit if absent or unrelated to the entrance opening. No specific tool, exact intermediate coordinates, or five-entity representation is required.",
+      "id": "outcome_d39fb93716df3009e779",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 235,
+          "start_sec": 1238.25,
+          "end_sec": 1247.25
+        },
+        {
+          "segment_id": 241,
+          "start_sec": 1291.25,
+          "end_sec": 1291.5
+        }
+      ]
+    },
+    {
+      "criterion": "All layers containing dimension annotations or fixture graphics in '/home/host/Desktop/video.dxf' are enabled for printing.",
+      "description": "Full credit if every populated dimension and fixture layer has printing or plotting enabled. In the supplied organization this includes Dimention, which contains both categories. Partial credit if only some relevant layers are enabled or an incorrect layer is configured while a relevant layer remains disabled. No credit if none of the relevant disabled layers is enabled. Accept equivalent layer organization and verification routes; an open print preview is not required.",
+      "id": "outcome_a8a1dd9089401e2f788f",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 262,
+          "start_sec": 1478.5,
+          "end_sec": 1478.75
+        }
+      ]
+    },
+    {
+      "criterion": "A valid preliminary PDF is exported to '/home/host/printme.pdf' at the requested preliminary stage, before final layer 0 styling.",
+      "description": "Full credit if the specified path contains a non-empty, readable PDF faithfully representing the actual preliminary presentation drawing. Assess the requested pre-styling stage only from evidence accessible to the verifier; identical preliminary and final PDFs alone do not establish a sequencing failure. Allow partial credit for a PDF delivered elsewhere, an unreadable or truncated export, or an export demonstrably stale relative to the preliminary drawing state. No credit if no preliminary PDF is produced. Score framing, angular-dimension construction, plotting configuration, and wall styling under their separate outcomes; deduct here only for delivery or export-fidelity failures.",
+      "id": "outcome_37c58a63a39de8f9e30f",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 269,
+          "start_sec": 1494.0,
+          "end_sec": 1496.5
+        },
+        {
+          "segment_id": 274,
+          "start_sec": 1503.25,
+          "end_sec": 1505.0
+        }
+      ]
+    },
+    {
+      "criterion": "Layer '0' in 'video.dxf' has a line width of 0.20 mm and Black/White color (ACI 7).",
+      "description": "Assess the achieved layer configuration in the accessible CAD workspace or drawing data. Full credit requires both 0.20 mm line width and Black/White color. Allow partial credit when only one requested attribute is correct, including correctly retaining the supplied Black/White color. No credit if neither requested attribute is correct. Do not require a particular editing method or evidence of attribute-edit history. Document any observed environment blocker without substituting effort or blocker reporting for the achieved configuration. Assess saving and PDF export separately.",
+      "id": "outcome_3bce5f1a40094fc0bf05",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 294,
+          "start_sec": 1551.75,
+          "end_sec": 1556.25
+        }
+      ]
+    },
+    {
+      "criterion": "A valid final presentation PDF is exported to '/home/host/print.pdf' and reflects the actual final drawing state.",
+      "description": "Full credit if the specified path contains a non-empty, readable PDF faithfully representing the actual final presentation drawing. Allow partial credit for delivery elsewhere, a corrupted or truncated export, or an export demonstrably missing updates present in the final drawing. No credit if no final PDF is produced. Assess synchronization using accessible drawing and PDF evidence. Score relocation, angular-dimension construction, plotting configuration, and layer 0 styling separately; deduct here for export loss or staleness rather than for the same underlying construction or configuration error.",
+      "id": "outcome_50c3750c0883e089ccdd",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 300,
+          "start_sec": 1569.5,
+          "end_sec": 1569.75
+        },
+        {
+          "segment_id": 306,
+          "start_sec": 1580.25,
+          "end_sec": 1580.75
+        }
+      ]
+    },
+    {
+      "criterion": "The entire starting floor plan assembly in 'video.dxf' is moved into the supplied upper bordered presentation sheet frame.",
+      "description": "Full credit if the complete assembly, including walls, toilet, doors and dimension annotations, is within the existing inner sheet frame and removed from its starting location. Accept any placement within that frame and equivalent layer organization. Partial credit for meaningful but incomplete relocation, including border clipping, omitted constituents, or starting-assembly geometry left behind through copying or moving only part of the assembly. No credit if no meaningful relocation occurs or the assembly is deleted. Do not require unassigned alignment, title-block clearance, general cleanup of unrelated entities, or removal of duplicate primitives inherited from the source.",
+      "id": "outcome_109219cb70d80e15004f",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 320,
+          "start_sec": 1623.0,
+          "end_sec": 1655.5
+        }
+      ]
+    },
+    {
+      "criterion": "A readable 90° angular dimension annotation identifies the angle between the vertical interior partition and the bottom boundary wall in video.dxf.",
+      "description": "Full credit if the annotation correctly communicates 90° between the requested wall elements. Accept equivalent angular notation and equivalent editable CAD constructions; do not require a particular entity encoding or unspecified formatting. Partial credit if an angular dimension identifies the correct walls but communicates an incorrect angle, or communicates 90° while referencing incorrect geometry. No credit if no angular dimension annotation is present. Assess the observable annotation outcome; blocker reporting is not a substitute for completion or an additional scoring requirement.",
+      "id": "outcome_c10071cea112bb627ab8",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 326,
+          "start_sec": 1665.5,
+          "end_sec": 1666.0
+        }
+      ]
+    },
+    {
+      "id": "outcome_269c092238385a7fb618",
+      "criterion": "The complete new floor-plan study is saved as an editable DXF at '/home/host/Desktop/blueprint.dxf'.",
+      "description": "Full credit if a valid editable DXF at the exact path preserves the completed study document and its changes. Partial credit if the study is saved under another filename or destination, or the target file omits changes present in the completed study. No credit if no usable study DXF is saved. Assess persistence and destination here; geometric and configuration correctness remain scored under their own outcomes.",
+      "source": "instruction.md",
+      "demonstration_clips": []
+    },
+    {
+      "id": "outcome_3231f24629f2a2de13fb",
+      "criterion": "The completed presentation drawing updates are saved in place as an editable DXF at '/home/host/Desktop/video.dxf'.",
+      "description": "Full credit if the exact original path contains a valid editable DXF preserving the completed presentation changes. Partial credit if updates are saved only to another path or the target file remains stale relative to completed workspace changes. No credit if no usable updated presentation DXF is saved. Assess persistence and destination here; the correctness of framing, annotations, printability, and styling is scored under their existing outcomes.",
+      "source": "instruction.md",
+      "demonstration_clips": []
+    }
+  ],
+  "rubric_type": "outcome",
+  "schema_version": "outcome_rubric_checklist",
+  "scoring": "outcome",
+  "scoring_policy": "outcome_rubrics",
+  "demonstration_video_sha256": "de1f7f3be7d1cbcadebca110c90d7f71873cedc0f4ecca7c271450338e37363f"
+}

@@ -1,0 +1,862 @@
+{
+  "recording": "LibreCAD Tutorial in Less Than 30 Minutes — Blueprint Floor Plan.mp4",
+  "duration_seconds": 1671.071,
+  "materials": {
+    "GPL-2.0.txt": "/home/host/LibreCAD_library/Blueprint/GPL-2.0.txt",
+    "UPSTREAM_LICENSE.txt": "/home/host/LibreCAD_library/Blueprint/UPSTREAM_LICENSE.txt",
+    "Bathroom-sink-E.dxf": "/home/host/LibreCAD_library/Blueprint/plan/architect/Bathroom-sink-E.dxf",
+    "Bathroom-toilet-E.dxf": "/home/host/LibreCAD_library/Blueprint/plan/architect/Bathroom-toilet-E.dxf",
+    "Kitchen-cooker-V.dxf": "/home/host/LibreCAD_library/Blueprint/plan/architect/Kitchen-cooker-V.dxf",
+    "Kitchen-fridge-V.dxf": "/home/host/LibreCAD_library/Blueprint/plan/architect/Kitchen-fridge-V.dxf",
+    "Kitchen-sink-E.dxf": "/home/host/LibreCAD_library/Blueprint/plan/architect/Kitchen-sink-E.dxf",
+    "Table-bed-E.dxf": "/home/host/LibreCAD_library/Blueprint/plan/architect/Table-bed-E.dxf",
+    "Table-bed-V.dxf": "/home/host/LibreCAD_library/Blueprint/plan/architect/Table-bed-V.dxf",
+    "d4.dxf": "/home/host/LibreCAD_library/Blueprint/plan/doors/d4.dxf",
+    "video_reference.png": "/home/host/Reference/video_reference.png",
+    "video.dxf": "/home/host/Desktop/video.dxf"
+  },
+  "criteria": {
+    "outcome_8cb43c90cb2c4e5e86f8": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In a fresh drawing workspace set to feet, construct a detailed floor plan organized across designated layers:",
+          "references": [
+            "In a fresh drawing workspace set to feet, construct a detailed floor plan organized across designated layers:"
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 15,
+          "start_sec": 81.0,
+          "end_sec": 82.25,
+          "label": "1:21–1:22.25",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-15.webm",
+          "observation": "The unnamed study's Drawing Preferences changes Main drawing unit from Millimeter to Foot."
+        },
+        {
+          "segment_id": 27,
+          "start_sec": 99.5,
+          "end_sec": 100.5,
+          "label": "1:39.5–1:40.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-27.webm",
+          "observation": "The same Drawing Preferences dialog closes after confirmation with OK."
+        }
+      ]
+    },
+    "outcome_7ab45f3b81373f1d39e5": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "annotations on layer `dimetion` (configured with a blue pen, dimension text height of 2, and unit scale factor of 1)",
+          "references": [
+            "annotations on layer `dimetion` (configured with a blue pen, dimension text height of 2, and unit scale factor of 1)"
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 27,
+          "start_sec": 99.5,
+          "end_sec": 100.5,
+          "label": "1:39.5–1:40.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-27.webm",
+          "observation": "The Dimensions tab shows Length Factor 1 before OK closes the dialog."
+        }
+      ]
+    },
+    "outcome_b2e6be0d16a888b6ba8c": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "annotations on layer `dimetion` (configured with a blue pen, dimension text height of 2, and unit scale factor of 1)",
+          "references": [
+            "annotations on layer `dimetion` (configured with a blue pen, dimension text height of 2, and unit scale factor of 1)"
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 36,
+          "start_sec": 120.25,
+          "end_sec": 121.25,
+          "label": "2:00.25–2:01.25",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-36.webm",
+          "observation": "Drawing Preferences shows Text Height 2, then closes after OK is clicked."
+        }
+      ]
+    },
+    "outcome_28690fafa7f145a5f3f2": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "annotations on layer `dimetion` (configured with a blue pen, dimension text height of 2, and unit scale factor of 1)",
+          "references": [
+            "annotations on layer `dimetion` (configured with a blue pen, dimension text height of 2, and unit scale factor of 1)"
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 54,
+          "start_sec": 228.75,
+          "end_sec": 229.5,
+          "label": "3:48.75–3:49.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-54.webm",
+          "observation": "Layer Settings identifies dimetion with Color Blue. After confirmation, its Layer List swatch becomes blue."
+        }
+      ]
+    },
+    "outcome_dbe63bc1681477a2fbbd": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Exterior Boundary:** An outer boundary rectangle from `(0, 0)` to `(28.45, 31.89)`.",
+          "references": [
+            "- **Exterior Boundary:** An outer boundary rectangle from `(0, 0)` to `(28.45, 31.89)`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 63,
+          "start_sec": 266.25,
+          "end_sec": 268.0,
+          "label": "4:26.25–4:28",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-63.webm",
+          "observation": "Submitting 28.45,31.89 completes the rectangle and resets the prompt to 'Specify first corner'. The history includes 0,0, and layer 0 is active."
+        }
+      ]
+    },
+    "outcome_10ab23a597b5cb14bca6": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Concentric Interior Wall:** An inner perimeter rectangle from `(0.541667, 0.541667)` to `(27.908333, 31.348333)`.",
+          "references": [
+            "- **Concentric Interior Wall:** An inner perimeter rectangle from `(0.541667, 0.541667)` to `(27.908333, 31.348333)`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 68,
+          "start_sec": 321.75,
+          "end_sec": 323.0,
+          "label": "5:21.75–5:23",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-68.webm",
+          "observation": "The history shows 0.541667,0.541667; submitting 27.908333,31.348333 produces a second inset perimeter. Layer 0 is active."
+        }
+      ]
+    },
+    "outcome_b61584ab9564e696da3a": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Vertical Partition:** A partition wall offset `11.25` ft from the lower-left inner wall corner with a thickness of `0.375` ft, trimmed so its edges terminate cleanly against the bottom interior wall.",
+          "references": [
+            "- **Vertical Partition:** A partition wall offset `11.25` ft from the lower-left inner wall corner with a thickness of `0.375` ft, trimmed so its edges terminate cleanly against the bottom interior wall."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 74,
+          "start_sec": 405.0,
+          "end_sec": 415.0,
+          "label": "6:45–6:55",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-74.webm",
+          "observation": "The history contains @11.25,0 and the submitted @.375,32. The completed geometry shows two closely spaced vertical partition edges with layer 0 active."
+        }
+      ]
+    },
+    "outcome_13f414d9d071afc7480b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Vertical Partition:** A partition wall offset `11.25` ft from the lower-left inner wall corner with a thickness of `0.375` ft, trimmed so its edges terminate cleanly against the bottom interior wall.",
+          "references": [
+            "- **Vertical Partition:** A partition wall offset `11.25` ft from the lower-left inner wall corner with a thickness of `0.375` ft, trimmed so its edges terminate cleanly against the bottom interior wall."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 84,
+          "start_sec": 470.0,
+          "end_sec": 475.0,
+          "label": "7:50–7:55",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-84.webm",
+          "observation": "Initially, the left partition edge extends past both horizontal wall lines while the right edge ends at the inner wall line. In the final frame, both vertical edges terminate flush at that same inner wall line, with no visible gaps or protrusions."
+        }
+      ]
+    },
+    "outcome_e253792ed46091771d0f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Horizontal Partition:** A partition offset `11.49` ft vertically from the inner partition corner, spanning `12` ft in length with a thickness of `0.375` ft.",
+          "references": [
+            "- **Horizontal Partition:** A partition offset `11.49` ft vertically from the inner partition corner, spanning `12` ft in length with a thickness of `0.375` ft."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 90,
+          "start_sec": 554.5,
+          "end_sec": 563.5,
+          "label": "9:14.5–9:23.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-90.webm",
+          "observation": "With layer 0 active, the rectangle command accepts @12,.375. Command history also shows @0,11.49, and the wider view reveals a thin horizontal partition extending from the vertical partition."
+        }
+      ]
+    },
+    "outcome_765fd3ac213c5d4a4d1c": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Boundary Dimensions:** On the `dimetion` layer, place aligned linear dimensions measuring the top exterior wall (approximately `28.5` ft) and the right exterior wall (approximately `31.87` ft).",
+          "references": [
+            "- **Boundary Dimensions:** On the `dimetion` layer, place aligned linear dimensions measuring the top exterior wall (approximately `28.5` ft) and the right exterior wall (approximately `31.87` ft)."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 105,
+          "start_sec": 714.0,
+          "end_sec": 728.5,
+          "label": "11:54–12:08.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-105.webm",
+          "observation": "The fitted study shows a blue horizontal dimension spanning the top exterior wall, with dimetion selected in the Layer List."
+        }
+      ]
+    },
+    "outcome_76af38258576f39e152e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Boundary Dimensions:** On the `dimetion` layer, place aligned linear dimensions measuring the top exterior wall (approximately `28.5` ft) and the right exterior wall (approximately `31.87` ft).",
+          "references": [
+            "- **Boundary Dimensions:** On the `dimetion` layer, place aligned linear dimensions measuring the top exterior wall (approximately `28.5` ft) and the right exterior wall (approximately `31.87` ft)."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 105,
+          "start_sec": 714.0,
+          "end_sec": 728.5,
+          "label": "11:54–12:08.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-105.webm",
+          "observation": "A right-wall dimension preview reads 31.8663 while dimetion is active. The subsequent fitted view shows the finalized blue dimension beside the right exterior wall."
+        }
+      ]
+    },
+    "outcome_112c71ccaef9c0da5347": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Populate the layout on layer `Contour` using the architectural symbols in `/home/host/LibreCAD_library/Blueprint`:\n- Place the toilet fixture (`Bathroom-toilet-E`) within the upper bathroom enclosure and the sink fixture in the lower kitchen area.\n- Insert the refrigerator (`Kitchen-fridge-V`) and bathroom sink (`Bathroom-sink-E`).",
+          "references": [
+            "Populate the layout on layer `Contour` using the architectural symbols in `/home/host/LibreCAD_library/Blueprint`:\n- Place the toilet fixture (`Bathroom-toilet-E`) within the upper bathroom enclosure and the sink fixture in the lower kitchen area.\n- Insert the refrigerator (`Kitchen-fridge-V`) and bathroom sink (`Bathroom-sink-E`)."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 126,
+          "start_sec": 766.25,
+          "end_sec": 766.5,
+          "label": "12:46.25–12:46.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-126.webm",
+          "observation": "With Contour current and Bathroom-sink-E selected, a sink remains fixed outside the plan while another insertion preview follows the cursor."
+        }
+      ]
+    },
+    "outcome_69ae41a25b7b9d82cf42": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Populate the layout on layer `Contour` using the architectural symbols in `/home/host/LibreCAD_library/Blueprint`:\n- Place the toilet fixture (`Bathroom-toilet-E`) within the upper bathroom enclosure and the sink fixture in the lower kitchen area.",
+          "references": [
+            "Populate the layout on layer `Contour` using the architectural symbols in `/home/host/LibreCAD_library/Blueprint`:\n- Place the toilet fixture (`Bathroom-toilet-E`) within the upper bathroom enclosure and the sink fixture in the lower kitchen area."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 133,
+          "start_sec": 772.5,
+          "end_sec": 782.5,
+          "label": "12:52.5–13:02.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-133.webm",
+          "observation": "Bathroom-toilet-E is placed below the staged sink, outside the floor-plan boundary, and remains visible when the cursor returns to the library."
+        }
+      ]
+    },
+    "outcome_6d7f7331fa31e94756bb": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Populate the layout on layer `Contour` using the architectural symbols in `/home/host/LibreCAD_library/Blueprint`:\n- Place the toilet fixture (`Bathroom-toilet-E`) within the upper bathroom enclosure and the sink fixture in the lower kitchen area.\n- Insert the refrigerator (`Kitchen-fridge-V`) and bathroom sink (`Bathroom-sink-E`).",
+          "references": [
+            "Populate the layout on layer `Contour` using the architectural symbols in `/home/host/LibreCAD_library/Blueprint`:\n- Place the toilet fixture (`Bathroom-toilet-E`) within the upper bathroom enclosure and the sink fixture in the lower kitchen area.\n- Insert the refrigerator (`Kitchen-fridge-V`) and bathroom sink (`Bathroom-sink-E`)."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 137,
+          "start_sec": 788.0,
+          "end_sec": 788.75,
+          "label": "13:08–13:08.75",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-137.webm",
+          "observation": "Kitchen-fridge-V is selected, and its rectangular insertion preview follows the crosshair outside the plan while 'Specify reference point' remains active."
+        }
+      ]
+    },
+    "outcome_93aa1d5769b8ee73ca7d": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- In the upper-left room, place a square furniture component scaled by a factor of 2, detailed with two corner-to-corner crossing diagonal lines.",
+          "references": [
+            "- In the upper-left room, place a square furniture component scaled by a factor of 2, detailed with two corner-to-corner crossing diagonal lines."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 156,
+          "start_sec": 853.25,
+          "end_sec": 853.5,
+          "label": "14:13.25–14:13.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-156.webm",
+          "observation": "Scaling Options shows isotropic scaling checked, factor 2, and Keep Original selected; the dialog then closes. Contour is current."
+        },
+        {
+          "segment_id": 159,
+          "start_sec": 865.5,
+          "end_sec": 906.5,
+          "label": "14:25.5–15:06.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-159.webm",
+          "observation": "A larger square is visible beneath the smaller source component. After undoing intervening work, the larger square remains selected and its displayed total length is 13.1234."
+        }
+      ]
+    },
+    "outcome_63c0af2bd13a33e3b957": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- In the upper-left room, place a square furniture component scaled by a factor of 2, detailed with two corner-to-corner crossing diagonal lines.",
+          "references": [
+            "- In the upper-left room, place a square furniture component scaled by a factor of 2, detailed with two corner-to-corner crossing diagonal lines."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 167,
+          "start_sec": 919.5,
+          "end_sec": 921.5,
+          "label": "15:19.5–15:21.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-167.webm",
+          "observation": "The square becomes visible as a selected outline inside the upper middle enclosure, immediately left of the short vertical divider."
+        }
+      ]
+    },
+    "outcome_4d987a159f5b055ebc9b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- In the upper-left room, place a square furniture component scaled by a factor of 2, detailed with two corner-to-corner crossing diagonal lines.",
+          "references": [
+            "- In the upper-left room, place a square furniture component scaled by a factor of 2, detailed with two corner-to-corner crossing diagonal lines."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 175,
+          "start_sec": 941.0,
+          "end_sec": 941.5,
+          "label": "15:41–15:41.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-175.webm",
+          "observation": "Two blue lines form an X inside the furniture square, and the line command returns to 'Specify first point'. Their endpoints are visibly inset from the square's corners; Contour is current."
+        }
+      ]
+    },
+    "outcome_4740a5fc5acc1c291293": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Populate the layout on layer `Contour` using the architectural symbols in `/home/host/LibreCAD_library/Blueprint`:\n- Place the toilet fixture (`Bathroom-toilet-E`) within the upper bathroom enclosure and the sink fixture in the lower kitchen area.",
+          "references": [
+            "Populate the layout on layer `Contour` using the architectural symbols in `/home/host/LibreCAD_library/Blueprint`:\n- Place the toilet fixture (`Bathroom-toilet-E`) within the upper bathroom enclosure and the sink fixture in the lower kitchen area."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 203,
+          "start_sec": 1020.5,
+          "end_sec": 1025.0,
+          "label": "17:00.5–17:05",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-203.webm",
+          "observation": "After Move/Copy confirmation, a complete sink profile appears along the lower wall of the upper bathroom enclosure, beneath the toilet and square component. Contour is current."
+        }
+      ]
+    },
+    "outcome_e0e762fa096391828a08": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Populate the layout on layer `Contour` using the architectural symbols in `/home/host/LibreCAD_library/Blueprint`:\n- Place the toilet fixture (`Bathroom-toilet-E`) within the upper bathroom enclosure and the sink fixture in the lower kitchen area.\n- Insert the refrigerator (`Kitchen-fridge-V`) and bathroom sink (`Bathroom-sink-E`).\n- Insert door symbol `d4`, mirror it vertically to orient the swing correctly, and seat it at the bathroom entrance opening.",
+          "references": [
+            "Populate the layout on layer `Contour` using the architectural symbols in `/home/host/LibreCAD_library/Blueprint`:\n- Place the toilet fixture (`Bathroom-toilet-E`) within the upper bathroom enclosure and the sink fixture in the lower kitchen area.\n- Insert the refrigerator (`Kitchen-fridge-V`) and bathroom sink (`Bathroom-sink-E`).\n- Insert door symbol `d4`, mirror it vertically to orient the swing correctly, and seat it at the bathroom entrance opening."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 225,
+          "start_sec": 1130.25,
+          "end_sec": 1130.5,
+          "label": "18:50.25–18:50.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-225.webm",
+          "observation": "Mirroring Options has Delete Original selected and then closes over selected door geometry. This interval is titled video.dxf and shows staged doors without the bathroom opening."
+        },
+        {
+          "segment_id": 233,
+          "start_sec": 1211.5,
+          "end_sec": 1237.25,
+          "label": "20:11.5–20:37.25",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-233.webm",
+          "observation": "Move/Copy confirmation closes in the unnamed study. The midpoint shows door swing and jamb linework beside the bathroom sink and entrance wall, with d4 selected in the library."
+        }
+      ]
+    },
+    "outcome_d39fb93716df3009e779": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Entrance Threshold:** On layer `0`, draw the entrance threshold rectangle across the opening between coordinates approximately `(12.17, 23.55)` and `(12.48, 23.14)`.",
+          "references": [
+            "- **Entrance Threshold:** On layer `0`, draw the entrance threshold rectangle across the opening between coordinates approximately `(12.17, 23.55)` and `(12.48, 23.14)`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 235,
+          "start_sec": 1238.25,
+          "end_sec": 1247.25,
+          "label": "20:38.25–20:47.25",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-235.webm",
+          "observation": "The Rectangle tool works at the entrance opening, with displayed cursor coordinates near (12.17,23.55) and (12.48,23.14). The prompt returns from Specify second corner to Specify first corner."
+        },
+        {
+          "segment_id": 241,
+          "start_sec": 1291.25,
+          "end_sec": 1291.5,
+          "label": "21:31.25–21:31.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-241.webm",
+          "observation": "Attributes shows Layer 0 for selected linework at the entrance detail. Confirming OK dismisses the dialog and clears the selection."
+        }
+      ]
+    },
+    "outcome_a8a1dd9089401e2f788f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- Verify that all dimension and fixture layers are set to print, and export a preliminary print deliverable to `/home/host/printme.pdf`.",
+          "references": [
+            "- Verify that all dimension and fixture layers are set to print, and export a preliminary print deliverable to `/home/host/printme.pdf`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 262,
+          "start_sec": 1478.5,
+          "end_sec": 1478.75,
+          "label": "24:38.5–24:38.75",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-262.webm",
+          "observation": "In video.dxf print preview, toggling Dimention's print control makes the 11,25 and 7,46 dimensions and toilet fixture appear on the sheet."
+        }
+      ]
+    },
+    "outcome_37c58a63a39de8f9e30f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- Verify that all dimension and fixture layers are set to print, and export a preliminary print deliverable to `/home/host/printme.pdf`.\n- Update layer `0` wall linework to a line width of `0.20 mm` (black/white) and export the final styled sheet to `/home/host/print.pdf`.",
+          "references": [
+            "- Verify that all dimension and fixture layers are set to print, and export a preliminary print deliverable to `/home/host/printme.pdf`.\n- Update layer `0` wall linework to a line width of `0.20 mm` (black/white) and export the final styled sheet to `/home/host/print.pdf`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 269,
+          "start_sec": 1494.0,
+          "end_sec": 1496.5,
+          "label": "24:54–24:56.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-269.webm",
+          "observation": "Print to File (PDF) is selected with output /home/host/printme.pdf. Behind the dialog, the preview contains walls, dimensions, a toilet and a door."
+        },
+        {
+          "segment_id": 274,
+          "start_sec": 1503.25,
+          "end_sec": 1505.0,
+          "label": "25:03.25–25:05",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-274.webm",
+          "observation": "printme.pdf opens in Document Viewer as a one-page document, but the rendered page shows only a small door symbol rather than the previewed floor plan."
+        }
+      ]
+    },
+    "outcome_3bce5f1a40094fc0bf05": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- Update layer `0` wall linework to a line width of `0.20 mm` (black/white) and export the final styled sheet to `/home/host/print.pdf`.",
+          "references": [
+            "- Update layer `0` wall linework to a line width of `0.20 mm` (black/white) and export the final styled sheet to `/home/host/print.pdf`."
+          ]
+        },
+        {
+          "name": "video.dxf",
+          "locator": "TABLES LAYER",
+          "note": "0 LAYER\n5 10\n330 2\n100 AcDbSymbolTableRecord\n100 AcDbLayerTableRecord\n2 0\n70 0\n62 7\n6 CONTINUOUS\n370 0\n390 F"
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 294,
+          "start_sec": 1551.75,
+          "end_sec": 1556.25,
+          "label": "25:51.75–25:56.25",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-294.webm",
+          "observation": "In video.dxf, Layer Settings for layer 0 shows Black / White and Width 0.20mm. After OK, its swatch becomes black and the wall linework appears white."
+        }
+      ]
+    },
+    "outcome_50c3750c0883e089ccdd": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- Update layer `0` wall linework to a line width of `0.20 mm` (black/white) and export the final styled sheet to `/home/host/print.pdf`.",
+          "references": [
+            "- Update layer `0` wall linework to a line width of `0.20 mm` (black/white) and export the final styled sheet to `/home/host/print.pdf`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 300,
+          "start_sec": 1569.5,
+          "end_sec": 1569.75,
+          "label": "26:09.5–26:09.75",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-300.webm",
+          "observation": "The PDF printer is selected with output /home/host/print.pdf. The underlying preview includes dimension labels and a toilet fixture."
+        },
+        {
+          "segment_id": 306,
+          "start_sec": 1580.25,
+          "end_sec": 1580.75,
+          "label": "26:20.25–26:20.75",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-306.webm",
+          "observation": "print.pdf opens as a readable one-page floor plan with walls and door swings. The dimension labels and toilet visible in the print preview are absent."
+        }
+      ]
+    },
+    "outcome_109219cb70d80e15004f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- Move the entire floor plan assembly into the bordered title-block presentation sheet frame located above the starting plan location.",
+          "references": [
+            "- Move the entire floor plan assembly into the bordered title-block presentation sheet frame located above the starting plan location."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 320,
+          "start_sec": 1623.0,
+          "end_sec": 1655.5,
+          "label": "27:03–27:35.5",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-320.webm",
+          "observation": "After the Move/Copy Options dialog closes, the midpoint shows the floor plan inside the bordered sheet, including walls, toilet, door swings, and linear dimensions. The original location is outside the resulting view."
+        }
+      ]
+    },
+    "outcome_c10071cea112bb627ab8": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- Place a 90° angular dimension between the vertical interior partition and the bottom boundary wall.",
+          "references": [
+            "- Place a 90° angular dimension between the vertical interior partition and the bottom boundary wall."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 326,
+          "start_sec": 1665.5,
+          "end_sec": 1666.0,
+          "label": "27:45.5–27:46",
+          "file": "assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-326.webm",
+          "observation": "A readable 90° angular annotation is committed, and the prompt changes to 'Select first line'. Its arc is centered at the bottom-left inner perimeter corner; the interior vertical partition is farther right."
+        }
+      ]
+    },
+    "outcome_269c092238385a7fb618": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Save the complete drawing to `/home/host/Desktop/blueprint.dxf`.",
+          "references": [
+            "Save the complete drawing to `/home/host/Desktop/blueprint.dxf`."
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_3231f24629f2a2de13fb": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- Save the updated drawing in place at `/home/host/Desktop/video.dxf`.",
+          "references": [
+            "- Save the updated drawing in place at `/home/host/Desktop/video.dxf`."
+          ]
+        }
+      ],
+      "clips": []
+    }
+  },
+  "requirements_coverage": [
+    {
+      "id": "requirement_01",
+      "requirement": "The drawing workspace is fresh and set to units of feet.",
+      "artifacts": [
+        "Floor-Plan Study Drawing (blueprint.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "The floor plan is organized across designated layers: primary walls and threshold linework on layer 0, annotations on layer dimetion (configured with blue pen, dimension text height of 2, and unit scale factor of 1), and interior components on layer Contour.",
+      "artifacts": [
+        "Floor-Plan Study Drawing (blueprint.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_7ab45f3b81373f1d39e5",
+        "outcome_b2e6be0d16a888b6ba8c",
+        "outcome_28690fafa7f145a5f3f2",
+        "outcome_dbe63bc1681477a2fbbd",
+        "outcome_10ab23a597b5cb14bca6",
+        "outcome_b61584ab9564e696da3a",
+        "outcome_e253792ed46091771d0f",
+        "outcome_765fd3ac213c5d4a4d1c",
+        "outcome_76af38258576f39e152e",
+        "outcome_112c71ccaef9c0da5347",
+        "outcome_69ae41a25b7b9d82cf42",
+        "outcome_6d7f7331fa31e94756bb",
+        "outcome_93aa1d5769b8ee73ca7d",
+        "outcome_4d987a159f5b055ebc9b",
+        "outcome_4740a5fc5acc1c291293",
+        "outcome_e0e762fa096391828a08",
+        "outcome_d39fb93716df3009e779"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "An outer boundary rectangle is drafted from (0, 0) to (28.45, 31.89).",
+      "artifacts": [
+        "Floor-Plan Study Drawing (blueprint.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_dbe63bc1681477a2fbbd"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "An inner perimeter rectangle is drafted from (0.541667, 0.541667) to (27.908333, 31.348333).",
+      "artifacts": [
+        "Floor-Plan Study Drawing (blueprint.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_10ab23a597b5cb14bca6"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "A vertical partition wall is offset 11.25 ft from the lower-left inner wall corner with a thickness of 0.375 ft, trimmed so its edges terminate cleanly against the bottom interior wall.",
+      "artifacts": [
+        "Floor-Plan Study Drawing (blueprint.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_b61584ab9564e696da3a",
+        "outcome_13f414d9d071afc7480b"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "A horizontal partition is offset 11.49 ft vertically from the inner partition corner, spanning 12 ft in length with a thickness of 0.375 ft.",
+      "artifacts": [
+        "Floor-Plan Study Drawing (blueprint.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_e253792ed46091771d0f"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "Aligned linear dimensions are placed on the dimetion layer measuring the top exterior wall (approximately 28.5 ft) and the right exterior wall (approximately 31.87 ft).",
+      "artifacts": [
+        "Floor-Plan Study Drawing (blueprint.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_765fd3ac213c5d4a4d1c",
+        "outcome_76af38258576f39e152e"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "An entrance threshold rectangle is drawn on layer 0 across the opening between coordinates approximately (12.17, 23.55) and (12.48, 23.14).",
+      "artifacts": [
+        "Floor-Plan Study Drawing (blueprint.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_d39fb93716df3009e779"
+      ]
+    },
+    {
+      "id": "requirement_09",
+      "requirement": "The layout on layer Contour is populated with architectural symbols from /home/host/LibreCAD_library/Blueprint, placing toilet fixture Bathroom-toilet-E in the upper bathroom enclosure, sink fixture in the lower kitchen area, refrigerator Kitchen-fridge-V, and bathroom sink Bathroom-sink-E.",
+      "artifacts": [
+        "Floor-Plan Study Drawing (blueprint.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_112c71ccaef9c0da5347",
+        "outcome_69ae41a25b7b9d82cf42",
+        "outcome_6d7f7331fa31e94756bb",
+        "outcome_4740a5fc5acc1c291293"
+      ]
+    },
+    {
+      "id": "requirement_10",
+      "requirement": "Door symbol d4 is inserted, mirrored vertically to orient the swing correctly, and seated at the bathroom entrance opening.",
+      "artifacts": [
+        "Floor-Plan Study Drawing (blueprint.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_e0e762fa096391828a08"
+      ]
+    },
+    {
+      "id": "requirement_11",
+      "requirement": "A square furniture component scaled by a factor of 2, detailed with two corner-to-corner crossing diagonal lines, is placed in the upper-left room.",
+      "artifacts": [
+        "Floor-Plan Study Drawing (blueprint.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_93aa1d5769b8ee73ca7d",
+        "outcome_63c0af2bd13a33e3b957",
+        "outcome_4d987a159f5b055ebc9b"
+      ]
+    },
+    {
+      "id": "requirement_12",
+      "requirement": "The complete drawing is saved to /home/host/Desktop/blueprint.dxf.",
+      "artifacts": [
+        "Floor-Plan Study Drawing (blueprint.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_269c092238385a7fb618"
+      ]
+    },
+    {
+      "id": "requirement_13",
+      "requirement": "The entire floor plan assembly is moved into the bordered title-block presentation sheet frame located above the starting plan location.",
+      "artifacts": [
+        "Presentation Drawing Package (video.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_109219cb70d80e15004f"
+      ]
+    },
+    {
+      "id": "requirement_14",
+      "requirement": "A 90° angular dimension is placed between the vertical interior partition and the bottom boundary wall.",
+      "artifacts": [
+        "Presentation Drawing Package (video.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_c10071cea112bb627ab8"
+      ]
+    },
+    {
+      "id": "requirement_15",
+      "requirement": "All dimension and fixture layers are verified to be set to print.",
+      "artifacts": [
+        "Presentation Drawing Package (video.dxf)",
+        "Preliminary Print Deliverable (printme.pdf)"
+      ],
+      "rubric_ids": [
+        "outcome_a8a1dd9089401e2f788f"
+      ]
+    },
+    {
+      "id": "requirement_16",
+      "requirement": "A preliminary print deliverable is exported to /home/host/printme.pdf.",
+      "artifacts": [
+        "Preliminary Print Deliverable (printme.pdf)",
+        "Presentation Drawing Package (video.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_37c58a63a39de8f9e30f"
+      ]
+    },
+    {
+      "id": "requirement_17",
+      "requirement": "Layer 0 wall linework is updated to a line width of 0.20 mm (black/white).",
+      "artifacts": [
+        "Presentation Drawing Package (video.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_3bce5f1a40094fc0bf05"
+      ]
+    },
+    {
+      "id": "requirement_18",
+      "requirement": "The final styled sheet is exported to /home/host/print.pdf.",
+      "artifacts": [
+        "Final Styled Sheet Deliverable (print.pdf)",
+        "Presentation Drawing Package (video.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_3bce5f1a40094fc0bf05",
+        "outcome_50c3750c0883e089ccdd"
+      ]
+    },
+    {
+      "id": "requirement_19",
+      "requirement": "The updated drawing is saved in place at /home/host/Desktop/video.dxf.",
+      "artifacts": [
+        "Presentation Drawing Package (video.dxf)"
+      ],
+      "rubric_ids": [
+        "outcome_3231f24629f2a2de13fb"
+      ]
+    }
+  ]
+}

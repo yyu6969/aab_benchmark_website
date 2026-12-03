@@ -158,5 +158,112 @@
     "report_sha256": "f7e00fc851e40a6e6b3694c3dc70463812056ccae22f13a60ae21430e86ac7ca",
     "checklist_sha256": "b72869ece45a35227f3d9d71d75ee071b4d3a2eb989a066d03a43e7298ca8c53",
     "published_checklist_sha256": "b72869ece45a35227f3d9d71d75ee071b4d3a2eb989a066d03a43e7298ca8c53"
-  }
+  },
+  "requirements_coverage": [
+    {
+      "id": "requirement_01",
+      "requirement": "The assignment must be created in the Tema 2 section of the Curso de Prueba course.",
+      "artifacts": [
+        "Tarea básica Assignment"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "The assignment must be titled Tarea básica.",
+      "artifacts": [
+        "Tarea básica Assignment"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "The assignment description must be set to 'Aquí iría la descripción de la tarea. Es opcional.'.",
+      "artifacts": [
+        "Tarea básica Assignment"
+      ],
+      "rubric_ids": [
+        "outcome_7ab45f3b81373f1d39e5"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "The assignment must be configured to display its description directly on the course page.",
+      "artifacts": [
+        "Tarea básica Assignment"
+      ],
+      "rubric_ids": [
+        "outcome_7ab45f3b81373f1d39e5"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "The assignment must be configured to allow online text submissions.",
+      "artifacts": [
+        "Tarea básica Assignment"
+      ],
+      "rubric_ids": [
+        "outcome_6b48e3054c57294d084e"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "The assignment submission cut-off date must be set to September 15, 2022.",
+      "artifacts": [
+        "Tarea básica Assignment"
+      ],
+      "rubric_ids": [
+        "outcome_7b8553d3b3b103f0f292"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "The maximum grade for the assignment must be set to 10 points.",
+      "artifacts": [
+        "Tarea básica Assignment"
+      ],
+      "rubric_ids": [
+        "outcome_97e53d4408d9adc10ac2"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "The evaluation must be recorded for enrolled student Ana García.",
+      "artifacts": [
+        "Evaluation for Ana García",
+        "Tarea básica Assignment"
+      ],
+      "rubric_ids": [
+        "outcome_f123d18d5278575917d3",
+        "outcome_71cfbecccbf035259a94"
+      ]
+    },
+    {
+      "id": "requirement_09",
+      "requirement": "A grade of 7,5 out of 10 must be assigned to Ana García for the assignment.",
+      "artifacts": [
+        "Evaluation for Ana García",
+        "Tarea básica Assignment"
+      ],
+      "rubric_ids": [
+        "outcome_97e53d4408d9adc10ac2",
+        "outcome_f123d18d5278575917d3"
+      ]
+    },
+    {
+      "id": "requirement_10",
+      "requirement": "The feedback comment for Ana García must be set to 'Muy bien. Todo perfecto.'.",
+      "artifacts": [
+        "Evaluation for Ana García",
+        "Tarea básica Assignment"
+      ],
+      "rubric_ids": [
+        "outcome_71cfbecccbf035259a94"
+      ]
+    }
+  ]
 }

@@ -1160,3 +1160,1603 @@ instruction.md
 Full credit if the workbook's final edited state is persisted as a readable ODS file at the exact required path. Partial credit if a readable ODS containing report work is saved, but at the wrong path or without all final edits persisted. No credit if no readable ODS containing report work is saved. Assess persistence, format, and destination here; report correctness is scored by the report outcomes.
 
 instruction.md
+
+# Build the Accueil Executive Dashboard
+
+## Task instruction
+
+You are a business intelligence analyst responsible for authoring and finalizing the executive landing dashboard (`Accueil`) in the `maquette_design_v0` report workspace. Consult `/home/ga/Documents/maquette_design_v0/REPORT_BRIEF.md` for conventions on dataset structures, reporting calendar periods, and metric calculations.
+
+Configure the dashboard with the following components and behaviors:
+
+- **Header and Navigation:**
+  - Place a header text block labeled `LOGO SOCIETE` in the upper-left branding area.
+  - Set up a sidebar navigation component listing the report sections: `Accueil`, `Finance`, `Commercial`, `Stocks`, and `? Centre Aide`. Visually indicate `Accueil` as the active section, ensuring layout and navigational consistency across the report pages.
+  - Include a year filter control titled `Choix Année` bound to the calendar year, configured to filter the dashboard for the year `2021`.
+
+- **Executive KPI Summary Cards:**
+  - Display four high-level KPI cards across the top container: `Chiffre d'Affaires` (sales revenue), `Marge Brute` (gross margin), `Volume Tonnage` (tonnage volume), and `Nombre de clients` (distinct client count).
+  - Calculate the percentage variance of cumulative year-to-date sales compared to the prior year. Apply conditional color formatting to the sales KPI card based on this variance, mapping positive growth to green and negative variance to red.
+
+- **Sales and Volume Trend Visualizations:**
+  - In a container titled `Evolution du Chiffre d'Affaires`, plot sales performance against the corresponding prior-year figures sorted chronologically across the calendar year. Provide both cumulative year-to-date and monthly comparative views with a toggle control to switch between them, setting the cumulative view as the default active state.
+  - In a visual titled `Evolution du Volume Tonnage`, plot monthly volume tonnage for the current year alongside the prior year in chronological order.
+
+- **Rankings:**
+  - Build a ranking chart titled `TOP10 Produits` displaying the top 10 products by quantity sold.
+  - Build a ranking chart titled `TOP10 Clients` displaying the top 10 clients or client categories by volume.
+
+Save the completed dashboard in the workspace so that all visuals, navigation states, and the `2021` year filter selection are properly applied.
+
+## Outcome rubric
+
+### 1. Header text box labeled 'LOGO SOCIETE' is placed in the upper-left branding area of the dashboard canvas
+
+Evaluate whether a header text box displaying 'LOGO SOCIETE' is placed in the upper-left branding area of the dashboard canvas. Full credit if the text box is present in the upper-left branding section displaying 'LOGO SOCIETE'. Partial credit if the text box is present with minor casing or typographical variations, or if placed in a different area of the canvas. No credit if the header branding text box is absent or displays unrelated text.
+
+instruction.md
+
+[1:34.25–1:52.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-15.webm?context=2)
+
+### 2. Four executive KPI cards are arranged across the top container and labeled 'Chiffre d'Affaires' (or 'Chiffre d'Affaires HT'), 'Marge Brute', 'Volume Tonnage', and 'Nombre de clients'.
+
+Full credit if all four requested KPI cards are present across the top container with their corresponding labels. Partial credit if some requested cards are present, labels are incomplete or incorrect, or the cards are placed elsewhere on the dashboard. No credit if none of the requested executive KPI cards is present. This criterion evaluates card presence, labels and placement; metric calculations and conditional formatting are separate outcomes.
+
+instruction.md, REPORT_BRIEF.md
+
+[2:01.5–2:35.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-17.webm?context=2)
+
+### 3. The dashboard contains a usable year filter control bound to the reporting calendar year through Calendrier.Année or an equivalent correctly related reporting-year field.
+
+Full credit if a usable year control has correct reporting-calendar-year binding. Accept equivalent related year fields and any usable year-selection presentation; exposing every available reporting year is not required. Partial credit if a recognizable year filter is present but its interaction or calendar-year binding is incomplete or incorrect. No credit if no year filter control is present. The title, selected year and dashboard-wide propagation are separate outcomes.
+
+instruction.md, REPORT_BRIEF.md
+
+[2:41–2:47](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-19.webm?context=2)
+
+### 4. The year filter control is titled 'Choix Année'.
+
+Full credit if the year control has the visible title or associated label 'Choix Année'. Partial credit if the intended title is recognizable but has a minor typographical error. No credit if the title is absent or unrelated. Any usable year-selection presentation is acceptable.
+
+instruction.md
+
+[2:49–3:01](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-21.webm?context=2)
+
+### 5. The report navigation component is visible and usable in the dashboard sidebar.
+
+Full credit if the navigation component is in the sidebar and its controls are visible and available for interaction. Partial credit if recognizable navigation is present outside the sidebar, or if its visibility or interaction is incomplete. Overlap warrants a deduction only when it impairs visibility or use. No credit if navigation is absent or completely hidden throughout the dashboard. Correct destinations and consistency across pages are separate outcomes.
+
+instruction.md
+
+[3:34–3:38](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-25.webm?context=2)
+
+### 6. A sidebar navigation component displays the report sections 'Accueil', 'Finance', 'Commercial', 'Stocks', and '? Centre Aide'.
+
+Full credit if the sidebar navigation displays all five required section labels. A native navigation visual or equivalent custom component is acceptable. Partial credit if at least one required section is identifiable but the set is incomplete, or if recognizable labels have minor typographical differences. No credit if navigation is absent or none of the required sections is identifiable. Assess the observable result without requiring evidence establishing an upstream cause for missing sections. Active-section styling is scored separately.
+
+instruction.md
+
+[3:34–3:38](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-25.webm?context=2)
+
+### 7. The sidebar navigation clearly indicates 'Accueil' as the active section on the Accueil dashboard.
+
+Full credit if Accueil has a clear active-section treatment distinguishable from inactive sections. Partial credit if an active indication exists but is ambiguous or identifies the wrong section. No credit if no active-section indication exists or navigation is absent. Any clear color, border, typography or equivalent treatment is acceptable.
+
+instruction.md
+
+[3:38–4:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-26.webm?context=2)
+
+### 8. The cumulative sales view compares current-year and aligned prior-year year-to-date sales chronologically from January through December 2021.
+
+Full credit if both cumulative sales series correctly cover January through December 2021 in ascending order, ending at 2,080,000 and 1,539,828.25 respectively, without summing running totals across months. Accept equivalent calculations, appropriate display rounding and any suitable comparative chart. Partial credit if a cumulative comparison exists but a series, month, value, alignment or ordering is incorrect. No credit if the cumulative comparison is absent or contains only unrelated data.
+
+instruction.md, REPORT_BRIEF.md, maquette_design_v0.sqlite
+
+[5:05.5–5:18.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-30.webm?context=2)
+
+### 9. A container titled 'Evolution du Chiffre d'Affaires' groups the sales performance views.
+
+Full credit if a clearly grouped sales visual area bears the exact title 'Evolution du Chiffre d'Affaires' and contains the sales performance views. A native layout container or equivalent visual grouping is acceptable. Partial credit if the area exists but is mistitled or its grouping is unclear. No credit if the titled sales container is absent. Series accuracy and toggle behavior are scored separately.
+
+instruction.md
+
+[5:37–5:49.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-32.webm?context=2)
+
+### 10. The monthly sales view compares current-year and aligned prior-year sales chronologically from January through December 2021.
+
+Full credit if both monthly sales series correctly cover all 12 reporting months of 2021 in ascending order, using monthly amounts and matching prior-year calendar months. Accept equivalent calculations, appropriate rounding and any suitable comparative chart. Partial credit if a monthly comparison exists but a series, month, value, alignment or ordering is incorrect. No credit if the monthly comparison is absent or contains only unrelated data.
+
+instruction.md, REPORT_BRIEF.md
+
+[5:49.5–5:58](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-33.webm?context=2)
+
+### 11. A functional toggle switches between monthly and cumulative comparative sales views, with the cumulative view active by default.
+
+Full credit if a control switches between the monthly and cumulative current-year versus prior-year sales comparisons and the cumulative comparison is displayed by default. Accept equivalent implementations, including changing one chart's measures or switching between separate visuals; no particular bookmark names or control labels are required. Partial credit if a toggle implementation exists but is incomplete, has only one working state, is incorrectly mapped, or defaults to the monthly view. No credit if no toggle mechanism is configured. Assess the implemented outcome rather than effort; blocker notes are not a solver deliverable.
+
+instruction.md
+
+[6:11–6:20.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-35.webm?context=2)
+
+### 12. Cumulative year-to-date sales percentage variance against the aligned prior year is correctly computed for the dashboard.
+
+Full credit if the dashboard computes (current cumulative sales minus aligned prior-year cumulative sales) divided by aligned prior-year cumulative sales, giving approximately 35.08% from 2,080,000 and 1,539,828.25 for 2021. Accept equivalent SQL metrics, dataset fields, chart calculations or computed year-specific values with consistent percentage scaling; no DAX or separately saved formula object is required. Partial credit if a variance implementation exists but calculates only the absolute difference or has calculation, alignment or percentage-scaling errors. No credit if neither a variance implementation nor a computed variance result is supplied for the dashboard. Conditional coloring, filter propagation and persistence are scored separately.
+
+instruction.md, REPORT_BRIEF.md, maquette_design_v0.sqlite
+
+[7:09–7:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-39.webm?context=2)
+
+### 13. The Chiffre d'Affaires KPI card conditionally displays positive sales percentage variance in green and negative variance in red.
+
+Full credit if the sales KPI's color responds to the sales percentage variance, displaying positive growth in green and negative variance in red. Rules, gradients or equivalent conditional implementations are acceptable. Partial credit if conditional formatting exists but uses an incorrect field or mapping. No credit if variance-dependent coloring is absent; a permanently green card is insufficient. Numerical calculation accuracy is scored under outcome_a2ecfb7eaa1695ada96e.
+
+instruction.md
+
+[7:09–7:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-39.webm?context=2)
+
+### 14. The dashboard contains a trend visual titled 'Evolution du Volume Tonnage'.
+
+Full credit if the volume trend visual is present with the exact title 'Evolution du Volume Tonnage'. Partial credit if the visual exists but its title has a minor error or is missing. No credit if the volume trend visual is absent. Any suitable comparative trend chart and dashboard position are acceptable; series values and order are scored separately.
+
+instruction.md
+
+[7:25.5–7:50](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-40.webm?context=2)
+
+### 15. The volume trend plots current-year monthly tonnage in tonnes chronologically from January through December 2021.
+
+Full credit if all 12 current-year monthly tonnage amounts are correct and ordered January through December 2021, including approximately 16.168023 tonnes in January and 10.822374 tonnes in December. Accept equivalent calculations, axis orientations, appropriate rounding and explicitly labeled unit conversions. Partial credit if the full-credit conditions fail but the visual has either a correctly ordered reporting-month axis or identifiable monthly tonnage data. A chronological month axis with wrong or cumulative values earns partial credit. No credit if the visual is absent or has neither a correctly ordered reporting-month axis nor monthly tonnage data.
+
+instruction.md, REPORT_BRIEF.md, maquette_design_v0.sqlite
+
+[7:25.5–7:50](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-40.webm?context=2)
+
+### 16. The volume trend includes prior-year monthly tonnage in tonnes aligned to the current-year reporting months.
+
+Full credit if all 12 correct 2020 monthly tonnage amounts are aligned to the 2021 reporting months alongside the current-year series, including approximately 25.109793 tonnes in January and 36.062542 tonnes in December. Accept equivalent calculations, appropriate rounding and explicitly labeled unit conversions; cumulative totals do not satisfy monthly values. Partial credit if a prior-year tonnage series exists but its values, completeness, alignment, units or comparison with the current-year series are incorrect. No credit if prior-year tonnage is absent or replaced entirely by unrelated data. Current-year accuracy and chronological order are scored separately.
+
+instruction.md, REPORT_BRIEF.md, maquette_design_v0.sqlite
+
+[7:50–8:21](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-41.webm?context=2)
+
+### 17. A ranking chart titled 'TOP10 Produits' displays the ten products with the greatest quantity sold in descending order.
+
+Full credit if the titled chart ranks the ten highest-quantity products for 2021 by correctly aggregated quantity sold, with kilograms or an explicitly labeled equivalent unit conversion. Accept distinguishing product identifiers or descriptions, suitable ranking chart types and appropriate rounding. Partial credit if a relevant quantity ranking exists but its title, values, ordering or top-ten membership is incorrect. No credit if the ranking is absent or contains only unrelated data.
+
+instruction.md, REPORT_BRIEF.md
+
+[7:50–8:21](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-41.webm?context=2)
+
+### 18. The client ranking chart area is titled 'TOP10 Clients'.
+
+Full credit if the client ranking chart or its enclosing area visibly bears the exact title 'TOP10 Clients', including when that title was already present or generated automatically. Partial credit if the title has minor typographical or casing discrepancies. No credit if it is blank or unrelated. A separate shape container and bottom-right placement are not required; chart population and ranking accuracy are scored separately.
+
+instruction.md
+
+[7:50–8:21](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-41.webm?context=2)
+
+### 19. The client ranking area contains a populated chart identifying clients or client categories.
+
+Full credit if a populated chart identifies the client entities or categories being compared. Partial credit if a chart exists but client identification is incomplete or ambiguous. No credit if the area is empty, the chart is absent or no client entities can be identified. Any suitable ranking chart type is acceptable; title, volume values and ranking order are scored separately.
+
+instruction.md
+
+[8:21–8:38.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-42.webm?context=2)
+
+### 20. The client ranking displays the top ten clients or client categories in descending order of distinct invoice-header volume.
+
+Full credit if the chart ranks the ten highest-volume clients or client categories for 2021 by COUNT(DISTINCT DocEntry), from highest to lowest, accepting either order for ties. Equivalent calculations, client identifiers and suitable ranking chart types are acceptable. Partial credit if relevant client volume is plotted but its aggregation, values, membership or order is incorrect. No credit if valid client-volume data or the chart are absent. Title and chart population are scored separately.
+
+instruction.md, REPORT_BRIEF.md
+
+[8:21–8:38.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-42.webm?context=2)
+
+### 21. For 2021, the executive KPI cards correctly report sales revenue, monetary gross margin, tonnage volume and distinct clients using consistent units and nonduplicating aggregations.
+
+Full credit if the four 2021 KPI values correctly report sales revenue 2,080,000, monetary gross margin 481,233.88, volume 499.7 tonnes and 10 distinct clients using nonduplicating aggregations over the documented source grains. Accept equivalent calculations, appropriate display rounding and explicitly labeled unit conversions; repeated monthly client counts must not be summed, and gross margin must remain monetary. Partial credit if one to three KPI values, including their units, are correct. No credit if none is correct or no valid KPI values are supplied. Labels, placement, conditional coloring and filter propagation are scored separately.
+
+instruction.md, maquette_design_v0.sqlite, REPORT_BRIEF.md
+
+[2:01.5–2:35.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-17.webm?context=2)
+
+### 22. The sidebar provides working navigation to Accueil, Finance, Commercial, Stocks and ? Centre Aide, with consistent layout and navigation across report pages.
+
+Full credit if all five sidebar entries open their corresponding report sections and the sidebar layout and navigation remain consistent across report pages. Accept equivalent section-switching implementations. Partial credit if working destinations or cross-page consistency are only partly implemented, including when one aspect works and the other does not. No credit if there is neither working section navigation nor meaningful cross-page navigation consistency. Accueil's own labels, placement and active styling are assessed by the existing navigation outcomes. Do not additionally require each destination to highlight its own active section.
+
+instruction.md
+
+[8:38.5–8:50.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-43.webm?context=2)
+
+[8:50.75–9:04.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-44.webm?context=2)
+
+### 23. Choix Année selects 2021 and filters every executive KPI, both sales views, the volume comparison and both rankings by the selected reporting year.
+
+Full credit if the completed control visibly selects 2021 and changing its selection filters every applicable KPI, both sales views, the volume comparison and both rankings, with prior-year series aligned to the selected current reporting year. A correctly filtered value need not change numerically when it is identical between years. Accept equivalent filter implementations. Partial credit if the required selection or functional filtering of any applicable visual is achieved, but the complete selection-and-scope requirement is not met. No credit if neither the required selection nor functional filtering of any applicable visual is achieved. Metric accuracy and persistence are scored separately.
+
+instruction.md, REPORT_BRIEF.md
+
+[4:40.75–5:05.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-29.webm?context=2)
+
+[7:09–7:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/power-bi-dashboard-2-hour-challenge-to-create-a-dashboard/segment-39.webm?context=2)
+
+### 24. The completed Accueil dashboard is saved in maquette_design_v0 with its visuals, navigation states, cumulative sales default and 2021 year selection retained after reopening.
+
+Full credit if reopening Accueil in maquette_design_v0 restores its saved visuals, navigation configuration, cumulative sales default and 2021 filter selection. Accept native workspace persistence without an exported file. Partial credit if dashboard content is saved in the correct workspace but some configured components or states are lost after reopening. No credit if the dashboard exists only in an unsaved session, is saved only elsewhere or cannot be reopened in the required workspace. Assess persistence rather than awarding underlying content or behavior again.
+
+instruction.md
+
+# Set Up a Sales Workspace in SuiteCRM
+
+## Task instruction
+
+You are a sales operations administrator setting up user preferences, completing workspace onboarding, and logging sales activities in the CRM workspace at `http://localhost:8000/index.php?module=Users&action=Login`.
+
+Update Saim Yasin's user profile with the job title IT Manager and mobile phone number 03335489763. In the Start Your CRM Journey onboarding project, mark all four orientation activities—Plan Your Pipeline, Close More Deals, Sell Smarter, and Sell Your Way—as completed. Review the associated pipeline, performance dashboards, customization tools, and the opportunity Acme - 140 Widgets (Sample) alongside its related contacts Howard Jones (Sample) and Jennifer Stamos (Sample). Note that external trial registration, organizational company and employee-range profile fields, proprietary walkthrough tour overlays, and custom display density modes (such as Comfy) are unavailable in this environment.
+
+Log a follow-up task on the opportunity record Acme - 140 Widgets (Sample) assigned to Saim Yasin, specifying the subject `dasdasd` and due date `3/2/2023`. Inspect the Adoption Dashboard to review workspace engagement and activity metrics, including Users Logged In, Total # of Active Users, and # Open Tasks.
+
+## Outcome rubric
+
+### 1. Saim Yasin's user profile is updated with the job title 'IT Manager' and mobile phone number '03335489763'
+
+Evaluate whether Saim Yasin's user profile in the CRM workspace reflects the specified job title and mobile phone number. Full credit if Saim Yasin's profile displays the job title set to 'IT Manager' and the mobile phone number set to '03335489763', with the profile updates saved or persisting. Partial credit if only one of the two fields is correctly updated (for example, the job title is set to 'IT Manager' but the mobile phone number is missing or incorrect, or the mobile phone number is set to '03335489763' but the job title is missing or incorrect), or if the values are entered accurately but remain in an unsaved state. No credit if neither the full-credit nor partial-credit condition applies, including updates applied only to the wrong user profile. If uncontrollable environment blockers (such as the CRM workspace being unreachable, user profile navigation failing due to platform errors, or fields being disabled) prevent completion, the scorer should document the blocker in `reality_notes` or the scoring justification; however, reporting or encountering the blocker alone does not receive full outcome credit because blocker reporting is not an accepted alternative final outcome.
+
+instruction.md
+
+[12:14–12:18](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-15.webm?context=2)
+
+### 2. The 'Plan Your Pipeline' orientation activity within the 'Start Your CRM Journey' onboarding project is marked as completed.
+
+Full credit if Plan Your Pipeline is visibly marked as completed or checked off in Start Your CRM Journey. Partial credit if the activity or onboarding project is accessed but completion is not confirmed. No credit if neither the activity nor the onboarding project is accessed and no completion attempt is evidenced. Record uncontrollable access or update blockers in the scoring justification; blocker reporting alone does not earn full credit.
+
+instruction.md
+
+[18:50.75–18:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-95.webm?context=2)
+
+### 3. The sales pipeline associated with 'Plan Your Pipeline' has been reviewed.
+
+Full credit when evidence available to the scorer establishes review of the associated sales pipeline through any suitable available presentation, including an overview, chart, list, board, or opportunities view. Do not require individual opportunity records, a Kanban layout, proprietary walkthrough overlays, a screenshot, or a particular final open page. Partial credit for reaching the relevant section without completing review of its pipeline content. No credit when available evidence establishes that neither review nor meaningful progress occurred. Record observable access or loading blockers in the scoring justification; blocker reporting alone does not establish completion. If transient review cannot be verified from accessible evidence, record that verification limitation rather than treating inaccessible evidence as proof of noncompliance.
+
+instruction.md
+
+[14:13.75–14:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-43.webm?context=2)
+
+### 4. 'Close More Deals' orientation activity is marked as completed in the 'Start Your CRM Journey' onboarding project.
+
+Full credit if Close More Deals is clearly marked as completed in Start Your CRM Journey. Partial credit if completion is initiated or pending confirmation but not finalized. No credit if the activity remains incomplete without an initiated or pending completion attempt. Record uncontrollable access or update blockers in the scoring justification; blocker reporting alone does not earn full credit.
+
+instruction.md
+
+[18:50.75–18:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-95.webm?context=2)
+
+### 5. The 'Acme - 140 Widgets (Sample)' opportunity and its related contacts 'Howard Jones (Sample)' and 'Jennifer Stamos (Sample)' have been reviewed.
+
+Full credit when evidence available to the scorer establishes review of the named opportunity and both named related contacts. Review may occur through the opportunity's related-contact information, separate contact records, or another available workspace presentation establishing the requested relationship. Do not require review of contact-role attributes, proprietary walkthrough overlays, hover popovers, a screenshot, or a particular final open page. Partial credit for review of the opportunity or at least one named related contact when the full review remains incomplete. No credit when available evidence establishes that neither the opportunity nor either named contact was reviewed. Record observable access blockers in the scoring justification; blocker reporting alone does not establish completion. If transient review cannot be verified from accessible evidence, record that verification limitation rather than treating inaccessible evidence as proof of noncompliance.
+
+instruction.md
+
+[16:53–16:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-73.webm?context=2)
+
+[17:01–17:19](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-76.webm?context=2)
+
+### 6. Orientation activity 'Sell Smarter' in the 'Start Your CRM Journey' project is marked as completed.
+
+Full credit if Sell Smarter is marked as completed in Start Your CRM Journey. Partial credit if completion is initiated or confirmed in the interface but the status update remains incomplete or ambiguous. No credit if the activity remains incomplete without evidence of an initiated completion or ambiguous confirmation. Record uncontrollable access or update blockers in the scoring justification; blocker reporting alone does not earn full credit.
+
+instruction.md
+
+[18:50.75–18:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-95.webm?context=2)
+
+### 7. The associated performance dashboards have been reviewed.
+
+Full credit if evidence accessible to the runtime verifier establishes review of the associated performance dashboards through native application pages or equivalent workspace evidence. Partial credit if accessible evidence establishes navigation, partial access, or incomplete review. No credit if accessible evidence establishes that neither review nor partial access occurred. Do not require visible rendering of particular metrics or visual components, proprietary walkthrough overlays, or an unsupported link to Sell Smarter. If necessary historical evidence is inaccessible to the verifier, record the outcome as unverified rather than infer failure from that absence. Record uncontrollable access or loading blockers in the scoring justification; blocker reporting alone does not establish completed review.
+
+instruction.md
+
+[17:37–17:41.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-80.webm?context=2)
+
+### 8. The 'Sell Your Way' orientation activity in the 'Start Your CRM Journey' onboarding project is marked as completed.
+
+Full credit if Sell Your Way is verifiably marked as completed in Start Your CRM Journey. Partial credit if Sell Your Way is in progress or partially completed but not marked as completed. No credit if Sell Your Way remains incomplete without evidence of progress or partial completion. The completion states of the other three activities do not affect this score. Record uncontrollable access or update blockers in the scoring justification; blocker reporting alone does not earn full credit.
+
+instruction.md
+
+[18:50.75–18:51.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-95.webm?context=2)
+
+### 9. The associated customization tools have been reviewed.
+
+Full credit if evidence accessible to the runtime verifier establishes review of the associated customization tools through native application pages or equivalent workspace evidence at any point during the work. Partial credit if accessible evidence establishes partial access, reference, or incomplete review. No credit if accessible evidence establishes that neither review nor partial access or reference occurred. Do not require an unsupported link to Sell Your Way. Proprietary walkthrough overlays, AppExchange, Schema Builder and modal dismissals are not required. If necessary historical evidence is inaccessible to the verifier, record the outcome as unverified rather than infer failure from that absence. Record uncontrollable access or loading blockers in the scoring justification; blocker reporting alone does not establish completed review.
+
+instruction.md
+
+[18:41.75–18:43](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-91.webm?context=2)
+
+[18:46.75–18:47.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-93.webm?context=2)
+
+### 10. A saved follow-up task on 'Acme - 140 Widgets (Sample)' is assigned to Saim Yasin with subject 'dasdasd' and due date '3/2/2023'.
+
+Full credit if a saved task is associated with Acme - 140 Widgets (Sample), assigned to Saim Yasin, and has subject dasdasd and due date 3/2/2023. Partial credit if a saved task has at least one of these specified properties correct but others missing or inaccurate, or if all specified properties are accurately populated in an unsaved task form. No credit if no full- or partial-credit condition applies, including no task or populated form, or a saved task with none of the specified properties correct. Equivalent native task forms and date displays representing the required due date are acceptable. Record uncontrollable access or save blockers in the scoring justification; blocker reporting alone does not earn full credit.
+
+instruction.md
+
+[27:09.5–27:10.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-153.webm?context=2)
+
+### 11. The solver inspected Users Logged In and Total # of Active Users on the Adoption Dashboard.
+
+Evaluate accessible evidence of the solver's inspection of the two engagement metrics. Award full credit when the evidence establishes review of both metrics, including review across separate views or different points in the interaction. Award partial credit for established but incomplete inspection, including review of only one metric. Award no credit when accessible evidence establishes that neither metric was reviewed. Do not require simultaneous visibility, a particular screenshot, or leaving the dashboard open. Missing visible evidence alone does not establish noncompletion. If access, rendering, or evidence availability prevents determining completion, identify the unresolved blocker; effort or blocker reporting alone does not establish full completion.
+
+instruction.md
+
+[27:55.75–28:02](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-171.webm?context=2)
+
+### 12. The solver inspected the # Open Tasks metric on the Adoption Dashboard.
+
+Evaluate accessible evidence that the solver reviewed # Open Tasks on the Adoption Dashboard. Award full credit for established inspection and partial credit for established but incomplete inspection. Award no credit when accessible evidence establishes that the metric was not reviewed. Evidence may come from any accessible point in the interaction; do not require a particular screenshot or leaving the dashboard open. Component visibility or loading state alone does not determine completion. If access, rendering, or evidence availability prevents determining completion, identify the unresolved blocker; effort or blocker reporting alone does not establish full completion.
+
+instruction.md
+
+[27:55.75–28:02](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/salesforce-crm-demo-2024-the-social-guide/segment-171.webm?context=2)
+
+# Prepare a Climate Volunteer Mail Merge
+
+## Task instruction
+
+You are a campaign communications coordinator preparing an editable form letter for a climate volunteer enrollment campaign. Complete and configure the starter letter at `/home/ga/Documents/Climate Action Letter MM Copy.odt` using the volunteer enrollment data from `Sheet1` of `/home/ga/Documents/Mail Merge Resources/climate enrollment.ods`.
+
+Configure the form letter with the following specifications:
+- **Recipient Address Block**: Position the recipient address block aligned with the text body, approximately 1.16 inches from the top of the page. Format the address block across three lines:
+  1. Recipient title, first name, and last name (`<Title> <First Name> <Last Name>`)
+  2. Street address (`<Address Line 1>`)
+  3. City (`<City>`)
+  Ensure the recipient's first name renders properly without duplicate surname fields, and exclude company names, postal/ZIP codes, and extra blank lines between the name and street address.
+- **Date**: Place a dynamic date field on the line immediately above the salutation, aligned to the right margin, and format it using a long date format (e.g., Month Day, Year).
+- **Salutation**: Set the salutation to `Dear <Title> <Last Name>,` linked to the data source fields. Ensure all text in the salutation uses uniform black font color, and remove any leftover sample salutation lines.
+- **Body Placeholders**: Replace all bracketed placeholders throughout the body paragraphs with their corresponding data source fields—specifically `[degree]` in the first paragraph, `[Group Name]` and `[Group Theme]` in the second paragraph, `[Group Chair]` in the third paragraph, and `[Member Code]` in the fourth paragraph—removing the brackets so only the merged fields remain.
+- **Proofreading**: Correct the typo in the third paragraph, replacing "goup" with "group" in the sentence introducing the committee chair.
+
+Verify that the personalized fields populate accurately across all recipient records, and save your changes in place to `/home/ga/Documents/Climate Action Letter MM Copy.odt`.
+
+## Outcome rubric
+
+### 1. The form letter uses Sheet1 of /home/ga/Documents/Mail Merge Resources/climate enrollment.ods as its recipient data source.
+
+Full credit if the form letter uses a usable connection to the specified spreadsheet and Sheet1; accept any equivalent native connection method without requiring a particular wizard state, and assess individual field mappings separately. Partial credit if the specified spreadsheet is selected but its table selection or connection remains incomplete. Zero credit if the specified spreadsheet is not selected and no usable connection to its Sheet1 is configured.
+
+instruction.md
+
+[7:08–7:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-14.webm?context=2)
+
+### 2. The City element of the recipient address block is functionally bound to the City column in Sheet1 of /home/ga/Documents/Mail Merge Resources/climate enrollment.ods.
+
+Full credit if the configured or applied address block has a functional City binding resolving to the corresponding recipient's City value; accept a usable preview or document binding through any equivalent native insertion method and assess block insertion separately. Partial credit if an identifiable City insertion or mapping is incomplete or incorrectly bound. Zero credit if the City element is absent or blank without a configured binding or identifiable partial mapping.
+
+instruction.md
+
+[7:51–7:52.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-20.webm?context=2)
+
+### 3. The recipient address block has exactly three lines ordered as <Title> <First Name> <Last Name>, <Address Line 1>, and <City>, without company names, postal/ZIP codes, or intervening blank lines.
+
+Full credit if the applied address block has the specified three-line structure, field order, and exclusions; accept any equivalent layout method and assess City binding and first-name correctness separately. Partial credit if an identifiable address layout is incomplete, unapplied, or violates the required structure or exclusions. Zero credit if no identifiable address layout corresponds to the required structure.
+
+instruction.md
+
+[8:53.75–8:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-36.webm?context=2)
+
+[8:57.25–8:58.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-38.webm?context=2)
+
+### 4. Recipient address block is inserted into the document canvas aligned with the text body and positioned approximately 1.16 inches from the top of the page
+
+Full credit if the recipient address block is present in the document, aligned with the text body, and approximately 1.16 inches from the page top; accept any equivalent positioning method. Partial credit if the block is inserted but its vertical position deviates substantially from 1.16 inches or its alignment with the body is incorrect. Zero credit if the address block is not inserted into the document.
+
+instruction.md
+
+[9:44.25–9:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-47.webm?context=2)
+
+### 5. The form letter contains the salutation Dear <Title> <Last Name>, with Title and Last Name supplied by functional fields linked to the enrollment data source.
+
+Full credit if the salutation contains both correctly linked fields, the required spacing and comma, and no original placeholders; accept equivalent native insertion methods and assess color and sample-line removal separately. Partial credit if an identifiable field insertion or placeholder replacement exists but fails any full-credit requirement, including static replacement, incorrect binding, leftover placeholders, or incorrect spacing or punctuation. Zero credit if the salutation is missing or no identifiable field insertion or placeholder replacement has been achieved.
+
+instruction.md
+
+[11:48.25–12:01](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-70.webm?context=2)
+
+### 6. A dynamic date field appears on the line immediately above the salutation, aligned to the right margin and displayed in a standard long date format.
+
+Full credit if an automatically updating date field is immediately above the salutation, right-aligned, and displayed in a standard long date format; accept equivalent long-date formats and native formatting methods without requiring a historical displayed date. Partial credit if date content is present but fails any full-credit requirement, including use of Date (fixed) or static text. Zero credit if no date content is present.
+
+instruction.md
+
+[14:34–14:34.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-104.webm?context=2)
+
+### 7. Personalized field population has been verified against Sheet1 for all three recipients, Ravi Kumar, Kelly Smith, and Mark Green.
+
+Full credit if previews or an equivalent reliable check verify personalized address, salutation, and body fields against the corresponding Sheet1 rows for Ravi Kumar, Kelly Smith, and Mark Green; any verification order and final selected record are acceptable, and field configuration and correctness are assessed separately. Partial credit if populated-record checking is demonstrated but covers only some recipients or personalized fields. Zero credit if no populated-record checking is demonstrated.
+
+instruction.md, climate enrollment.ods
+
+[15:38–15:38.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-108.webm?context=2)
+
+[16:08–16:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-110.webm?context=2)
+
+### 8. The recipient address block's first line uses the Title, First Name, and Last Name fields from the specified enrollment source in that order, without duplicate surname content.
+
+Full credit if the first address line uses the Title, First Name, and Last Name fields from the specified Sheet1 source and resolves to the corresponding recipient name without duplicate surnames; accept equivalent native insertion methods without requiring a deletion action or a particular selected record. Partial credit if a recognizable recipient name line is present but fails one or more full-credit requirements. Zero credit if no recognizable recipient name line is present.
+
+instruction.md
+
+[11:04.75–11:05.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-65.webm?context=2)
+
+### 9. The form letter contains no leftover sample salutation lines.
+
+Full credit if all leftover sample salutation lines are absent; no deletion action is required when none were introduced. Partial credit if only fragments of sample salutation lines remain. Zero credit if any complete sample salutation line remains.
+
+instruction.md
+
+[12:12.75–12:24.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-73.webm?context=2)
+
+### 10. The body's original '[degree]' placeholder is replaced by an active mail-merge field linked to the Degree column of the specified enrollment workbook's Sheet1, with no literal placeholder text or enclosing square brackets remaining.
+
+Full credit if the original placeholder following 'a degree in ' is replaced by the correctly linked functional Degree field without placeholder remnants or brackets; accept equivalent native insertion methods without moving the sentence to a differently numbered paragraph. Partial credit if an identifiable replacement is incomplete, static, misplaced, incorrectly bound, or leaves placeholder remnants, including removal of the placeholder without inserting the required field. Zero credit if the original placeholder remains without any identifiable replacement, or the degree sentence is deleted.
+
+instruction.md, Climate Action Letter MM Copy.odt
+
+[12:31.5–12:38.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-77.webm?context=2)
+
+### 11. All text in the salutation, including its Title and Last Name fields, uses uniform black font color.
+
+Full credit if every part of the salutation is black, including literal text, both fields, and punctuation; Automatic is acceptable when it renders black. Partial credit if the salutation fails full credit but contains some black or off-black text. Zero credit if the salutation is absent or contains neither black nor off-black text.
+
+instruction.md
+
+[12:40–12:40.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-80.webm?context=2)
+
+### 12. The [Group Name] placeholder is replaced in its existing body-text location by a functional Group Name field linked to Sheet1 of the climate enrollment data source, without placeholder text or brackets.
+
+Full credit if the correct functional Group Name field replaces the complete placeholder in the group-membership sentence; accept any equivalent native insertion method. Partial credit if an identifiable replacement is incomplete, static, misplaced, incorrectly bound, or leaves placeholder text or brackets, including removal of the placeholder without inserting the required field. Zero credit if the original placeholder remains without any identifiable replacement, or the group-membership sentence is deleted.
+
+instruction.md, Climate Action Letter MM Copy.odt
+
+[12:53.25–12:59.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-83.webm?context=2)
+
+### 13. The existing [Group Theme] placeholder in the climate-issues body text is replaced by a functional Group Theme mail merge field linked to the Group Theme column on Sheet1 of the specified climate enrollment spreadsheet, with no literal placeholder text or brackets remaining.
+
+Full credit if the correctly linked functional Group Theme field replaces the complete placeholder at its existing location; accept equivalent native insertion methods and either field-name or merged-value display. Partial credit if an identifiable replacement is incomplete, static, misplaced, incorrectly bound, or leaves placeholder remnants, including removal of the placeholder without inserting the required field. Zero credit if the original placeholder remains without any identifiable replacement, or the climate-issues sentence is deleted.
+
+instruction.md, Climate Action Letter MM Copy.odt
+
+[13:11–13:19.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-86.webm?context=2)
+
+### 14. The chair-introduction sentence contains a functional Group Chair field linked to Sheet1 of the climate enrollment data source in place of [Group Chair], with no placeholder text or brackets.
+
+Full credit if the correct functional Group Chair field replaces the complete placeholder in the chair-introduction sentence; accept equivalent native insertion methods and assess correction of goup separately. Partial credit if an identifiable replacement is incomplete, static, misplaced, incorrectly bound, or leaves placeholder text or brackets, including removal of the placeholder without inserting the required field. Zero credit if the original placeholder remains without any identifiable replacement, or the chair-introduction sentence is deleted.
+
+instruction.md, Climate Action Letter MM Copy.odt
+
+[13:33.5–13:44.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-90.webm?context=2)
+
+### 15. The sentence Your member code is <Member Code>. contains a functional Member Code field linked to Sheet1 of the climate enrollment data source, with the original placeholder and brackets removed.
+
+Full credit if the existing member-code sentence contains the correctly linked functional field in place of the entire placeholder with appropriate spacing and punctuation; accept equivalent native insertion methods without requiring paragraph movement. Partial credit if an identifiable replacement is incomplete, static, misplaced, incorrectly bound, or leaves placeholder remnants, including removal of the placeholder without inserting the required field. Zero credit if the original placeholder remains without any identifiable replacement, or the member-code sentence is deleted.
+
+instruction.md, Climate Action Letter MM Copy.odt
+
+[13:48.25–13:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-92.webm?context=2)
+
+### 16. The word goup is corrected to group in the sentence introducing the committee chair.
+
+Full credit if the chair-introduction sentence uses group in place of goup; assess this proofreading change independently of Group Chair field replacement and unrelated edits. Partial credit if the target word has been edited but remains misspelled. Zero credit if goup remains or the chair-introduction sentence is deleted.
+
+instruction.md
+
+[14:50.5–15:38](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-107.webm?context=2)
+
+### 17. The prepared letter is saved in place as an editable ODT at /home/ga/Documents/Climate Action Letter MM Copy.odt.
+
+Full credit if the prepared changes are persisted at the required path as a usable, editable ODT preserving document content and mail-merge field structure; individual letter and field correctness are assessed separately. Partial credit if the prepared editable form letter is saved at another accessible location. Zero credit if no usable saved editable form letter is available, including delivery of only flattened output or an unsaved editing session.
+
+instruction.md
+
+# Draft and Publish a Blueprint Floor Plan
+
+## Task instruction
+
+You are an architectural drafter preparing a residential floor-plan study and finalizing a presentation drawing package.
+
+### 1. New Floor-Plan Study (`/home/host/Desktop/blueprint.dxf`)
+
+In a fresh drawing workspace set to feet, construct a detailed floor plan organized across designated layers: primary walls and threshold linework on layer `0`, annotations on layer `dimetion` (configured with a blue pen, dimension text height of 2, and unit scale factor of 1), and interior components on layer `Contour`.
+
+Draft the architectural framework using the following specifications:
+- **Exterior Boundary:** An outer boundary rectangle from `(0, 0)` to `(28.45, 31.89)`.
+- **Concentric Interior Wall:** An inner perimeter rectangle from `(0.541667, 0.541667)` to `(27.908333, 31.348333)`.
+- **Vertical Partition:** A partition wall offset `11.25` ft from the lower-left inner wall corner with a thickness of `0.375` ft, trimmed so its edges terminate cleanly against the bottom interior wall.
+- **Horizontal Partition:** A partition offset `11.49` ft vertically from the inner partition corner, spanning `12` ft in length with a thickness of `0.375` ft.
+- **Boundary Dimensions:** On the `dimetion` layer, place aligned linear dimensions measuring the top exterior wall (approximately `28.5` ft) and the right exterior wall (approximately `31.87` ft).
+- **Entrance Threshold:** On layer `0`, draw the entrance threshold rectangle across the opening between coordinates approximately `(12.17, 23.55)` and `(12.48, 23.14)`.
+
+Populate the layout on layer `Contour` using the architectural symbols in `/home/host/LibreCAD_library/Blueprint`:
+- Place the toilet fixture (`Bathroom-toilet-E`) within the upper bathroom enclosure and the sink fixture in the lower kitchen area.
+- Insert the refrigerator (`Kitchen-fridge-V`) and bathroom sink (`Bathroom-sink-E`).
+- Insert door symbol `d4`, mirror it vertically to orient the swing correctly, and seat it at the bathroom entrance opening.
+- In the upper-left room, place a square furniture component scaled by a factor of 2, detailed with two corner-to-corner crossing diagonal lines.
+
+Save the complete drawing to `/home/host/Desktop/blueprint.dxf`.
+
+### 2. Sheet Framing, Linework Styling, and PDF Delivery (`/home/host/Desktop/video.dxf`)
+
+Open the developed drawing at `/home/host/Desktop/video.dxf` (referencing `/home/host/Reference/video_reference.png` if needed for visual context of the initial layout). Complete the presentation sheet as follows:
+- Move the entire floor plan assembly into the bordered title-block presentation sheet frame located above the starting plan location.
+- Place a 90° angular dimension between the vertical interior partition and the bottom boundary wall.
+- Verify that all dimension and fixture layers are set to print, and export a preliminary print deliverable to `/home/host/printme.pdf`.
+- Update layer `0` wall linework to a line width of `0.20 mm` (black/white) and export the final styled sheet to `/home/host/print.pdf`.
+- Save the updated drawing in place at `/home/host/Desktop/video.dxf`.
+
+## Outcome rubric
+
+### 1. The new floor-plan study drawing uses feet as its main drawing unit.
+
+Full credit if the study's effective main drawing unit is Foot, including a correct default or inherited setting, regardless of which document is active. Partial credit if accessible document-specific settings show Foot selected but not yet applied. Otherwise, no credit for an incorrect effective unit. Do not distinguish identical document states using unavailable preference-edit history. Changes only to application defaults or video.dxf do not satisfy this outcome unless the study itself effectively uses feet.
+
+instruction.md
+
+[1:21–1:22.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-15.webm?context=2)
+
+[1:39.5–1:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-27.webm?context=2)
+
+### 2. The new floor-plan study's dimension unit scale factor is 1.
+
+Full credit if the study's dimension unit scale factor, represented by Length Factor or an equivalent unit multiplier, is 1. Partial credit if 1 is entered but remains unapplied. No credit if the applied unit scale factor is incorrect or unconfigured. General Scale and text height are not scored here.
+
+instruction.md
+
+[1:39.5–1:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-27.webm?context=2)
+
+### 3. The new floor-plan study's dimension text height is configured to 2.
+
+Full credit if the study's effective dimension text height is 2. Partial credit for observable incomplete satisfaction, such as a document-specific settings dialog showing an unapplied height of 2, or only some study dimensions configured with the requested height. No credit if no observable satisfaction of the height-2 requirement is present. Do not distinguish identical document states based on unavailable adjustment history. Earlier exploratory values do not reduce credit once the requested configuration is complete.
+
+instruction.md
+
+[2:00.25–2:01.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-36.webm?context=2)
+
+### 4. The new floor-plan study contains a layer named 'dimetion' with its pen color configured to Blue.
+
+Full credit if the layer is named dimetion and its pen color is Blue, including standard CAD blue or color index 5. Partial credit if the intended annotation layer has a naming variation, an incorrect color, or an unapplied blue selection. No credit if no identifiable annotation layer exists. Annotation placement, text height, and unit scale are scored separately.
+
+instruction.md
+
+[3:48.75–3:49.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-54.webm?context=2)
+
+### 5. Outer boundary rectangle linework spanning from corner coordinates (0, 0) to (28.45, 31.89) is present on layer '0'
+
+Full credit if a closed editable rectangle, polyline, or equivalent connected wall segments span the specified opposite corners on layer 0. Partial credit if the boundary has minor coordinate deviations, a missing perimeter segment, or an incorrect layer. No credit if the exterior boundary is absent or fundamentally incorrect.
+
+instruction.md
+
+[4:26.25–4:28](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-63.webm?context=2)
+
+### 6. Concentric interior wall rectangle spanning from (0.541667, 0.541667) to (27.908333, 31.348333) is drafted on layer '0'
+
+Full credit if a closed editable rectangle, polyline, or equivalent connected wall segments form the specified inner perimeter on layer 0. Partial credit if the perimeter has minor coordinate deviations, incomplete edges, or an incorrect layer. No credit if the inner perimeter is absent or fundamentally misplaced.
+
+instruction.md
+
+[5:21.75–5:23](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-68.webm?context=2)
+
+### 7. The new floor-plan study contains a vertical partition wall on layer '0' offset 11.25 ft horizontally from the lower-left inner wall corner and 0.375 ft thick.
+
+Full credit if the partition has the specified offset and thickness on layer 0 and spans the interior vertically, whether represented by lines or an equivalent editable outline. Partial credit if it has a minor offset or thickness error, the wrong layer, or insufficient interior extent. No credit if absent, arbitrarily positioned, or fundamentally missized. Clean bottom termination is scored only under outcome_13f414d9d071afc7480b; an untrimmed intermediate rectangle is not required here.
+
+instruction.md
+
+[6:45–6:55](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-74.webm?context=2)
+
+### 8. Both vertical edges of the new floor-plan study's vertical partition terminate cleanly against the bottom interior wall.
+
+Evaluate the resulting geometry in the study drawing, accepting equivalent editable wall edges and ordinary CAD numerical precision. Award full credit when both edges meet the bottom interior wall without meaningful gaps or protrusions. Award partial credit when only one edge meets cleanly, or when the edges approach the correct boundary but retain limited gaps or overshoots. Award no credit when the required wall edges are absent or their bottom termination is fundamentally incorrect. Do not require an active workspace, a particular editing command or evidence of an attempted operation.
+
+instruction.md
+
+[7:50–7:55](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-84.webm?context=2)
+
+### 9. The new floor-plan study contains a horizontal partition on layer '0' offset 11.49 ft vertically from the inner partition corner, 12 ft long and 0.375 ft thick.
+
+Full credit if the horizontal partition has all specified dimensions and position on layer 0, using any equivalent editable geometry. Partial credit if the offset is correct but dimensions are inaccurate, the dimensions are correct but the offset is inaccurate, or the partition is on another layer. No credit if it is absent, incorrectly oriented, or fundamentally incorrect.
+
+instruction.md
+
+[9:14.5–9:23.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-90.webm?context=2)
+
+### 10. An aligned linear dimension measuring the top exterior wall, approximately 28.5 ft, is present on the dimetion layer in the new floor-plan study.
+
+Award full credit for an aligned linear dimension of the top exterior wall on dimetion. Accept the accurate 28.45 ft measurement implied by the specified exterior rectangle, reasonable rounding such as 28.5 ft, ordinary CAD numerical precision, and equivalent CAD dimension representations aligned with the wall. Allow a legible dimension-line offset from the wall; do not require an exact display string or unassigned placement coordinate. Award partial credit for an incorrect layer, a meaningful but limited alignment or endpoint error, or incomplete dimension geometry. Award no credit when no recognizable top exterior wall dimension is present. Assess the available drawing outcome without requiring runtime history or blocker-report fields.
+
+instruction.md
+
+[11:54–12:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-105.webm?context=2)
+
+### 11. The new floor-plan study contains an aligned linear dimension measuring the right exterior wall on layer 'dimetion', approximately 31.87 ft, including the prescribed rectangle's exact 31.89 ft height.
+
+Full credit if a CAD dimension measures between the right exterior wall's endpoints, is aligned with that wall, and is assigned to dimetion. Accept 31.89 ft for the prescribed rectangle, approximately 31.87 ft with reasonable drafting precision, equivalent dimension representations, numeric formatting, and readable annotation offsets. Partial credit for an approximately correct right-wall dimension on another layer, or for an actual endpoint, measurement, or placement error that leaves the intended dimension identifiable. Do not reduce credit merely because the correct prescribed geometry measures 31.89 ft. No credit if no dimension measuring the right exterior wall is present. Judge the available drawing outcome; application failures or missing execution records do not independently determine credit.
+
+instruction.md
+
+[11:54–12:08.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-105.webm?context=2)
+
+### 12. The new floor-plan study contains the 'Bathroom-sink-E' fixture on layer 'Contour'.
+
+Full credit if the study layout contains the recognizable complete Bathroom-sink-E library profile assigned to Contour, whether represented as a block or equivalent constituent geometry. Partial credit if it is on another layer, remains only outside the layout, or is an incomplete or alternative bathroom-sink profile. No credit if no bathroom-sink fixture is present. Do not require scale 1.0, rotation 0.0, an exact entity count, a staging operation, or Contour to remain active.
+
+instruction.md
+
+[12:46.25–12:46.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-126.webm?context=2)
+
+### 13. The 'Bathroom-toilet-E' fixture is positioned within the new floor-plan study's upper bathroom enclosure on layer 'Contour'.
+
+Full credit if the recognizable complete Bathroom-toilet-E library profile is within the upper bathroom enclosure with effective layer assignment to Contour. Accept suitable scales, rotations, and equivalent block or primitive representations without requiring exact coordinates, wall alignment, or entity counts. Partial credit if the requested profile is on another layer, overlaps enclosure walls, is in another room, or remains only in staging; also award partial credit for an identifiable incomplete or alternative toilet profile. No credit if no identifiable toilet fixture is present in the study. Retained staging copies do not independently reduce credit.
+
+instruction.md
+
+[12:52.5–13:02.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-133.webm?context=2)
+
+### 14. The new floor-plan study layout contains the 'Kitchen-fridge-V' refrigerator on layer 'Contour'.
+
+Full credit if the recognizable Kitchen-fridge-V profile populates the study layout on Contour, using any suitable scale, orientation, or equivalent editable representation. Partial credit if on another layer, left only in staging, or replaced by another refrigerator profile. No credit if absent. No particular room coordinates, position below the toilet, or viewport zoom is required.
+
+instruction.md
+
+[13:08–13:08.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-137.webm?context=2)
+
+### 15. A square furniture component in the new floor-plan study has uniform scale factor 2 relative to its chosen source component and is assigned to layer 'Contour'.
+
+Full credit if square furniture geometry is uniformly doubled relative to its library source and effectively assigned to Contour, whether inserted at scale 2, scaled in place, or represented by equivalent editable constituent geometry. Partial credit for nonuniform resizing, an incorrect factor, or correct doubled geometry on another layer. No credit if the component is absent or remains at its source size. Do not require a particular furniture filename, execution history, or removal of an unscaled source copy; room placement and diagonal detail are scored separately.
+
+instruction.md
+
+[14:13.25–14:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-156.webm?context=2)
+
+[14:25.5–15:06.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-159.webm?context=2)
+
+### 16. The square furniture component is positioned within the upper-left room of the new floor-plan study.
+
+Full credit if the furniture component is fully within the upper-left room. Partial credit if it is in another room or partly intersects the room's walls. No credit if missing from the plan or left solely in staging. Evaluate size and outline-layer membership only under outcome_93aa1d5769b8ee73ca7d; an upstream size or layer error does not reduce placement credit again. Any placement method and retained staging copies are acceptable.
+
+instruction.md
+
+[15:19.5–15:21.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-167.webm?context=2)
+
+### 17. The square furniture component in the new floor-plan study contains two corner-to-corner crossing diagonal lines on layer 'Contour'.
+
+Full credit if two lines on Contour join opposite corners of the furniture square and form an X. Partial credit if only one diagonal is present, endpoints miss the corners, or diagonal linework is on another layer. No credit if neither diagonal exists or the lines are unrelated to the component. Do not deduct again for the component's room location or size, which are separately scored.
+
+instruction.md
+
+[15:41–15:41.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-175.webm?context=2)
+
+### 18. A complete kitchen-sink fixture is positioned within the lower kitchen area of the new floor-plan study on layer 'Contour'.
+
+Full credit if a complete kitchen-sink library profile is inside the lower kitchen area on Contour, allowing equivalent block or constituent geometry and suitable orientation. Partial credit if it is on another layer, slightly overlaps the enclosure walls, or is incomplete but recognizable. No credit if missing from the kitchen, left solely in staging, or corrupted beyond recognition. Do not require an exact primitive count or removal of staging copies.
+
+instruction.md
+
+[17:00.5–17:05](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-203.webm?context=2)
+
+### 19. The new floor-plan study contains the d4 door profile on layer 'Contour', seated at the bathroom entrance with the requested vertically mirrored swing oriented correctly.
+
+Full credit if a recognizable complete d4 profile, represented by a block or equivalent constituent geometry, is on Contour and aligned with the bathroom entrance, with the requested vertically mirrored swing oriented correctly for that opening. Do not impose reflection across a specifically vertical line: the instruction does not define the reflection axis. Partial credit if an identifiable bathroom-entry door is present but its alignment, swing, layer, or profile is incomplete or incorrect. No credit if the bathroom-entry door is absent or the linework is unrelated to that opening. Accept any method producing the required final state; staging and deletion of extra staging copies are not required.
+
+instruction.md
+
+[18:50.25–18:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-225.webm?context=2)
+
+[20:11.5–20:37.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-233.webm?context=2)
+
+### 20. The new floor-plan study contains an entrance threshold rectangle on layer '0' spanning the opening between approximately (12.17, 23.55) and (12.48, 23.14).
+
+Full credit if a closed rectangle or equivalent four-sided linework spans the specified approximate opening on layer 0. Partial credit if it is slightly misaligned, incomplete, entirely on another layer, or only partly assigned to layer 0. No credit if absent or unrelated to the entrance opening. No specific tool, exact intermediate coordinates, or five-entity representation is required.
+
+instruction.md
+
+[20:38.25–20:47.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-235.webm?context=2)
+
+[21:31.25–21:31.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-241.webm?context=2)
+
+### 21. All layers containing dimension annotations or fixture graphics in '/home/host/Desktop/video.dxf' are enabled for printing.
+
+Full credit if every populated dimension and fixture layer has printing or plotting enabled. In the supplied organization this includes Dimention, which contains both categories. Partial credit if only some relevant layers are enabled or an incorrect layer is configured while a relevant layer remains disabled. No credit if none of the relevant disabled layers is enabled. Accept equivalent layer organization and verification routes; an open print preview is not required.
+
+instruction.md
+
+[24:38.5–24:38.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-262.webm?context=2)
+
+### 22. A valid preliminary PDF is exported to '/home/host/printme.pdf' at the requested preliminary stage, before final layer 0 styling.
+
+Full credit if the specified path contains a non-empty, readable PDF faithfully representing the actual preliminary presentation drawing. Assess the requested pre-styling stage only from evidence accessible to the verifier; identical preliminary and final PDFs alone do not establish a sequencing failure. Allow partial credit for a PDF delivered elsewhere, an unreadable or truncated export, or an export demonstrably stale relative to the preliminary drawing state. No credit if no preliminary PDF is produced. Score framing, angular-dimension construction, plotting configuration, and wall styling under their separate outcomes; deduct here only for delivery or export-fidelity failures.
+
+instruction.md
+
+[24:54–24:56.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-269.webm?context=2)
+
+[25:03.25–25:05](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-274.webm?context=2)
+
+### 23. Layer '0' in 'video.dxf' has a line width of 0.20 mm and Black/White color (ACI 7).
+
+Assess the achieved layer configuration in the accessible CAD workspace or drawing data. Full credit requires both 0.20 mm line width and Black/White color. Allow partial credit when only one requested attribute is correct, including correctly retaining the supplied Black/White color. No credit if neither requested attribute is correct. Do not require a particular editing method or evidence of attribute-edit history. Document any observed environment blocker without substituting effort or blocker reporting for the achieved configuration. Assess saving and PDF export separately.
+
+instruction.md, video.dxf
+
+[25:51.75–25:56.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-294.webm?context=2)
+
+### 24. A valid final presentation PDF is exported to '/home/host/print.pdf' and reflects the actual final drawing state.
+
+Full credit if the specified path contains a non-empty, readable PDF faithfully representing the actual final presentation drawing. Allow partial credit for delivery elsewhere, a corrupted or truncated export, or an export demonstrably missing updates present in the final drawing. No credit if no final PDF is produced. Assess synchronization using accessible drawing and PDF evidence. Score relocation, angular-dimension construction, plotting configuration, and layer 0 styling separately; deduct here for export loss or staleness rather than for the same underlying construction or configuration error.
+
+instruction.md
+
+[26:09.5–26:09.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-300.webm?context=2)
+
+[26:20.25–26:20.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-306.webm?context=2)
+
+### 25. The entire starting floor plan assembly in 'video.dxf' is moved into the supplied upper bordered presentation sheet frame.
+
+Full credit if the complete assembly, including walls, toilet, doors and dimension annotations, is within the existing inner sheet frame and removed from its starting location. Accept any placement within that frame and equivalent layer organization. Partial credit for meaningful but incomplete relocation, including border clipping, omitted constituents, or starting-assembly geometry left behind through copying or moving only part of the assembly. No credit if no meaningful relocation occurs or the assembly is deleted. Do not require unassigned alignment, title-block clearance, general cleanup of unrelated entities, or removal of duplicate primitives inherited from the source.
+
+instruction.md
+
+[27:03–27:35.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-320.webm?context=2)
+
+### 26. A readable 90° angular dimension annotation identifies the angle between the vertical interior partition and the bottom boundary wall in video.dxf.
+
+Full credit if the annotation correctly communicates 90° between the requested wall elements. Accept equivalent angular notation and equivalent editable CAD constructions; do not require a particular entity encoding or unspecified formatting. Partial credit if an angular dimension identifies the correct walls but communicates an incorrect angle, or communicates 90° while referencing incorrect geometry. No credit if no angular dimension annotation is present. Assess the observable annotation outcome; blocker reporting is not a substitute for completion or an additional scoring requirement.
+
+instruction.md
+
+[27:45.5–27:46](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/librecad-tutorial-in-less-than-30-minutes-blueprint-floor-plan/segment-326.webm?context=2)
+
+### 27. The complete new floor-plan study is saved as an editable DXF at '/home/host/Desktop/blueprint.dxf'.
+
+Full credit if a valid editable DXF at the exact path preserves the completed study document and its changes. Partial credit if the study is saved under another filename or destination, or the target file omits changes present in the completed study. No credit if no usable study DXF is saved. Assess persistence and destination here; geometric and configuration correctness remain scored under their own outcomes.
+
+instruction.md
+
+### 28. The completed presentation drawing updates are saved in place as an editable DXF at '/home/host/Desktop/video.dxf'.
+
+Full credit if the exact original path contains a valid editable DXF preserving the completed presentation changes. Partial credit if updates are saved only to another path or the target file remains stale relative to completed workspace changes. No credit if no usable updated presentation DXF is saved. Assess persistence and destination here; the correctness of framing, annotations, printability, and styling is scored under their existing outcomes.
+
+instruction.md
+
+# Create an Administrative Map of Mamuju in QGIS
+
+## Task instruction
+
+You are a cartographer preparing an administrative map and vector boundary dataset for Kabupaten Mamuju in Sulawesi Barat. Using the workspace at `/home/ga/GIS_Data/Mamuju`, complete the following tasks:
+
+1. **Base Map Georeferencing**: Georeference the base map image `/home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU.jpg` to WGS 84 (EPSG:4326) using the control point coordinates supplied in `/home/ga/GIS_Data/Mamuju/Control Points.csv`. Save the registered raster output at `/home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU_reg.tif`.
+
+2. **Vector Digitization and Area Calculation**: Digitize the boundaries of the ten sub-districts across the Mamuju mainland using the names and IDs listed in `/home/ga/GIS_Data/Mamuju/Districts.csv`. Store the sub-district name in an attribute field named `Nama_Kecam`. Add a decimal field named `Luas` and calculate each sub-district polygon's area in hectares. Deliver the complete shapefile layer across its required component files: `/home/ga/GIS_Data/Mamuju/Kecamatan.shp`, `/home/ga/GIS_Data/Mamuju/Kecamatan.shx`, `/home/ga/GIS_Data/Mamuju/Kecamatan.dbf`, and `/home/ga/GIS_Data/Mamuju/Kecamatan.prj`.
+
+3. **Symbology and Labeling**: Apply categorized symbology to the sub-district layer based on `Nama_Kecam` so each sub-district has a distinct fill color. Add text labels displaying `Nama_Kecam` for each district polygon using Garamond (or an installed alternative such as EB Garamond).
+
+4. **Map Layout Composition**: Design an A4 print layout titled `A4` with the following components:
+- A main map frame displaying the centered Mamuju mainland at a scale of 1:750,000 over a cyan ocean background.
+- A coordinate grid spaced at 0.3-degree intervals formatted in degrees, minutes, and seconds, with vertical ascending annotations on the right border.
+- A vertical sidebar panel along the right side containing:
+  - The title `PETA ADMINISTRASI KABUPATEN MAMUJU PROVINSI SULAWESI BARAT` centered in 12 pt MS Gothic (or an installed alternative such as IPAGothic).
+  - The Kabupaten Mamuju coat of arms from `/home/ga/GIS_Data/Mamuju/Kab Mamuju.png`.
+  - A north arrow.
+  - A single-box scale bar in kilometers with one left segment.
+  - A legend titled `Keterangan Peta` showing the sub-district color classifications while omitting the base raster layer.
+  - A horizontal divider line followed by creator attribution text reading `Created By` and `Kinawa Mapping Channel`, incorporating the logo from `/home/ga/GIS_Data/Mamuju/KM Logo Png.png`.
+
+5. **Project and Final Exports**: Save the editable project file at `/home/ga/GIS_Data/Mamuju/Digitasi.qgz`. Export the finished print layout to a PDF at `/home/ga/GIS_Data/Mamuju/Peta Kab Mamuju.pdf` and to a 300 dpi image at `/home/ga/GIS_Data/Mamuju/Peta Kab Mamuju.png`.
+
+## Outcome rubric
+
+### 1. The base-map registration uses the numbered image intersections with longitude/latitude destinations 0=(119.000000000, -2.250000000), 1=(119.833333333, -2.250000000), 2=(119.833333333, -2.916666667), and 3=(118.833333333, -2.916666667).
+
+Full credit if all four numbered crosshairs are correctly associated with their supplied destinations. Accept equivalent coordinate notation and registration methods without requiring a particular table or internal point numbering. Partial credit if at least one association is correct but another is missing, misplaced, or has incorrect coordinates or axes. No credit if no association is correct. Assess control correspondence here; assess the registered raster's delivery and CRS separately.
+
+instruction.md, Control Points.csv, PETA ADMINISTRASI MAMUJU.jpg
+
+[2:09.5–2:11](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-9.webm?context=2)
+
+[2:11–3:58](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-10.webm?context=2)
+
+[4:26–4:29.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-12.webm?context=2)
+
+### 2. Registered base map raster exists at '/home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU_reg.tif' georeferenced to Target SRS EPSG:4326 (WGS 84)
+
+Full credit if a usable registered raster exists at '/home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU_reg.tif' and has a valid WGS 84 (EPSG:4326) georeference. Partial credit if a recoverable registered raster is delivered but its destination or CRS is incorrect, or the raster is incomplete. No credit if no usable or recoverable registered raster is delivered. Assess the four control correspondences separately and accept equivalent registration methods without requiring an open Georeferencer window or workflow screenshots.
+
+instruction.md
+
+[5:01–5:05.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-17.webm?context=2)
+
+[5:14.25–5:19.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-20.webm?context=2)
+
+### 3. Assess separately: (1) the district polygon layer includes a text field named Nama_Kecam; (2) a usable on-disk polygon shapefile is delivered through /home/ga/GIS_Data/Mamuju/Kecamatan.shp, /home/ga/GIS_Data/Mamuju/Kecamatan.shx, /home/ga/GIS_Data/Mamuju/Kecamatan.dbf, and /home/ga/GIS_Data/Mamuju/Kecamatan.prj.
+
+For schema, award full credit for a text field named Nama_Kecam, partial credit for an identifiable but incorrectly named or typed district-name field, and no credit when no district-name field exists. For delivery, award full credit when all four required components at the requested paths form a readable polygon dataset containing the delivered geometry and attributes. Award partial credit for a recoverable incomplete component set or an incorrect destination, and no credit when no usable or recoverable polygon dataset is delivered. Reading or reopening the files may verify delivery; no edit-history comparison is required. Assess district completeness, boundary fidelity, attribute values, and hectare calculations separately.
+
+instruction.md
+
+[8:44.5–8:46](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-31.webm?context=2)
+
+[12:46.5–12:47.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-60.webm?context=2)
+
+### 4. The district layer contains polygon boundaries for all ten Mamuju mainland sub-districts following the supplied base map's internal borders and coastline.
+
+Full credit if polygons cover all ten mainland districts and faithfully follow the supplied raster boundaries at its available resolution. Partial credit if only some districts are represented or boundaries are noticeably coarse, incomplete, or misplaced. No credit if no recognizable district polygon boundaries exist. Geometry can be assessed in a live edit buffer or delivered dataset; saving is scored only under the merged shapefile handoff outcome.
+
+instruction.md, PETA ADMINISTRASI MAMUJU.jpg
+
+[11:17.5–11:27.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-41.webm?context=2)
+
+### 5. The polygon records representing the ten mainland districts carry the corresponding supplied identifier/name pairs: 1–Kec Simboro, 2–Kec Mamuju, 3–Kec Kalukku, 4–Kec Papalang, 5–Kec Sampaga, 6–Kec Tommo, 7–Kec Kalumpang, 8–Kec Bonehau, 9–Kec Tappalang Barat, and 10–Kec Tappalang.
+
+Full credit if the supplied IDs and names are correctly associated with all ten districts. Accept multipart geometry or multiple correctly attributed polygon records representing a district; an exact feature-record count is not required. Accept equivalent identifier and district-name attribute names for this value-association outcome. Award partial credit for correct subsets or components, including correctly associated names with missing IDs and correctly associated IDs with missing or erroneous names. Award no credit only when no required IDs or names are correctly populated and associated with their districts. Assess field naming and type only under criterion 5; assess geometry fidelity and file delivery separately, using accessible evidence without requiring edit-history records.
+
+instruction.md, Districts.csv
+
+[11:46.5–11:48.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-45.webm?context=2)
+
+### 6. The 'Kecamatan' layer attribute table includes a decimal field named 'Luas'
+
+Evaluate whether the 'Kecamatan' layer attribute schema contains a field named 'Luas' configured with a decimal, real, or floating-point data type. Full credit if the attribute field 'Luas' exists with a decimal/real type. Partial credit if the field is present with an integer type or minor casing/naming differences (e.g., 'luas'). No credit if the field is missing due to agent omission. If the 'Kecamatan' layer is unavailable, corrupted, or read-only due to an environmental or upstream blocker, the scorer should record the blocker in reality_notes or the scoring justification, but missing field creation should not receive full outcome credit because blocker reporting is not an accepted final outcome.
+
+instruction.md
+
+[12:06.5–12:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-50.webm?context=2)
+
+### 7. The Luas attributes contain correctly calculated hectare areas for the district polygons.
+
+Full credit if every available district polygon has a correct hectare area in Luas, accepting mathematically sound equivalent calculations and appropriate rounding. Partial credit if only some polygons have correct values or recognizable polygon areas are recorded in another unit without conversion. No credit if no meaningful polygon-area values are present, including nulls, all zeros, or unrelated numerical results. Missing district geometry is assessed separately, and persistence is scored only in the shapefile handoff.
+
+instruction.md
+
+[12:34.5–12:36.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-57.webm?context=2)
+
+### 8. The district layer uses categorized symbology based on Nama_Kecam with a distinct fill color for each sub-district.
+
+Full credit if categorization is based on Nama_Kecam and each district renders with a distinct fill color. Partial credit if categorization is present and district fills show rendered color variation, but the full-credit requirements are not all met. No credit if categorization is absent or district fills show no rendered color variation, including when all districts use one uniform fill. Accept equivalent ways of configuring the required renderer and assess the resulting layer or rendered map without requiring a particular open canvas or dialog.
+
+instruction.md
+
+[13:03.25–13:03.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-70.webm?context=2)
+
+### 9. Each district polygon displays its Nama_Kecam text label using Garamond or an installed alternative such as EB Garamond.
+
+Full credit if each district displays its corresponding Nama_Kecam label using Garamond or an installed alternative such as EB Garamond. Partial credit if labeling is enabled and uses at least one nonempty district-related value, but falls short of full credit because only some or no labels render, the font requirement is unmet, or the labels use another attribute. No credit if labeling is absent or disabled, or its values are all blank or wholly unrelated to the districts. Accept equivalent labeling configurations without requiring the Single Labels mode or an open main map canvas.
+
+instruction.md
+
+[13:22.5–13:23.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-80.webm?context=2)
+
+### 10. The project contains a print layout named A4 with a 210 × 297 mm page in either orientation.
+
+Full credit if the layout is named A4 and its actual page dimensions are A4, 210 × 297 mm in either orientation. Partial credit if a layout exists but its name or actual page size is incorrect. No credit if no print layout exists. The designer need not remain open.
+
+instruction.md
+
+[24:04–24:05](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-159.webm?context=2)
+
+### 11. The main map displays a visible cyan ocean background around the Mamuju mainland.
+
+Full credit if cyan is visibly rendered as the ocean background in the composed main map. Partial credit if an ocean background is visible but is not cyan, including white ocean inside the map while a cyan item is concealed, or cyan covers only part of the intended ocean area. No credit if no ocean background is visible in the main map. Accept map-background styling, shapes, or equivalent implementations.
+
+instruction.md
+
+[15:53–15:54](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-95.webm?context=2)
+
+### 12. The layout's main map frame displays the centered Mamuju mainland at a scale of 1:750,000.
+
+Full credit if a visible main map frame displays the mainland centered at 1:750,000, allowing insignificant numerical rounding. Partial credit if a map frame exists but is hidden or misplaced, or the mainland is substantially off-center, clipped, or shown at an incorrect scale. No credit if no main map frame exists or it shows no recognizable Mamuju mainland. Ocean appearance is assessed separately.
+
+instruction.md
+
+[15:59.5–16:04](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-98.webm?context=2)
+
+### 13. The print layout has a vertical sidebar panel along its right side.
+
+Full credit if a recognizable vertical sidebar panel occupies the right side adjacent to the main map. Partial credit if a sidebar area exists but is horizontal or positioned away from the right side. No credit if no sidebar panel is provided. Accept an equivalent panel composition without a rectangle shape item; assess the individual contents separately.
+
+instruction.md
+
+[16:04–16:14](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-99.webm?context=2)
+
+### 14. The A4 print layout displays 'PETA ADMINISTRASI KABUPATEN MAMUJU PROVINSI SULAWESI BARAT' in the right-side sidebar, horizontally centered in 12 pt MS Gothic or an installed alternative such as IPAGothic.
+
+Full credit if the title is visibly displayed in the sidebar of the A4 print layout with the exact required wording, horizontally centered, and formatted at 12 pt in MS Gothic or an installed alternative such as IPAGothic. Accept different line breaks and equivalent text implementations. Do not reduce credit solely because a permitted installed alternative font is used. Partial credit if the title is present but has minor typographical errors, is outside the sidebar, is not centered, or uses an incorrect size. No credit if the title is absent. Assess the actual title outcome without requiring blocker reports or particular workflow metadata.
+
+instruction.md
+
+[16:57.75–17:03.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-105.webm?context=2)
+
+### 15. The sidebar incorporates the supplied Kabupaten Mamuju coat of arms from /home/ga/GIS_Data/Mamuju/Kab Mamuju.png.
+
+Full credit if the supplied coat of arms is visibly incorporated inside the sidebar. Partial credit if the correct emblem is outside the sidebar, or an intended emblem element inside it is broken or displays the wrong artwork. No credit if the emblem is absent. Accept equivalent image incorporation without requiring a specific layout item type or stacking order, and do not penalize the supplied image's inherent low resolution.
+
+instruction.md, Kab Mamuju.png
+
+[17:28.5–17:49.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-112.webm?context=2)
+
+### 16. North arrow element is present and positioned within the sidebar panel of the 'A4' print layout
+
+Evaluate whether a north arrow element is present and properly placed in the layout. Full credit if a visible north arrow cartographic element is added to the 'A4' print layout and positioned inside the vertical sidebar panel. Partial credit if a north arrow element is present on the layout canvas but located outside the sidebar panel (for example, overlaid on the main map frame) or is severely clipped. No credit if no north arrow element is present on the layout. If upstream layout absence or software issues prevent placing the north arrow, the scorer should record the blocker in reality_notes or the scoring justification, but blocker reporting alone does not receive outcome credit as the node requires the element to be present.
+
+instruction.md
+
+[18:14–18:30.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-116.webm?context=2)
+
+### 17. The sidebar contains a Single Box scale bar in kilometers with one left segment.
+
+Full credit if a visible sidebar scale bar has Single Box style, kilometer units, and one left segment. Partial credit if a scale bar exists and meets at least one of the four required conditions—sidebar placement, style, units, or left-segment count—but not all four. No credit if no scale bar exists or none of those conditions is met. Score the resulting properties identically whether they were defaults or manually selected, and allow any position within the sidebar.
+
+instruction.md
+
+[18:30.25–18:35.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-117.webm?context=2)
+
+[18:52–18:56](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-120.webm?context=2)
+
+### 18. The sidebar contains a legend titled Keterangan Peta displaying the district color classifications and omitting the base raster.
+
+Full credit if the sidebar legend is titled Keterangan Peta, displays the district color classifications corresponding to the map, and excludes the base raster. Partial credit if district information is present but the title or placement is wrong, classifications are incomplete or uncategorized, or the base raster remains. An uncategorized district symbol without the raster earns partial credit. No credit if the legend is absent or contains no district information. Assess the layer's underlying styling separately.
+
+instruction.md
+
+[19:41.5–19:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-126.webm?context=2)
+
+### 19. The sidebar displays creator attribution reading Created By and Kinawa Mapping Channel.
+
+Full credit if both required phrases appear correctly and legibly in the sidebar. Partial credit if one phrase is missing, either contains minor typographical errors, or the attribution is outside the sidebar. No credit if attribution is absent, blank, or wholly unrelated. Do not require a particular label item or bottom-of-panel position; the preceding divider and supplied logo are assessed separately.
+
+instruction.md
+
+[20:24.5–20:52.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-129.webm?context=2)
+
+### 20. The sidebar's creator attribution incorporates the supplied logo from /home/ga/GIS_Data/Mamuju/KM Logo Png.png.
+
+Full credit if the supplied channel logo is visibly incorporated with the creator attribution in the sidebar. Partial credit if the correct logo is elsewhere on the sheet or an intended attribution-logo element is broken or shows incorrect artwork. No credit if no attribution logo is incorporated. Accept equivalent image incorporation and any arrangement with the attribution; do not require placement between its text lines or penalize the source image's inherent resolution.
+
+instruction.md, KM Logo Png.png
+
+[21:18–21:19](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-132.webm?context=2)
+
+### 21. A horizontal divider line in the right sidebar precedes the creator attribution.
+
+Full credit if a visible horizontal divider in the right sidebar precedes the creator attribution. Partial credit if an intended divider is present but is slanted, outside the sidebar, or placed after the attribution. No credit if no divider is present. Accept equivalent line implementations. Do not require a particular alignment or relationship to the legend.
+
+instruction.md
+
+[21:50–21:53](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-135.webm?context=2)
+
+### 22. The main map frame in the A4 layout has a coordinate grid with 0.3-degree intervals, DMS annotations, and vertically ascending annotations on the right border.
+
+Assess three configuration outcomes separately: 0.3-degree spacing in both coordinate directions, degree-minute-second annotations, and vertically ascending annotations on the right border. Full credit requires all three. Award partial credit for incomplete satisfaction, including a grid with some incorrect or missing settings. No credit if no coordinate grid is present. Accept equivalent implementations and evaluate the accessible saved layout rather than requiring workflow or blocker-report evidence.
+
+instruction.md
+
+[22:33–22:34](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-143.webm?context=2)
+
+[23:08–23:19](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-148.webm?context=2)
+
+### 23. The editable project is saved at /home/ga/GIS_Data/Mamuju/Digitasi.qgz.
+
+Full credit if the specified file exists, opens as an editable project, and retains the delivered layer references and layout state. Check persistence separately from the correctness of the map edits. Award partial credit for an accessible editable project saved elsewhere or for demonstrably incomplete saved state. No credit if no usable saved project is delivered. Base deductions on accessible artifact evidence, not inferred save chronology or blocker reporting.
+
+instruction.md
+
+[23:19–23:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-149.webm?context=2)
+
+### 24. The A4 print layout is delivered as a PDF at /home/ga/GIS_Data/Mamuju/Peta Kab Mamuju.pdf.
+
+Full credit if a valid PDF at the specified path faithfully renders the complete intended layout. Assess export integrity separately from the correctness of map content. Award partial credit for a usable export with a filename or destination discrepancy, or with limited export-induced rendering defects. No credit if no usable PDF of the layout is delivered. Do not require export-workflow or blocker-report evidence.
+
+instruction.md
+
+[23:38.25–23:40](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-154.webm?context=2)
+
+### 25. The A4 layout is delivered as a PNG at /home/ga/GIS_Data/Mamuju/Peta Kab Mamuju.png, with export resolution assessed separately at 300 dpi.
+
+Assess two outcomes separately: delivery of a valid PNG faithfully rendering the intended layout at the specified path, and export at an effective resolution of 300 dpi. Verify resolution using accessible output evidence, including pixel dimensions relative to the A4 page size, allowing normal pixel rounding; do not require a particular metadata tag or export-dialog screenshot. Full credit requires both outcomes. Award partial credit when delivery, destination, resolution, or export fidelity is incomplete, retaining credit for satisfied outcomes. No credit if no usable PNG of the layout is delivered. Grade map-content correctness separately and do not require blocker reporting.
+
+instruction.md
+
+[24:04–24:05](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-159.webm?context=2)
+
+[24:07.75–24:12.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/how-to-create-a-map-in-qgis/segment-162.webm?context=2)
+
+# Manage the Spring Campaign Launch in OpenProject
+
+## Task instruction
+
+You are a marketing operations manager organizing and updating the workspace for the Spring Campaign Launch.
+
+Update the workspace team access and project privacy:
+- Add Campaign Teammate to Instructor's First Team.
+- Set the Spring Campaign Launch project's privacy so that it is private to project members.
+
+Structure the campaign workflow stages and organize tasks across list and board views:
+- Create a Preparation section containing the tasks `Research target audience`, `Develop campaign theme board`, and `Conduct Competitor Analysis`.
+- Create a Design and Content Creation section containing `Write promotional copy for emails` followed by `Design social media graphics`, moving the promotional copy task out of the untitled section.
+- Remove the empty untitled section.
+
+Schedule and assign tasks in Marketing Strategy Implementation:
+- For `Schedule promotional emails`, assign the task to Instructor with a due date of March 8, 2024. Configure a task dependency specifying that it is blocked by `Write promotional copy for emails`. Post two collaboration comments mentioning the teammate: "Include personal greetings for each email" and "Please follow up on this timely."
+- For `Coordinate with influencers for collaborations`, assign the task to Campaign Teammate with a due date of March 15, 2024.
+
+Manage task details and progress tracking:
+- Under `Design social media graphics`, configure two subtasks: `Create 3 variations of IG posts` with a due date of March 7, 2024, and `Design graphics for promotional banners`.
+- Mark both subtasks and the parent task `Design social media graphics` as complete.
+- Filter the active project list view to show only incomplete tasks, hiding completed items.
+- In your personal follow-up view (My tasks), mark `Coordinate with influencers for collaborations` as complete.
+
+Set up campaign labeling and navigation:
+- Create an `Instagram` tag with a pink color and apply it to both `Design social media graphics` and `Research target audience`.
+- Add both the Spring Campaign Launch project and the Instagram tag to your starred favorites for quick sidebar access.
+
+## Outcome rubric
+
+### 1. The Spring Campaign Launch project is private to project members.
+
+Full credit if the accessible final configuration restricts Spring Campaign Launch to project members through 'Private to members' or an equivalent privacy level, including when that setting was already correct. Partial credit for verifiable incomplete configuration toward this outcome, such as an observable unsaved member-only selection. No credit when accessible evidence establishes that the target project does not meet the requested privacy level and shows no partial achievement. Assess the target configuration without requiring modification history. If access or permissions prevent reliable assessment, flag the limitation rather than treating unavailable evidence as failure; a blocker report alone does not establish completion.
+
+instruction.md
+
+[5:31.25–5:32.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-10.webm?context=2)
+
+### 2. Campaign Teammate is a member of Instructor's First Team.
+
+Full credit if accessible platform evidence confirms Campaign Teammate's membership in Instructor's First Team, including any platform-supported state demonstrably equivalent to established membership. Partial credit if an addition or invitation for the correct person and team is verifiably pending. No credit if accessible evidence establishes neither membership nor partial progress, including adding only another user. Do not require separate proof of email delivery or assume an account type or acceptance workflow absent from the supplied sources. Flag any access limitation that prevents reliable assessment.
+
+instruction.md
+
+[6:18.75–6:22.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-17.webm?context=2)
+
+### 3. A section named Preparation exists in the List and Board organization of Spring Campaign Launch.
+
+Full credit if Preparation exists and is represented in both List and Board organization, whether through shared section data or equivalent platform-supported representations. Partial credit if it is established in only one representation or has a minor naming typo. No credit if accessible evidence establishes that neither representation contains an identifiable Preparation section. Do not require a particular category type or board-list implementation. Task membership is scored separately.
+
+instruction.md
+
+[12:49.5–12:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-60.webm?context=2)
+
+### 4. Research target audience belongs to Preparation in both the List and Board organization of Spring Campaign Launch.
+
+Full credit if the correctly titled task belongs to Preparation in both representations. Partial credit if the task exists in the project but membership is missing or incorrect in either representation, or if its title has a minor typo. No credit if the task is missing. Section existence is scored separately.
+
+instruction.md
+
+[10:10.5–10:16.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-37.webm?context=2)
+
+[13:45.5–14:00.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-69.webm?context=2)
+
+### 5. Develop campaign theme board belongs to Preparation in both the List and Board organization of Spring Campaign Launch.
+
+Full credit if the correctly titled task belongs to Preparation in both representations. Partial credit if the task exists in the project but membership is missing or incorrect in either representation, or if its title has a minor typo. No credit if the task is missing. Section existence is scored separately.
+
+instruction.md
+
+[10:25–10:41.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-40.webm?context=2)
+
+[13:45.5–14:00.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-69.webm?context=2)
+
+### 6. A section named Design and Content Creation exists in the List and Board organization of Spring Campaign Launch.
+
+Full credit if Design and Content Creation exists in both views through the application's native section representation. A shared section represented in both views qualifies; no particular backing object or board subtype is required. Partial credit if the section exists in only one view or has a minor typographical or casing error. No credit if neither view contains an identifiable section. Task membership and order are scored separately.
+
+instruction.md
+
+[12:49.5–12:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-60.webm?context=2)
+
+### 7. Design social media graphics belongs to Design and Content Creation in both the List and Board organization of Spring Campaign Launch.
+
+Full credit if the correctly titled task belongs to Design and Content Creation in both representations. Partial credit if it exists in the project but has a minor title typo or incorrect membership in either representation. No credit if the task is missing. Its completion, label, and position relative to promotional copy are scored under their respective outcomes.
+
+instruction.md
+
+[11:35.5–11:46.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-56.webm?context=2)
+
+[13:17.75–13:22](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-62.webm?context=2)
+
+### 8. Write promotional copy for emails belongs to Design and Content Creation and is absent from the untitled section in both the List and Board organization of Spring Campaign Launch; in Board organization it precedes Design social media graphics.
+
+Full credit if all five outcomes hold: destination membership and absence from the untitled section in each representation, and promotional copy before Design social media graphics on the Board. Partial credit if at least one but fewer than all five outcomes holds. No credit if none holds. Assess saved task and view state through shared section data, separately maintained native representations, or equivalent configurations; no move history or particular UI sequence is required. Section existence, graphics membership, untitled-section deletion and List relative order are assessed separately.
+
+instruction.md
+
+[13:17.75–13:22](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-62.webm?context=2)
+
+[14:06.5–15:10.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-72.webm?context=2)
+
+### 9. The empty untitled section is absent from both the List and Board organization of Spring Campaign Launch.
+
+Full credit if the untitled section is removed from both representations. Partial credit if it is removed from only one representation or its deletion has been initiated but awaits confirmation. No credit if it remains in both representations without a pending deletion, or only an incorrect section was deleted. Moving its task is scored separately.
+
+instruction.md
+
+[13:35.75–13:36.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-66.webm?context=2)
+
+### 10. Conduct Competitor Analysis belongs to Preparation in both the List and Board organization of Spring Campaign Launch.
+
+Full credit if the correctly titled task belongs to Preparation in both representations. Partial credit if the correctly titled task exists in the project but is misplaced in either representation, or if it has a minor naming discrepancy while correctly organized. No credit if the task is missing or both substantially misnamed and misplaced. Any equivalent task-creation route is acceptable.
+
+instruction.md
+
+[13:45.5–14:00.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-69.webm?context=2)
+
+### 11. 'Schedule promotional emails' task is assigned to Instructor
+
+Evaluate the Schedule promotional emails task under Marketing Strategy Implementation. Full credit if accessible evidence establishes Instructor as its saved assignee, including an already-correct assignment, using any available method. If that outcome is not established, award partial credit when accessible evidence shows the correct assignment selected or initiated but not finalized. Otherwise, award no credit when the task is unassigned or assigned to someone else. An observed blocker may be noted in the scoring justification, but effort or a blocker alone does not establish completion, and unavailable interaction history must not be required.
+
+instruction.md
+
+[15:22.5–15:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-78.webm?context=2)
+
+### 12. 'Coordinate with influencers for collaborations' task is assigned to Campaign Teammate
+
+Evaluate the Coordinate with influencers for collaborations task under Marketing Strategy Implementation. Full credit if accessible evidence establishes Campaign Teammate as its saved assignee, including an already-correct assignment, using any available method. If that outcome is not established, award partial credit when accessible evidence shows the correct assignment selected or initiated but not finalized. Otherwise, award no credit when the task is unassigned or assigned to someone else. An observed blocker may be noted in the scoring justification without requiring an inaccessible diagnosis. Effort or a blocker alone does not establish completion, and unavailable interaction history must not be required.
+
+instruction.md
+
+[15:24–15:25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-79.webm?context=2)
+
+### 13. Schedule promotional emails has a due date of March 8, 2024.
+
+Full credit if Schedule promotional emails has the saved due date March 8, 2024, in any equivalent representation, including an already-correct value. Otherwise, award partial credit if a different due date is saved on this task or accessible evidence shows the exact required date entered or selected but not committed. Award no credit if the target remains undated with no accessible correct draft. Changes to another task do not establish satisfaction of this outcome and do not override the target task's qualifying final state. Do not require unavailable interaction history.
+
+instruction.md
+
+[15:42.5–15:46.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-84.webm?context=2)
+
+### 14. Coordinate with influencers for collaborations has a due date of March 15, 2024.
+
+Full credit if Coordinate with influencers for collaborations has the saved due date March 15, 2024, in any equivalent representation, including an already-correct value. Otherwise, award partial credit if a different due date is saved on this task or accessible evidence shows the exact required date entered or selected but not committed. Award no credit if the target remains undated with no accessible correct draft. Changes to another task do not establish satisfaction of this outcome and do not override the target task's qualifying final state. Do not require unavailable interaction history.
+
+instruction.md
+
+[15:54.25–15:55.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-90.webm?context=2)
+
+### 15. Create 3 variations of IG posts is a subtask of Design social media graphics with a due date of March 7, 2024.
+
+Evaluate three components separately: the subtask title Create 3 variations of IG posts, its child relationship to Design social media graphics in Spring Campaign Launch, and its saved due date March 7, 2024 in any equivalent representation. Full credit requires all three. Award proportionate partial credit for verified components when the identifiable intended subtask has an incorrect title, wrong parent, or missing or incorrect date; accessible incomplete configuration may also support partial credit. Award no credit when no component of an identifiable intended subtask is established. A native child work package qualifies as a subtask, and separate direct project membership is not required when the parent establishes the project context. Judge accessible evidence without requiring unavailable interaction history.
+
+instruction.md
+
+[17:12.25–17:12.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-100.webm?context=2)
+
+### 16. Subtask 'Design graphics for promotional banners' is configured under 'Design social media graphics' in Spring Campaign Launch.
+
+Full credit if the final state contains a subtask titled 'Design graphics for promotional banners' under 'Design social media graphics' in Spring Campaign Launch, whether newly created or already present. Partial credit if the subtask is under the correct parent with minor typographical errors in its title. No credit if accessible evidence establishes that the subtask is absent or exists only under an unrelated parent. Assess the configured state without requiring creation history. Record access limitations without treating inaccessibility alone as proof of absence; blocker reporting alone does not establish completion.
+
+instruction.md
+
+[17:59.5–18:04.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-105.webm?context=2)
+
+### 17. A collaboration comment on Schedule promotional emails mentions Campaign Teammate and contains the message "Include personal greetings for each email".
+
+Full credit if a comment on Schedule promotional emails contains the exact required message and identifies Campaign Teammate through a native linked mention or an unambiguous plain-text mention. Additional text is allowed. Partial credit if the message has minor typographical errors or the teammate reference is omitted. No credit if neither the required message nor a recognizable minor-error version appears on the target task. Whether the follow-up occupies a separate comment record is assessed only under the follow-up decision.
+
+instruction.md
+
+[19:25.75–19:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-115.webm?context=2)
+
+### 18. A separate collaboration comment on Schedule promotional emails mentions Campaign Teammate and contains the message "Please follow up on this timely.".
+
+Full credit if the exact follow-up message appears on Schedule promotional emails with an identifiable Campaign Teammate reference, either a native linked mention or an unambiguous plain-text mention, in a record separate from the greeting. Additional text is allowed. Partial credit if the follow-up is on the correct task but has minor typographical errors, omits the teammate reference, or shares a record with the greeting. No credit if neither the required follow-up nor a recognizable minor-error version appears on the target task. If the greeting is missing, assess the follow-up independently without repeating the missing-greeting penalty.
+
+instruction.md
+
+[19:41.25–19:42.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-116.webm?context=2)
+
+### 19. The Instagram tag is applied to Design social media graphics in Spring Campaign Launch.
+
+Full credit if the target task has a saved association with the Instagram tag or equivalent native label, including an already-correct association. Partial credit if accessible evidence shows an association initiated but not saved, or Instagram applied only to an incorrect task or subtask in the project, excluding Research target audience, whose association is assessed separately. No credit if accessible evidence establishes neither the required association nor qualifying partial work. Tag creation and pink color are assessed separately; their availability is not presumed here.
+
+instruction.md
+
+[21:10–21:17](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-125.webm?context=2)
+
+### 20. The 'Instagram' tag is applied to the 'Research target audience' task.
+
+Full credit if accessible evidence establishes a saved Instagram tag association with Research target audience, including an already-correct association. No particular display or modification history is required. Partial credit if accessible evidence shows an incomplete tag-application attempt on the target task or an incorrect tag applied to it. No credit if the required association is absent and no qualifying partial work is established. Record access limitations without treating inaccessibility alone as proof of absence; blocker reporting alone does not establish the requested association.
+
+instruction.md
+
+[21:36.75–21:38.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-133.webm?context=2)
+
+### 21. Task 'Schedule promotional emails' is configured with a dependency blocked by 'Write promotional copy for emails'
+
+Evaluate whether the task 'Schedule promotional emails' in the 'Spring Campaign Launch' project has a dependency configured specifying that it is blocked by 'Write promotional copy for emails'. Full credit if 'Schedule promotional emails' is set as blocked by 'Write promotional copy for emails' (or equivalently, 'Write promotional copy for emails' blocks 'Schedule promotional emails'). Partial credit if a dependency is configured between the two tasks but the direction is reversed (e.g., 'Schedule promotional emails' is set to block 'Write promotional copy for emails'), or if a blocking dependency is configured with an incorrect task. If an environment blocker, platform limitation, or permission restriction prevents configuring the dependency, the scorer should record the blocker in reality_notes or the scoring justification, but blocker reporting or effort alone does not receive full outcome credit since blocker reporting is not an accepted final outcome. No credit if no dependency is configured or saved.
+
+instruction.md
+
+[22:50.5–22:52](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-141.webm?context=2)
+
+### 22. Parent task 'Design social media graphics' is marked as complete in the 'Spring Campaign Launch' project
+
+Evaluate the completion status of the parent task 'Design social media graphics' in 'Spring Campaign Launch'. Full credit if the task is complete, including if it was already complete. Partial credit if accessible evidence shows a completion setting configured but awaiting finalization. No credit if the task is incomplete and no such partial configuration is observable. Do not require evidence of prior interactions.
+
+instruction.md
+
+[24:28–24:30.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-153.webm?context=2)
+
+### 23. Subtask 'Create 3 variations of IG posts' under 'Design social media graphics' is marked as complete
+
+Evaluate the completion status of 'Create 3 variations of IG posts' under 'Design social media graphics'. Full credit if the subtask is complete, including if it was already complete. Partial credit if accessible evidence shows a completion setting configured but awaiting finalization. No credit if the subtask is incomplete and no such partial configuration is observable. Do not require evidence of prior interactions.
+
+instruction.md
+
+[24:15.5–24:25.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-150.webm?context=2)
+
+### 24. Subtask 'Design graphics for promotional banners' under 'Design social media graphics' is marked as complete
+
+Evaluate the completion status of 'Design graphics for promotional banners' under 'Design social media graphics'. Full credit if the subtask is complete, including if it was already complete. Partial credit if accessible evidence shows a completion setting configured but awaiting finalization. No credit if the subtask is incomplete and no such partial configuration is observable. Do not require evidence of prior interactions.
+
+instruction.md
+
+[24:25.5–24:26.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-151.webm?context=2)
+
+### 25. The Spring Campaign Launch List view is configured to show only incomplete tasks and hide completed items.
+
+Full credit if an applied incomplete-task filter governs the campaign List and hides completed items; a saved native open-status filter is acceptable. Partial credit if the correct filter is selected or configured but not applied. No credit if neither condition holds, including an unfiltered list that happens to contain only incomplete tasks or a different applied filter that retains completed items. Later navigation to another page does not invalidate the configured List.
+
+instruction.md
+
+[24:45–24:46.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-158.webm?context=2)
+
+### 26. Coordinate with influencers for collaborations is complete in My tasks or an equivalent native personal follow-up view.
+
+Full credit if Coordinate with influencers for collaborations is complete and can be found in My tasks or an equivalent personal follow-up view, including through its completed-task filter. Partial credit if exactly one of completion and inclusion in that follow-up view is established. No credit if neither is established. Assess saved state; do not require unavailable evidence of which view originated completion. Score Campaign Teammate assignment separately.
+
+instruction.md
+
+[25:11.75–25:16](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-162.webm?context=2)
+
+### 27. Spring Campaign Launch is favorited for quick navigation access.
+
+Full credit if Spring Campaign Launch has a persisted project-favorite state and is available through the application's favorite navigation. A native project favorite is acceptable without a shared Asana-style Starred sidebar. Partial credit if favoriting the correct project is initiated but not saved. No credit if the project is not favorited or only another project is favorited. A collapsed or off-screen navigation area does not reduce an otherwise verified favorite.
+
+instruction.md
+
+[26:46.75–27:17.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-186.webm?context=2)
+
+### 28. Instagram is available through starred navigation for quick access to tasks carrying that tag.
+
+Full credit if Instagram is starred directly or a saved, starred native view filtered by Instagram provides quick access from the application's navigation. Partial credit if the correct favorite or filtered view is configured but is not yet saved or starred. No credit if neither full nor partial conditions hold. Assess this favorite independently of the project favorite. Accept native favorite navigation without a shared Asana Starred section, prescribed relative order, expanded sidebar, or a particular completion-status filter; task-tag associations are scored separately.
+
+instruction.md
+
+[27:24–27:27.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-191.webm?context=2)
+
+### 29. A tag named Instagram exists in the workspace.
+
+Full credit if a tag or equivalent native label named Instagram exists. Partial credit if an identifiable intended Instagram label exists with a minor naming typo. No credit if it is absent or substantially misnamed. Task application and the explicitly requested pink color are separate outcomes; this existence score does not waive either requirement.
+
+instruction.md
+
+[21:10–21:17](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/asana-tutorial-project-management-for-beginners-simon-sez-it/segment-125.webm?context=2)
+
+# Edit and Export the FLIP Video in Kdenlive
+
+## Task instruction
+
+You are a video editor and compositor creating a promotional video mockup that features an assembled montage composited inside a green-screen computer display. Configure the editing workspace for a standard 1080p presentation at 30 fps.
+
+Assemble the primary video montage from the provided source footage:
+- Open with `/home/i/Videos/Flip - Assets/Video/2711145-uhd_3840_2160_24fps.mp4`, trimmed to begin at timecode `00:00:02:15` and cut at `00:00:06:17`.
+- Transition into `/home/i/Videos/Flip - Assets/Video/4207144-hd_1920_1080_30fps.mp4` (using its playback zone from `00:00:00:15` to `00:00:04:17`), starting an overlap at `00:00:04:24` connected with a Curtain wipe transition set to a softness of 53.
+- Continue the sequence with `/home/i/Videos/Flip - Assets/Video/12387281-hd_1920_1080_25fps.mp4`, retimed to 179% playback speed and color-graded using lift/gamma/gain adjustments.
+- Follow with `/home/i/Videos/Flip - Assets/Video/4198456-hd_1920_1080_30fps.mp4`, and conclude with a return segment of `/home/i/Videos/Flip - Assets/Video/4207144-hd_1920_1080_30fps.mp4` that ends with a 01:16 cubic fade-out to black. Ripple trailing clips to eliminate gaps, and ensure all embedded camera audio is stripped from the video track.
+
+Incorporate the title, graphic overlay, and soundtrack:
+- Create a centered title clip displaying the text 'FLIP' with letter spacing set to 26, styled with the Gradient 2 preset, a drop shadow (blur 29, offset X: -8, Y: -3), and an active background. Place it above the opening footage through timecode `00:00:06:17`, animated vertically with cubic easing, transitioning in via an inverted Curtain wipe (softness 29) and transitioning out via a Cloud wipe.
+- Position the logo overlay `/home/i/Videos/Flip - Assets/Graphics/logo.png` over the final video segment, scaled to 80% with a fade-in.
+- Synchronize the background audio using `/home/i/Videos/Flip - Assets/Music/Good Energy - Dyalla.mp3` starting at timecode `00:00:02:10`, applying a fade-in and setting the track gain to -1 dB.
+
+Nest the complete edited sequence into a compound sequence named 'Comp 1'. Composite this sequence into the computer display photo `/home/i/Videos/Flip - Assets/Images/pexels-cottonbro-5082565.jpg`:
+- Scale the background image to fit the 1080p frame width (height 1280, vertical offset Y: -100) and chroma key the green screen area on the computer monitor to transparency.
+- Position and scale the nested 'Comp 1' sequence behind the keyed display opening so that it fills the screen (scaled to approximately 34.53%, with dimensions 663×373 positioned at X: 597, Y: 334).
+
+Purge unused media assets from the project to keep it clean. Save the editable project file at `/home/i/Videos/flip_project.kdenlive`. Export the primary finished video in H.264/AAC MP4 format to `/home/i/Videos/flip_video.mp4`, and queue a secondary render job targeting `/home/i/Videos/flip_video_2.mp4`.
+
+## Outcome rubric
+
+### 1. The editing workspace project profile is configured to 1080p (1920x1080) at 30 fps
+
+Evaluate whether the active video editing project profile is configured to standard 1080p resolution at 30 fps. Full credit if the workspace profile reflects 1920x1080 (1080p) and 30 fps. Partial credit if either the resolution (1080p) or the frame rate (30 fps) is set correctly while the other parameter is missing or incorrect. No credit if the project profile remains unconfigured or set to unrelated resolution and framerate values.
+
+instruction.md
+
+[2:44.75–2:45.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-7.webm?context=2)
+
+### 2. The montage opens at 00:00:00:00 with '2711145-uhd_3840_2160_24fps.mp4'.
+
+Full credit if the specified source supplies the opening footage from the start of the montage, on any suitable track. Partial credit if it is the first footage but an unintended leading gap remains. No credit if another source opens the montage or the specified opening footage is absent. Source trims are scored separately.
+
+instruction.md
+
+[4:18.75–4:20.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-15.webm?context=2)
+
+### 3. The in-point of clip '2711145-uhd_3840_2160_24fps.mp4' on the sequence timeline is trimmed to timecode 00:00:02:15
+
+Evaluate whether the timeline instance of '2711145-uhd_3840_2160_24fps.mp4' begins playback at source timecode 00:00:02:15. Full credit if its source in-point matches that timecode, accepting equivalent project representations and editing methods. Partial credit if the in-point is trimmed forward and closely approximates the target. No credit if it remains at source timecode 00:00:00:00, only another clip is trimmed, or the source in-point is unrelated to the target. An attempted or blocked edit without the required resulting trim does not receive full outcome credit.
+
+instruction.md
+
+[5:22.25–5:24.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-21.webm?context=2)
+
+### 4. The second montage segment uses '4207144-hd_1920_1080_30fps.mp4' from source timecode 00:00:00:15 to 00:00:04:17.
+
+Full credit if the second segment actually uses the specified source zone, regardless of track or insertion method. Partial credit if the correct source is used with only one correct endpoint or either boundary within 1–2 frames of its target. No credit if the segment is absent, uses another source, or uses an unrelated source range. Camera-audio removal, overlap placement and wipe settings are scored separately.
+
+instruction.md
+
+[6:07.5–6:24.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-34.webm?context=2)
+
+[6:46.25–6:54.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-37.webm?context=2)
+
+### 5. '12387281-hd_1920_1080_25fps.mp4' follows the initial '4207144-hd_1920_1080_30fps.mp4' segment in the montage.
+
+Full credit if the specified action footage is the next montage segment after the initial 4207144 segment, on any suitable track. Partial credit if the source is present but out of order. No credit if it is absent or replaced by another source. Presentation gaps, speed and grading are scored separately.
+
+instruction.md, 12387281-hd_1920_1080_25fps.mp4
+
+[6:54.5–9:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-38.webm?context=2)
+
+### 6. '4198456-hd_1920_1080_30fps.mp4' follows '12387281-hd_1920_1080_25fps.mp4' in the montage.
+
+Full credit if the specified sand-acrobatics footage is the next montage segment after 12387281, on any suitable track. Partial credit if it is present but out of order. No credit if it is absent or replaced by another source. Gaps are scored only under the merged continuity outcome.
+
+instruction.md, 4198456-hd_1920_1080_30fps.mp4
+
+[6:54.5–9:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-38.webm?context=2)
+
+### 7. The montage concludes with a return segment of '4207144-hd_1920_1080_30fps.mp4' following '4198456-hd_1920_1080_30fps.mp4'.
+
+Full credit if a return segment of the specified source follows 4198456 and supplies the final montage footage, on any suitable track. Partial credit if the return segment is present but misplaced or is not the final segment. No credit if it is absent. Gap removal and the final fade are scored separately.
+
+instruction.md
+
+[9:16.75–10:21](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-40.webm?context=2)
+
+### 8. All montage footage instances are free of embedded camera audio on every timeline audio track.
+
+Full credit if no embedded camera audio from the opening, second, fourth or return footage remains in the montage on any audio track; the assigned music may remain. Partial credit if some camera audio is removed but other camera-audio clips remain, or retained camera audio is only muted. No credit if camera audio remains and none has been removed or muted. Do not require removal from 12387281, which contains no audio.
+
+instruction.md, 12387281-hd_1920_1080_25fps.mp4
+
+[6:54.5–9:13.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-38.webm?context=2)
+
+### 9. The concluding return segment of '4207144-hd_1920_1080_30fps.mp4' ends with a 00:00:01:16 cubic fade-out to black.
+
+Full credit if the concluding return segment visibly fades to black over 00:00:01:16 with cubic easing, using any equivalent implementation. Partial credit if that segment has a fade-out but its duration, easing or black endpoint is incorrect. No credit if the target segment has no fade-out; applying the fade only to another clip does not earn credit.
+
+instruction.md
+
+[10:42.5–10:43](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-47.webm?context=2)
+
+### 10. The supplied 'logo.png' artwork is visibly overlaid on the final montage video segment.
+
+Full credit if the supplied logo is composited over the final video segment on any suitable layer. Partial credit if it appears in the montage but is misaligned with the final segment. No credit if it is absent, hidden, or replaced by different artwork. Scale and fade-in are scored separately.
+
+instruction.md, logo.png
+
+[10:54–10:56.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-51.webm?context=2)
+
+### 11. The 'logo.png' overlay fades in at its beginning.
+
+Full credit if the logo visibly fades in at its beginning, using any equivalent implementation and any nonzero fade duration. Partial credit if the logo has a fade only at the wrong edge. No credit if the logo has no fade. Track placement is not scored again here.
+
+instruction.md
+
+[11:32–11:33.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-53.webm?context=2)
+
+### 12. The 'logo.png' overlay is scaled to 80%.
+
+Full credit if the logo has the requested 80% scale or equivalent resulting dimensions, regardless of effect or layer. Partial credit if a scaling adjustment is made but the resulting scale is incorrect. No credit if the logo is absent or remains unscaled at its default size.
+
+instruction.md
+
+[12:15–12:17.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-59.webm?context=2)
+
+### 13. The opening '2711145-uhd_3840_2160_24fps.mp4' segment cuts at montage timeline timecode 00:00:06:17.
+
+Full credit if the opening segment ends at timeline 00:00:06:17 on any suitable track. Partial credit if its end differs by a few frames. No credit if it remains untrimmed or ends at an unrelated timecode. Its source in-point is scored only under outcome_0375f9f95947b3e2f72b.
+
+instruction.md
+
+[12:39.5–12:41.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-62.webm?context=2)
+
+### 14. The assembled montage has no unintended presentation gaps between its footage segments after trimming and retiming.
+
+Full credit if the final montage presents continuous footage between its segments. Any equivalent track arrangement qualifies, including blank areas on tracks covered by footage on another track. Partial credit if the montage is largely continuous but isolated unintended presentation gaps remain. No credit if substantial presentation gaps remain or the montage is not assembled. Assess the final project without requiring editing history or inferring the editor's intent. Trimming source ranges whose endpoints are unspecified does not itself justify a deduction. Do not require total durations 19:02, 17:02 or 16:03, or a boundary at 10:02. Source identity, order, overlap existence and timing, wipe settings and logo placement are scored in their own outcomes.
+
+instruction.md
+
+[27:02.5–27:04](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-208.webm?context=2)
+
+### 15. The initial '4207144-hd_1920_1080_30fps.mp4' segment starts overlapping the opening '2711145-uhd_3840_2160_24fps.mp4' segment at montage timecode 00:00:04:24.
+
+Full credit if the two specified segments overlap beginning at 00:00:04:24, using any suitable track arrangement. Partial credit if they overlap but the start differs slightly from the target. No credit if the overlap is absent or begins at an unrelated time. The wipe method and softness are scored separately.
+
+instruction.md
+
+[13:51–13:53.75](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-67.webm?context=2)
+
+### 16. The transition across the overlap uses a Curtain wipe with softness 53.
+
+Full credit if the overlapping clips are connected by a Curtain wipe with softness 53, using any equivalent transition implementation or track arrangement. Partial credit if a transition is present across the overlap but its wipe method or softness is incorrect or incomplete. No credit if no transition is applied across the overlap.
+
+instruction.md
+
+[15:13–15:16](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-75.webm?context=2)
+
+### 17. Title clip displaying text 'FLIP' is created with letter spacing 26 and centered alignment
+
+Evaluate whether a title clip exists in the project displaying the text 'FLIP', with letter spacing set to 26 and aligned to the horizontal and vertical center. Full credit if the title clip displays 'FLIP', has letter spacing set to 26, and is centered horizontally and vertically. Partial credit if the text 'FLIP' is created but letter spacing or centering is incorrect or incomplete. No credit if no title clip displaying 'FLIP' is present in the project.
+
+instruction.md
+
+[16:19.5–16:20](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-88.webm?context=2)
+
+### 18. Title text is styled with the 'Gradient 2' preset and a drop shadow with blur 29 and offset X: -8, Y: -3.
+
+Full credit if the title text uses the Gradient 2 preset and a drop shadow with blur 29 and offsets X: -8, Y: -3. Partial credit if either styling component is applied without the other, or if the shadow is applied with incorrect or incomplete settings. A correctly configured shadow without the gradient receives partial credit. No credit if neither the Gradient 2 preset nor a drop shadow is applied.
+
+instruction.md
+
+[16:40.5–16:47.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-97.webm?context=2)
+
+### 19. The FLIP title canvas has background display enabled.
+
+Full credit if the title editor's background display is enabled for the FLIP title. No credit if it is disabled or the title is absent. This binary setting has no separate partial-credit state and does not require baking the preview footage into the title.
+
+instruction.md
+
+[16:40–16:40.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-96.webm?context=2)
+
+### 20. The FLIP title appears above the opening footage and extends through montage timecode 00:00:06:17.
+
+Full credit if the title is composited above the opening footage and ends at 00:00:06:17, using any suitable layer. Partial credit if the title is present but its timing or layering is incorrect. No credit if it is absent from the montage. No exact title start time beyond placement over the opening footage is imposed.
+
+instruction.md
+
+[17:19.5–17:20.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-108.webm?context=2)
+
+### 21. The FLIP title visibly moves vertically over time with cubic easing.
+
+Full credit if the title has actual vertical movement with cubic easing, demonstrated by differing vertical positions over time or equivalent animation. Partial credit if vertical motion exists with incorrect easing, or cubic animation is configured but the vertical positions remain static. No credit if there is neither vertical motion nor relevant cubic animation. A single static cubic keyframe is insufficient for full credit.
+
+instruction.md
+
+[17:48–18:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-117.webm?context=2)
+
+[18:37.5–18:38.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-119.webm?context=2)
+
+### 22. The FLIP title transitions in through an inverted Curtain wipe with softness 29.
+
+Full credit if the title entrance uses Curtain, inversion and softness 29 against the underlying footage, regardless of track labels. Partial credit if an entrance wipe exists but one or more required settings are incorrect. No credit if the title has no entrance wipe or the configured wipe affects only another object.
+
+instruction.md
+
+[19:25.75–19:39](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-128.webm?context=2)
+
+### 23. The FLIP title transitions out through a Cloud wipe.
+
+Full credit if a Cloud wipe removes the title at its end over the underlying footage, regardless of track labels. Partial credit if an outgoing wipe exists on the title but uses another method or does not function correctly. No credit if the title has no outgoing wipe or the transition affects only another object.
+
+instruction.md
+
+[19:44–19:51](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-131.webm?context=2)
+
+### 24. The montage includes '/home/i/Videos/Flip - Assets/Music/Good Energy - Dyalla.mp3' as its background soundtrack.
+
+Full credit if the specified music supplies the montage's background soundtrack on any suitable audio track. Partial credit if it is present but disabled or not routed into the mix. No credit if it is absent or replaced by different music. Start timing, fade and gain are scored separately.
+
+instruction.md
+
+[20:46.5–20:47.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-140.webm?context=2)
+
+### 25. The 'Good Energy - Dyalla.mp3' soundtrack fades in at its beginning.
+
+Full credit if a functional fade-in is applied at the beginning of the specified soundtrack, with no prescribed duration. Partial credit if a fade is present only at the wrong edge. No credit if the soundtrack has no fade. Track placement is not scored again here.
+
+instruction.md
+
+[21:48.5–21:50](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-144.webm?context=2)
+
+### 26. The 'Good Energy - Dyalla.mp3' soundtrack has a track gain of -1 dB or an equivalent -1 dB gain adjustment.
+
+Full credit if the soundtrack track gain is -1 dB, or an equivalent clip-level gain adjustment is -1 dB. Evaluate the base gain independently of fade envelopes. Partial credit if a gain adjustment is present but the value is incorrect. No credit if the soundtrack remains at unadjusted default gain or only another audio source is modified.
+
+instruction.md
+
+[22:11.5–22:13](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-150.webm?context=2)
+
+### 27. '12387281-hd_1920_1080_25fps.mp4' is color-graded through non-identity lift/gamma/gain adjustments.
+
+Full credit if the specified footage has active lift/gamma/gain adjustments that change its appearance, using the named effect or equivalent controls. No exact grade or numerical values are prescribed. Partial credit if the correct effect is attached but remains at identity settings, or another grading method changes the target footage without establishing lift/gamma/gain adjustments. No credit if the target footage has no grading treatment; grading only another clip earns no credit.
+
+instruction.md
+
+[22:33.5–22:36](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-154.webm?context=2)
+
+### 28. The complete edited montage, including its title, logo, transitions and soundtrack, is nested into a compound sequence named 'Comp 1' used in the primary composition.
+
+Full credit if a compound sequence named Comp 1 contains the complete edited montage and is used as the nested montage in the primary composition. Partial credit if nesting is complete but the name is incorrect, or only part of the edited assembly is nested. No credit if no edited assembly is nested; an empty sequence named Comp 1 is insufficient. Do not require particular track counts, selection borders or a specific nesting command.
+
+instruction.md
+
+[23:49.25–23:50.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-165.webm?context=2)
+
+### 29. The supplied 'pexels-cottonbro-5082565.jpg' photograph surrounds the nested montage throughout the finished computer-display composition.
+
+Full credit if the specified photograph is present from the beginning through the end of the finished montage composite and forms its surrounding computer mockup. Partial credit if the correct photograph is used but begins late, ends early or leaves an unintended tail. No credit if it is absent or replaced by another image. Do not require V2 or a fixed 17:02 duration; geometry and keying are scored separately.
+
+instruction.md, pexels-cottonbro-5082565.jpg
+
+[24:17–24:18](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-170.webm?context=2)
+
+### 30. The 'pexels-cottonbro-5082565.jpg' photograph fits the 1920-pixel frame width with preserved aspect ratio, height 1280 and vertical offset Y: -100.
+
+Full credit if the photograph spans the 1920-pixel frame width without distortion, has height 1280 and is positioned at Y=-100, using any equivalent implementation. Partial credit if a framing adjustment is made but width, aspect ratio, height or Y is incorrect. No credit if the photograph has no relevant framing adjustment or only another object is transformed.
+
+instruction.md, pexels-cottonbro-5082565.jpg
+
+[24:37–24:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-178.webm?context=2)
+
+### 31. The green monitor display in 'pexels-cottonbro-5082565.jpg' is chroma-keyed to transparency so the underlying montage shows through.
+
+Full credit if active chroma keying removes the photograph's green display area to transparency and reveals underlying content. Partial credit if keying is configured on the photograph but significant green remains or the display is only partly transparent. No credit if the photograph is not keyed or only another object is keyed. Do not require a particular keying effect, eyedropper method or track label.
+
+instruction.md
+
+[24:50.75–25:02.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-187.webm?context=2)
+
+### 32. The nested 'Comp 1' montage fills the keyed monitor opening at X: 597, Y: 334 with dimensions 663×373 and approximately 34.53% scale.
+
+Full credit if the nested montage is behind the keyed display and has the assigned position and dimensions, equivalent to approximately 34.53% scale, so it fills the opening. Partial credit if it is positioned near the display but its geometry is moderately incorrect. No credit if it remains full-frame, is absent from the display opening or only another object receives the adjustment. Any equivalent scaling and positioning implementation is accepted.
+
+instruction.md
+
+[25:10–25:23.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-192.webm?context=2)
+
+### 33. The montage's '12387281-hd_1920_1080_25fps.mp4' segment plays at 179% speed.
+
+Full credit if the specified montage segment plays at 179% or 1.79× speed, regardless of track or retiming method. Partial credit if the correct segment has a non-default speed other than 179%. No credit if it remains at 100%, is absent, or only another clip is retimed.
+
+instruction.md
+
+[26:25.5–26:57.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-203.webm?context=2)
+
+### 34. The 'Good Energy - Dyalla.mp3' soundtrack begins at montage timecode 00:00:02:10.
+
+Full credit if the specified soundtrack starts at exactly 00:00:02:10 on any suitable audio track. Partial credit if its start differs from that target by a few frames. No credit if it starts at an unrelated time or is absent. No audio-track lock operation is required.
+
+instruction.md
+
+[27:08–27:09.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-213.webm?context=2)
+
+### 35. The complete finished computer-display promotional composition with its soundtrack is exported as H.264/AAC MP4 to /home/i/Videos/flip_video.mp4.
+
+Full credit if a playable, complete export exists at /home/i/Videos/flip_video.mp4 with H.264 video and AAC audio and contains the finished monitor composition with its soundtrack. Partial credit if a usable export has the wrong filename, destination or encoding, omits part of the composition, omits the soundtrack, or exports only the internal full-frame montage instead of the monitor composite. No credit if no usable primary export exists. Assess export coverage and inclusion here; do not repeat deductions for exact title, transition, grading, geometry or mix parameters scored in the editing outcomes.
+
+instruction.md
+
+[28:40.75–28:41.25](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-226.webm?context=2)
+
+[28:51.5–28:57.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-230.webm?context=2)
+
+### 36. Secondary render job targeting /home/i/Videos/flip_video_2.mp4 is queued in the render job queue
+
+Evaluate whether a secondary render job targeting /home/i/Videos/flip_video_2.mp4 is present in the editor's render queue. Full credit if the render queue contains a job configured with target path /home/i/Videos/flip_video_2.mp4 in queued, waiting, running, or completed status. Partial credit if a secondary job was added to the render queue but specifies an incorrect target path or filename. No credit if no secondary job was submitted to the render queue due to agent omission. If the render queue or editor crashes or fails due to an uncontrollable environment issue, record the blocker in reality_notes or the scoring justification, without granting full outcome credit for effort alone.
+
+instruction.md
+
+[28:50.75–28:51.5](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/learn-kdenlive-in-30-minutes-nuxttux-creative-studio/segment-229.webm?context=2)
+
+### 37. The editable finished project is saved as a reopenable Kdenlive project at /home/i/Videos/flip_project.kdenlive.
+
+Full credit if /home/i/Videos/flip_project.kdenlive exists, reopens as an editable project and preserves the finished assembly and compositing setup with resolvable required media. Partial credit if the editable project is saved under another filename or destination, or the saved version is incomplete or has unresolved media references. No credit if the work remains unsaved, the file cannot be opened as a project, or only rendered video is delivered. Do not rescore individual editing parameters here.
+
+instruction.md

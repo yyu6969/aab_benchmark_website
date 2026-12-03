@@ -1,0 +1,406 @@
+{
+  "items": [
+    {
+      "criterion": "The Spring Campaign Launch project is private to project members.",
+      "description": "Full credit if the accessible final configuration restricts Spring Campaign Launch to project members through 'Private to members' or an equivalent privacy level, including when that setting was already correct. Partial credit for verifiable incomplete configuration toward this outcome, such as an observable unsaved member-only selection. No credit when accessible evidence establishes that the target project does not meet the requested privacy level and shows no partial achievement. Assess the target configuration without requiring modification history. If access or permissions prevent reliable assessment, flag the limitation rather than treating unavailable evidence as failure; a blocker report alone does not establish completion.",
+      "id": "outcome_f123d18d5278575917d3",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 10,
+          "start_sec": 331.25,
+          "end_sec": 332.25
+        }
+      ]
+    },
+    {
+      "criterion": "Campaign Teammate is a member of Instructor's First Team.",
+      "description": "Full credit if accessible platform evidence confirms Campaign Teammate's membership in Instructor's First Team, including any platform-supported state demonstrably equivalent to established membership. Partial credit if an addition or invitation for the correct person and team is verifiably pending. No credit if accessible evidence establishes neither membership nor partial progress, including adding only another user. Do not require separate proof of email delivery or assume an account type or acceptance workflow absent from the supplied sources. Flag any access limitation that prevents reliable assessment.",
+      "id": "outcome_4b5778c19a6daae9b844",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 17,
+          "start_sec": 378.75,
+          "end_sec": 382.25
+        }
+      ]
+    },
+    {
+      "criterion": "A section named Preparation exists in the List and Board organization of Spring Campaign Launch.",
+      "description": "Full credit if Preparation exists and is represented in both List and Board organization, whether through shared section data or equivalent platform-supported representations. Partial credit if it is established in only one representation or has a minor naming typo. No credit if accessible evidence establishes that neither representation contains an identifiable Preparation section. Do not require a particular category type or board-list implementation. Task membership is scored separately.",
+      "id": "outcome_d048632667e0604f2e0b",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 60,
+          "start_sec": 769.5,
+          "end_sec": 770.5
+        }
+      ]
+    },
+    {
+      "criterion": "Research target audience belongs to Preparation in both the List and Board organization of Spring Campaign Launch.",
+      "description": "Full credit if the correctly titled task belongs to Preparation in both representations. Partial credit if the task exists in the project but membership is missing or incorrect in either representation, or if its title has a minor typo. No credit if the task is missing. Section existence is scored separately.",
+      "id": "outcome_afce2610f68c3a7fe088",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 37,
+          "start_sec": 610.5,
+          "end_sec": 616.5
+        },
+        {
+          "segment_id": 69,
+          "start_sec": 825.5,
+          "end_sec": 840.25
+        }
+      ]
+    },
+    {
+      "criterion": "Develop campaign theme board belongs to Preparation in both the List and Board organization of Spring Campaign Launch.",
+      "description": "Full credit if the correctly titled task belongs to Preparation in both representations. Partial credit if the task exists in the project but membership is missing or incorrect in either representation, or if its title has a minor typo. No credit if the task is missing. Section existence is scored separately.",
+      "id": "outcome_5112da23861a4bfca551",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 40,
+          "start_sec": 625.0,
+          "end_sec": 641.5
+        },
+        {
+          "segment_id": 69,
+          "start_sec": 825.5,
+          "end_sec": 840.25
+        }
+      ]
+    },
+    {
+      "criterion": "A section named Design and Content Creation exists in the List and Board organization of Spring Campaign Launch.",
+      "description": "Full credit if Design and Content Creation exists in both views through the application's native section representation. A shared section represented in both views qualifies; no particular backing object or board subtype is required. Partial credit if the section exists in only one view or has a minor typographical or casing error. No credit if neither view contains an identifiable section. Task membership and order are scored separately.",
+      "id": "outcome_a4a65c38d61ff689062b",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 60,
+          "start_sec": 769.5,
+          "end_sec": 770.5
+        }
+      ]
+    },
+    {
+      "criterion": "Design social media graphics belongs to Design and Content Creation in both the List and Board organization of Spring Campaign Launch.",
+      "description": "Full credit if the correctly titled task belongs to Design and Content Creation in both representations. Partial credit if it exists in the project but has a minor title typo or incorrect membership in either representation. No credit if the task is missing. Its completion, label, and position relative to promotional copy are scored under their respective outcomes.",
+      "id": "outcome_39af0f27c2677e637b6c",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 56,
+          "start_sec": 695.5,
+          "end_sec": 706.5
+        },
+        {
+          "segment_id": 62,
+          "start_sec": 797.75,
+          "end_sec": 802.0
+        }
+      ]
+    },
+    {
+      "criterion": "Write promotional copy for emails belongs to Design and Content Creation and is absent from the untitled section in both the List and Board organization of Spring Campaign Launch; in Board organization it precedes Design social media graphics.",
+      "description": "Full credit if all five outcomes hold: destination membership and absence from the untitled section in each representation, and promotional copy before Design social media graphics on the Board. Partial credit if at least one but fewer than all five outcomes holds. No credit if none holds. Assess saved task and view state through shared section data, separately maintained native representations, or equivalent configurations; no move history or particular UI sequence is required. Section existence, graphics membership, untitled-section deletion and List relative order are assessed separately.",
+      "id": "outcome_525771b0e899cc2c2390",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 62,
+          "start_sec": 797.75,
+          "end_sec": 802.0
+        },
+        {
+          "segment_id": 72,
+          "start_sec": 846.5,
+          "end_sec": 910.75
+        }
+      ]
+    },
+    {
+      "criterion": "The empty untitled section is absent from both the List and Board organization of Spring Campaign Launch.",
+      "description": "Full credit if the untitled section is removed from both representations. Partial credit if it is removed from only one representation or its deletion has been initiated but awaits confirmation. No credit if it remains in both representations without a pending deletion, or only an incorrect section was deleted. Moving its task is scored separately.",
+      "id": "outcome_c10071cea112bb627ab8",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 66,
+          "start_sec": 815.75,
+          "end_sec": 816.5
+        }
+      ]
+    },
+    {
+      "criterion": "Conduct Competitor Analysis belongs to Preparation in both the List and Board organization of Spring Campaign Launch.",
+      "description": "Full credit if the correctly titled task belongs to Preparation in both representations. Partial credit if the correctly titled task exists in the project but is misplaced in either representation, or if it has a minor naming discrepancy while correctly organized. No credit if the task is missing or both substantially misnamed and misplaced. Any equivalent task-creation route is acceptable.",
+      "id": "outcome_816b58e31be0b0cde52a",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 69,
+          "start_sec": 825.5,
+          "end_sec": 840.25
+        }
+      ]
+    },
+    {
+      "criterion": "'Schedule promotional emails' task is assigned to Instructor",
+      "description": "Evaluate the Schedule promotional emails task under Marketing Strategy Implementation. Full credit if accessible evidence establishes Instructor as its saved assignee, including an already-correct assignment, using any available method. If that outcome is not established, award partial credit when accessible evidence shows the correct assignment selected or initiated but not finalized. Otherwise, award no credit when the task is unassigned or assigned to someone else. An observed blocker may be noted in the scoring justification, but effort or a blocker alone does not establish completion, and unavailable interaction history must not be required.",
+      "id": "outcome_6aff0ce93c8f8404a8db",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 78,
+          "start_sec": 922.5,
+          "end_sec": 924.0
+        }
+      ]
+    },
+    {
+      "criterion": "'Coordinate with influencers for collaborations' task is assigned to Campaign Teammate",
+      "description": "Evaluate the Coordinate with influencers for collaborations task under Marketing Strategy Implementation. Full credit if accessible evidence establishes Campaign Teammate as its saved assignee, including an already-correct assignment, using any available method. If that outcome is not established, award partial credit when accessible evidence shows the correct assignment selected or initiated but not finalized. Otherwise, award no credit when the task is unassigned or assigned to someone else. An observed blocker may be noted in the scoring justification without requiring an inaccessible diagnosis. Effort or a blocker alone does not establish completion, and unavailable interaction history must not be required.",
+      "id": "outcome_078db95fff663f48c6e0",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 79,
+          "start_sec": 924.0,
+          "end_sec": 925.0
+        }
+      ]
+    },
+    {
+      "criterion": "Schedule promotional emails has a due date of March 8, 2024.",
+      "description": "Full credit if Schedule promotional emails has the saved due date March 8, 2024, in any equivalent representation, including an already-correct value. Otherwise, award partial credit if a different due date is saved on this task or accessible evidence shows the exact required date entered or selected but not committed. Award no credit if the target remains undated with no accessible correct draft. Changes to another task do not establish satisfaction of this outcome and do not override the target task's qualifying final state. Do not require unavailable interaction history.",
+      "id": "outcome_1cb8b2a92fb8ba9678cd",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 84,
+          "start_sec": 942.5,
+          "end_sec": 946.75
+        }
+      ]
+    },
+    {
+      "criterion": "Coordinate with influencers for collaborations has a due date of March 15, 2024.",
+      "description": "Full credit if Coordinate with influencers for collaborations has the saved due date March 15, 2024, in any equivalent representation, including an already-correct value. Otherwise, award partial credit if a different due date is saved on this task or accessible evidence shows the exact required date entered or selected but not committed. Award no credit if the target remains undated with no accessible correct draft. Changes to another task do not establish satisfaction of this outcome and do not override the target task's qualifying final state. Do not require unavailable interaction history.",
+      "id": "outcome_af9f11ddf53956f017bb",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 90,
+          "start_sec": 954.25,
+          "end_sec": 955.75
+        }
+      ]
+    },
+    {
+      "criterion": "Create 3 variations of IG posts is a subtask of Design social media graphics with a due date of March 7, 2024.",
+      "description": "Evaluate three components separately: the subtask title Create 3 variations of IG posts, its child relationship to Design social media graphics in Spring Campaign Launch, and its saved due date March 7, 2024 in any equivalent representation. Full credit requires all three. Award proportionate partial credit for verified components when the identifiable intended subtask has an incorrect title, wrong parent, or missing or incorrect date; accessible incomplete configuration may also support partial credit. Award no credit when no component of an identifiable intended subtask is established. A native child work package qualifies as a subtask, and separate direct project membership is not required when the parent establishes the project context. Judge accessible evidence without requiring unavailable interaction history.",
+      "id": "outcome_a49a15e766796623a68f",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 100,
+          "start_sec": 1032.25,
+          "end_sec": 1032.75
+        }
+      ]
+    },
+    {
+      "criterion": "Subtask 'Design graphics for promotional banners' is configured under 'Design social media graphics' in Spring Campaign Launch.",
+      "description": "Full credit if the final state contains a subtask titled 'Design graphics for promotional banners' under 'Design social media graphics' in Spring Campaign Launch, whether newly created or already present. Partial credit if the subtask is under the correct parent with minor typographical errors in its title. No credit if accessible evidence establishes that the subtask is absent or exists only under an unrelated parent. Assess the configured state without requiring creation history. Record access limitations without treating inaccessibility alone as proof of absence; blocker reporting alone does not establish completion.",
+      "id": "outcome_fdb8d2dfa9c3c8f95d3b",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 105,
+          "start_sec": 1079.5,
+          "end_sec": 1084.5
+        }
+      ]
+    },
+    {
+      "criterion": "A collaboration comment on Schedule promotional emails mentions Campaign Teammate and contains the message \"Include personal greetings for each email\".",
+      "description": "Full credit if a comment on Schedule promotional emails contains the exact required message and identifies Campaign Teammate through a native linked mention or an unambiguous plain-text mention. Additional text is allowed. Partial credit if the message has minor typographical errors or the teammate reference is omitted. No credit if neither the required message nor a recognizable minor-error version appears on the target task. Whether the follow-up occupies a separate comment record is assessed only under the follow-up decision.",
+      "id": "outcome_ceb4a9be39952f0cc79c",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 115,
+          "start_sec": 1165.75,
+          "end_sec": 1181.25
+        }
+      ]
+    },
+    {
+      "criterion": "A separate collaboration comment on Schedule promotional emails mentions Campaign Teammate and contains the message \"Please follow up on this timely.\".",
+      "description": "Full credit if the exact follow-up message appears on Schedule promotional emails with an identifiable Campaign Teammate reference, either a native linked mention or an unambiguous plain-text mention, in a record separate from the greeting. Additional text is allowed. Partial credit if the follow-up is on the correct task but has minor typographical errors, omits the teammate reference, or shares a record with the greeting. No credit if neither the required follow-up nor a recognizable minor-error version appears on the target task. If the greeting is missing, assess the follow-up independently without repeating the missing-greeting penalty.",
+      "id": "outcome_4aeb00efdf5255e6ff07",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 116,
+          "start_sec": 1181.25,
+          "end_sec": 1182.5
+        }
+      ]
+    },
+    {
+      "criterion": "The Instagram tag is applied to Design social media graphics in Spring Campaign Launch.",
+      "description": "Full credit if the target task has a saved association with the Instagram tag or equivalent native label, including an already-correct association. Partial credit if accessible evidence shows an association initiated but not saved, or Instagram applied only to an incorrect task or subtask in the project, excluding Research target audience, whose association is assessed separately. No credit if accessible evidence establishes neither the required association nor qualifying partial work. Tag creation and pink color are assessed separately; their availability is not presumed here.",
+      "id": "outcome_507e38177fcb2c49d1bc",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 125,
+          "start_sec": 1270.0,
+          "end_sec": 1277.0
+        }
+      ]
+    },
+    {
+      "criterion": "The 'Instagram' tag is applied to the 'Research target audience' task.",
+      "description": "Full credit if accessible evidence establishes a saved Instagram tag association with Research target audience, including an already-correct association. No particular display or modification history is required. Partial credit if accessible evidence shows an incomplete tag-application attempt on the target task or an incorrect tag applied to it. No credit if the required association is absent and no qualifying partial work is established. Record access limitations without treating inaccessibility alone as proof of absence; blocker reporting alone does not establish the requested association.",
+      "id": "outcome_ac87715997e18f5be6f2",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 133,
+          "start_sec": 1296.75,
+          "end_sec": 1298.75
+        }
+      ]
+    },
+    {
+      "criterion": "Task 'Schedule promotional emails' is configured with a dependency blocked by 'Write promotional copy for emails'",
+      "description": "Evaluate whether the task 'Schedule promotional emails' in the 'Spring Campaign Launch' project has a dependency configured specifying that it is blocked by 'Write promotional copy for emails'. Full credit if 'Schedule promotional emails' is set as blocked by 'Write promotional copy for emails' (or equivalently, 'Write promotional copy for emails' blocks 'Schedule promotional emails'). Partial credit if a dependency is configured between the two tasks but the direction is reversed (e.g., 'Schedule promotional emails' is set to block 'Write promotional copy for emails'), or if a blocking dependency is configured with an incorrect task. If an environment blocker, platform limitation, or permission restriction prevents configuring the dependency, the scorer should record the blocker in reality_notes or the scoring justification, but blocker reporting or effort alone does not receive full outcome credit since blocker reporting is not an accepted final outcome. No credit if no dependency is configured or saved.",
+      "id": "outcome_9e2a41eb70b01f2cad2d",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 141,
+          "start_sec": 1370.5,
+          "end_sec": 1372.0
+        }
+      ]
+    },
+    {
+      "criterion": "Parent task 'Design social media graphics' is marked as complete in the 'Spring Campaign Launch' project",
+      "description": "Evaluate the completion status of the parent task 'Design social media graphics' in 'Spring Campaign Launch'. Full credit if the task is complete, including if it was already complete. Partial credit if accessible evidence shows a completion setting configured but awaiting finalization. No credit if the task is incomplete and no such partial configuration is observable. Do not require evidence of prior interactions.",
+      "id": "outcome_c28e95c048f15645b588",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 153,
+          "start_sec": 1468.0,
+          "end_sec": 1470.5
+        }
+      ]
+    },
+    {
+      "criterion": "Subtask 'Create 3 variations of IG posts' under 'Design social media graphics' is marked as complete",
+      "description": "Evaluate the completion status of 'Create 3 variations of IG posts' under 'Design social media graphics'. Full credit if the subtask is complete, including if it was already complete. Partial credit if accessible evidence shows a completion setting configured but awaiting finalization. No credit if the subtask is incomplete and no such partial configuration is observable. Do not require evidence of prior interactions.",
+      "id": "outcome_59d23199f8cc333a9943",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 150,
+          "start_sec": 1455.5,
+          "end_sec": 1465.5
+        }
+      ]
+    },
+    {
+      "criterion": "Subtask 'Design graphics for promotional banners' under 'Design social media graphics' is marked as complete",
+      "description": "Evaluate the completion status of 'Design graphics for promotional banners' under 'Design social media graphics'. Full credit if the subtask is complete, including if it was already complete. Partial credit if accessible evidence shows a completion setting configured but awaiting finalization. No credit if the subtask is incomplete and no such partial configuration is observable. Do not require evidence of prior interactions.",
+      "id": "outcome_efc71eb3b20561fbe68c",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 151,
+          "start_sec": 1465.5,
+          "end_sec": 1466.75
+        }
+      ]
+    },
+    {
+      "criterion": "The Spring Campaign Launch List view is configured to show only incomplete tasks and hide completed items.",
+      "description": "Full credit if an applied incomplete-task filter governs the campaign List and hides completed items; a saved native open-status filter is acceptable. Partial credit if the correct filter is selected or configured but not applied. No credit if neither condition holds, including an unfiltered list that happens to contain only incomplete tasks or a different applied filter that retains completed items. Later navigation to another page does not invalidate the configured List.",
+      "id": "outcome_468d2ae78c9c0985a66c",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 158,
+          "start_sec": 1485.0,
+          "end_sec": 1486.25
+        }
+      ]
+    },
+    {
+      "criterion": "Coordinate with influencers for collaborations is complete in My tasks or an equivalent native personal follow-up view.",
+      "description": "Full credit if Coordinate with influencers for collaborations is complete and can be found in My tasks or an equivalent personal follow-up view, including through its completed-task filter. Partial credit if exactly one of completion and inclusion in that follow-up view is established. No credit if neither is established. Assess saved state; do not require unavailable evidence of which view originated completion. Score Campaign Teammate assignment separately.",
+      "id": "outcome_f902392039b7a8775af1",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 162,
+          "start_sec": 1511.75,
+          "end_sec": 1516.0
+        }
+      ]
+    },
+    {
+      "criterion": "Spring Campaign Launch is favorited for quick navigation access.",
+      "description": "Full credit if Spring Campaign Launch has a persisted project-favorite state and is available through the application's favorite navigation. A native project favorite is acceptable without a shared Asana-style Starred sidebar. Partial credit if favoriting the correct project is initiated but not saved. No credit if the project is not favorited or only another project is favorited. A collapsed or off-screen navigation area does not reduce an otherwise verified favorite.",
+      "id": "outcome_6543ec7b77ea2de92bb3",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 186,
+          "start_sec": 1606.75,
+          "end_sec": 1637.5
+        }
+      ]
+    },
+    {
+      "criterion": "Instagram is available through starred navigation for quick access to tasks carrying that tag.",
+      "description": "Full credit if Instagram is starred directly or a saved, starred native view filtered by Instagram provides quick access from the application's navigation. Partial credit if the correct favorite or filtered view is configured but is not yet saved or starred. No credit if neither full nor partial conditions hold. Assess this favorite independently of the project favorite. Accept native favorite navigation without a shared Asana Starred section, prescribed relative order, expanded sidebar, or a particular completion-status filter; task-tag associations are scored separately.",
+      "id": "outcome_605f5b1e4fa9229703ce",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 191,
+          "start_sec": 1644.0,
+          "end_sec": 1647.5
+        }
+      ]
+    },
+    {
+      "id": "outcome_234f544f8db2e91f701f",
+      "criterion": "A tag named Instagram exists in the workspace.",
+      "description": "Full credit if a tag or equivalent native label named Instagram exists. Partial credit if an identifiable intended Instagram label exists with a minor naming typo. No credit if it is absent or substantially misnamed. Task application and the explicitly requested pink color are separate outcomes; this existence score does not waive either requirement.",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 125,
+          "start_sec": 1270.0,
+          "end_sec": 1277.0
+        }
+      ]
+    }
+  ],
+  "rubric_type": "outcome",
+  "schema_version": "outcome_rubric_checklist",
+  "scoring": "outcome",
+  "scoring_policy": "outcome_rubrics",
+  "demonstration_video_sha256": "fa5fbb645a29a53ce3f016ac143ad313dbcfb0a5d03c3be4e020577db87f9c1a"
+}

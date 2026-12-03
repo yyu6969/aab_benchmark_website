@@ -1,0 +1,369 @@
+{
+  "items": [
+    {
+      "criterion": "The base-map registration uses the numbered image intersections with longitude/latitude destinations 0=(119.000000000, -2.250000000), 1=(119.833333333, -2.250000000), 2=(119.833333333, -2.916666667), and 3=(118.833333333, -2.916666667).",
+      "description": "Full credit if all four numbered crosshairs are correctly associated with their supplied destinations. Accept equivalent coordinate notation and registration methods without requiring a particular table or internal point numbering. Partial credit if at least one association is correct but another is missing, misplaced, or has incorrect coordinates or axes. No credit if no association is correct. Assess control correspondence here; assess the registered raster's delivery and CRS separately.",
+      "id": "outcome_c8af32a098c04c8dfff2",
+      "source": "Control Points.csv",
+      "demonstration_clips": [
+        {
+          "segment_id": 9,
+          "start_sec": 129.5,
+          "end_sec": 131.0
+        },
+        {
+          "segment_id": 10,
+          "start_sec": 131.0,
+          "end_sec": 238.0
+        },
+        {
+          "segment_id": 12,
+          "start_sec": 266.0,
+          "end_sec": 269.5
+        }
+      ]
+    },
+    {
+      "criterion": "Registered base map raster exists at '/home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU_reg.tif' georeferenced to Target SRS EPSG:4326 (WGS 84)",
+      "description": "Full credit if a usable registered raster exists at '/home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU_reg.tif' and has a valid WGS 84 (EPSG:4326) georeference. Partial credit if a recoverable registered raster is delivered but its destination or CRS is incorrect, or the raster is incomplete. No credit if no usable or recoverable registered raster is delivered. Assess the four control correspondences separately and accept equivalent registration methods without requiring an open Georeferencer window or workflow screenshots.",
+      "id": "outcome_cc3eb2c447b80c9483c6",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 17,
+          "start_sec": 301.0,
+          "end_sec": 305.75
+        },
+        {
+          "segment_id": 20,
+          "start_sec": 314.25,
+          "end_sec": 319.5
+        }
+      ]
+    },
+    {
+      "criterion": "Assess separately: (1) the district polygon layer includes a text field named Nama_Kecam; (2) a usable on-disk polygon shapefile is delivered through /home/ga/GIS_Data/Mamuju/Kecamatan.shp, /home/ga/GIS_Data/Mamuju/Kecamatan.shx, /home/ga/GIS_Data/Mamuju/Kecamatan.dbf, and /home/ga/GIS_Data/Mamuju/Kecamatan.prj.",
+      "description": "For schema, award full credit for a text field named Nama_Kecam, partial credit for an identifiable but incorrectly named or typed district-name field, and no credit when no district-name field exists. For delivery, award full credit when all four required components at the requested paths form a readable polygon dataset containing the delivered geometry and attributes. Award partial credit for a recoverable incomplete component set or an incorrect destination, and no credit when no usable or recoverable polygon dataset is delivered. Reading or reopening the files may verify delivery; no edit-history comparison is required. Assess district completeness, boundary fidelity, attribute values, and hectare calculations separately.",
+      "id": "outcome_54048df548d3591b18a5",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 31,
+          "start_sec": 524.5,
+          "end_sec": 526.0
+        },
+        {
+          "segment_id": 60,
+          "start_sec": 766.5,
+          "end_sec": 767.75
+        }
+      ]
+    },
+    {
+      "criterion": "The district layer contains polygon boundaries for all ten Mamuju mainland sub-districts following the supplied base map's internal borders and coastline.",
+      "description": "Full credit if polygons cover all ten mainland districts and faithfully follow the supplied raster boundaries at its available resolution. Partial credit if only some districts are represented or boundaries are noticeably coarse, incomplete, or misplaced. No credit if no recognizable district polygon boundaries exist. Geometry can be assessed in a live edit buffer or delivered dataset; saving is scored only under the merged shapefile handoff outcome.",
+      "id": "outcome_19b36f47243f9f7bae9b",
+      "source": "PETA ADMINISTRASI MAMUJU.jpg",
+      "demonstration_clips": [
+        {
+          "segment_id": 41,
+          "start_sec": 677.5,
+          "end_sec": 687.25
+        }
+      ]
+    },
+    {
+      "criterion": "The polygon records representing the ten mainland districts carry the corresponding supplied identifier/name pairs: 1–Kec Simboro, 2–Kec Mamuju, 3–Kec Kalukku, 4–Kec Papalang, 5–Kec Sampaga, 6–Kec Tommo, 7–Kec Kalumpang, 8–Kec Bonehau, 9–Kec Tappalang Barat, and 10–Kec Tappalang.",
+      "description": "Full credit if the supplied IDs and names are correctly associated with all ten districts. Accept multipart geometry or multiple correctly attributed polygon records representing a district; an exact feature-record count is not required. Accept equivalent identifier and district-name attribute names for this value-association outcome. Award partial credit for correct subsets or components, including correctly associated names with missing IDs and correctly associated IDs with missing or erroneous names. Award no credit only when no required IDs or names are correctly populated and associated with their districts. Assess field naming and type only under criterion 5; assess geometry fidelity and file delivery separately, using accessible evidence without requiring edit-history records.",
+      "id": "outcome_1a8606f6e48c4bd2a4cc",
+      "source": "Districts.csv",
+      "demonstration_clips": [
+        {
+          "segment_id": 45,
+          "start_sec": 706.5,
+          "end_sec": 708.5
+        }
+      ]
+    },
+    {
+      "criterion": "The 'Kecamatan' layer attribute table includes a decimal field named 'Luas'",
+      "description": "Evaluate whether the 'Kecamatan' layer attribute schema contains a field named 'Luas' configured with a decimal, real, or floating-point data type. Full credit if the attribute field 'Luas' exists with a decimal/real type. Partial credit if the field is present with an integer type or minor casing/naming differences (e.g., 'luas'). No credit if the field is missing due to agent omission. If the 'Kecamatan' layer is unavailable, corrupted, or read-only due to an environmental or upstream blocker, the scorer should record the blocker in reality_notes or the scoring justification, but missing field creation should not receive full outcome credit because blocker reporting is not an accepted final outcome.",
+      "id": "outcome_9b3843e8008edb0c0822",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 50,
+          "start_sec": 726.5,
+          "end_sec": 733.5
+        }
+      ]
+    },
+    {
+      "criterion": "The Luas attributes contain correctly calculated hectare areas for the district polygons.",
+      "description": "Full credit if every available district polygon has a correct hectare area in Luas, accepting mathematically sound equivalent calculations and appropriate rounding. Partial credit if only some polygons have correct values or recognizable polygon areas are recorded in another unit without conversion. No credit if no meaningful polygon-area values are present, including nulls, all zeros, or unrelated numerical results. Missing district geometry is assessed separately, and persistence is scored only in the shapefile handoff.",
+      "id": "outcome_befeff350e73fe0cce47",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 57,
+          "start_sec": 754.5,
+          "end_sec": 756.25
+        }
+      ]
+    },
+    {
+      "criterion": "The district layer uses categorized symbology based on Nama_Kecam with a distinct fill color for each sub-district.",
+      "description": "Full credit if categorization is based on Nama_Kecam and each district renders with a distinct fill color. Partial credit if categorization is present and district fills show rendered color variation, but the full-credit requirements are not all met. No credit if categorization is absent or district fills show no rendered color variation, including when all districts use one uniform fill. Accept equivalent ways of configuring the required renderer and assess the resulting layer or rendered map without requiring a particular open canvas or dialog.",
+      "id": "outcome_4b5778c19a6daae9b844",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 70,
+          "start_sec": 783.25,
+          "end_sec": 783.75
+        }
+      ]
+    },
+    {
+      "criterion": "Each district polygon displays its Nama_Kecam text label using Garamond or an installed alternative such as EB Garamond.",
+      "description": "Full credit if each district displays its corresponding Nama_Kecam label using Garamond or an installed alternative such as EB Garamond. Partial credit if labeling is enabled and uses at least one nonempty district-related value, but falls short of full credit because only some or no labels render, the font requirement is unmet, or the labels use another attribute. No credit if labeling is absent or disabled, or its values are all blank or wholly unrelated to the districts. Accept equivalent labeling configurations without requiring the Single Labels mode or an open main map canvas.",
+      "id": "outcome_9830af1ead7fad8f473c",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 80,
+          "start_sec": 802.5,
+          "end_sec": 803.25
+        }
+      ]
+    },
+    {
+      "criterion": "The project contains a print layout named A4 with a 210 × 297 mm page in either orientation.",
+      "description": "Full credit if the layout is named A4 and its actual page dimensions are A4, 210 × 297 mm in either orientation. Partial credit if a layout exists but its name or actual page size is incorrect. No credit if no print layout exists. The designer need not remain open.",
+      "id": "outcome_cf12164cee5f5c6f730c",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 159,
+          "start_sec": 1444.0,
+          "end_sec": 1445.0
+        }
+      ]
+    },
+    {
+      "criterion": "The main map displays a visible cyan ocean background around the Mamuju mainland.",
+      "description": "Full credit if cyan is visibly rendered as the ocean background in the composed main map. Partial credit if an ocean background is visible but is not cyan, including white ocean inside the map while a cyan item is concealed, or cyan covers only part of the intended ocean area. No credit if no ocean background is visible in the main map. Accept map-background styling, shapes, or equivalent implementations.",
+      "id": "outcome_112c71ccaef9c0da5347",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 95,
+          "start_sec": 953.0,
+          "end_sec": 954.0
+        }
+      ]
+    },
+    {
+      "criterion": "The layout's main map frame displays the centered Mamuju mainland at a scale of 1:750,000.",
+      "description": "Full credit if a visible main map frame displays the mainland centered at 1:750,000, allowing insignificant numerical rounding. Partial credit if a map frame exists but is hidden or misplaced, or the mainland is substantially off-center, clipped, or shown at an incorrect scale. No credit if no main map frame exists or it shows no recognizable Mamuju mainland. Ocean appearance is assessed separately.",
+      "id": "outcome_9ed8881d1b9d0d923eab",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 98,
+          "start_sec": 959.5,
+          "end_sec": 964.0
+        }
+      ]
+    },
+    {
+      "criterion": "The print layout has a vertical sidebar panel along its right side.",
+      "description": "Full credit if a recognizable vertical sidebar panel occupies the right side adjacent to the main map. Partial credit if a sidebar area exists but is horizontal or positioned away from the right side. No credit if no sidebar panel is provided. Accept an equivalent panel composition without a rectangle shape item; assess the individual contents separately.",
+      "id": "outcome_be7fd41c9fdca70ed46f",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 99,
+          "start_sec": 964.0,
+          "end_sec": 974.0
+        }
+      ]
+    },
+    {
+      "criterion": "The A4 print layout displays 'PETA ADMINISTRASI KABUPATEN MAMUJU PROVINSI SULAWESI BARAT' in the right-side sidebar, horizontally centered in 12 pt MS Gothic or an installed alternative such as IPAGothic.",
+      "description": "Full credit if the title is visibly displayed in the sidebar of the A4 print layout with the exact required wording, horizontally centered, and formatted at 12 pt in MS Gothic or an installed alternative such as IPAGothic. Accept different line breaks and equivalent text implementations. Do not reduce credit solely because a permitted installed alternative font is used. Partial credit if the title is present but has minor typographical errors, is outside the sidebar, is not centered, or uses an incorrect size. No credit if the title is absent. Assess the actual title outcome without requiring blocker reports or particular workflow metadata.",
+      "id": "outcome_93aa1d5769b8ee73ca7d",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 105,
+          "start_sec": 1017.75,
+          "end_sec": 1023.25
+        }
+      ]
+    },
+    {
+      "criterion": "The sidebar incorporates the supplied Kabupaten Mamuju coat of arms from /home/ga/GIS_Data/Mamuju/Kab Mamuju.png.",
+      "description": "Full credit if the supplied coat of arms is visibly incorporated inside the sidebar. Partial credit if the correct emblem is outside the sidebar, or an intended emblem element inside it is broken or displays the wrong artwork. No credit if the emblem is absent. Accept equivalent image incorporation without requiring a specific layout item type or stacking order, and do not penalize the supplied image's inherent low resolution.",
+      "id": "outcome_63c0af2bd13a33e3b957",
+      "source": "Kab Mamuju.png",
+      "demonstration_clips": [
+        {
+          "segment_id": 112,
+          "start_sec": 1048.5,
+          "end_sec": 1069.5
+        }
+      ]
+    },
+    {
+      "criterion": "North arrow element is present and positioned within the sidebar panel of the 'A4' print layout",
+      "description": "Evaluate whether a north arrow element is present and properly placed in the layout. Full credit if a visible north arrow cartographic element is added to the 'A4' print layout and positioned inside the vertical sidebar panel. Partial credit if a north arrow element is present on the layout canvas but located outside the sidebar panel (for example, overlaid on the main map frame) or is severely clipped. No credit if no north arrow element is present on the layout. If upstream layout absence or software issues prevent placing the north arrow, the scorer should record the blocker in reality_notes or the scoring justification, but blocker reporting alone does not receive outcome credit as the node requires the element to be present.",
+      "id": "outcome_69ae41a25b7b9d82cf42",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 116,
+          "start_sec": 1094.0,
+          "end_sec": 1110.25
+        }
+      ]
+    },
+    {
+      "criterion": "The sidebar contains a Single Box scale bar in kilometers with one left segment.",
+      "description": "Full credit if a visible sidebar scale bar has Single Box style, kilometer units, and one left segment. Partial credit if a scale bar exists and meets at least one of the four required conditions—sidebar placement, style, units, or left-segment count—but not all four. No credit if no scale bar exists or none of those conditions is met. Score the resulting properties identically whether they were defaults or manually selected, and allow any position within the sidebar.",
+      "id": "outcome_4740a5fc5acc1c291293",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 117,
+          "start_sec": 1110.25,
+          "end_sec": 1115.25
+        },
+        {
+          "segment_id": 120,
+          "start_sec": 1132.0,
+          "end_sec": 1136.0
+        }
+      ]
+    },
+    {
+      "criterion": "The sidebar contains a legend titled Keterangan Peta displaying the district color classifications and omitting the base raster.",
+      "description": "Full credit if the sidebar legend is titled Keterangan Peta, displays the district color classifications corresponding to the map, and excludes the base raster. Partial credit if district information is present but the title or placement is wrong, classifications are incomplete or uncategorized, or the base raster remains. An uncategorized district symbol without the raster earns partial credit. No credit if the legend is absent or contains no district information. Assess the layer's underlying styling separately.",
+      "id": "outcome_5b3eb8679cc1f1e271b1",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 126,
+          "start_sec": 1181.5,
+          "end_sec": 1190.5
+        }
+      ]
+    },
+    {
+      "criterion": "The sidebar displays creator attribution reading Created By and Kinawa Mapping Channel.",
+      "description": "Full credit if both required phrases appear correctly and legibly in the sidebar. Partial credit if one phrase is missing, either contains minor typographical errors, or the attribution is outside the sidebar. No credit if attribution is absent, blank, or wholly unrelated. Do not require a particular label item or bottom-of-panel position; the preceding divider and supplied logo are assessed separately.",
+      "id": "outcome_3fe55140fc064e99a801",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 129,
+          "start_sec": 1224.5,
+          "end_sec": 1252.5
+        }
+      ]
+    },
+    {
+      "criterion": "The sidebar's creator attribution incorporates the supplied logo from /home/ga/GIS_Data/Mamuju/KM Logo Png.png.",
+      "description": "Full credit if the supplied channel logo is visibly incorporated with the creator attribution in the sidebar. Partial credit if the correct logo is elsewhere on the sheet or an intended attribution-logo element is broken or shows incorrect artwork. No credit if no attribution logo is incorporated. Accept equivalent image incorporation and any arrangement with the attribution; do not require placement between its text lines or penalize the source image's inherent resolution.",
+      "id": "outcome_2c434e1373dffedb9428",
+      "source": "KM Logo Png.png",
+      "demonstration_clips": [
+        {
+          "segment_id": 132,
+          "start_sec": 1278.0,
+          "end_sec": 1279.0
+        }
+      ]
+    },
+    {
+      "criterion": "A horizontal divider line in the right sidebar precedes the creator attribution.",
+      "description": "Full credit if a visible horizontal divider in the right sidebar precedes the creator attribution. Partial credit if an intended divider is present but is slanted, outside the sidebar, or placed after the attribution. No credit if no divider is present. Accept equivalent line implementations. Do not require a particular alignment or relationship to the legend.",
+      "id": "outcome_ee3a83ff073bfa6d0e16",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 135,
+          "start_sec": 1310.0,
+          "end_sec": 1313.0
+        }
+      ]
+    },
+    {
+      "criterion": "The main map frame in the A4 layout has a coordinate grid with 0.3-degree intervals, DMS annotations, and vertically ascending annotations on the right border.",
+      "description": "Assess three configuration outcomes separately: 0.3-degree spacing in both coordinate directions, degree-minute-second annotations, and vertically ascending annotations on the right border. Full credit requires all three. Award partial credit for incomplete satisfaction, including a grid with some incorrect or missing settings. No credit if no coordinate grid is present. Accept equivalent implementations and evaluate the accessible saved layout rather than requiring workflow or blocker-report evidence.",
+      "id": "outcome_72b19fe0f49c96ba9b48",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 143,
+          "start_sec": 1353.0,
+          "end_sec": 1354.0
+        },
+        {
+          "segment_id": 148,
+          "start_sec": 1388.0,
+          "end_sec": 1399.0
+        }
+      ]
+    },
+    {
+      "criterion": "The editable project is saved at /home/ga/GIS_Data/Mamuju/Digitasi.qgz.",
+      "description": "Full credit if the specified file exists, opens as an editable project, and retains the delivered layer references and layout state. Check persistence separately from the correctness of the map edits. Award partial credit for an accessible editable project saved elsewhere or for demonstrably incomplete saved state. No credit if no usable saved project is delivered. Base deductions on accessible artifact evidence, not inferred save chronology or blocker reporting.",
+      "id": "outcome_e9f6f4f94eecadedbaa2",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 149,
+          "start_sec": 1399.0,
+          "end_sec": 1404.0
+        }
+      ]
+    },
+    {
+      "criterion": "The A4 print layout is delivered as a PDF at /home/ga/GIS_Data/Mamuju/Peta Kab Mamuju.pdf.",
+      "description": "Full credit if a valid PDF at the specified path faithfully renders the complete intended layout. Assess export integrity separately from the correctness of map content. Award partial credit for a usable export with a filename or destination discrepancy, or with limited export-induced rendering defects. No credit if no usable PDF of the layout is delivered. Do not require export-workflow or blocker-report evidence.",
+      "id": "outcome_dfdc7179a1e99af5cb8f",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 154,
+          "start_sec": 1418.25,
+          "end_sec": 1420.0
+        }
+      ]
+    },
+    {
+      "criterion": "The A4 layout is delivered as a PNG at /home/ga/GIS_Data/Mamuju/Peta Kab Mamuju.png, with export resolution assessed separately at 300 dpi.",
+      "description": "Assess two outcomes separately: delivery of a valid PNG faithfully rendering the intended layout at the specified path, and export at an effective resolution of 300 dpi. Verify resolution using accessible output evidence, including pixel dimensions relative to the A4 page size, allowing normal pixel rounding; do not require a particular metadata tag or export-dialog screenshot. Full credit requires both outcomes. Award partial credit when delivery, destination, resolution, or export fidelity is incomplete, retaining credit for satisfied outcomes. No credit if no usable PNG of the layout is delivered. Grade map-content correctness separately and do not require blocker reporting.",
+      "id": "outcome_d048632667e0604f2e0b",
+      "source": "instruction.md",
+      "demonstration_clips": [
+        {
+          "segment_id": 159,
+          "start_sec": 1444.0,
+          "end_sec": 1445.0
+        },
+        {
+          "segment_id": 162,
+          "start_sec": 1447.75,
+          "end_sec": 1452.75
+        }
+      ]
+    }
+  ],
+  "rubric_type": "outcome",
+  "schema_version": "outcome_rubric_checklist",
+  "scoring": "outcome",
+  "scoring_policy": "outcome_rubrics",
+  "demonstration_video_sha256": "534314fa6f553850d9b7b6775e7b995828f3cd1a8db2637a2a105ed9a74e97cb"
+}

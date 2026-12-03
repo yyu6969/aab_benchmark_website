@@ -89,7 +89,7 @@ def prose(text: str, highlight=None) -> str:
 
     def flush_paragraph():
         if paragraph:
-            blocks.append("<p>" + " ".join(paragraph) + "</p>")
+            blocks.append("<p>" + "".join(paragraph) + "</p>")
             paragraph.clear()
 
     def flush_items():
@@ -117,6 +117,9 @@ def prose(text: str, highlight=None) -> str:
             items.append(body)
         else:
             flush_items()
+            if paragraph:
+                cited_break = highlight is not None and highlight[0] < content_start < highlight[1]
+                paragraph.append("<mark> </mark>" if cited_break else " ")
             paragraph.append(body)
     flush_paragraph()
     flush_items()

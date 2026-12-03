@@ -119,7 +119,7 @@ def main():
     args = parser.parse_args()
     source = ROOT / "instruction-runs.json"
     previous = read(source) if source.exists() else {}
-    runs = {}
+    runs = {slug: run for slug, run in previous.items() if slug not in TASKS.values()}
     tasks = {t["slug"]: t for t in parse_tasks(SOURCE.read_text())}
     for name, slug in TASKS.items():
         if "id" not in tasks[slug]["rubrics"][0]:

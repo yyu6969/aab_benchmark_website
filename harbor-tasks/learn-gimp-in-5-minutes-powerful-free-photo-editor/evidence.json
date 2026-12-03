@@ -117,5 +117,57 @@
     "report_sha256": "dbd1e15cc239648e3648789c28811e913c7a0662577ba29fb0af7bcaf9557485",
     "checklist_sha256": "f957d9bee9a863b70571f1c2e5f96df21dff109deaa0b66edee4d20d27bfe9ee",
     "published_checklist_sha256": "f957d9bee9a863b70571f1c2e5f96df21dff109deaa0b66edee4d20d27bfe9ee"
-  }
+  },
+  "requirements_coverage": [
+    {
+      "id": "requirement_01",
+      "requirement": "Configure the interface appearance to use the symbolic icon theme.",
+      "artifacts": [
+        "Interface appearance configuration"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "Configure custom icon sizing to the maximum scale ('huge').",
+      "artifacts": [
+        "Interface appearance configuration"
+      ],
+      "rubric_ids": [
+        "outcome_7ab45f3b81373f1d39e5"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "Move the alignment panel from beneath the left toolbox to the right-hand dock alongside the layers and brushes panels.",
+      "artifacts": [
+        "Workspace dock layout"
+      ],
+      "rubric_ids": [
+        "outcome_f123d18d5278575917d3"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "Remove the device status panel from the dock layout.",
+      "artifacts": [
+        "Workspace dock layout"
+      ],
+      "rubric_ids": [
+        "outcome_71cfbecccbf035259a94"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "Narrow the left toolbox into a single vertical column of tools.",
+      "artifacts": [
+        "Workspace dock layout"
+      ],
+      "rubric_ids": [
+        "outcome_0375f9f95947b3e2f72b"
+      ]
+    }
+  ]
 }

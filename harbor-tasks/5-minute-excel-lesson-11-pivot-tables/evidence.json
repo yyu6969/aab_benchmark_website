@@ -387,5 +387,117 @@
     "report_sha256": "1bb550d32ff046793abe59b7939e5b425df4bc5672b7647e7df4ad59bdef21a8",
     "checklist_sha256": "bcac6d4820b6b2711252088ef81c783df0a6d7a1794c8c9380d5edd500e22765",
     "published_checklist_sha256": "f92c71c0f269ee2f0e6c36fa1cef70957f166201f83d134051ab8305ee355de7"
-  }
+  },
+  "requirements_coverage": [
+    {
+      "id": "requirement_01",
+      "requirement": "Save the completed workbook at /home/ga/Documents/lesson11_state_pivot_reports/Lesson11-PivotTables.ods.",
+      "artifacts": [
+        "Lesson11-PivotTables.ods workbook"
+      ],
+      "rubric_ids": [
+        "outcome_6858cd004f1c58b8e0af"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "Construct the pivot table using transaction records on the Lesson11-Data worksheet.",
+      "artifacts": [
+        "Primary pivot table",
+        "Lesson11-Data worksheet"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8",
+        "outcome_a2ecfb7eaa1695ada96e",
+        "outcome_084d272ce2f7a0191091",
+        "outcome_1dce2605e0c935aad415",
+        "outcome_2c702b3cdd9046f9ff3c"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "Configure summary metrics to report Total Sales (summed), Total Profit (summed), and Average Discount (averaged).",
+      "artifacts": [
+        "Primary pivot table"
+      ],
+      "rubric_ids": [
+        "outcome_e7c2367a66552ab9ccce",
+        "outcome_166f4ce13914864b2a4e",
+        "outcome_461df233b30fa622e7af",
+        "outcome_084d272ce2f7a0191091",
+        "outcome_1dce2605e0c935aad415",
+        "outcome_2c702b3cdd9046f9ff3c"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "Apply number formatting to data values so that Sales and Profit display in an accounting or currency format with zero decimal places, and Average Discount displays as a percentage with zero decimal places.",
+      "artifacts": [
+        "Primary pivot table"
+      ],
+      "rubric_ids": [
+        "outcome_777694f56a5e06361831",
+        "outcome_c6807db67e1825978b27",
+        "outcome_1ceecae7d6d879a4520f"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "Structure the primary pivot table layout with City as the row dimension and State as a report filter.",
+      "artifacts": [
+        "Primary pivot table"
+      ],
+      "rubric_ids": [
+        "outcome_0375f9f95947b3e2f72b",
+        "outcome_049d7b76276babc466c0",
+        "outcome_a2ecfb7eaa1695ada96e"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "Configure the State report filter on the primary pivot table to display all states.",
+      "artifacts": [
+        "Primary pivot table"
+      ],
+      "rubric_ids": [
+        "outcome_049d7b76276babc466c0"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "Generate a dedicated report filter worksheet named California containing the city breakdown and metric calculations filtered specifically for California.",
+      "artifacts": [
+        "California worksheet",
+        "Lesson11-PivotTables.ods workbook"
+      ],
+      "rubric_ids": [
+        "outcome_084d272ce2f7a0191091",
+        "outcome_1ceecae7d6d879a4520f"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "Generate a dedicated report filter worksheet named New York containing the city breakdown and metric calculations filtered specifically for New York.",
+      "artifacts": [
+        "New York worksheet",
+        "Lesson11-PivotTables.ods workbook"
+      ],
+      "rubric_ids": [
+        "outcome_1dce2605e0c935aad415",
+        "outcome_1ceecae7d6d879a4520f"
+      ]
+    },
+    {
+      "id": "requirement_09",
+      "requirement": "Generate a dedicated report filter worksheet named Texas containing the city breakdown and metric calculations filtered specifically for Texas.",
+      "artifacts": [
+        "Texas worksheet",
+        "Lesson11-PivotTables.ods workbook"
+      ],
+      "rubric_ids": [
+        "outcome_2c702b3cdd9046f9ff3c",
+        "outcome_1ceecae7d6d879a4520f"
+      ]
+    }
+  ]
 }

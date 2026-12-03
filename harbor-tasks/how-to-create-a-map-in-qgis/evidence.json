@@ -1,0 +1,859 @@
+{
+  "recording": "How to Create a Map in QGIS.mp4",
+  "duration_seconds": 1467.803,
+  "materials": {
+    "Control Points.csv": "/home/ga/GIS_Data/Mamuju/Control Points.csv",
+    "Districts.csv": "/home/ga/GIS_Data/Mamuju/Districts.csv",
+    "KM Logo Png.png": "/home/ga/GIS_Data/Mamuju/KM Logo Png.png",
+    "Kab Mamuju.png": "/home/ga/GIS_Data/Mamuju/Kab Mamuju.png",
+    "PETA ADMINISTRASI MAMUJU.jpg": "/home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU.jpg"
+  },
+  "criteria": {
+    "outcome_c8af32a098c04c8dfff2": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Georeference the base map image `/home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU.jpg` to WGS 84 (EPSG:4326) using the control point coordinates supplied in `/home/ga/GIS_Data/Mamuju/Control Points.csv`.",
+          "references": [
+            "Georeference the base map image `/home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU.jpg` to WGS 84 (EPSG:4326) using the control point coordinates supplied in `/home/ga/GIS_Data/Mamuju/Control Points.csv`."
+          ]
+        },
+        {
+          "name": "Control Points.csv",
+          "locator": "document",
+          "note": "Marker,Longitude,Latitude\n0,119.000000000,-2.250000000\n1,119.833333333,-2.250000000\n2,119.833333333,-2.916666667\n3,118.833333333,-2.916666667"
+        },
+        {
+          "name": "PETA ADMINISTRASI MAMUJU.jpg",
+          "locator": "image",
+          "note": "Image #3 shows numbered crosshairs 0 near pixel (300,150), 1 near (1133,150), 2 near (1133,817), and 3 near (133,817), measured approximately from the upper-left corner."
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 9,
+          "start_sec": 129.5,
+          "end_sec": 131.0,
+          "label": "2:09.5–2:11",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-9.webm",
+          "observation": "Submitting 119°0′0″, −2°15′0″ creates GCP 0 at the selected intersection; its table destination is (119, −2.25)."
+        },
+        {
+          "segment_id": 10,
+          "start_sec": 131.0,
+          "end_sec": 238.0,
+          "label": "2:11–3:58",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-10.webm",
+          "observation": "The table gains GCPs 1 and 2 with destinations (119.833, −2.25) and (119.833, −2.91667), respectively."
+        },
+        {
+          "segment_id": 12,
+          "start_sec": 266.0,
+          "end_sec": 269.5,
+          "label": "4:26–4:29.5",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-12.webm",
+          "observation": "Submitting 118°50′0″, −2°55′0″ adds GCP 3 at the lower-left intersection. The resulting table shows its destination as (118.833, −2.91667)."
+        }
+      ]
+    },
+    "outcome_cc3eb2c447b80c9483c6": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Georeference the base map image `/home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU.jpg` to WGS 84 (EPSG:4326) using the control point coordinates supplied in `/home/ga/GIS_Data/Mamuju/Control Points.csv`. Save the registered raster output at `/home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU_reg.tif`.",
+          "references": [
+            "Georeference the base map image `/home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU.jpg` to WGS 84 (EPSG:4326) using the control point coordinates supplied in `/home/ga/GIS_Data/Mamuju/Control Points.csv`. Save the registered raster output at `/home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU_reg.tif`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 17,
+          "start_sec": 301.0,
+          "end_sec": 305.75,
+          "label": "5:01–5:05.75",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-17.webm",
+          "observation": "The output setting becomes PETA ADMINISTRASI MAMUJU_reg.tif in the Windows Q Gis folder, and Target SRS displays EPSG:4326 — WGS 84."
+        },
+        {
+          "segment_id": 20,
+          "start_sec": 314.25,
+          "end_sec": 319.5,
+          "label": "5:14.25–5:19.5",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-20.webm",
+          "observation": "Georeferencing progresses and finishes with the banner 'Georeference Successful: Raster was successfully georeferenced.'"
+        }
+      ]
+    },
+    "outcome_54048df548d3591b18a5": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Store the sub-district name in an attribute field named `Nama_Kecam`. Add a decimal field named `Luas` and calculate each sub-district polygon's area in hectares. Deliver the complete shapefile layer across its required component files: `/home/ga/GIS_Data/Mamuju/Kecamatan.shp`, `/home/ga/GIS_Data/Mamuju/Kecamatan.shx`, `/home/ga/GIS_Data/Mamuju/Kecamatan.dbf`, and `/home/ga/GIS_Data/Mamuju/Kecamatan.prj`.",
+          "references": [
+            "Store the sub-district name in an attribute field named `Nama_Kecam`. Add a decimal field named `Luas` and calculate each sub-district polygon's area in hectares. Deliver the complete shapefile layer across its required component files: `/home/ga/GIS_Data/Mamuju/Kecamatan.shp`, `/home/ga/GIS_Data/Mamuju/Kecamatan.shx`, `/home/ga/GIS_Data/Mamuju/Kecamatan.dbf`, and `/home/ga/GIS_Data/Mamuju/Kecamatan.prj`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 31,
+          "start_sec": 524.5,
+          "end_sec": 526.0,
+          "label": "8:44.5–8:46",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-31.webm",
+          "observation": "The New Shapefile Layer dialog shows filename Kecamatan, Polygon geometry, and a district-name String field of length 80. Confirming creates the Kecamatan layer in the Layers panel."
+        },
+        {
+          "segment_id": 60,
+          "start_sec": 766.5,
+          "end_sec": 767.75,
+          "label": "12:46.5–12:47.75",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-60.webm",
+          "observation": "The Kecamatan table shows 10 features with populated Nama_Kecam and Luas columns. Editing is deactivated and the save control becomes disabled."
+        }
+      ]
+    },
+    "outcome_19b36f47243f9f7bae9b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Digitize the boundaries of the ten sub-districts across the Mamuju mainland using the names and IDs listed in `/home/ga/GIS_Data/Mamuju/Districts.csv`.",
+          "references": [
+            "Digitize the boundaries of the ten sub-districts across the Mamuju mainland using the names and IDs listed in `/home/ga/GIS_Data/Mamuju/Districts.csv`."
+          ]
+        },
+        {
+          "name": "PETA ADMINISTRASI MAMUJU.jpg",
+          "locator": "image",
+          "note": "Image #3, across the mainland: colored administrative regions, internal boundary lines, district labels, and coastline provide the visual boundary source. The large eastern region is green, the central-southern region red, and the western coastal regions use several distinct colors."
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 41,
+          "start_sec": 677.5,
+          "end_sec": 687.25,
+          "label": "11:17.5–11:27.25",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-41.webm",
+          "observation": "The zoomed-out canvas shows gray district polygons with internal divisions spanning the mainland over the supplied raster; the closer starting view exposes coastline and border alignment."
+        }
+      ]
+    },
+    "outcome_1a8606f6e48c4bd2a4cc": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Digitize the boundaries of the ten sub-districts across the Mamuju mainland using the names and IDs listed in `/home/ga/GIS_Data/Mamuju/Districts.csv`.",
+          "references": [
+            "Digitize the boundaries of the ten sub-districts across the Mamuju mainland using the names and IDs listed in `/home/ga/GIS_Data/Mamuju/Districts.csv`."
+          ]
+        },
+        {
+          "name": "Districts.csv",
+          "locator": "document",
+          "note": "id,Nama_Kecam\n1,Kec Simboro\n2,Kec Mamuju\n3,Kec Kalukku\n4,Kec Papalang\n5,Kec Sampaga\n6,Kec Tommo\n7,Kec Kalumpang\n8,Kec Bonehau\n9,Kec Tappalang Barat\n10,Kec Tappalang"
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 45,
+          "start_sec": 706.5,
+          "end_sec": 708.5,
+          "label": "11:46.5–11:48.5",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-45.webm",
+          "observation": "The Kecamatan attribute table opens with ten records. Nama_Kecam contains district names, including Kec. Simboro, Kec. Mamuju and Kec. Kalukku, but every visible Id value is 0. Tapalang appears with one p; another Tapalang name is truncated."
+        }
+      ]
+    },
+    "outcome_9b3843e8008edb0c0822": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Add a decimal field named `Luas` and calculate each sub-district polygon's area in hectares.",
+          "references": [
+            "Add a decimal field named `Luas` and calculate each sub-district polygon's area in hectares."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 50,
+          "start_sec": 726.5,
+          "end_sec": 733.5,
+          "label": "12:06.5–12:13.5",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-50.webm",
+          "observation": "The Add Field dialog configures Luas as Decimal number (real), length 20, with precision 3 visible at midpoint. After confirmation, Luas appears in the table and field selector with the numeric 1.2 icon."
+        }
+      ]
+    },
+    "outcome_befeff350e73fe0cce47": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Add a decimal field named `Luas` and calculate each sub-district polygon's area in hectares.",
+          "references": [
+            "Add a decimal field named `Luas` and calculate each sub-district polygon's area in hectares."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 57,
+          "start_sec": 754.5,
+          "end_sec": 756.25,
+          "label": "12:34.5–12:36.25",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-57.webm",
+          "observation": "Luas is targeted with the expression $area /10000. Update All replaces NULL values across all 10 rows with decimal areas, including 9096.763 for Simboro and 176443.729 for Kalumpang."
+        }
+      ]
+    },
+    "outcome_4b5778c19a6daae9b844": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Apply categorized symbology to the sub-district layer based on `Nama_Kecam` so each sub-district has a distinct fill color.",
+          "references": [
+            "Apply categorized symbology to the sub-district layer based on `Nama_Kecam` so each sub-district has a distinct fill color."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 70,
+          "start_sec": 783.25,
+          "end_sec": 783.75,
+          "label": "13:03.25–13:03.75",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-70.webm",
+          "observation": "Symbology is set to Categorized using Nama_Kecam, with ten named categories and distinct color swatches. As the dialog closes, the district polygons render with different fill colors."
+        }
+      ]
+    },
+    "outcome_9830af1ead7fad8f473c": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Add text labels displaying `Nama_Kecam` for each district polygon using Garamond (or an installed alternative such as EB Garamond).",
+          "references": [
+            "Add text labels displaying `Nama_Kecam` for each district polygon using Garamond (or an installed alternative such as EB Garamond)."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 80,
+          "start_sec": 802.5,
+          "end_sec": 803.25,
+          "label": "13:22.5–13:23.25",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-80.webm",
+          "observation": "The Labels dialog shows Single Labels using Nama_Kecam and Garamond Regular. After it closes, all ten colored district polygons display district-name labels, with some labels extending outside small polygons."
+        }
+      ]
+    },
+    "outcome_cf12164cee5f5c6f730c": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Design an A4 print layout titled `A4` with the following components:",
+          "references": [
+            "Design an A4 print layout titled `A4` with the following components:"
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 159,
+          "start_sec": 1444.0,
+          "end_sec": 1445.0,
+          "label": "24:04–24:05",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-159.webm",
+          "observation": "The layout window is titled *A4. Image Export Options shows 300 dpi and page dimensions of 3507 × 2480 pixels, corresponding approximately to a 297 × 210 mm landscape page."
+        }
+      ]
+    },
+    "outcome_112c71ccaef9c0da5347": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A main map frame displaying the centered Mamuju mainland at a scale of 1:750,000 over a cyan ocean background.",
+          "references": [
+            "A main map frame displaying the centered Mamuju mainland at a scale of 1:750,000 over a cyan ocean background."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 95,
+          "start_sec": 953.0,
+          "end_sec": 954.0,
+          "label": "15:53–15:54",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-95.webm",
+          "observation": "The main map's interior around the colored mainland is white. Cyan appears outside the map frame as the surrounding layout rectangle."
+        }
+      ]
+    },
+    "outcome_9ed8881d1b9d0d923eab": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A main map frame displaying the centered Mamuju mainland at a scale of 1:750,000 over a cyan ocean background.",
+          "references": [
+            "A main map frame displaying the centered Mamuju mainland at a scale of 1:750,000 over a cyan ocean background."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 98,
+          "start_sec": 959.5,
+          "end_sec": 964.0,
+          "label": "15:59.5–16:04",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-98.webm",
+          "observation": "Map 1 displays the recognizable mainland centered within its frame. The Scale property changes from 750299 to 750000."
+        }
+      ]
+    },
+    "outcome_be7fd41c9fdca70ed46f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A vertical sidebar panel along the right side containing:",
+          "references": [
+            "A vertical sidebar panel along the right side containing:"
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 99,
+          "start_sec": 964.0,
+          "end_sec": 974.0,
+          "label": "16:04–16:14",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-99.webm",
+          "observation": "A rectangle is drawn beside the main map and becomes a tall white panel occupying the right side of the layout."
+        }
+      ]
+    },
+    "outcome_93aa1d5769b8ee73ca7d": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The title `PETA ADMINISTRASI KABUPATEN MAMUJU PROVINSI SULAWESI BARAT` centered in 12 pt MS Gothic (or an installed alternative such as IPAGothic).",
+          "references": [
+            "The title `PETA ADMINISTRASI KABUPATEN MAMUJU PROVINSI SULAWESI BARAT` centered in 12 pt MS Gothic (or an installed alternative such as IPAGothic)."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 105,
+          "start_sec": 1017.75,
+          "end_sec": 1023.25,
+          "label": "16:57.75–17:03.25",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-105.webm",
+          "observation": "Text Format shows MS Gothic, Regular, size 12. After confirmation, the sidebar displays the required title across two lines, with horizontal Center and vertical Middle selected."
+        }
+      ]
+    },
+    "outcome_63c0af2bd13a33e3b957": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The Kabupaten Mamuju coat of arms from `/home/ga/GIS_Data/Mamuju/Kab Mamuju.png`.",
+          "references": [
+            "The Kabupaten Mamuju coat of arms from `/home/ga/GIS_Data/Mamuju/Kab Mamuju.png`."
+          ]
+        },
+        {
+          "name": "Kab Mamuju.png",
+          "locator": "image",
+          "note": "Image #2, entire image: the supplied coat of arms has a green shield-like body with red and yellow ornamentation."
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 112,
+          "start_sec": 1048.5,
+          "end_sec": 1069.5,
+          "label": "17:28.5–17:49.5",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-112.webm",
+          "observation": "An initially empty sidebar picture loads the Mamuju coat of arms above the title. The midpoint shows its image source, and the end shows the rendered emblem."
+        }
+      ]
+    },
+    "outcome_69ae41a25b7b9d82cf42": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A north arrow.",
+          "references": [
+            "A north arrow."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 116,
+          "start_sec": 1094.0,
+          "end_sec": 1110.25,
+          "label": "18:14–18:30.25",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-116.webm",
+          "observation": "An SVG arrow is applied to the North Arrow item. The resulting arrow is visible inside the right sidebar below the title."
+        }
+      ]
+    },
+    "outcome_4740a5fc5acc1c291293": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A single-box scale bar in kilometers with one left segment.",
+          "references": [
+            "A single-box scale bar in kilometers with one left segment."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 117,
+          "start_sec": 1110.25,
+          "end_sec": 1115.25,
+          "label": "18:30.25–18:35.25",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-117.webm",
+          "observation": "A scale bar is placed inside the sidebar below the north arrow. Its properties show Single Box style, Kilometers units, and the unit label km."
+        },
+        {
+          "segment_id": 120,
+          "start_sec": 1132.0,
+          "end_sec": 1136.0,
+          "label": "18:52–18:56",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-120.webm",
+          "observation": "The left-segment count changes from 0 to 1, adding a segment left of zero. The scale bar remains positioned within the sidebar."
+        }
+      ]
+    },
+    "outcome_5b3eb8679cc1f1e271b1": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A legend titled `Keterangan Peta` showing the sub-district color classifications while omitting the base raster layer.",
+          "references": [
+            "A legend titled `Keterangan Peta` showing the sub-district color classifications while omitting the base raster layer."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 126,
+          "start_sec": 1181.5,
+          "end_sec": 1190.5,
+          "label": "19:41.5–19:50.5",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-126.webm",
+          "observation": "The legend Title field becomes 'Keterangan Peta', and that heading appears above the sidebar's district color classifications. The resulting legend contains no base-raster entry."
+        }
+      ]
+    },
+    "outcome_3fe55140fc064e99a801": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A horizontal divider line followed by creator attribution text reading `Created By` and `Kinawa Mapping Channel`, incorporating the logo from `/home/ga/GIS_Data/Mamuju/KM Logo Png.png`.",
+          "references": [
+            "A horizontal divider line followed by creator attribution text reading `Created By` and `Kinawa Mapping Channel`, incorporating the logo from `/home/ga/GIS_Data/Mamuju/KM Logo Png.png`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 129,
+          "start_sec": 1224.5,
+          "end_sec": 1252.5,
+          "label": "20:24.5–20:52.5",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-129.webm",
+          "observation": "The initially incomplete creator label is completed and displayed in the right sidebar as 'Created By' and 'Kinawa Mapping Channel'."
+        }
+      ]
+    },
+    "outcome_2c434e1373dffedb9428": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A horizontal divider line followed by creator attribution text reading `Created By` and `Kinawa Mapping Channel`, incorporating the logo from `/home/ga/GIS_Data/Mamuju/KM Logo Png.png`.",
+          "references": [
+            "A horizontal divider line followed by creator attribution text reading `Created By` and `Kinawa Mapping Channel`, incorporating the logo from `/home/ga/GIS_Data/Mamuju/KM Logo Png.png`."
+          ]
+        },
+        {
+          "name": "KM Logo Png.png",
+          "locator": "image",
+          "note": "Image #1, entire image: the supplied logo is circular with a dark border, pale interior, black silhouette, and multicolored lettering."
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 132,
+          "start_sec": 1278.0,
+          "end_sec": 1279.0,
+          "label": "21:18–21:19",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-132.webm",
+          "observation": "Opening KM Logo Png.png populates the picture source and renders the channel logo in the sidebar attribution area between 'Created By' and 'Kinawa Mapping Channel'."
+        }
+      ]
+    },
+    "outcome_ee3a83ff073bfa6d0e16": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A horizontal divider line followed by creator attribution text reading `Created By` and `Kinawa Mapping Channel`, incorporating the logo from `/home/ga/GIS_Data/Mamuju/KM Logo Png.png`.",
+          "references": [
+            "A horizontal divider line followed by creator attribution text reading `Created By` and `Kinawa Mapping Channel`, incorporating the logo from `/home/ga/GIS_Data/Mamuju/KM Logo Png.png`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 135,
+          "start_sec": 1310.0,
+          "end_sec": 1313.0,
+          "label": "21:50–21:53",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-135.webm",
+          "observation": "A horizontal polyline is completed across the right sidebar immediately above 'Created By', separating the attribution from the legend."
+        }
+      ]
+    },
+    "outcome_72b19fe0f49c96ba9b48": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A coordinate grid spaced at 0.3-degree intervals formatted in degrees, minutes, and seconds, with vertical ascending annotations on the right border.",
+          "references": [
+            "A coordinate grid spaced at 0.3-degree intervals formatted in degrees, minutes, and seconds, with vertical ascending annotations on the right border."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 143,
+          "start_sec": 1353.0,
+          "end_sec": 1354.0,
+          "label": "22:33–22:34",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-143.webm",
+          "observation": "Map Grid Properties shows X interval 0.300000000000. Y changes from zero to 0.300000000000, and horizontal grid lines appear alongside the vertical lines."
+        },
+        {
+          "segment_id": 148,
+          "start_sec": 1388.0,
+          "end_sec": 1399.0,
+          "label": "23:08–23:19",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-148.webm",
+          "observation": "The Format field shows 'Degree, Minute, Second'. The Right orientation menu initially highlights 'Vertical Ascending'; the ending layout displays DMS coordinate labels vertically along the right border."
+        }
+      ]
+    },
+    "outcome_e9f6f4f94eecadedbaa2": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Save the editable project file at `/home/ga/GIS_Data/Mamuju/Digitasi.qgz`.",
+          "references": [
+            "Save the editable project file at `/home/ga/GIS_Data/Mamuju/Digitasi.qgz`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 149,
+          "start_sec": 1399.0,
+          "end_sec": 1404.0,
+          "label": "23:19–23:24",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-149.webm",
+          "observation": "The QGIS status bar confirms 'Saved project to: D:\\02 BELAJAR PETA\\Q Gis\\Digitasi.qgz' while the completed A4 layout remains visible."
+        }
+      ]
+    },
+    "outcome_dfdc7179a1e99af5cb8f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Export the finished print layout to a PDF at `/home/ga/GIS_Data/Mamuju/Peta Kab Mamuju.pdf`",
+          "references": [
+            "Export the finished print layout to a PDF at `/home/ga/GIS_Data/Mamuju/Peta Kab Mamuju.pdf`"
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 154,
+          "start_sec": 1418.25,
+          "end_sec": 1420.0,
+          "label": "23:38.25–23:40",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-154.webm",
+          "observation": "The PDF export dialog closes, and QGIS confirms successful export to D:\\02 BELAJAR PETA\\Q Gis\\Peta Kab Mamuju.pdf."
+        }
+      ]
+    },
+    "outcome_d048632667e0604f2e0b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "and to a 300 dpi image at `/home/ga/GIS_Data/Mamuju/Peta Kab Mamuju.png`.",
+          "references": [
+            "and to a 300 dpi image at `/home/ga/GIS_Data/Mamuju/Peta Kab Mamuju.png`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 159,
+          "start_sec": 1444.0,
+          "end_sec": 1445.0,
+          "label": "24:04–24:05",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-159.webm",
+          "observation": "The save dialog specifies 'Peta Kab Mamuju' in PNG format. Image Export Options then shows 300 dpi and page dimensions of 3507 × 2480 pixels."
+        },
+        {
+          "segment_id": 162,
+          "start_sec": 1447.75,
+          "end_sec": 1452.75,
+          "label": "24:07.75–24:12.75",
+          "file": "assets/rubric-clips/how-to-create-a-map-in-qgis/segment-162.webm",
+          "observation": "The green notification updates to confirm successful export to D:\\02 BELAJAR PETA\\Q Gis\\Peta Kab Mamuju.png."
+        }
+      ]
+    }
+  },
+  "requirements_coverage": [
+    {
+      "id": "requirement_01",
+      "requirement": "Georeference the base map image /home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU.jpg to WGS 84 (EPSG:4326) using the control point coordinates supplied in /home/ga/GIS_Data/Mamuju/Control Points.csv.",
+      "artifacts": [
+        "Registered Base Map Raster"
+      ],
+      "rubric_ids": [
+        "outcome_c8af32a098c04c8dfff2",
+        "outcome_cc3eb2c447b80c9483c6"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "Save the registered raster output at /home/ga/GIS_Data/Mamuju/PETA ADMINISTRASI MAMUJU_reg.tif.",
+      "artifacts": [
+        "Registered Base Map Raster"
+      ],
+      "rubric_ids": [
+        "outcome_cc3eb2c447b80c9483c6"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "Digitize the boundaries of the ten sub-districts across the Mamuju mainland using the names and IDs listed in /home/ga/GIS_Data/Mamuju/Districts.csv.",
+      "artifacts": [
+        "Kecamatan Sub-District Shapefile Layer"
+      ],
+      "rubric_ids": [
+        "outcome_19b36f47243f9f7bae9b",
+        "outcome_1a8606f6e48c4bd2a4cc"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "Store each sub-district name in an attribute field named Nama_Kecam.",
+      "artifacts": [
+        "Kecamatan Sub-District Shapefile Layer"
+      ],
+      "rubric_ids": [
+        "outcome_54048df548d3591b18a5"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "Add a decimal field named Luas and calculate each sub-district polygon's area in hectares.",
+      "artifacts": [
+        "Kecamatan Sub-District Shapefile Layer"
+      ],
+      "rubric_ids": [
+        "outcome_9b3843e8008edb0c0822",
+        "outcome_befeff350e73fe0cce47"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "Deliver the complete shapefile layer across its required component files: /home/ga/GIS_Data/Mamuju/Kecamatan.shp, /home/ga/GIS_Data/Mamuju/Kecamatan.shx, /home/ga/GIS_Data/Mamuju/Kecamatan.dbf, and /home/ga/GIS_Data/Mamuju/Kecamatan.prj.",
+      "artifacts": [
+        "Kecamatan Sub-District Shapefile Layer"
+      ],
+      "rubric_ids": [
+        "outcome_54048df548d3591b18a5"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "Apply categorized symbology to the sub-district layer based on Nama_Kecam so each sub-district has a distinct fill color.",
+      "artifacts": [
+        "Kecamatan Sub-District Shapefile Layer",
+        "QGIS Project File"
+      ],
+      "rubric_ids": [
+        "outcome_4b5778c19a6daae9b844"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "Add text labels displaying Nama_Kecam for each district polygon using Garamond (or an installed alternative such as EB Garamond).",
+      "artifacts": [
+        "Kecamatan Sub-District Shapefile Layer",
+        "QGIS Project File"
+      ],
+      "rubric_ids": [
+        "outcome_9830af1ead7fad8f473c"
+      ]
+    },
+    {
+      "id": "requirement_09",
+      "requirement": "Design an A4 print layout titled A4.",
+      "artifacts": [
+        "A4 Print Layout",
+        "QGIS Project File"
+      ],
+      "rubric_ids": [
+        "outcome_cf12164cee5f5c6f730c",
+        "outcome_dfdc7179a1e99af5cb8f",
+        "outcome_d048632667e0604f2e0b"
+      ]
+    },
+    {
+      "id": "requirement_10",
+      "requirement": "Configure the main map frame to display the centered Mamuju mainland at a scale of 1:750,000 over a cyan ocean background.",
+      "artifacts": [
+        "A4 Print Layout"
+      ],
+      "rubric_ids": [
+        "outcome_112c71ccaef9c0da5347",
+        "outcome_9ed8881d1b9d0d923eab"
+      ]
+    },
+    {
+      "id": "requirement_11",
+      "requirement": "Add a coordinate grid spaced at 0.3-degree intervals formatted in degrees, minutes, and seconds, with vertical ascending annotations on the right border.",
+      "artifacts": [
+        "A4 Print Layout"
+      ],
+      "rubric_ids": [
+        "outcome_72b19fe0f49c96ba9b48"
+      ]
+    },
+    {
+      "id": "requirement_12",
+      "requirement": "Arrange a vertical sidebar panel along the right side containing map metadata, title, and cartographic elements.",
+      "artifacts": [
+        "A4 Print Layout"
+      ],
+      "rubric_ids": [
+        "outcome_be7fd41c9fdca70ed46f",
+        "outcome_93aa1d5769b8ee73ca7d",
+        "outcome_63c0af2bd13a33e3b957",
+        "outcome_69ae41a25b7b9d82cf42",
+        "outcome_4740a5fc5acc1c291293",
+        "outcome_5b3eb8679cc1f1e271b1",
+        "outcome_3fe55140fc064e99a801",
+        "outcome_2c434e1373dffedb9428",
+        "outcome_ee3a83ff073bfa6d0e16"
+      ]
+    },
+    {
+      "id": "requirement_13",
+      "requirement": "Display the title PETA ADMINISTRASI KABUPATEN MAMUJU PROVINSI SULAWESI BARAT centered in 12 pt MS Gothic (or an installed alternative such as IPAGothic) in the sidebar panel.",
+      "artifacts": [
+        "A4 Print Layout"
+      ],
+      "rubric_ids": [
+        "outcome_93aa1d5769b8ee73ca7d"
+      ]
+    },
+    {
+      "id": "requirement_14",
+      "requirement": "Incorporate the Kabupaten Mamuju coat of arms from /home/ga/GIS_Data/Mamuju/Kab Mamuju.png into the sidebar panel.",
+      "artifacts": [
+        "A4 Print Layout"
+      ],
+      "rubric_ids": [
+        "outcome_63c0af2bd13a33e3b957"
+      ]
+    },
+    {
+      "id": "requirement_15",
+      "requirement": "Include a north arrow in the sidebar panel.",
+      "artifacts": [
+        "A4 Print Layout"
+      ],
+      "rubric_ids": [
+        "outcome_69ae41a25b7b9d82cf42"
+      ]
+    },
+    {
+      "id": "requirement_16",
+      "requirement": "Include a single-box scale bar in kilometers with one left segment in the sidebar panel.",
+      "artifacts": [
+        "A4 Print Layout"
+      ],
+      "rubric_ids": [
+        "outcome_4740a5fc5acc1c291293"
+      ]
+    },
+    {
+      "id": "requirement_17",
+      "requirement": "Include a legend titled Keterangan Peta in the sidebar panel showing the sub-district color classifications while omitting the base raster layer.",
+      "artifacts": [
+        "A4 Print Layout",
+        "Kecamatan Sub-District Shapefile Layer",
+        "Registered Base Map Raster"
+      ],
+      "rubric_ids": [
+        "outcome_5b3eb8679cc1f1e271b1"
+      ]
+    },
+    {
+      "id": "requirement_18",
+      "requirement": "Include a horizontal divider line followed by creator attribution text reading Created By and Kinawa Mapping Channel, incorporating the logo from /home/ga/GIS_Data/Mamuju/KM Logo Png.png in the sidebar panel.",
+      "artifacts": [
+        "A4 Print Layout"
+      ],
+      "rubric_ids": [
+        "outcome_3fe55140fc064e99a801",
+        "outcome_2c434e1373dffedb9428",
+        "outcome_ee3a83ff073bfa6d0e16"
+      ]
+    },
+    {
+      "id": "requirement_19",
+      "requirement": "Save the editable project file at /home/ga/GIS_Data/Mamuju/Digitasi.qgz.",
+      "artifacts": [
+        "QGIS Project File"
+      ],
+      "rubric_ids": [
+        "outcome_e9f6f4f94eecadedbaa2"
+      ]
+    },
+    {
+      "id": "requirement_20",
+      "requirement": "Export the finished print layout to a PDF at /home/ga/GIS_Data/Mamuju/Peta Kab Mamuju.pdf.",
+      "artifacts": [
+        "Exported Map PDF",
+        "A4 Print Layout"
+      ],
+      "rubric_ids": [
+        "outcome_dfdc7179a1e99af5cb8f"
+      ]
+    },
+    {
+      "id": "requirement_21",
+      "requirement": "Export the finished print layout to a 300 dpi image at /home/ga/GIS_Data/Mamuju/Peta Kab Mamuju.png.",
+      "artifacts": [
+        "Exported Map PNG Image",
+        "A4 Print Layout"
+      ],
+      "rubric_ids": [
+        "outcome_d048632667e0604f2e0b"
+      ]
+    }
+  ]
+}

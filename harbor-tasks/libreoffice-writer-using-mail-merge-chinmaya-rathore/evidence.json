@@ -1,0 +1,510 @@
+{
+  "recording": "LibreOffice Writer - Using Mail Merge — Chinmaya Rathore.mp4",
+  "duration_seconds": 1497.409,
+  "materials": {
+    "Climate Action Letter MM Copy.odt": "/home/ga/Documents/Climate Action Letter MM Copy.odt",
+    "climate enrollment.ods": "/home/ga/Documents/Mail Merge Resources/climate enrollment.ods"
+  },
+  "criteria": {
+    "outcome_8cb43c90cb2c4e5e86f8": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Complete and configure the starter letter at `/home/ga/Documents/Climate Action Letter MM Copy.odt` using the volunteer enrollment data from `Sheet1` of `/home/ga/Documents/Mail Merge Resources/climate enrollment.ods`.",
+          "references": [
+            "Complete and configure the starter letter at `/home/ga/Documents/Climate Action Letter MM Copy.odt` using the volunteer enrollment data from `Sheet1` of `/home/ga/Documents/Mail Merge Resources/climate enrollment.ods`."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 14,
+          "start_sec": 428.0,
+          "end_sec": 428.5,
+          "label": "7:08–7:08.5",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-14.webm",
+          "observation": "The selected address list is 'climate enrollment', with table 'Sheet1'. By the end, the wizard names that list and previews Ravi Kumar's data."
+        }
+      ]
+    },
+    "outcome_97884da3da28b028da7e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "3. City (`<City>`)",
+          "references": [
+            "3. City (`<City>`)"
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 20,
+          "start_sec": 471.0,
+          "end_sec": 472.25,
+          "label": "7:51–7:52.25",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-20.webm",
+          "observation": "The City element is mapped to the City column; its preview changes to 'Mumbai', including in the address preview."
+        }
+      ]
+    },
+    "outcome_b2e6be0d16a888b6ba8c": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Format the address block across three lines:\n  1. Recipient title, first name, and last name (`<Title> <First Name> <Last Name>`)\n  2. Street address (`<Address Line 1>`)\n  3. City (`<City>`)\n  Ensure the recipient's first name renders properly without duplicate surname fields, and exclude company names, postal/ZIP codes, and extra blank lines between the name and street address.",
+          "references": [
+            "Format the address block across three lines:\n  1. Recipient title, first name, and last name (`<Title> <First Name> <Last Name>`)\n  2. Street address (`<Address Line 1>`)\n  3. City (`<City>`)\n  Ensure the recipient's first name renders properly without duplicate surname fields, and exclude company names, postal/ZIP codes, and extra blank lines between the name and street address."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 36,
+          "start_sec": 533.75,
+          "end_sec": 534.5,
+          "label": "8:53.75–8:54.5",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-36.webm",
+          "observation": "The editor contains exactly three consecutive lines: '<Title> <First Name> <Last Name>', '<Address Line 1>', and '<City>'. Accepting the edit returns this layout to the template selector."
+        },
+        {
+          "segment_id": 38,
+          "start_sec": 537.25,
+          "end_sec": 538.25,
+          "label": "8:57.25–8:58.25",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-38.webm",
+          "observation": "Accepting the selected template returns to the wizard with a three-line preview: 'Mr. Kumar Kumar', '355, Victoria Lane, Colaba', and 'Mumbai', without company, ZIP, or intervening blank lines."
+        }
+      ]
+    },
+    "outcome_8088c187419deb7f49d7": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Recipient Address Block**: Position the recipient address block aligned with the text body, approximately 1.16 inches from the top of the page.",
+          "references": [
+            "- **Recipient Address Block**: Position the recipient address block aligned with the text body, approximately 1.16 inches from the top of the page."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 47,
+          "start_sec": 584.25,
+          "end_sec": 594.0,
+          "label": "9:44.25–9:54",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-47.webm",
+          "observation": "The layout wizard shows 'From top' set to 1.16 inches and 'Align to text body' checked. After Finish, an address frame appears on the document canvas aligned with the body's left edge."
+        }
+      ]
+    },
+    "outcome_dfdc7179a1e99af5cb8f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Salutation**: Set the salutation to `Dear <Title> <Last Name>,` linked to the data source fields. Ensure all text in the salutation uses uniform black font color, and remove any leftover sample salutation lines.",
+          "references": [
+            "- **Salutation**: Set the salutation to `Dear <Title> <Last Name>,` linked to the data source fields. Ensure all text in the salutation uses uniform black font color, and remove any leftover sample salutation lines."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 70,
+          "start_sec": 708.25,
+          "end_sec": 721.0,
+          "label": "11:48.25–12:01",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-70.webm",
+          "observation": "The Last Name source column is selected for insertion after the salutation's Title field. The midpoint shows 'Dear' followed by shaded Title and Last Name fields and a comma; Last Name remains red."
+        }
+      ]
+    },
+    "outcome_f123d18d5278575917d3": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Date**: Place a dynamic date field on the line immediately above the salutation, aligned to the right margin, and format it using a long date format (e.g., Month Day, Year).",
+          "references": [
+            "- **Date**: Place a dynamic date field on the line immediately above the salutation, aligned to the right margin, and format it using a long date format (e.g., Month Day, Year)."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 104,
+          "start_sec": 874.0,
+          "end_sec": 874.5,
+          "label": "14:34–14:34.5",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-104.webm",
+          "observation": "Edit Fields has 'Date (fixed)' selected with the long-date format 'December 31, 1999'. After acceptance, 'September 9, 2020' appears right-aligned immediately above the salutation."
+        }
+      ]
+    },
+    "outcome_0d4bcb53687d6fe21b9f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Verify that the personalized fields populate accurately across all recipient records, and save your changes in place to `/home/ga/Documents/Climate Action Letter MM Copy.odt`.",
+          "references": [
+            "Verify that the personalized fields populate accurately across all recipient records, and save your changes in place to `/home/ga/Documents/Climate Action Letter MM Copy.odt`."
+          ]
+        },
+        {
+          "name": "climate enrollment.ods",
+          "locator": "content.xml",
+          "note": "Mr. Ravi Kumar 355, Victoria Lane, Colaba Mumbai Engineering Climate Technology Technology based Solutions Dr. S Mishra ravi@abc.org CAG201 Ms. Kelly Smith 300, Boulevard Avenue, Queens New York Science Climate Science Science behind Climate Change Dr. Keith Zimmerman ksmith@gmail.com CAG706 Dr. Mark Green 336, Union Street Aberdeen Social Science Climate and Society Climate Justice & Adaption Prof. Keith Wright mgreen23@outlook.com CAG989"
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 108,
+          "start_sec": 938.0,
+          "end_sec": 938.5,
+          "label": "15:38–15:38.5",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-108.webm",
+          "observation": "Record 1 displays Mr. Kumar, Mumbai, Engineering, Climate Technology, Technology based Solutions, Dr. S Mishra, and CAG201. Advancing to record 2 displays Ms. Smith, New York, Science, Climate Science, Science behind Climate Change, Dr. Keith Zimmerman, and CAG706 beside the source table."
+        },
+        {
+          "segment_id": 110,
+          "start_sec": 968.0,
+          "end_sec": 968.5,
+          "label": "16:08–16:08.5",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-110.webm",
+          "observation": "Advancing from record 2 to record 3 updates the preview to Dr. Green, Aberdeen, Social Science, Climate and Society, Climate Justice & Adaption, Prof. Keith Wright, and CAG989."
+        }
+      ]
+    },
+    "outcome_a2ecfb7eaa1695ada96e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "1. Recipient title, first name, and last name (`<Title> <First Name> <Last Name>`)",
+          "references": [
+            "1. Recipient title, first name, and last name (`<Title> <First Name> <Last Name>`)"
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 65,
+          "start_sec": 664.75,
+          "end_sec": 665.75,
+          "label": "11:04.75–11:05.75",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-65.webm",
+          "observation": "The address initially shows 'Dr. <First Name> Green'. Changing the preview from record 3 to record 2 resolves the line to 'Ms. Kelly Smith', above Kelly's street address and New York."
+        }
+      ]
+    },
+    "outcome_d048632667e0604f2e0b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "remove any leftover sample salutation lines.",
+          "references": [
+            "remove any leftover sample salutation lines."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 73,
+          "start_sec": 732.75,
+          "end_sec": 744.25,
+          "label": "12:12.75–12:24.25",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-73.webm",
+          "observation": "The three sample lines 'Dear Mrs. Smith,', 'Dear Mr. Smith,', and 'Dear Sir or Madam,' are selected initially and disappear, leaving the opening paragraph followed by the degree paragraph."
+        }
+      ]
+    },
+    "outcome_a4a65c38d61ff689062b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Body Placeholders**: Replace all bracketed placeholders throughout the body paragraphs with their corresponding data source fields—specifically `[degree]` in the first paragraph, `[Group Name]` and `[Group Theme]` in the second paragraph, `[Group Chair]` in the third paragraph, and `[Member Code]` in the fourth paragraph—removing the brackets so only the merged fields remain.",
+          "references": [
+            "- **Body Placeholders**: Replace all bracketed placeholders throughout the body paragraphs with their corresponding data source fields—specifically `[degree]` in the first paragraph, `[Group Name]` and `[Group Theme]` in the second paragraph, `[Group Chair]` in the third paragraph, and `[Member Code]` in the fourth paragraph—removing the brackets so only the merged fields remain."
+          ]
+        },
+        {
+          "name": "Climate Action Letter MM Copy.odt",
+          "locator": "content.xml",
+          "note": "We note with interest that you have a degree in [degree]"
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 77,
+          "start_sec": 751.5,
+          "end_sec": 758.5,
+          "label": "12:31.5–12:38.5",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-77.webm",
+          "observation": "The degree sentence initially contains '<Degree>[d'. The residual '[d' is removed, leaving the shaded Degree field after 'a degree in' without square brackets."
+        }
+      ]
+    },
+    "outcome_b482a63c342b2adbc4e0": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Ensure all text in the salutation uses uniform black font color",
+          "references": [
+            "Ensure all text in the salutation uses uniform black font color"
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 80,
+          "start_sec": 760.0,
+          "end_sec": 760.75,
+          "label": "12:40–12:40.75",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-80.webm",
+          "observation": "The Last Name field in the salutation is selected while the Black swatch is targeted. After the palette closes, Last Name renders black alongside the already black 'Dear', Title field, and punctuation."
+        }
+      ]
+    },
+    "outcome_4cb79d40d8d4e81e1778": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Body Placeholders**: Replace all bracketed placeholders throughout the body paragraphs with their corresponding data source fields—specifically `[degree]` in the first paragraph, `[Group Name]` and `[Group Theme]` in the second paragraph, `[Group Chair]` in the third paragraph, and `[Member Code]` in the fourth paragraph—removing the brackets so only the merged fields remain.",
+          "references": [
+            "- **Body Placeholders**: Replace all bracketed placeholders throughout the body paragraphs with their corresponding data source fields—specifically `[degree]` in the first paragraph, `[Group Name]` and `[Group Theme]` in the second paragraph, `[Group Chair]` in the third paragraph, and `[Member Code]` in the fourth paragraph—removing the brackets so only the merged fields remain."
+          ]
+        },
+        {
+          "name": "Climate Action Letter MM Copy.odt",
+          "locator": "content.xml",
+          "note": "we would like to make you a member of our [Group Name] group"
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 83,
+          "start_sec": 773.25,
+          "end_sec": 779.25,
+          "label": "12:53.25–12:59.25",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-83.webm",
+          "observation": "With the Group Name source column selected, literal '[Group Name]' initially follows the shaded Group Name field. The literal placeholder is deleted, leaving the field immediately before 'group'."
+        }
+      ]
+    },
+    "outcome_13c5b61a666a8a7e3841": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Body Placeholders**: Replace all bracketed placeholders throughout the body paragraphs with their corresponding data source fields—specifically `[degree]` in the first paragraph, `[Group Name]` and `[Group Theme]` in the second paragraph, `[Group Chair]` in the third paragraph, and `[Member Code]` in the fourth paragraph—removing the brackets so only the merged fields remain.",
+          "references": [
+            "- **Body Placeholders**: Replace all bracketed placeholders throughout the body paragraphs with their corresponding data source fields—specifically `[degree]` in the first paragraph, `[Group Name]` and `[Group Theme]` in the second paragraph, `[Group Chair]` in the third paragraph, and `[Member Code]` in the fourth paragraph—removing the brackets so only the merged fields remain."
+          ]
+        },
+        {
+          "name": "Climate Action Letter MM Copy.odt",
+          "locator": "content.xml",
+          "note": "which deliberates on climate issues related to [Group Theme] ."
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 86,
+          "start_sec": 791.0,
+          "end_sec": 799.25,
+          "label": "13:11–13:19.25",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-86.webm",
+          "observation": "The shaded Group Theme field initially precedes literal '[Group Theme]'. By the end, the bracketed text is gone and the field is followed by the sentence-ending period."
+        }
+      ]
+    },
+    "outcome_14579e343886094dbded": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Body Placeholders**: Replace all bracketed placeholders throughout the body paragraphs with their corresponding data source fields—specifically `[degree]` in the first paragraph, `[Group Name]` and `[Group Theme]` in the second paragraph, `[Group Chair]` in the third paragraph, and `[Member Code]` in the fourth paragraph—removing the brackets so only the merged fields remain.",
+          "references": [
+            "- **Body Placeholders**: Replace all bracketed placeholders throughout the body paragraphs with their corresponding data source fields—specifically `[degree]` in the first paragraph, `[Group Name]` and `[Group Theme]` in the second paragraph, `[Group Chair]` in the third paragraph, and `[Member Code]` in the fourth paragraph—removing the brackets so only the merged fields remain."
+          ]
+        },
+        {
+          "name": "Climate Action Letter MM Copy.odt",
+          "locator": "content.xml",
+          "note": "The goup is chaired by [Group Chair] ."
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 90,
+          "start_sec": 813.5,
+          "end_sec": 824.75,
+          "label": "13:33.5–13:44.75",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-90.webm",
+          "observation": "The chair sentence initially contains a shaded Group Chair field followed by empty red brackets. The brackets disappear, leaving '<Group Chair>.'; 'goup' remains misspelled."
+        }
+      ]
+    },
+    "outcome_1dada0a4087576670cf4": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Body Placeholders**: Replace all bracketed placeholders throughout the body paragraphs with their corresponding data source fields—specifically `[degree]` in the first paragraph, `[Group Name]` and `[Group Theme]` in the second paragraph, `[Group Chair]` in the third paragraph, and `[Member Code]` in the fourth paragraph—removing the brackets so only the merged fields remain.",
+          "references": [
+            "- **Body Placeholders**: Replace all bracketed placeholders throughout the body paragraphs with their corresponding data source fields—specifically `[degree]` in the first paragraph, `[Group Name]` and `[Group Theme]` in the second paragraph, `[Group Chair]` in the third paragraph, and `[Member Code]` in the fourth paragraph—removing the brackets so only the merged fields remain."
+          ]
+        },
+        {
+          "name": "Climate Action Letter MM Copy.odt",
+          "locator": "content.xml",
+          "note": "Your member code is [Member Code] ."
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 92,
+          "start_sec": 828.25,
+          "end_sec": 834.5,
+          "label": "13:48.25–13:54.5",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-92.webm",
+          "observation": "The member-code sentence initially contains '<Member Code>[Member Code].' with the Member Code source column selected. The literal placeholder is removed, leaving 'Your member code is <Member Code>.'"
+        }
+      ]
+    },
+    "outcome_816b58e31be0b0cde52a": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- **Proofreading**: Correct the typo in the third paragraph, replacing \"goup\" with \"group\" in the sentence introducing the committee chair.",
+          "references": [
+            "- **Proofreading**: Correct the typo in the third paragraph, replacing \"goup\" with \"group\" in the sentence introducing the committee chair."
+          ]
+        }
+      ],
+      "clips": [
+        {
+          "segment_id": 107,
+          "start_sec": 890.5,
+          "end_sec": 938.0,
+          "label": "14:50.5–15:38",
+          "file": "assets/rubric-clips/libreoffice-writer-using-mail-merge-chinmaya-rathore/segment-107.webm",
+          "observation": "The populated chair sentence initially reads 'The goup is chaired by Dr. S Mishra.' By the end it reads 'The group is chaired by Dr. S Mishra.'"
+        }
+      ]
+    },
+    "outcome_bb2e7fac1ccb1a954667": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Verify that the personalized fields populate accurately across all recipient records, and save your changes in place to `/home/ga/Documents/Climate Action Letter MM Copy.odt`.",
+          "references": [
+            "Verify that the personalized fields populate accurately across all recipient records, and save your changes in place to `/home/ga/Documents/Climate Action Letter MM Copy.odt`."
+          ]
+        }
+      ],
+      "clips": []
+    }
+  },
+  "requirements_coverage": [
+    {
+      "id": "requirement_01",
+      "requirement": "Configure the form letter to use volunteer enrollment data from Sheet1 of /home/ga/Documents/Mail Merge Resources/climate enrollment.ods.",
+      "artifacts": [
+        "Climate Action Letter Form Document",
+        "Climate Enrollment Spreadsheet"
+      ],
+      "rubric_ids": [
+        "outcome_8cb43c90cb2c4e5e86f8",
+        "outcome_97884da3da28b028da7e",
+        "outcome_dfdc7179a1e99af5cb8f",
+        "outcome_0d4bcb53687d6fe21b9f",
+        "outcome_a2ecfb7eaa1695ada96e",
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_4cb79d40d8d4e81e1778",
+        "outcome_13c5b61a666a8a7e3841",
+        "outcome_14579e343886094dbded",
+        "outcome_1dada0a4087576670cf4"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "Position the recipient address block aligned with the text body, approximately 1.16 inches from the top of the page.",
+      "artifacts": [
+        "Climate Action Letter Form Document"
+      ],
+      "rubric_ids": [
+        "outcome_8088c187419deb7f49d7"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "Format the recipient address block across three lines: line 1 with '<Title> <First Name> <Last Name>', line 2 with '<Address Line 1>', and line 3 with '<City>'. Ensure the first name renders properly without duplicate surname fields, and exclude company names, postal/ZIP codes, and extra blank lines between the name and street address.",
+      "artifacts": [
+        "Climate Action Letter Form Document",
+        "Climate Enrollment Spreadsheet"
+      ],
+      "rubric_ids": [
+        "outcome_97884da3da28b028da7e",
+        "outcome_b2e6be0d16a888b6ba8c",
+        "outcome_0d4bcb53687d6fe21b9f",
+        "outcome_a2ecfb7eaa1695ada96e"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "Place a dynamic date field on the line immediately above the salutation, aligned to the right margin, formatted using a long date format (e.g., Month Day, Year).",
+      "artifacts": [
+        "Climate Action Letter Form Document"
+      ],
+      "rubric_ids": [
+        "outcome_f123d18d5278575917d3"
+      ]
+    },
+    {
+      "id": "requirement_05",
+      "requirement": "Set the salutation to 'Dear <Title> <Last Name>,' linked to the data source fields, ensure all text in the salutation uses uniform black font color, and remove any leftover sample salutation lines.",
+      "artifacts": [
+        "Climate Action Letter Form Document",
+        "Climate Enrollment Spreadsheet"
+      ],
+      "rubric_ids": [
+        "outcome_dfdc7179a1e99af5cb8f",
+        "outcome_0d4bcb53687d6fe21b9f",
+        "outcome_d048632667e0604f2e0b",
+        "outcome_b482a63c342b2adbc4e0"
+      ]
+    },
+    {
+      "id": "requirement_06",
+      "requirement": "Replace all bracketed placeholders throughout the body paragraphs with their corresponding data source fields—specifically '[degree]' in the first paragraph, '[Group Name]' and '[Group Theme]' in the second paragraph, '[Group Chair]' in the third paragraph, and '[Member Code]' in the fourth paragraph—removing brackets so only the merged fields remain.",
+      "artifacts": [
+        "Climate Action Letter Form Document",
+        "Climate Enrollment Spreadsheet"
+      ],
+      "rubric_ids": [
+        "outcome_0d4bcb53687d6fe21b9f",
+        "outcome_a4a65c38d61ff689062b",
+        "outcome_4cb79d40d8d4e81e1778",
+        "outcome_13c5b61a666a8a7e3841",
+        "outcome_14579e343886094dbded",
+        "outcome_1dada0a4087576670cf4"
+      ]
+    },
+    {
+      "id": "requirement_07",
+      "requirement": "Correct the typo in the third paragraph, replacing 'goup' with 'group' in the sentence introducing the committee chair.",
+      "artifacts": [
+        "Climate Action Letter Form Document"
+      ],
+      "rubric_ids": [
+        "outcome_816b58e31be0b0cde52a"
+      ]
+    },
+    {
+      "id": "requirement_08",
+      "requirement": "Save all changes in place to /home/ga/Documents/Climate Action Letter MM Copy.odt.",
+      "artifacts": [
+        "Climate Action Letter Form Document"
+      ],
+      "rubric_ids": [
+        "outcome_bb2e7fac1ccb1a954667"
+      ]
+    }
+  ]
+}

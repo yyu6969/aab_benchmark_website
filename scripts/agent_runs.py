@@ -34,6 +34,8 @@ def render_outputs(files, directory, condition):
         name = escape(item["name"])
         href = directory + "outputs/" + file_url(item["name"])
         preview = f' <a href="{href}" aria-label="View {name}">View PDF</a>' if item["name"].lower().endswith(".pdf") else ""
+        if item["name"].lower().endswith(".mp4"):
+            preview = f' <a href="{href}" aria-label="Play {name}">Play video</a>'
         items.append(f'<li><a href="{href}" download aria-label="Download {name}">{name}</a>'
                      f'<span class="section-meta">{file_size(item["bytes"])}</span>{preview}</li>')
     return (f'<section class="run-outputs" id="outputs-{condition}" aria-labelledby="outputs-title-{condition}">'
@@ -191,8 +193,12 @@ def render_instruction_run(task, prefix, inline):
     total = len(rows)
     status = (f'{sum(scored)} / {total}' if len(scored) == total else
               f'{len(scored)} / {total} criteria scored · null = no score recorded')
+    if run["status"] == "Partially graded":
+        status = f"{sum(scored)} passed · {len(scored) - sum(scored)} failed · {total - len(scored)} unresolved"
     archive_link = ""
     review_info = ""
+    if run.get("harbor_exception"):
+        review_info = '<p>Harbor returned no aggregate reward because the verifier left a criterion unresolved.</p>'
     review = run.get("reverification")
     if review:
         status = f"{sum(scored)} / {total}"

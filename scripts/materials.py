@@ -159,9 +159,21 @@ def build_material_page(material, task, root, page, inline, prose):
         preview = f'<video class="video-preview" controls playsinline preload="metadata"><source src="{escape(source)}" type="video/mp4">{fallback}Your browser cannot play this preview. Use Download original to open the source file.</video>'
         open_original = f'<a class="button" href="{escape(source)}" download>Download preview</a>'
         note = "Full-length 540p preview for browser playback. Download original for the unmodified source footage."
+    elif kind == "image":
+        source = escape(prefix + file_url(material["file_path"]))
+        preview = f'<a href="{source}"><img src="{source}" alt="{name}" style="max-width:100%;height:auto"></a>'
+        note = "Select the image to open it at full size."
+    elif kind == "text":
+        content = escape((root / material["file_path"]).read_text(encoding="utf-8-sig"))
+        preview = f'<pre class="document-preview" tabindex="0">{content}</pre>'
+        note = "Original file contents."
+    elif kind == "download":
+        preview = ""
+        note = "Download the original to open it in a compatible application."
     elif kind == "audio":
         source = prefix + file_url(material["file_path"])
-        preview = f'<div class="audio-preview"><span class="audio-caption">{name}</span><audio controls preload="metadata"><source src="{escape(source)}" type="audio/mpeg">Your browser cannot play this audio. Download the original track to listen.</audio></div>'
+        mime = {".wav": "audio/wav", ".ogg": "audio/ogg"}.get(Path(name).suffix.lower(), "audio/mpeg")
+        preview = f'<div class="audio-preview"><span class="audio-caption">{name}</span><audio controls preload="metadata"><source src="{escape(source)}" type="{mime}">Your browser cannot play this audio. Download the original track to listen.</audio></div>'
         note = "Original audio track."
     elif kind == "document":
         document, revisions = docx_preview(root / material["file_path"])

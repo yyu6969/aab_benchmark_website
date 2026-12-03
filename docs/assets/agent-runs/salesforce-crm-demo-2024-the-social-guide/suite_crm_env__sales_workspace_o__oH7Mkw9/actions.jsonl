@@ -1,0 +1,101 @@
+{"step": 3, "tool": "screenshot", "status": "completed"}
+{"step": 5, "tool": "click", "status": "completed", "coordinate": [658, 446]}
+{"step": 7, "tool": "click", "status": "completed", "coordinate": [540, 318]}
+{"step": 9, "tool": "type_text", "status": "completed"}
+{"step": 11, "tool": "click", "status": "completed", "coordinate": [699, 432]}
+{"step": 13, "tool": "click", "status": "completed", "coordinate": [696, 458]}
+{"step": 15, "tool": "click", "status": "completed", "coordinate": [698, 598]}
+{"step": 17, "tool": "click", "status": "completed", "coordinate": [1268, 120]}
+{"step": 19, "tool": "click", "status": "completed", "coordinate": [1197, 147]}
+{"step": 21, "tool": "click", "status": "completed", "coordinate": [520, 593]}
+{"step": 23, "tool": "type_text", "status": "completed"}
+{"step": 25, "tool": "click", "status": "completed", "coordinate": [258, 247]}
+{"step": 27, "tool": "click", "status": "completed", "coordinate": [1220, 538]}
+{"step": 29, "tool": "click", "status": "completed", "coordinate": [471, 121]}
+{"step": 31, "tool": "click", "status": "completed", "coordinate": [443, 216]}
+{"step": 33, "tool": "click", "status": "completed", "coordinate": [355, 307]}
+{"step": 35, "tool": "click", "status": "completed", "coordinate": [1220, 446]}
+{"step": 37, "tool": "click", "status": "completed", "coordinate": [328, 523]}
+{"step": 39, "tool": "click", "status": "completed", "coordinate": [102, 219]}
+{"step": 41, "tool": "click", "status": "completed", "coordinate": [333, 351]}
+{"step": 43, "tool": "click", "status": "completed", "coordinate": [101, 219]}
+{"step": 45, "tool": "click", "status": "completed", "coordinate": [324, 320]}
+{"step": 47, "tool": "click", "status": "completed", "coordinate": [1130, 241]}
+{"step": 49, "tool": "click", "status": "completed", "coordinate": [199, 121]}
+{"step": 51, "tool": "click", "status": "completed", "coordinate": [215, 217]}
+{"step": 53, "tool": "click", "status": "completed", "coordinate": [346, 291]}
+{"step": 55, "tool": "click", "status": "completed", "coordinate": [420, 208]}
+{"step": 57, "tool": "click", "status": "completed", "coordinate": [324, 230]}
+{"step": 59, "tool": "click", "status": "completed", "coordinate": [555, 422]}
+{"step": 61, "tool": "keypress", "status": "completed"}
+{"step": 63, "tool": "click", "status": "completed", "coordinate": [317, 246]}
+{"step": 65, "tool": "click", "status": "completed", "coordinate": [1219, 575]}
+{"step": 67, "tool": "click", "status": "completed", "coordinate": [316, 650]}
+{"step": 69, "tool": "click", "status": "completed", "coordinate": [100, 346]}
+{"step": 71, "tool": "click", "status": "completed", "coordinate": [323, 673]}
+{"step": 73, "tool": "click", "status": "completed", "coordinate": [100, 346]}
+{"step": 75, "tool": "click", "status": "completed", "coordinate": [1220, 498]}
+{"step": 77, "tool": "click", "status": "completed", "coordinate": [274, 549]}
+{"step": 79, "tool": "click", "status": "completed", "coordinate": [489, 600]}
+{"step": 81, "tool": "type_text", "status": "completed"}
+{"step": 83, "tool": "click", "status": "completed", "coordinate": [442, 681]}
+{"step": 85, "tool": "type_text", "status": "completed"}
+{"step": 87, "tool": "scroll", "status": "completed", "coordinate": [731, 659], "pixels": 376}
+{"step": 89, "tool": "scroll", "status": "completed", "coordinate": [729, 338], "pixels": -169}
+{"step": 91, "tool": "scroll", "status": "completed", "coordinate": [731, 650], "pixels": 81}
+{"step": 93, "tool": "scroll", "status": "completed", "coordinate": [736, 332], "pixels": -16}
+{"step": 95, "tool": "click", "status": "completed", "coordinate": [396, 520]}
+{"step": 97, "tool": "click", "status": "completed", "coordinate": [260, 245]}
+{"step": 99, "tool": "click", "status": "completed", "coordinate": [343, 605]}
+{"step": 101, "tool": "click", "status": "completed", "coordinate": [1270, 120]}
+{"step": 103, "tool": "click", "status": "completed", "coordinate": [1196, 191]}
+{"step": 105, "tool": "keypress", "status": "completed"}
+{"step": 107, "tool": "type_text", "status": "completed"}
+{"step": 109, "tool": "keypress", "status": "completed"}
+{"step": 111, "tool": "click", "status": "completed", "coordinate": [298, 394]}
+{"step": 113, "tool": "keypress", "status": "completed"}
+{"step": 115, "tool": "click", "status": "completed", "coordinate": [279, 514]}
+{"step": 117, "tool": "click", "status": "completed", "coordinate": [493, 485]}
+{"step": 119, "tool": "click", "status": "completed", "coordinate": [852, 311]}
+{"step": 121, "tool": "keypress", "status": "completed"}
+{"step": 123, "tool": "keypress", "status": "completed"}
+{"step": 125, "tool": "keypress", "status": "completed"}
+{"step": 127, "tool": "click", "status": "completed", "coordinate": [299, 580]}
+{"step": 129, "tool": "click", "status": "completed", "coordinate": [59, 121]}
+{"step": 131, "tool": "scroll", "status": "completed", "coordinate": [684, 662], "pixels": 40}
+{"step": 133, "tool": "keypress", "status": "completed"}
+{"step": 135, "tool": "click", "status": "completed", "coordinate": [446, 209]}
+{"step": 137, "tool": "click", "status": "completed", "coordinate": [92, 120]}
+{"step": 139, "tool": "click", "status": "completed", "coordinate": [413, 121]}
+{"step": 141, "tool": "click", "status": "completed", "coordinate": [390, 217]}
+{"step": 143, "tool": "click", "status": "completed", "coordinate": [115, 284]}
+{"step": 145, "tool": "click", "status": "completed", "coordinate": [263, 280]}
+{"step": 147, "tool": "click", "status": "completed", "coordinate": [299, 296]}
+{"step": 149, "tool": "click", "status": "completed", "coordinate": [394, 280]}
+{"step": 151, "tool": "click", "status": "completed", "coordinate": [370, 298]}
+{"step": 153, "tool": "click", "status": "completed", "coordinate": [533, 442]}
+{"step": 155, "tool": "click", "status": "completed", "coordinate": [480, 522]}
+{"step": 157, "tool": "click", "status": "completed", "coordinate": [273, 584]}
+{"step": 159, "tool": "click", "status": "completed", "coordinate": [776, 430]}
+{"step": 161, "tool": "click", "status": "completed", "coordinate": [276, 302]}
+{"step": 163, "tool": "click", "status": "completed", "coordinate": [965, 388]}
+{"step": 165, "tool": "type_text", "status": "completed"}
+{"step": 167, "tool": "click", "status": "completed", "coordinate": [262, 248]}
+{"step": 169, "tool": "click", "status": "completed", "coordinate": [275, 319]}
+{"step": 171, "tool": "click", "status": "completed", "coordinate": [964, 388]}
+{"step": 173, "tool": "type_text", "status": "completed"}
+{"step": 175, "tool": "click", "status": "completed", "coordinate": [260, 247]}
+{"step": 177, "tool": "click", "status": "completed", "coordinate": [276, 335]}
+{"step": 179, "tool": "click", "status": "completed", "coordinate": [965, 388]}
+{"step": 181, "tool": "type_text", "status": "completed"}
+{"step": 183, "tool": "click", "status": "completed", "coordinate": [262, 247]}
+{"step": 185, "tool": "click", "status": "completed", "coordinate": [276, 352]}
+{"step": 187, "tool": "click", "status": "completed", "coordinate": [964, 386]}
+{"step": 189, "tool": "type_text", "status": "completed"}
+{"step": 191, "tool": "click", "status": "completed", "coordinate": [264, 247]}
+{"step": 193, "tool": "click", "status": "completed", "coordinate": [331, 352]}
+{"step": 195, "tool": "click", "status": "completed", "coordinate": [1129, 241]}
+{"step": 197, "tool": "click", "status": "completed", "coordinate": [1129, 241]}
+{"step": 199, "tool": "click", "status": "completed", "coordinate": [1129, 241]}
+{"step": 201, "tool": "click", "status": "completed", "coordinate": [59, 121]}
+{"step": 203, "tool": "click", "status": "completed", "coordinate": [452, 209]}

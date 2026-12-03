@@ -98,5 +98,47 @@
     "report_sha256": "5afbc175b004462f20e7b7c0ad4532d72410b63e9a4ff28e7513e611a5b249b4",
     "checklist_sha256": "3576ddae2dce8eefec8e604d68048e683f61408f619aee2214da622a2d3a15c9",
     "published_checklist_sha256": "3576ddae2dce8eefec8e604d68048e683f61408f619aee2214da622a2d3a15c9"
-  }
+  },
+  "requirements_coverage": [
+    {
+      "id": "requirement_01",
+      "requirement": "In the first paragraph, insert a comma between 'Hello' and 'Example' with change recording active so that the edit is recorded as tracked text.",
+      "artifacts": [
+        "/home/ga/Documents/example.odt"
+      ],
+      "rubric_ids": [
+        "outcome_0375f9f95947b3e2f72b"
+      ]
+    },
+    {
+      "id": "requirement_02",
+      "requirement": "Insert two paragraph breaks immediately following the first paragraph with change recording active so that the breaks are recorded as tracked revisions.",
+      "artifacts": [
+        "/home/ga/Documents/example.odt"
+      ],
+      "rubric_ids": [
+        "outcome_049d7b76276babc466c0"
+      ]
+    },
+    {
+      "id": "requirement_03",
+      "requirement": "Disable change recording after the edits are recorded so that subsequent edits are not tracked.",
+      "artifacts": [
+        "/home/ga/Documents/example.odt"
+      ],
+      "rubric_ids": [
+        "outcome_c976daa9bdfd785ca770"
+      ]
+    },
+    {
+      "id": "requirement_04",
+      "requirement": "Ensure that tracked revisions and revision markup are set to be visible in the document.",
+      "artifacts": [
+        "/home/ga/Documents/example.odt"
+      ],
+      "rubric_ids": [
+        "outcome_f123d18d5278575917d3"
+      ]
+    }
+  ]
 }
