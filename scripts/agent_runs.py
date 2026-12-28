@@ -191,14 +191,17 @@ def evidence_dialog():
 
 def render_solver_metrics(run):
     missing = "Not recorded"
-    verifier = f"Codex · {run['judge_model']} · {run['judge_effort']}" if run.get("judge_model") else missing
+    solver = run.get("solver", "Pi")
+    verifier = f"Codex · {run['judge_model']}" if run.get("judge_model") else missing
+    if run.get("judge_effort") and run.get("judge_model"):
+        verifier += f" · {run['judge_effort']}"
     runtime = missing
     if run.get("runtime_seconds") is not None:
         minutes, seconds = divmod(run["runtime_seconds"], 60)
         hours, minutes = divmod(minutes, 60)
         runtime = f"{hours}:{minutes:02}:{seconds:02}"
     fields = [
-        ("Solver", f"Pi · {run['model']} · {run['thinking']}", ""),
+        ("Solver", f"{solver} · {run['model']} · {run['thinking']}", ""),
         ("Verifier", verifier, ""),
         ("Runtime", runtime, "Solver execution time"),
     ]
@@ -210,12 +213,25 @@ def render_solver_metrics(run):
         value = run.get(key)
         fields.append((label, f"{value:,}" if value is not None else missing, hint))
     cost = run.get("cost_usd")
-    fields.append(("Costs ($)", f"${cost:,.2f}" if cost is not None else missing, "Solver cost reported by Pi, in USD"))
+    fields.append(("Costs ($)", f"${cost:,.2f}" if cost is not None else missing, f"Solver cost reported by {solver}, in USD"))
     rows = []
     for label, value, hint in fields:
         title = f' title="{escape(hint)}"' if hint else ""
         rows.append(f"<div><dt{title}>{label}</dt><dd>{escape(value)}</dd></div>")
     return '<dl class="run-metrics">' + "".join(rows) + "</dl>"
+
+
+def render_recording_review(run, scored):
+    review = run["recording_review"]
+    ratings = [item["rating"] for item in review["rows"].values()]
+    return (f'<div class="run-comparison"><p><strong>Harbor score · {sum(scored)} / {len(scored)} '
+            f'({run["harbor"]["score"]:.2f}%)</strong><br>{escape(run["harbor_note"])} '
+            f'The binary reward was {run["harbor"]["reward"]:g}.</p>'
+            f'<p><strong>Recording review · {ratings.count(1)} passed · {ratings.count(0)} failed · '
+            f'{ratings.count(None)} unresolved</strong><br>The second judge ({escape(review["model"])} · '
+            f'{escape(review["reasoning_effort"])}) inspected {review["reviewed_steps"]} steps and '
+            f'{review["image_references"]} image references from the recovered recording of this run. '
+            'It had no access to the desktop or submitted files. This review has no aggregate score.</p></div>')
 
 
 def render_instruction_run(task, run, index, prefix, inline):
@@ -224,13 +240,17 @@ def render_instruction_run(task, run, index, prefix, inline):
     directory = prefix + f'assets/agent-runs/{task["slug"]}/{run["trial"]}/'
     rows = []
     historical = "graded_rubrics" in run
+    recording = run.get("recording_review")
+    evidence_heading = "Recording review" if recording else "Evidence"
+    reason_heading = "Harbor assessment" if recording else "Reason"
     graded = run.get("graded_rubrics", task["rubrics"]) if "rows" in run else []
     for rubric in graded:
         key, number = rubric["id"], rubric["number"]
         record = run["rows"].get(key, {})
         score = record.get("score")
         evidence = run["evidence"]
-        ids = [ref for ref in record.get("observations", [])
+        assessment = recording["rows"][key] if recording else record
+        ids = [ref for ref in assessment.get("observations", [])
                if key not in evidence[ref].get("hidden_for_criteria", [])]
         reason = record.get("reason", "")
         # Keep the original verdict text in the JSON download. Render named references for readers.
@@ -240,6 +260,10 @@ def render_instruction_run(task, run, index, prefix, inline):
             reason = "Awaiting a verifier verdict." if not record else "No reason recorded."
         refs = evidence_links(ids, evidence, number, namespace) if ids else (
             "No evidence cited yet." if not record else "No evidence cited.")
+        if recording:
+            label = {1: "Pass", 0: "Fail", None: "Unresolved"}[assessment["rating"]]
+            explanation = re.sub(r'\bobs_\w+\b', lambda m: evidence.get(m[0], {}).get("label", m[0]), assessment["reason"])
+            refs = f'<strong>{label}</strong><p>{escape(explanation)}</p>{refs}'
         value = "null" if score is None else str(score)
         carried = ' <small>(Original verdict retained.)</small>' if record.get("origin") == "carried_forward" else ""
         review_note = record.get("review_note")
@@ -247,7 +271,8 @@ def render_instruction_run(task, run, index, prefix, inline):
         reference = f'{number:02}' if historical else f'<a href="#rubric-{number}">{number:02}</a>'
         rows.append(f'<tr data-rubric-id="{escape(key)}"><th scope="row">{reference}</th>'
                     f'<td>{inline(rubric["criterion"])}</td><td data-label="Score"><strong>{value}</strong></td>'
-                    f'<td data-label="Reason">{escape(reason)}{carried}{note}</td><td data-label="Evidence">{refs}</td></tr>')
+                    f'<td data-label="{reason_heading}">{escape(reason)}{carried}{note}</td>'
+                    f'<td data-label="{evidence_heading}">{refs}</td></tr>')
     scored = [r["score"] for r in run.get("rows", {}).values() if r["score"] is not None]
     total = len(rows)
     status = (f'{sum(scored)} / {total}' if len(scored) == total else
@@ -289,13 +314,30 @@ def render_instruction_run(task, run, index, prefix, inline):
         heading += " · earlier rubric"
     elif task.get("reference_runs"):
         heading += " · Task instruction only"
+    outputs = render_outputs(run.get("output_files", []), directory, condition)
+    preview = ""
+    if movie := run.get("showcase"):
+        fallback = (f'<source src="{directory}{file_url(movie["webm"])}" type="video/webm">'
+                    if movie.get("webm") else "")
+        preview = (f'<video class="run-film" controls playsinline preload="none" aria-label="Film submitted by the agent" '
+                   f'poster="{directory}{file_url(movie["poster"])}">'
+                   f'<source src="{directory}outputs/{file_url(movie["movie"])}" type="video/mp4">{fallback}</video>{outputs}')
+        outputs = ""
+    if recording:
+        heading = f'{escape(run["solver"])} · Task instruction only · Job {escape(run["job"].split("_")[-1])}'
+        status = "Criterion results"
+        review_info += render_recording_review(run, scored)
+    if setup := run.get("setup_failure"):
+        review_info += (f'<p class="section-meta">Earlier job {escape(setup.split("_")[-1])} stopped during setup '
+                        'before the solver started and received no score.</p>')
     table = (f'<h4>{status}</h4>'
             '<div class="rubric-table-wrapper" role="region" aria-label="Agent run scores" tabindex="0">'
             f'<table class="rubric-table run-results"><caption class="sr-only">{heading} results</caption>'
             '<thead><tr><th scope="col">#</th><th scope="col">Outcome criterion</th><th scope="col">Score</th>'
-            '<th scope="col">Reason</th><th scope="col">Evidence</th></tr></thead>'
+            f'<th scope="col">{reason_heading}</th><th scope="col">{evidence_heading}</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div>') if rows else ""
-    return (f'<article class="agent-run instruction-run" id="run-{condition}"><details><summary>{heading}</summary>'
-            f'{render_solver_metrics(run)}{archive_link}{review_info}{table}'
-            f'{render_outputs(run.get("output_files", []), directory, condition)}</details></article>'
+    expanded = " open" if preview else ""
+    return (f'<article class="agent-run instruction-run" id="run-{condition}"><details{expanded}><summary>{heading}</summary>'
+            f'{preview}{render_solver_metrics(run)}{archive_link}{review_info}{table}'
+            f'{outputs}</details></article>'
             + "".join(evidence_template(ref, item, directory, namespace) for ref, item in run.get("evidence", {}).items()))

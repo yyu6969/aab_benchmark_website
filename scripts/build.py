@@ -469,7 +469,8 @@ def build_task(task: dict, tasks: list[dict]) -> str:
     rows = []
     popovers = []
     reviewed = "clips" in task["rubrics"][0]
-    detail_heading = '<th scope="col">Video clip</th>' if reviewed else ""
+    has_clips = any(r.get("clips") for r in task["rubrics"])
+    detail_heading = '<th scope="col">Video clip</th>' if has_clips else ""
     checklist = task.get("checklist_path")
     sources = {material["name"]: material for material in task["material_files"]}
     for rubric in task["rubrics"]:
@@ -480,13 +481,14 @@ def build_task(task: dict, tasks: list[dict]) -> str:
         if reviewed:
             number = rubric["number"]
             source = rubric_sources(task, rubric, sources, prefix, popovers)
+        if has_clips:
             links = [f'<a class="clip-link" href="{esc(prefix+c["file"])}?context={CONTEXT_SECONDS}" data-criterion="{number}" '
                      f'aria-label="Play criterion {number} clip, {esc(c["label"])}">{esc(c["label"])}</a>'
                      for c in rubric["clips"]]
             detail_cell = '<td class="rubric-clips">' + (' '.join(links) or 'No direct clip') + '</td>'
         rows.append(f'<tr id="rubric-{rubric["number"]}"><th scope="row"><a href="#rubric-{rubric["number"]}" aria-label="Criterion {rubric["number"]} permalink">{rubric["number"]:02d}</a></th><td>{inline(rubric["criterion"])}</td><td class="rubric-source">{source}</td>{detail_cell}</tr>')
     evidence_ui = "".join(popovers)
-    if reviewed:
+    if has_clips:
         evidence_ui += ('<div class="clip-preview" hidden><video muted playsinline preload="none" aria-hidden="true"></video></div>'
                         '<dialog class="clip-player" aria-labelledby="clip-heading"><div class="clip-toolbar">'
                         '<h3 id="clip-heading">Video clip</h3><form method="dialog"><button class="button" autofocus>Close</button></form></div>'
@@ -517,6 +519,8 @@ def build_task(task: dict, tasks: list[dict]) -> str:
             task_links.append(f'<li><a href="../{other["slug"]}/index.html" {current}><span>{other["task_key"]}</span>{esc(other["title"])}</a></li>')
         task_links.append('</ul></li>')
     run_link = '<a href="#agent-run">Agent run</a>' if "instruction_run" in task else ""
+    film_link = ('<a class="badge" href="#agent-run">Agent film &amp; results</a>'
+                 if task.get("instruction_run", {}).get("showcase") else "")
     coverage_section = requirements_section(task)
     coverage_link = '<a href="#requirements-coverage">Requirements Coverage</a>' if coverage_section else ""
     show_materials = bool(materials) or not checklist
@@ -527,13 +531,16 @@ def build_task(task: dict, tasks: list[dict]) -> str:
     materials_link = f'''<a href="#support-materials">Support materials <span>{len(task['materials'])}</span></a>''' if show_materials else ""
     checklist_link = (f'<a class="button download-task" href="{esc(prefix + checklist)}" download>Download checklist</a>'
                       if checklist else "")
+    if process_path := task.get("process_checks_path"):
+        checklist_link += (f'<a class="button download-task" href="{esc(prefix + process_path)}" download>'
+                           'Unscored process checks</a>')
     content = f'''<main id="main" class="container detail-page" tabindex="-1">
       <header class="task-hero">
         <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html#tasks">Tasks</a></li><li><a href="../../index.html?domain={quote(task['occupational_domain'])}#tasks">{esc(task['occupational_domain'])}</a></li></ol></nav>
         <p class="eyebrow" aria-current="page"><span class="accent-line" aria-hidden="true"></span>{task['task_key']}</p>
         <h1>{esc(task['title'])}</h1>
 {tutorial_section(task)}
-        <div class="task-badges"><span class="badge category-badge">{esc(task['category'])}</span><a class="badge" href="#rubrics">{len(task['rubrics'])} outcome criteria</a>{materials_badge}</div>
+        <div class="task-badges"><span class="badge category-badge">{esc(task['category'])}</span><a class="badge" href="#rubrics">{len(task['rubrics'])} outcome criteria</a>{materials_badge}{film_link}</div>
       </header>
       <div class="detail-layout">
         <div class="task-content">
@@ -597,6 +604,8 @@ def build() -> list[dict]:
             target = OUTPUT / checklist
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / "harbor-tasks" / task["slug"] / "checklist.json", target)
+            if process := task.get("process_checks_path"):
+                shutil.copyfile(ROOT / "harbor-tasks" / task["slug"] / "process-checks.json", OUTPUT / process)
         for material in task["material_files"]:
             destination = OUTPUT / material["page"]
             destination.parent.mkdir(parents=True, exist_ok=True)

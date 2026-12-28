@@ -98,5 +98,9 @@
   "create-an-administrative-map-of-mamuju": {
     "task_key": "SCI-001",
     "occupational_domain": "Life, Physical & Social Science"
+  },
+  "sculpt-and-film-a-royal-sphynx-cat": {
+    "task_key": "ART-026",
+    "occupational_domain": "Arts, Design & Media"
   }
 }

@@ -168,5 +168,12 @@
     "open_source_software": "Kdenlive",
     "source_url": "https://www.youtube.com/watch?v=zYD0b8LpiQA",
     "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/tutorial-videos-v2/edit-and-export-a-promotional-video.mp4"
+  },
+  "sculpt-and-film-a-royal-sphynx-cat": {
+    "title": "Create a Sphynx Cat in Blender (+ EEVEE Demo)",
+    "original_software": "Blender",
+    "open_source_software": "Blender 2.80",
+    "source_url": "https://www.youtube.com/watch?v=1o0ni0IbnRI",
+    "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/art-026/ART-026.mp4"
   }
 }

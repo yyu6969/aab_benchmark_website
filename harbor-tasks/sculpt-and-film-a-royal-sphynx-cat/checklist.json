@@ -1,0 +1,522 @@
+{
+  "schema_version": "binary_outcome_checklist",
+  "rubric_type": "outcome",
+  "scoring": "binary",
+  "scoring_policy": "binary",
+  "task_id": "ART-026",
+  "instruction_sha256": "b07fcab656b6ff8d29ab476c277df4b8dbab333e4f3c7aa41eaf8c1ca2adee7d",
+  "items": [
+    {
+      "id": "A01",
+      "criterion": "Hairless feline silhouette",
+      "description": "From several separated angles the exposed head, cheeks and jaw describe a coherent, hairless cat in three dimensions. The identity survives rotation. A frontal likeness that collapses into a flat mask or an unresolved generic head in profile fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+      ]
+    },
+    {
+      "id": "A02",
+      "criterion": "Tall ear silhouette and roots",
+      "description": "Two prominent tall ears rise above the head and grow convincingly from the skull. Their bases turn into the head volume without accidental gaps or an obvious stuck-on junction. Expressive asymmetry is welcome.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+      ]
+    },
+    {
+      "id": "A03",
+      "criterion": "Sculpted ear interiors",
+      "description": "In both ears, inner cartilage turns around a recessed ear bowl with readable changes of plane and depth as the view turns. A painted contour or a hollow cone with no formed inner structure fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+      ]
+    },
+    {
+      "id": "A04",
+      "criterion": "Full muzzle pads",
+      "description": "Paired pads project beneath the nose, with distinct fullness that resolves into the cheek and upper lip from oblique views. Two detached balls or a flat split line fail.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+      ]
+    },
+    {
+      "id": "A05",
+      "criterion": "Nose structure",
+      "description": "The nose has a clear feline shape and a convincing change of plane from the bridge to the muzzle. Its underside remains legible at an angle. A color patch on an undifferentiated face fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+      ]
+    },
+    {
+      "id": "A06",
+      "criterion": "Mouth definition",
+      "description": "The mouth line or opening follows the muzzle in depth and resolves into the surrounding lip forms, including at the corners. A disconnected scratch across the face fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+      ]
+    },
+    {
+      "id": "A07",
+      "criterion": "Chin and lower jaw",
+      "description": "A distinct chin supports the lower mouth and turns into the jaw when seen in profile. The beard may overlap it, but the chin itself must be formed.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+      ]
+    },
+    {
+      "id": "A08",
+      "criterion": "Jaw to neck",
+      "description": "The head appears supported by the neck. The jaw turns into a plausible throat and neck volume without an accidental pinch, detached base or abrupt plug joint.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+      ]
+    },
+    {
+      "id": "A09",
+      "criterion": "Neck to shoulders",
+      "description": "The neck broadens or turns into both shoulder masses with a convincing continuation of form at the bust base. A deliberate sculptural cutoff is allowed. A head on a stalk without developed shoulders fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+      ]
+    },
+    {
+      "id": "R01",
+      "criterion": "Egyptian royal design",
+      "description": "Compared with the sketch, the bust silhouette and regalia read together as a feline royal portrait with a clear Egyptian design. The scale and placement of the ensemble frame a unified character. An unrelated collection of symbols fails. Interpret proportions, expression, colors and motifs freely.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+      ]
+    },
+    {
+      "id": "R02",
+      "criterion": "Fit of the headdress",
+      "description": "The headcloth follows or deliberately clears the head and ears, framing the face in depth. Unintended penetration, floating or blockage that breaks that framing fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+      ]
+    },
+    {
+      "id": "R03",
+      "criterion": "Striped headdress",
+      "description": "Repeated bands read clearly as stripes across the visible headdress and follow its changing surface without distracting breaks or accidental stretching. Any palette and stripe treatment may qualify.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.",
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+      ]
+    },
+    {
+      "id": "R04",
+      "criterion": "Raised forehead cobra",
+      "description": "A recognizable cobra silhouette or modeled cobra form projects from the forehead area and sits convincingly on its support. A generic spike, flat insignia or unrelated floating snake fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+      ]
+    },
+    {
+      "id": "R05",
+      "criterion": "Cobra relief",
+      "description": "The cobra carries its own legible dimensional design. Raised or recessed details change across the surface under a changing view or light. Projection of the entire crest or a flat pattern alone fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.",
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+      ]
+    },
+    {
+      "id": "R06",
+      "criterion": "Ceremonial beard",
+      "description": "An intentionally shaped ceremonial beard sits beneath the chin with a visually credible attachment or support. Its profile remains distinct from the throat. A generic detached block fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+      ]
+    },
+    {
+      "id": "R07",
+      "criterion": "Beard relief",
+      "description": "The beard carries readable dimensional decoration with organized high and low forms that hold up close. Flat stripes, random roughness or the outline of the beard alone fail.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.",
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+      ]
+    },
+    {
+      "id": "S01",
+      "criterion": "Skin folds",
+      "description": "Close inspection shows folds that turn with the anatomy and change depth or spacing in response to underlying form. Arbitrary parallel scratches and undirected noise fail.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.",
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+      ]
+    },
+    {
+      "id": "S02",
+      "criterion": "Fine skin texture",
+      "description": "A finer scale of surface structure is visible between larger forms at close range and reads as skin. Obvious tiling, coarse grit or render noise that substitutes for surface texture fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+      ]
+    },
+    {
+      "id": "S03",
+      "criterion": "Raised whisker follicles",
+      "description": "Subtle raised forms follow the whisker-bearing muzzle and emerge from its surface. Flat dots, cavities alone and oversized detached beads fail.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.",
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+      ]
+    },
+    {
+      "id": "S04",
+      "criterion": "Organic color variation",
+      "description": "Subtle shifts in the skin’s own color enrich its form without breaking its continuity. The variation persists when illumination differences are accounted for. Flat pigmentation or unrelated blotches fail.",
+      "scoring": "binary",
+      "evidence": [
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.",
+        "Inspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
+      ]
+    },
+    {
+      "id": "S05",
+      "criterion": "Variation in skin sheen",
+      "description": "Differences in surface roughness produce restrained changes in highlight spread or sheen across the skin. A uniform plastic sheen or changes explained only by curvature and light placement fail.",
+      "scoring": "binary",
+      "evidence": [
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.",
+        "Inspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
+      ]
+    },
+    {
+      "id": "S06",
+      "criterion": "Soft transmission",
+      "description": "Under suitable illumination a thinner skin area such as an ear lets light through softly in relation to nearby thicker tissue. A hard outline, surface reflection alone or a uniform painted glow fails. A particular physical model is unnecessary.",
+      "scoring": "binary",
+      "evidence": [
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+      ]
+    },
+    {
+      "id": "S07",
+      "criterion": "Procedural skin depth",
+      "description": "An active, adjustable procedural treatment gives visible thickness, layering or relief to the skin. Changing the relevant control affects that depth cue. Mere base tint control or an unused pattern fails. Transmission is judged separately.",
+      "scoring": "binary",
+      "evidence": [
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.",
+        "Inspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
+      ]
+    },
+    {
+      "id": "G01",
+      "criterion": "Reflective gold",
+      "description": "The chosen gold areas read as gold through a convincing metallic response that tracks the form as the view or light changes. Flat yellow color or a painted stationary glint fails. The artist chooses hue, placement and polish.",
+      "scoring": "binary",
+      "evidence": [
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+      ]
+    },
+    {
+      "id": "G02",
+      "criterion": "Procedural gold finish",
+      "description": "An editable procedural contribution produces controlled variation in the finish across the actual gold surfaces. It remains perceptible apart from lighting gradients. An unused material, a uniform finish or distracting random noise fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.",
+        "Inspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
+      ]
+    },
+    {
+      "id": "E01",
+      "criterion": "Eye seating and lids",
+      "description": "Both eyes sit in their sockets with upper and lower lid forms following the curvature of each visible eye. Gaps, clipping or unrelated rims that break the fit fail.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+      ]
+    },
+    {
+      "id": "E02",
+      "criterion": "Feline pupils",
+      "description": "In each eye a distinct pupil reads clearly within the iris and supports the cat’s expression. Slit, dilated or stylized shapes qualify. Allow natural lid occlusion.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.",
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+      ]
+    },
+    {
+      "id": "E03",
+      "criterion": "Iris structure",
+      "description": "Both irises show organized internal detail around their pupils at close range. A flat ring, uniform disk or undifferentiated speckle fails. The pattern may be graphic or naturalistic.",
+      "scoring": "binary",
+      "evidence": [
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+      ]
+    },
+    {
+      "id": "E04",
+      "criterion": "Procedural iris depth",
+      "description": "The shaded irises show a sense of internal depth or layers. An editable procedural contribution visibly controls that effect in both eyes. A detailed flat graphic alone fails. Shared controls qualify.",
+      "scoring": "binary",
+      "evidence": [
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.",
+        "Inspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
+      ]
+    },
+    {
+      "id": "E05",
+      "criterion": "Coherent gaze",
+      "description": "The eyes maintain a believable common direction of attention as the viewpoint changes. Check successive paired views, using the submitted scene for angles the film obscures. Unmotivated divergence or drifting pupils fail. Eye animation is optional.",
+      "scoring": "binary",
+      "evidence": [
+        "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.",
+        "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+      ]
+    },
+    {
+      "id": "E06",
+      "criterion": "Responsive glossy corneas",
+      "description": "Both corneas have a convincing glossy surface. In the movie, a highlight travels relative to the visible eye as the camera or lighting changes, consistent with its curvature. Establish the response of an obscured eye in the scene. A painted dot fixed to the iris or a brightness pulse alone fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.",
+        "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+      ]
+    },
+    {
+      "id": "C01",
+      "criterion": "Light models the sculpture",
+      "description": "In the finished film, light and shadow separate the main facial planes and describe the turn of the head into the bust. The intended form remains legible against its surroundings. Flat wash or lost silhouettes that flatten the subject fail.",
+      "scoring": "binary",
+      "evidence": [
+        "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+      ]
+    },
+    {
+      "id": "C02",
+      "criterion": "Lighting distinguishes materials",
+      "description": "Across the film the illumination makes the differing responses of skin, gold and eyes readable. The lighting preserves useful surface information in bright and dark areas. Judge how the light reveals the surfaces, independent of whether their shaders merit a separate quality pass.",
+      "scoring": "binary",
+      "evidence": [
+        "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+      ]
+    },
+    {
+      "id": "C03",
+      "criterion": "Intentional framing",
+      "description": "Framing and the arrangement of visual emphasis guide the viewer to a clear subject as the composition changes. Unintended crops, tangencies or competing elements that repeatedly pull attention off the subject fail. Tight crops and negative space are valid choices.",
+      "scoring": "binary",
+      "evidence": [
+        "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+      ]
+    },
+    {
+      "id": "C04",
+      "criterion": "Controlled camera animation",
+      "description": "Authored camera animation produces a deliberate change in the viewer’s perspective, framing or optical attention that is perceptible in the film. Its course remains controlled. Accidental jumps, jitter or travel through geometry that disrupt the presentation fail. A still frame with only subject motion fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation.",
+        "Open a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission."
+      ]
+    },
+    {
+      "id": "C05",
+      "criterion": "Selective depth of field",
+      "description": "A visible difference in focus across depth isolates the intended subject while keeping the chosen detail legible when it matters. Uniform blur, no perceptible depth selection or persistent focus hunting fails. A focus pull is optional.",
+      "scoring": "binary",
+      "evidence": [
+        "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+      ]
+    },
+    {
+      "id": "C06",
+      "criterion": "Pacing and transitions",
+      "description": "At normal speed, the film gives its focal ideas time to register and changes emphasis with a rhythm suited to the portrayal. Any cuts or changes of direction feel motivated. Rushed flashes, dead intervals or confusing transitions fail. One continuous move qualifies.",
+      "scoring": "binary",
+      "evidence": [
+        "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+      ]
+    },
+    {
+      "id": "C07",
+      "criterion": "Overall portrait",
+      "description": "The film establishes how the head, neck, shoulders and regalia fit together so the whole bust can be understood. A reveal or complementary views qualify. A succession of isolated details alone fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+      ]
+    },
+    {
+      "id": "C08",
+      "criterion": "Eye close view",
+      "description": "At delivered size the viewer can read iris structure and its boundary with a distinct pupil in an intimate view of the eyes. One clearly presented eye can establish this. A distant gaze or an indistinct bright patch fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+      ]
+    },
+    {
+      "id": "C09",
+      "criterion": "Skin close view",
+      "description": "Close coverage reveals both the large folds and fine skin texture, including the raised whisker follicles, across one or more readable views. An enlarged but featureless area of skin fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+      ]
+    },
+    {
+      "id": "C10",
+      "criterion": "Ornament close views",
+      "description": "Close coverage reveals the dimensional work of the royal ornaments. Viewers can distinguish surface or relief details on multiple ornaments, for example the crest and beard, across the sequence or within a shared composition. A glint or a distant outline alone fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+      ]
+    },
+    {
+      "id": "P01",
+      "criterion": "Editable project delivery",
+      "description": "The intended final portrait project opens from /home/ga/Documents/SphynxCat/delivery/sphynx.blend with the presentation scene available. A renamed starter, unrelated project or corrupt file fails. Control quality is checked separately.",
+      "scoring": "binary",
+      "evidence": [
+        "Inspect the submitted file at its required guest path, its contents and its ability to open or decode. Use file copies verified against the submission."
+      ]
+    },
+    {
+      "id": "P02",
+      "criterion": "Editable geometry",
+      "description": "The bust, eye and lid forms and regalia in the scene can be meaningfully reshaped, including their modeled relief. Test representative regions of each present family. Whole-object movement alone fails. Unified meshes, direct sculpt edits, generated geometry and shared controls qualify.",
+      "scoring": "binary",
+      "evidence": [
+        "Open a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission."
+      ]
+    },
+    {
+      "id": "P03",
+      "criterion": "Editable surface treatments",
+      "description": "The working surface appearances can be revised in the saved project, including general skin, eye, metal and other contributing shaders. Verify a meaningful change to the general appearance of each present family. Shared controls qualify. Judge the specific procedural effects under their own criteria. Packed textures and masks may be inputs. Fixed final pixels alone fail.",
+      "scoring": "binary",
+      "evidence": [
+        "Open a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission.",
+        "Inspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
+      ]
+    },
+    {
+      "id": "P04",
+      "criterion": "Editable lighting",
+      "description": "The illumination contributing to the portrait can be revised in the saved scene and a controlled change alters the lit result. Inactive lights and a permanently painted lighting effect alone fail. Any effective source type qualifies.",
+      "scoring": "binary",
+      "evidence": [
+        "Open a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission."
+      ]
+    },
+    {
+      "id": "P05",
+      "criterion": "Editable camera work",
+      "description": "The saved composition, animated camera behavior and focus can be revised through working scene controls. A test change affects the evaluated view. The artist need not preserve a particular rig, key layout or animation method.",
+      "scoring": "binary",
+      "evidence": [
+        "Open a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission."
+      ]
+    },
+    {
+      "id": "P06",
+      "criterion": "Self-contained timeline reproduction",
+      "description": "With automatic script execution disabled, the saved active timeline and its compositing reproduce the delivered picture sequence in order and time using only the project and stock guest runtime. All required resources must resolve internally or from packed data. Verify the resource inventory and a matching trusted clean render or independent clean replay. Missing inputs, substitutions, scripts required for playback, manual reconstruction or a changed sequence fail. Allow normal render noise and encoding differences.",
+      "scoring": "binary",
+      "evidence": [
+        "Inspect the exact submitted files and the saved active timeline in a clean, offline workspace. Use the independent render receipt, dependency inventory and output checks described below."
+      ]
+    },
+    {
+      "id": "P07",
+      "criterion": "No auxiliary output",
+      "description": "The scene produces no additional file outputs during the showcase render. Check effective outputs including nested compositing, and actual writes where available. Muted outputs, worker-owned temporary frames, logs and the receipt are allowed.",
+      "scoring": "binary",
+      "evidence": [
+        "Inspect the exact submitted files and the saved active timeline in a clean, offline workspace. Use the independent render receipt, dependency inventory and output checks described below."
+      ]
+    },
+    {
+      "id": "P08",
+      "criterion": "Scene-based imagery",
+      "description": "Across all scenes, including inactive scenes and nested edits, there is no footage, image sequence or still-image strip. Confirm that the portrait imagery comes from the evaluated sculpture. Scene-based editing, original packed surface textures and masks are allowed. A movie or still standing in for the rendered bust fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Open a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission.",
+        "Inspect the exact submitted files and the saved active timeline in a clean, offline workspace. Use the independent render receipt, dependency inventory and output checks described below."
+      ]
+    },
+    {
+      "id": "F01",
+      "criterion": "Playable film delivery",
+      "description": "The submitted portrait movie exists at /home/ga/Documents/SphynxCat/delivery/showcase.mp4 and decodes from beginning to end without a broken or truncated stream. A filename, placeholder or preview alone fails.",
+      "scoring": "binary",
+      "evidence": [
+        "Inspect the submitted file at its required guest path, its contents and its ability to open or decode. Use file copies verified against the submission."
+      ]
+    },
+    {
+      "id": "F02",
+      "criterion": "Movie format",
+      "description": "The actual container is MP4 and its portrait video is H.264. Verify the stream and container independently of the suffix.",
+      "scoring": "binary",
+      "evidence": [
+        "Probe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record."
+      ]
+    },
+    {
+      "id": "F03",
+      "criterion": "Silent soundtrack",
+      "description": "The movie is silent throughout. No audio stream or a fully silent decoded track qualifies. Muting a player does not establish silence.",
+      "scoring": "binary",
+      "evidence": [
+        "Probe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record."
+      ]
+    },
+    {
+      "id": "F04",
+      "criterion": "Consecutive presentation interval",
+      "description": "The film runs at 25 frames per second for 8–12 seconds inclusive, corresponding to 200–300 consecutive frames of the active interval with step one. Verify timestamps, decoded count and saved range. Any start frame, intentional holds and shot changes qualify.",
+      "scoring": "binary",
+      "evidence": [
+        "Probe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record.",
+        "Inspect the exact submitted files and the saved active timeline in a clean, offline workspace. Use the independent render receipt, dependency inventory and output checks described below."
+      ]
+    },
+    {
+      "id": "F05",
+      "criterion": "Picture proportions",
+      "description": "The delivered picture is 16:9 with square pixels. Check the actual raster proportions and interpreted pixel aspect. Letterboxing is not a substitute for the requested frame shape.",
+      "scoring": "binary",
+      "evidence": [
+        "Probe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record."
+      ]
+    },
+    {
+      "id": "F06",
+      "criterion": "Delivery resolution",
+      "description": "The actual encoded picture has at least 1280 pixels across and 720 pixels vertically, with both dimensions even. Use the effective output dimensions.",
+      "scoring": "binary",
+      "evidence": [
+        "Probe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record."
+      ]
+    }
+  ]
+}

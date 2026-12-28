@@ -60,4 +60,6 @@ def load_harbor_tasks(root, existing):
                       "checklist_path": f"data/{slug}/checklist.json"})
         if "requirements_coverage" in evidence:
             tasks[-1]["requirements_coverage"] = evidence["requirements_coverage"]
+        if (directory / slug / "process-checks.json").is_file():
+            tasks[-1]["process_checks_path"] = f"data/{slug}/process-checks.json"
     return tasks

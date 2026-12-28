@@ -544,6 +544,28 @@
       "page": "materials/edit-and-export-a-promotional-video/4207144-hd-1920-1080-30fps-mp4.html",
       "download_url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/v2-task-materials-20261203/4207144-hd_1920_1080_30fps.mp4",
       "preview_path": "assets/materials/edit-and-export-a-promotional-video/4207144-hd-1920-1080-30fps-mp4-preview.mp4"
+    },
+    {
+      "task_id": 26,
+      "task_slug": "sculpt-and-film-a-royal-sphynx-cat",
+      "path": "/home/ga/Documents/SphynxCat/start.blend",
+      "name": "start.blend",
+      "kind": "download",
+      "bytes": 989308,
+      "sha256": "3d53851986c2091c351526331349120ea4fad8ec7de49639779398a96d729608",
+      "page": "materials/sculpt-and-film-a-royal-sphynx-cat/start-blend.html",
+      "file_path": "assets/materials/sculpt-and-film-a-royal-sphynx-cat/start.blend"
+    },
+    {
+      "task_id": 26,
+      "task_slug": "sculpt-and-film-a-royal-sphynx-cat",
+      "path": "/home/ga/Documents/SphynxCat/reference/concept.png",
+      "name": "concept.png",
+      "kind": "image",
+      "bytes": 724486,
+      "sha256": "2d134ffe38d9debe67481944f9c6045da8140db9624d2a32439ebecb16d1322b",
+      "page": "materials/sculpt-and-film-a-royal-sphynx-cat/concept-png.html",
+      "file_path": "assets/materials/sculpt-and-film-a-royal-sphynx-cat/concept.png"
     }
   ]
 }

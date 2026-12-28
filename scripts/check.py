@@ -223,6 +223,13 @@ def check():
                 elif "note" in source:
                     boxes.append(f"source-{r['number']}-{index}")
         assert page.excerpt_triggers == boxes and set(page.excerpts) == set(boxes)
+        if process := task.get("process_checks_path"):
+            assert f"../../{process}" in page.links
+            assert sha256(OUTPUT / process) == sha256(ROOT / "harbor-tasks" / task["slug"] / "process-checks.json")
+            checks = json.loads((OUTPUT / process).read_bytes())
+            assert checks["scored"] is False and checks["task_id"] == task["task_key"]
+            assert checks["instruction_sha256"] == sha256(ROOT / "harbor-tasks" / task["slug"] / "instruction.md")
+        has_clips = any(r.get("clips") for r in task["rubrics"])
         for row, rubric in zip(expected, task["rubrics"]):
             if "sources" in rubric:
                 row[2] = " ".join(src["name"] for src in rubric["sources"])
@@ -233,7 +240,7 @@ def check():
                         assert compact("".join(excerpt["marked"])) == compact(quote)
                         if src["highlight"] != task["instruction"]:
                             assert compact("".join(excerpt["context"])).strip("… ")
-            if "clips" in rubric:
+            if has_clips:
                 row.append(" ".join(c["label"] for c in rubric["clips"]) or "No direct clip")
                 for clip in rubric["clips"]:
                     duration = (task.get("tutorial") or task["recording"])["duration_seconds"]
@@ -311,6 +318,21 @@ def check():
                 assert archive["bytes"] > 0 and re.fullmatch(r"[0-9a-f]{64}", archive["sha256"])
                 assert page.links.count(archive["url"]) == 1
             actual = page.scores[condition]
+            if movie := run.get("showcase"):
+                folder = Path("assets/agent-runs") / task["slug"] / run["trial"]
+                assert f'../../{folder}/outputs/{file_url(movie["movie"])}' in page.mp4_sources
+                assert movie["movie"] in {f["name"] for f in run["output_files"]}
+                assert (OUTPUT / folder / movie["poster"]).is_file()
+                if fallback := movie.get("webm"):
+                    assert f'../../{folder}/{file_url(fallback)}' in page.links
+                    assert sha256(OUTPUT / folder / fallback) == sha256(ROOT / folder / fallback)
+            recording = run.get("recording_review")
+            if recording:
+                assert recording["rows"].keys() == run["rows"].keys()
+                assert not recording["decided"] and any(r["rating"] is None for r in recording["rows"].values())
+                assert not any(r["observations"] for r in run["rows"].values())
+                score = sum(r["score"] for r in run["rows"].values()) * 100 / len(run["rows"])
+                assert abs(run["harbor"]["score"] - score) < 1e-6
             graded = [] if run["status"] in {"Recorded", "Setup failed"} else run.get("graded_rubrics", task["rubrics"])
             assert len(actual) == len(graded)
             for rubric, cells in zip(graded, actual):
@@ -321,6 +343,9 @@ def check():
                     compact(plain_text(rubric["criterion"])), "null" if rating is None else str(rating)]
                 assert cells[4] and cells[5]
                 expected_groups = {}
+                if recording:
+                    item = recording["rows"][rubric["id"]]
+                    assert cells[5].startswith({1: "Pass", 0: "Fail", None: "Unresolved"}[item["rating"]])
                 for ref in item.get("observations", []):
                     evidence = run["evidence"][ref]
                     if rubric["id"] in evidence.get("hidden_for_criteria", []):
