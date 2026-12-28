@@ -281,6 +281,7 @@ def page(title: str, description: str, content: str, prefix: str = "./", home: b
 def catalog_row(task: dict) -> str:
     search = plain_text(" ".join([task["task_key"], task["occupational_domain"], task["title"],
                                   task["category"], task["instruction"], *task["materials"],
+                                  *[r["description"] for r in task["rubrics"] if r.get("scoring") == "binary"],
                                   *[r["criterion"] + " " + ", ".join(s["name"] for s in r.get("sources", [{"name": r["source"]}])) for r in task["rubrics"]]]))
     material_count = len(task["materials"])
     material_meta = (f"<span>{material_count} support {'file' if material_count == 1 else 'files'}</span>"
@@ -464,6 +465,18 @@ def requirements_section(task: dict) -> str:
             '<div><dt>Video clip</dt><dd class="preview-clips"></dd></div></dl></div></section>')
 
 
+def outcome_text(rubric: dict) -> str:
+    if rubric.get("scoring") != "binary":
+        return inline(rubric["criterion"])
+    content = (f'<strong>{esc(rubric["criterion"])}</strong> '
+               f'<p class="outcome-description">{esc(rubric["description"])}</p>')
+    if rubric["evidence"]:
+        notes = " ".join(f'<p>{esc(note)}</p>' for note in rubric["evidence"])
+        content += (f' <details class="reviewer-guidance"><summary>Reviewer guidance</summary> '
+                    f'{notes}</details>')
+    return content
+
+
 def build_task(task: dict, tasks: list[dict]) -> str:
     prefix = "../../"
     rows = []
@@ -486,7 +499,7 @@ def build_task(task: dict, tasks: list[dict]) -> str:
                      f'aria-label="Play criterion {number} clip, {esc(c["label"])}">{esc(c["label"])}</a>'
                      for c in rubric["clips"]]
             detail_cell = '<td class="rubric-clips">' + (' '.join(links) or 'No direct clip') + '</td>'
-        rows.append(f'<tr id="rubric-{rubric["number"]}"><th scope="row"><a href="#rubric-{rubric["number"]}" aria-label="Criterion {rubric["number"]} permalink">{rubric["number"]:02d}</a></th><td>{inline(rubric["criterion"])}</td><td class="rubric-source">{source}</td>{detail_cell}</tr>')
+        rows.append(f'<tr id="rubric-{rubric["number"]}"><th scope="row"><a href="#rubric-{rubric["number"]}" aria-label="Criterion {rubric["number"]} permalink">{rubric["number"]:02d}</a></th><td>{outcome_text(rubric)}</td><td class="rubric-source">{source}</td>{detail_cell}</tr>')
     evidence_ui = "".join(popovers)
     if has_clips:
         evidence_ui += ('<div class="clip-preview" hidden><video muted playsinline preload="none" aria-hidden="true"></video></div>'

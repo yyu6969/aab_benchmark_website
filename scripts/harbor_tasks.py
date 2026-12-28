@@ -51,7 +51,13 @@ def load_harbor_tasks(root, existing):
             source = ", ".join(names)
             rubrics.append({"number": index, "id": item["id"], "criterion": item["criterion"],
                             "description": item["description"], "source": names[0], "sources": sources, "clips": clips})
-            markdown.extend([f"### {index}. {item['criterion']}", item["description"], source])
+            markdown.extend([f"### {index}. {item['criterion']}", item["description"]])
+            if checklist["schema_version"] == "binary_outcome_checklist":
+                # The criterion is a title in this schema. Its description defines the outcome.
+                rubrics[-1].update(scoring=item["scoring"], evidence=item["evidence"])
+                if item["evidence"]:
+                    markdown.extend(["**Reviewer guidance**", *item["evidence"]])
+            markdown.append(source)
             for clip in clips:
                 markdown.append(f'[{clip["label"]}](https://yyu6969.github.io/aab_benchmark_website/{clip["file"]}?context=2)')
         tasks.append({**entry, "id": number, "summary": entry["title"], "instruction": instruction,

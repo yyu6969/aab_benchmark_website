@@ -215,6 +215,21 @@ def check():
         assert re.fullmatch(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}", video["source_url"])
         assert page.links.count(video["source_url"]) == 1, f"Missing or repeated original video link in {path}"
         expected = [[f"{r['number']:02d}", compact(plain_text(r["criterion"])), compact(plain_text(r["source"]))] for r in task["rubrics"]]
+        if "checklist_path" in task:
+            raw = ROOT / "harbor-tasks" / task["slug"] / "checklist.json"
+            assert (OUTPUT / task["checklist_path"]).read_bytes() == raw.read_bytes()
+            assert "../../" + task["checklist_path"] in page.links
+            checklist = json.loads(raw.read_bytes())
+            if checklist["schema_version"] == "binary_outcome_checklist":
+                for item, rubric, row in zip(checklist["items"], task["rubrics"], expected, strict=True):
+                    assert all(rubric[k] == item[k] for k in ("id", "criterion", "description", "scoring", "evidence"))
+                    parts = [item["criterion"], item["description"]]
+                    if item["evidence"]:
+                        parts.extend(["Reviewer guidance", *item["evidence"]])
+                    row[1] = compact(" ".join(parts))
+                    assert item["description"] in task["markdown"]
+                    assert all(note in task["markdown"] for note in item["evidence"])
+                    assert all(src["name"] != f'{item["id"]} · Scoring guide' for src in rubric["sources"])
         boxes = []
         for r in task["rubrics"]:
             for index, source in enumerate(r.get("sources", []), 1):
@@ -252,10 +267,6 @@ def check():
         instruction = re.sub(r"(?m)^\s*-\s+", "", plain_text(task["instruction"]))
         assert compact("".join(page.instruction)) == compact(instruction), f"Instruction changed in task {task['id']}"
         assert page.materials == task["materials"], f"Material paths changed in task {task['id']}"
-        if "checklist_path" in task:
-            raw = ROOT / "harbor-tasks" / task["slug"] / "checklist.json"
-            assert (OUTPUT / task["checklist_path"]).read_bytes() == raw.read_bytes()
-            assert "../../" + task["checklist_path"] in page.links
         if "tutorial" in task:
             guide = task["tutorial"]["guidance_path"]
             assert "reference-guidance" not in page.ids and f"../../{guide}" not in page.links

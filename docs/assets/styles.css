@@ -117,6 +117,10 @@ code{font-family:var(--mono);font-size:.85em;border:1px solid var(--border);padd
 .rubric-table td.rubric-source{font-family:var(--mono);font-size:.75rem;color:var(--muted);width:155px;overflow-wrap:anywhere;line-height:1.75}
 .rubric-table tbody tr:nth-child(even){background:var(--subtle)}
 .rubric-table tr[id]{scroll-margin-top:0}
+.outcome-description{margin-top:.3rem}
+.reviewer-guidance{margin-top:.55rem;font-size:.9rem}
+.reviewer-guidance summary{cursor:pointer;color:var(--accent);width:fit-content}
+.reviewer-guidance p{margin-top:.45rem;padding-left:.8rem;border-left:2px solid var(--border)}
 #requirements-coverage summary{cursor:pointer;padding-bottom:12px;border-bottom:1px solid var(--border)}
 #requirements-coverage summary::marker{color:var(--accent)}
 #requirements-coverage summary h2{display:inline;font:500 .875rem/1.5 var(--mono)}
@@ -350,11 +354,11 @@ code{font-family:var(--mono);font-size:.85em;border:1px solid var(--border);padd
 .clip-toolbar h3{margin:0;font:500 .85rem var(--mono)}
 .clip-player video{display:block;width:100%;max-height:75vh;background:#111}
 @media(max-width:600px){
-  .rubric-table:has(.rubric-clips) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-  .rubric-table:has(.rubric-clips) tbody tr{display:grid;grid-template-columns:28px minmax(0,1fr);gap:6px 8px;padding:14px 12px;border-bottom:1px solid var(--border)}
-  .rubric-table:has(.rubric-clips) tbody tr>*{padding:0;width:auto;min-width:0;border:0}
-  .rubric-table:has(.rubric-clips) tbody th{grid-row:span 3}
-  .rubric-table:has(.rubric-clips) .rubric-source,.rubric-table:has(.rubric-clips) .rubric-clips{grid-column:2}
+  .rubric-table:has(.rubric-clips,.outcome-description) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .rubric-table:has(.rubric-clips,.outcome-description) tbody tr{display:grid;grid-template-columns:28px minmax(0,1fr);gap:6px 8px;padding:14px 12px;border-bottom:1px solid var(--border)}
+  .rubric-table:has(.rubric-clips,.outcome-description) tbody tr>*{padding:0;width:auto;min-width:0;border:0}
+  .rubric-table:has(.rubric-clips,.outcome-description) tbody th{grid-row:span 3}
+  .rubric-table:has(.rubric-clips,.outcome-description) :is(.rubric-source,.rubric-clips){grid-column:2}
   .rubric-clips::before{content:"Video clip";display:block;color:var(--muted)}
   .clip-link{display:inline-block;margin-right:.7em}
 }

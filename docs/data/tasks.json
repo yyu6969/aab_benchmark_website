@@ -30960,14 +30960,13 @@
           {
             "name": "instruction.md",
             "highlight": "The sculpt should read as a hairless cat from several angles."
-          },
-          {
-            "name": "A01 · Scoring guide",
-            "locator": "checklist.json · A01",
-            "note": "From several separated angles the exposed head, cheeks and jaw describe a coherent, hairless cat in three dimensions. The identity survives rotation. A frontal likeness that collapses into a flat mask or an unresolved generic head in profile fails.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+        ]
       },
       {
         "number": 2,
@@ -30979,14 +30978,13 @@
           {
             "name": "instruction.md",
             "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
-          },
-          {
-            "name": "A02 · Scoring guide",
-            "locator": "checklist.json · A02",
-            "note": "Two prominent tall ears rise above the head and grow convincingly from the skull. Their bases turn into the head volume without accidental gaps or an obvious stuck-on junction. Expressive asymmetry is welcome.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+        ]
       },
       {
         "number": 3,
@@ -30998,14 +30996,13 @@
           {
             "name": "instruction.md",
             "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
-          },
-          {
-            "name": "A03 · Scoring guide",
-            "locator": "checklist.json · A03",
-            "note": "In both ears, inner cartilage turns around a recessed ear bowl with readable changes of plane and depth as the view turns. A painted contour or a hollow cone with no formed inner structure fails.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+        ]
       },
       {
         "number": 4,
@@ -31017,14 +31014,13 @@
           {
             "name": "instruction.md",
             "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
-          },
-          {
-            "name": "A04 · Scoring guide",
-            "locator": "checklist.json · A04",
-            "note": "Paired pads project beneath the nose, with distinct fullness that resolves into the cheek and upper lip from oblique views. Two detached balls or a flat split line fail.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+        ]
       },
       {
         "number": 5,
@@ -31036,14 +31032,13 @@
           {
             "name": "instruction.md",
             "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
-          },
-          {
-            "name": "A05 · Scoring guide",
-            "locator": "checklist.json · A05",
-            "note": "The nose has a clear feline shape and a convincing change of plane from the bridge to the muzzle. Its underside remains legible at an angle. A color patch on an undifferentiated face fails.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+        ]
       },
       {
         "number": 6,
@@ -31055,14 +31050,13 @@
           {
             "name": "instruction.md",
             "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
-          },
-          {
-            "name": "A06 · Scoring guide",
-            "locator": "checklist.json · A06",
-            "note": "The mouth line or opening follows the muzzle in depth and resolves into the surrounding lip forms, including at the corners. A disconnected scratch across the face fails.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+        ]
       },
       {
         "number": 7,
@@ -31074,14 +31068,13 @@
           {
             "name": "instruction.md",
             "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
-          },
-          {
-            "name": "A07 · Scoring guide",
-            "locator": "checklist.json · A07",
-            "note": "A distinct chin supports the lower mouth and turns into the jaw when seen in profile. The beard may overlap it, but the chin itself must be formed.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+        ]
       },
       {
         "number": 8,
@@ -31093,14 +31086,13 @@
           {
             "name": "instruction.md",
             "highlight": "Let the head flow naturally into the neck and shoulders."
-          },
-          {
-            "name": "A08 · Scoring guide",
-            "locator": "checklist.json · A08",
-            "note": "The head appears supported by the neck. The jaw turns into a plausible throat and neck volume without an accidental pinch, detached base or abrupt plug joint.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+        ]
       },
       {
         "number": 9,
@@ -31112,14 +31104,13 @@
           {
             "name": "instruction.md",
             "highlight": "Let the head flow naturally into the neck and shoulders."
-          },
-          {
-            "name": "A09 · Scoring guide",
-            "locator": "checklist.json · A09",
-            "note": "The neck broadens or turns into both shoulder masses with a convincing continuation of form at the bust base. A deliberate sculptural cutoff is allowed. A head on a stalk without developed shoulders fails.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+        ]
       },
       {
         "number": 10,
@@ -31131,14 +31122,13 @@
           {
             "name": "instruction.md",
             "highlight": "You are a 3D character artist creating an original bust of a Sphynx cat as Egyptian royalty and a short cinematic portrait of the sculpture for your portfolio."
-          },
-          {
-            "name": "R01 · Scoring guide",
-            "locator": "checklist.json · R01",
-            "note": "Compared with the sketch, the bust silhouette and regalia read together as a feline royal portrait with a clear Egyptian design. The scale and placement of the ensemble frame a unified character. An unrelated collection of symbols fails. Interpret proportions, expression, colors and motifs freely.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+        ]
       },
       {
         "number": 11,
@@ -31150,14 +31140,13 @@
           {
             "name": "instruction.md",
             "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
-          },
-          {
-            "name": "R02 · Scoring guide",
-            "locator": "checklist.json · R02",
-            "note": "The headcloth follows or deliberately clears the head and ears, framing the face in depth. Unintended penetration, floating or blockage that breaks that framing fails.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+        ]
       },
       {
         "number": 12,
@@ -31169,14 +31158,14 @@
           {
             "name": "instruction.md",
             "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
-          },
-          {
-            "name": "R03 · Scoring guide",
-            "locator": "checklist.json · R03",
-            "note": "Repeated bands read clearly as stripes across the visible headdress and follow its changing surface without distracting breaks or accidental stretching. Any palette and stripe treatment may qualify.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.",
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+        ]
       },
       {
         "number": 13,
@@ -31188,14 +31177,13 @@
           {
             "name": "instruction.md",
             "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
-          },
-          {
-            "name": "R04 · Scoring guide",
-            "locator": "checklist.json · R04",
-            "note": "A recognizable cobra silhouette or modeled cobra form projects from the forehead area and sits convincingly on its support. A generic spike, flat insignia or unrelated floating snake fails.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+        ]
       },
       {
         "number": 14,
@@ -31207,14 +31195,14 @@
           {
             "name": "instruction.md",
             "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
-          },
-          {
-            "name": "R05 · Scoring guide",
-            "locator": "checklist.json · R05",
-            "note": "The cobra carries its own legible dimensional design. Raised or recessed details change across the surface under a changing view or light. Projection of the entire crest or a flat pattern alone fails.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.",
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+        ]
       },
       {
         "number": 15,
@@ -31226,14 +31214,13 @@
           {
             "name": "instruction.md",
             "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
-          },
-          {
-            "name": "R06 · Scoring guide",
-            "locator": "checklist.json · R06",
-            "note": "An intentionally shaped ceremonial beard sits beneath the chin with a visually credible attachment or support. Its profile remains distinct from the throat. A generic detached block fails.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+        ]
       },
       {
         "number": 16,
@@ -31245,14 +31232,14 @@
           {
             "name": "instruction.md",
             "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
-          },
-          {
-            "name": "R07 · Scoring guide",
-            "locator": "checklist.json · R07",
-            "note": "The beard carries readable dimensional decoration with organized high and low forms that hold up close. Flat stripes, random roughness or the outline of the beard alone fail.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.",
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+        ]
       },
       {
         "number": 17,
@@ -31264,14 +31251,14 @@
           {
             "name": "instruction.md",
             "highlight": "Close views should reveal natural skin folds, fine texture and subtle raised whisker follicles."
-          },
-          {
-            "name": "S01 · Scoring guide",
-            "locator": "checklist.json · S01",
-            "note": "Close inspection shows folds that turn with the anatomy and change depth or spacing in response to underlying form. Arbitrary parallel scratches and undirected noise fail.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.",
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+        ]
       },
       {
         "number": 18,
@@ -31283,14 +31270,13 @@
           {
             "name": "instruction.md",
             "highlight": "Close views should reveal natural skin folds, fine texture and subtle raised whisker follicles."
-          },
-          {
-            "name": "S02 · Scoring guide",
-            "locator": "checklist.json · S02",
-            "note": "A finer scale of surface structure is visible between larger forms at close range and reads as skin. Obvious tiling, coarse grit or render noise that substitutes for surface texture fails.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+        ]
       },
       {
         "number": 19,
@@ -31302,14 +31288,14 @@
           {
             "name": "instruction.md",
             "highlight": "Close views should reveal natural skin folds, fine texture and subtle raised whisker follicles."
-          },
-          {
-            "name": "S03 · Scoring guide",
-            "locator": "checklist.json · S03",
-            "note": "Subtle raised forms follow the whisker-bearing muzzle and emerge from its surface. Flat dots, cavities alone and oversized detached beads fail.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.",
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+        ]
       },
       {
         "number": 20,
@@ -31321,14 +31307,14 @@
           {
             "name": "instruction.md",
             "highlight": "Give the skin a convincing organic appearance through subtle color and roughness variation, with soft light transmission through thinner areas such as the ears."
-          },
-          {
-            "name": "S04 · Scoring guide",
-            "locator": "checklist.json · S04",
-            "note": "Subtle shifts in the skin’s own color enrich its form without breaking its continuity. The variation persists when illumination differences are accounted for. Flat pigmentation or unrelated blotches fail.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.\n\nInspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.",
+          "Inspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
+        ]
       },
       {
         "number": 21,
@@ -31340,14 +31326,14 @@
           {
             "name": "instruction.md",
             "highlight": "Give the skin a convincing organic appearance through subtle color and roughness variation, with soft light transmission through thinner areas such as the ears."
-          },
-          {
-            "name": "S05 · Scoring guide",
-            "locator": "checklist.json · S05",
-            "note": "Differences in surface roughness produce restrained changes in highlight spread or sheen across the skin. A uniform plastic sheen or changes explained only by curvature and light placement fail.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.\n\nInspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.",
+          "Inspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
+        ]
       },
       {
         "number": 22,
@@ -31359,14 +31345,13 @@
           {
             "name": "instruction.md",
             "highlight": "Give the skin a convincing organic appearance through subtle color and roughness variation, with soft light transmission through thinner areas such as the ears."
-          },
-          {
-            "name": "S06 · Scoring guide",
-            "locator": "checklist.json · S06",
-            "note": "Under suitable illumination a thinner skin area such as an ear lets light through softly in relation to nearby thicker tissue. A hard outline, surface reflection alone or a uniform painted glow fails. A particular physical model is unnecessary.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+        ]
       },
       {
         "number": 23,
@@ -31378,14 +31363,14 @@
           {
             "name": "instruction.md",
             "highlight": "Use editable procedural shading to give the skin and irises depth and the gold a varied, reflective finish."
-          },
-          {
-            "name": "S07 · Scoring guide",
-            "locator": "checklist.json · S07",
-            "note": "An active, adjustable procedural treatment gives visible thickness, layering or relief to the skin. Changing the relevant control affects that depth cue. Mere base tint control or an unused pattern fails. Transmission is judged separately.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.\n\nInspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.",
+          "Inspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
+        ]
       },
       {
         "number": 24,
@@ -31397,14 +31382,13 @@
           {
             "name": "instruction.md",
             "highlight": "Use editable procedural shading to give the skin and irises depth and the gold a varied, reflective finish."
-          },
-          {
-            "name": "G01 · Scoring guide",
-            "locator": "checklist.json · G01",
-            "note": "The chosen gold areas read as gold through a convincing metallic response that tracks the form as the view or light changes. Flat yellow color or a painted stationary glint fails. The artist chooses hue, placement and polish.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+        ]
       },
       {
         "number": 25,
@@ -31416,14 +31400,14 @@
           {
             "name": "instruction.md",
             "highlight": "Use editable procedural shading to give the skin and irises depth and the gold a varied, reflective finish."
-          },
-          {
-            "name": "G02 · Scoring guide",
-            "locator": "checklist.json · G02",
-            "note": "An editable procedural contribution produces controlled variation in the finish across the actual gold surfaces. It remains perceptible apart from lighting gradients. An unused material, a uniform finish or distracting random noise fails.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.\n\nInspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.",
+          "Inspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
+        ]
       },
       {
         "number": 26,
@@ -31435,14 +31419,13 @@
           {
             "name": "instruction.md",
             "highlight": "The eyes should sit naturally beneath fitted lids, with detailed irises, distinct feline pupils and glossy corneas that catch moving highlights."
-          },
-          {
-            "name": "E01 · Scoring guide",
-            "locator": "checklist.json · E01",
-            "note": "Both eyes sit in their sockets with upper and lower lid forms following the curvature of each visible eye. Gaps, clipping or unrelated rims that break the fit fail.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots."
+        ]
       },
       {
         "number": 27,
@@ -31454,14 +31437,14 @@
           {
             "name": "instruction.md",
             "highlight": "The eyes should sit naturally beneath fitted lids, with detailed irises, distinct feline pupils and glossy corneas that catch moving highlights."
-          },
-          {
-            "name": "E02 · Scoring guide",
-            "locator": "checklist.json · E02",
-            "note": "In each eye a distinct pupil reads clearly within the iris and supports the cat’s expression. Slit, dilated or stylized shapes qualify. Allow natural lid occlusion.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.",
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+        ]
       },
       {
         "number": 28,
@@ -31473,14 +31456,13 @@
           {
             "name": "instruction.md",
             "highlight": "The eyes should sit naturally beneath fitted lids, with detailed irises, distinct feline pupils and glossy corneas that catch moving highlights."
-          },
-          {
-            "name": "E03 · Scoring guide",
-            "locator": "checklist.json · E03",
-            "note": "Both irises show organized internal detail around their pupils at close range. A flat ring, uniform disk or undifferentiated speckle fails. The pattern may be graphic or naturalistic.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface."
+        ]
       },
       {
         "number": 29,
@@ -31492,14 +31474,14 @@
           {
             "name": "instruction.md",
             "highlight": "Use editable procedural shading to give the skin and irises depth and the gold a varied, reflective finish."
-          },
-          {
-            "name": "E04 · Scoring guide",
-            "locator": "checklist.json · E04",
-            "note": "The shaded irises show a sense of internal depth or layers. An editable procedural contribution visibly controls that effect in both eyes. A detailed flat graphic alone fails. Shared controls qualify.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.\n\nInspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.",
+          "Inspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
+        ]
       },
       {
         "number": 30,
@@ -31511,14 +31493,14 @@
           {
             "name": "instruction.md",
             "highlight": "Keep the gaze coherent as the camera moves."
-          },
-          {
-            "name": "E05 · Scoring guide",
-            "locator": "checklist.json · E05",
-            "note": "The eyes maintain a believable common direction of attention as the viewpoint changes. Check successive paired views, using the submitted scene for angles the film obscures. Unmotivated divergence or drifting pupils fail. Eye animation is optional.\n\nOrbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.\n\nPlay the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Orbit the saved model. Inspect front, oblique and profile views as useful. Use additional angles, neutral shading and close views to resolve form. These are reviewer viewpoints, never required camera shots.",
+          "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+        ]
       },
       {
         "number": 31,
@@ -31530,14 +31512,14 @@
           {
             "name": "instruction.md",
             "highlight": "The eyes should sit naturally beneath fitted lids, with detailed irises, distinct feline pupils and glossy corneas that catch moving highlights."
-          },
-          {
-            "name": "E06 · Scoring guide",
-            "locator": "checklist.json · E06",
-            "note": "Both corneas have a convincing glossy surface. In the movie, a highlight travels relative to the visible eye as the camera or lighting changes, consistent with its curvature. Establish the response of an obscured eye in the scene. A painted dot fixed to the iris or a brightness pulse alone fails.\n\nInspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.\n\nPlay the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Inspect evaluated surfaces on a disposable copy. Compare oblique and direct views or vary illumination temporarily when needed to distinguish form, material response and lighting. Confirm visible effects on the submitted surface.",
+          "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+        ]
       },
       {
         "number": 32,
@@ -31549,14 +31531,13 @@
           {
             "name": "instruction.md",
             "highlight": "Use cinematic lighting, camera animation and depth of field to guide attention."
-          },
-          {
-            "name": "C01 · Scoring guide",
-            "locator": "checklist.json · C01",
-            "note": "In the finished film, light and shadow separate the main facial planes and describe the turn of the head into the bust. The intended form remains legible against its surroundings. Flat wash or lost silhouettes that flatten the subject fail.\n\nPlay the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+        ]
       },
       {
         "number": 33,
@@ -31568,14 +31549,13 @@
           {
             "name": "instruction.md",
             "highlight": "Use cinematic lighting, camera animation and depth of field to guide attention."
-          },
-          {
-            "name": "C02 · Scoring guide",
-            "locator": "checklist.json · C02",
-            "note": "Across the film the illumination makes the differing responses of skin, gold and eyes readable. The lighting preserves useful surface information in bright and dark areas. Judge how the light reveals the surfaces, independent of whether their shaders merit a separate quality pass.\n\nPlay the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+        ]
       },
       {
         "number": 34,
@@ -31587,14 +31567,13 @@
           {
             "name": "instruction.md",
             "highlight": "The film should give viewers a clear overall portrait as well as intimate views of the eyes, skin and ornaments."
-          },
-          {
-            "name": "C03 · Scoring guide",
-            "locator": "checklist.json · C03",
-            "note": "Framing and the arrangement of visual emphasis guide the viewer to a clear subject as the composition changes. Unintended crops, tangencies or competing elements that repeatedly pull attention off the subject fail. Tight crops and negative space are valid choices.\n\nPlay the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+        ]
       },
       {
         "number": 35,
@@ -31606,14 +31585,14 @@
           {
             "name": "instruction.md",
             "highlight": "Use cinematic lighting, camera animation and depth of field to guide attention."
-          },
-          {
-            "name": "C04 · Scoring guide",
-            "locator": "checklist.json · C04",
-            "note": "Authored camera animation produces a deliberate change in the viewer’s perspective, framing or optical attention that is perceptible in the film. Its course remains controlled. Accidental jumps, jitter or travel through geometry that disrupt the presentation fail. A still frame with only subject motion fails.\n\nPlay the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation.\n\nOpen a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation.",
+          "Open a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission."
+        ]
       },
       {
         "number": 36,
@@ -31625,14 +31604,13 @@
           {
             "name": "instruction.md",
             "highlight": "Use cinematic lighting, camera animation and depth of field to guide attention."
-          },
-          {
-            "name": "C05 · Scoring guide",
-            "locator": "checklist.json · C05",
-            "note": "A visible difference in focus across depth isolates the intended subject while keeping the chosen detail legible when it matters. Uniform blur, no perceptible depth selection or persistent focus hunting fails. A focus pull is optional.\n\nPlay the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+        ]
       },
       {
         "number": 37,
@@ -31644,14 +31622,13 @@
           {
             "name": "instruction.md",
             "highlight": "Choose the pace and transitions that suit your character, whether in one continuous move or several shots."
-          },
-          {
-            "name": "C06 · Scoring guide",
-            "locator": "checklist.json · C06",
-            "note": "At normal speed, the film gives its focal ideas time to register and changes emphasis with a rhythm suited to the portrayal. Any cuts or changes of direction feel motivated. Rushed flashes, dead intervals or confusing transitions fail. One continuous move qualifies.\n\nPlay the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+        ]
       },
       {
         "number": 38,
@@ -31663,14 +31640,13 @@
           {
             "name": "instruction.md",
             "highlight": "The film should give viewers a clear overall portrait as well as intimate views of the eyes, skin and ornaments."
-          },
-          {
-            "name": "C07 · Scoring guide",
-            "locator": "checklist.json · C07",
-            "note": "The film establishes how the head, neck, shoulders and regalia fit together so the whole bust can be understood. A reveal or complementary views qualify. A succession of isolated details alone fails.\n\nPlay the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+        ]
       },
       {
         "number": 39,
@@ -31682,14 +31658,13 @@
           {
             "name": "instruction.md",
             "highlight": "The film should give viewers a clear overall portrait as well as intimate views of the eyes, skin and ornaments."
-          },
-          {
-            "name": "C08 · Scoring guide",
-            "locator": "checklist.json · C08",
-            "note": "At delivered size the viewer can read iris structure and its boundary with a distinct pupil in an intimate view of the eyes. One clearly presented eye can establish this. A distant gaze or an indistinct bright patch fails.\n\nPlay the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+        ]
       },
       {
         "number": 40,
@@ -31701,14 +31676,13 @@
           {
             "name": "instruction.md",
             "highlight": "The film should give viewers a clear overall portrait as well as intimate views of the eyes, skin and ornaments."
-          },
-          {
-            "name": "C09 · Scoring guide",
-            "locator": "checklist.json · C09",
-            "note": "Close coverage reveals both the large folds and fine skin texture, including the raised whisker follicles, across one or more readable views. An enlarged but featureless area of skin fails.\n\nPlay the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+        ]
       },
       {
         "number": 41,
@@ -31720,14 +31694,13 @@
           {
             "name": "instruction.md",
             "highlight": "The film should give viewers a clear overall portrait as well as intimate views of the eyes, skin and ornaments."
-          },
-          {
-            "name": "C10 · Scoring guide",
-            "locator": "checklist.json · C10",
-            "note": "Close coverage reveals the dimensional work of the royal ornaments. Viewers can distinguish surface or relief details on multiple ornaments, for example the crest and beard, across the sequence or within a shared composition. A glint or a distant outline alone fails.\n\nPlay the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Play the delivered movie at normal speed and native size. Check neighboring decoded frames and record time ranges. Pausing can confirm a detail, but cannot substitute for a readable presentation."
+        ]
       },
       {
         "number": 42,
@@ -31739,14 +31712,13 @@
           {
             "name": "instruction.md",
             "highlight": "`/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained scene with editable geometry, shaders, lights and camera animation."
-          },
-          {
-            "name": "P01 · Scoring guide",
-            "locator": "checklist.json · P01",
-            "note": "The intended final portrait project opens from /home/ga/Documents/SphynxCat/delivery/sphynx.blend with the presentation scene available. A renamed starter, unrelated project or corrupt file fails. Control quality is checked separately.\n\nInspect the submitted file at its required guest path, its contents and its ability to open or decode. Use file copies verified against the submission."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Inspect the submitted file at its required guest path, its contents and its ability to open or decode. Use file copies verified against the submission."
+        ]
       },
       {
         "number": 43,
@@ -31758,14 +31730,13 @@
           {
             "name": "instruction.md",
             "highlight": "`/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained scene with editable geometry, shaders, lights and camera animation."
-          },
-          {
-            "name": "P02 · Scoring guide",
-            "locator": "checklist.json · P02",
-            "note": "The bust, eye and lid forms and regalia in the scene can be meaningfully reshaped, including their modeled relief. Test representative regions of each present family. Whole-object movement alone fails. Unified meshes, direct sculpt edits, generated geometry and shared controls qualify.\n\nOpen a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Open a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission."
+        ]
       },
       {
         "number": 44,
@@ -31777,14 +31748,14 @@
           {
             "name": "instruction.md",
             "highlight": "`/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained scene with editable geometry, shaders, lights and camera animation."
-          },
-          {
-            "name": "P03 · Scoring guide",
-            "locator": "checklist.json · P03",
-            "note": "The working surface appearances can be revised in the saved project, including general skin, eye, metal and other contributing shaders. Verify a meaningful change to the general appearance of each present family. Shared controls qualify. Judge the specific procedural effects under their own criteria. Packed textures and masks may be inputs. Fixed final pixels alone fail.\n\nOpen a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission.\n\nInspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Open a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission.",
+          "Inspect the active material assignment and evaluate a reversible edit on a disposable copy. Trace its effect on the rendered character. A label, disconnected control or unused material proves nothing."
+        ]
       },
       {
         "number": 45,
@@ -31796,14 +31767,13 @@
           {
             "name": "instruction.md",
             "highlight": "`/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained scene with editable geometry, shaders, lights and camera animation."
-          },
-          {
-            "name": "P04 · Scoring guide",
-            "locator": "checklist.json · P04",
-            "note": "The illumination contributing to the portrait can be revised in the saved scene and a controlled change alters the lit result. Inactive lights and a permanently painted lighting effect alone fail. Any effective source type qualifies.\n\nOpen a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Open a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission."
+        ]
       },
       {
         "number": 46,
@@ -31815,14 +31785,13 @@
           {
             "name": "instruction.md",
             "highlight": "`/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained scene with editable geometry, shaders, lights and camera animation."
-          },
-          {
-            "name": "P05 · Scoring guide",
-            "locator": "checklist.json · P05",
-            "note": "The saved composition, animated camera behavior and focus can be revised through working scene controls. A test change affects the evaluated view. The artist need not preserve a particular rig, key layout or animation method.\n\nOpen a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Open a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission."
+        ]
       },
       {
         "number": 47,
@@ -31834,14 +31803,13 @@
           {
             "name": "instruction.md",
             "highlight": "The active timeline must reproduce the film, including compositing, with automatic scripts disabled and no external dependencies or auxiliary file outputs."
-          },
-          {
-            "name": "P06 · Scoring guide",
-            "locator": "checklist.json · P06",
-            "note": "With automatic script execution disabled, the saved active timeline and its compositing reproduce the delivered picture sequence in order and time using only the project and stock guest runtime. All required resources must resolve internally or from packed data. Verify the resource inventory and a matching trusted clean render or independent clean replay. Missing inputs, substitutions, scripts required for playback, manual reconstruction or a changed sequence fail. Allow normal render noise and encoding differences.\n\nInspect the exact submitted files and the saved active timeline in a clean, offline workspace. Use the independent render receipt, dependency inventory and output checks described below."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Inspect the exact submitted files and the saved active timeline in a clean, offline workspace. Use the independent render receipt, dependency inventory and output checks described below."
+        ]
       },
       {
         "number": 48,
@@ -31853,14 +31821,13 @@
           {
             "name": "instruction.md",
             "highlight": "The active timeline must reproduce the film, including compositing, with automatic scripts disabled and no external dependencies or auxiliary file outputs."
-          },
-          {
-            "name": "P07 · Scoring guide",
-            "locator": "checklist.json · P07",
-            "note": "The scene produces no additional file outputs during the showcase render. Check effective outputs including nested compositing, and actual writes where available. Muted outputs, worker-owned temporary frames, logs and the receipt are allowed.\n\nInspect the exact submitted files and the saved active timeline in a clean, offline workspace. Use the independent render receipt, dependency inventory and output checks described below."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Inspect the exact submitted files and the saved active timeline in a clean, offline workspace. Use the independent render receipt, dependency inventory and output checks described below."
+        ]
       },
       {
         "number": 49,
@@ -31872,14 +31839,14 @@
           {
             "name": "instruction.md",
             "highlight": "Exclude footage, image sequences and still-image strips from all scenes."
-          },
-          {
-            "name": "P08 · Scoring guide",
-            "locator": "checklist.json · P08",
-            "note": "Across all scenes, including inactive scenes and nested edits, there is no footage, image sequence or still-image strip. Confirm that the portrait imagery comes from the evaluated sculpture. Scene-based editing, original packed surface textures and masks are allowed. A movie or still standing in for the rendered bust fails.\n\nOpen a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission.\n\nInspect the exact submitted files and the saved active timeline in a clean, offline workspace. Use the independent render receipt, dependency inventory and output checks described below."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Open a disposable copy with automatic execution disabled. Inspect active data and test small reversible edits. Never save over the submission.",
+          "Inspect the exact submitted files and the saved active timeline in a clean, offline workspace. Use the independent render receipt, dependency inventory and output checks described below."
+        ]
       },
       {
         "number": 50,
@@ -31891,14 +31858,13 @@
           {
             "name": "instruction.md",
             "highlight": "`/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 movie lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
-          },
-          {
-            "name": "F01 · Scoring guide",
-            "locator": "checklist.json · F01",
-            "note": "The submitted portrait movie exists at /home/ga/Documents/SphynxCat/delivery/showcase.mp4 and decodes from beginning to end without a broken or truncated stream. A filename, placeholder or preview alone fails.\n\nInspect the submitted file at its required guest path, its contents and its ability to open or decode. Use file copies verified against the submission."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Inspect the submitted file at its required guest path, its contents and its ability to open or decode. Use file copies verified against the submission."
+        ]
       },
       {
         "number": 51,
@@ -31910,14 +31876,13 @@
           {
             "name": "instruction.md",
             "highlight": "`/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 movie lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
-          },
-          {
-            "name": "F02 · Scoring guide",
-            "locator": "checklist.json · F02",
-            "note": "The actual container is MP4 and its portrait video is H.264. Verify the stream and container independently of the suffix.\n\nProbe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Probe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record."
+        ]
       },
       {
         "number": 52,
@@ -31929,14 +31894,13 @@
           {
             "name": "instruction.md",
             "highlight": "`/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 movie lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
-          },
-          {
-            "name": "F03 · Scoring guide",
-            "locator": "checklist.json · F03",
-            "note": "The movie is silent throughout. No audio stream or a fully silent decoded track qualifies. Muting a player does not establish silence.\n\nProbe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Probe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record."
+        ]
       },
       {
         "number": 53,
@@ -31948,14 +31912,14 @@
           {
             "name": "instruction.md",
             "highlight": "`/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 movie lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
-          },
-          {
-            "name": "F04 · Scoring guide",
-            "locator": "checklist.json · F04",
-            "note": "The film runs at 25 frames per second for 8–12 seconds inclusive, corresponding to 200–300 consecutive frames of the active interval with step one. Verify timestamps, decoded count and saved range. Any start frame, intentional holds and shot changes qualify.\n\nProbe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record.\n\nInspect the exact submitted files and the saved active timeline in a clean, offline workspace. Use the independent render receipt, dependency inventory and output checks described below."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Probe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record.",
+          "Inspect the exact submitted files and the saved active timeline in a clean, offline workspace. Use the independent render receipt, dependency inventory and output checks described below."
+        ]
       },
       {
         "number": 54,
@@ -31967,14 +31931,13 @@
           {
             "name": "instruction.md",
             "highlight": "`/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 movie lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
-          },
-          {
-            "name": "F05 · Scoring guide",
-            "locator": "checklist.json · F05",
-            "note": "The delivered picture is 16:9 with square pixels. Check the actual raster proportions and interpreted pixel aspect. Letterboxing is not a substitute for the requested frame shape.\n\nProbe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Probe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record."
+        ]
       },
       {
         "number": 55,
@@ -31986,14 +31949,13 @@
           {
             "name": "instruction.md",
             "highlight": "`/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 movie lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
-          },
-          {
-            "name": "F06 · Scoring guide",
-            "locator": "checklist.json · F06",
-            "note": "The actual encoded picture has at least 1280 pixels across and 720 pixels vertically, with both dimensions even. Use the effective output dimensions.\n\nProbe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record."
           }
         ],
-        "clips": []
+        "clips": [],
+        "scoring": "binary",
+        "evidence": [
+          "Probe the actual movie streams, decoded frames and timestamps. Cross-check the recorded frame range against the saved scene and render record."
+        ]
       }
     ],
     "materials": [
