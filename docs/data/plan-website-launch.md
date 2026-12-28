@@ -1,4 +1,6 @@
-## **8. Plan a Website Launch and Manage Team Tasks**
+# BUS-001 · Plan a Website Launch and Manage Team Tasks
+
+Management & Business Operations
 
 ### **Task instruction**
 

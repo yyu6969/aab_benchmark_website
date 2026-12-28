@@ -1,4 +1,6 @@
-# Reconcile the June Bank Statement
+# FIN-002 · Reconcile the June Bank Statement
+
+Finance & Accounting
 
 ## Task instruction
 

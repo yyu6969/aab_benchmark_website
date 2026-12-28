@@ -1,4 +1,6 @@
-# Build an Executive Sales Dashboard
+# COM-003 · Build an Executive Sales Dashboard
+
+Computer & Mathematical
 
 ## Task instruction
 

@@ -63,7 +63,12 @@
   const search = document.querySelector('#task-search');
   const filter = document.querySelector('#category-filter');
   if (search && filter) {
-    const rows = [...document.querySelectorAll('.task-row')];
+    const groups = [...document.querySelectorAll('.domain-group')].map(section => ({
+      section,
+      rows: [...section.querySelectorAll('.task-row')],
+      count: section.querySelector('.domain-count'),
+    }));
+    const taskCount = n => `${n} ${n === 1 ? 'task' : 'tasks'}`;
     const count = document.querySelector('#result-count');
     const empty = document.querySelector('.empty-state');
     const form = document.querySelector('.catalog-controls');
@@ -76,13 +81,20 @@
     const applyFilters = () => {
       const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
       let visible = 0;
-      rows.forEach(row => {
-        const matches = (!filter.value || row.dataset.category === filter.value)
-          && words.every(word => row.dataset.search.includes(word));
-        row.hidden = !matches;
-        if (matches) visible++;
+      let domains = 0;
+      groups.forEach(group => {
+        const included = !filter.value || group.section.dataset.domain === filter.value;
+        let matches = 0;
+        group.rows.forEach(row => {
+          row.hidden = !included || !words.every(word => row.dataset.search.includes(word));
+          if (!row.hidden) matches++;
+        });
+        group.section.hidden = !matches;
+        group.count.textContent = taskCount(matches);
+        visible += matches;
+        if (matches) domains++;
       });
-      count.textContent = `${visible} ${visible === 1 ? 'task' : 'tasks'}${visible < rows.length ? ` of ${rows.length}` : ''}`;
+      count.textContent = `${taskCount(visible)} · ${domains} ${domains === 1 ? 'domain' : 'domains'}`;
       empty.hidden = visible !== 0;
       const url = new URL(window.location.href);
       for (const [key, value] of [['q', search.value.trim()], ['domain', filter.value]]) {

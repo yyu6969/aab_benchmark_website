@@ -1,0 +1,102 @@
+{
+  "finalize-document-tracked-changes": {
+    "task_key": "ADM-001",
+    "occupational_domain": "Office & Administrative Support"
+  },
+  "schedule-calendar-events": {
+    "task_key": "ADM-002",
+    "occupational_domain": "Office & Administrative Support"
+  },
+  "schedule-an-annual-meeting": {
+    "task_key": "ADM-003",
+    "occupational_domain": "Office & Administrative Support"
+  },
+  "revise-a-document-with-tracked-changes": {
+    "task_key": "ADM-004",
+    "occupational_domain": "Office & Administrative Support"
+  },
+  "personalize-a-form-letter-for-climate-volunteers": {
+    "task_key": "ADM-005",
+    "occupational_domain": "Office & Administrative Support"
+  },
+  "edit-youtube-video": {
+    "task_key": "ART-001",
+    "occupational_domain": "Arts, Design & Media"
+  },
+  "customize-an-image-editing-workspace": {
+    "task_key": "ART-002",
+    "occupational_domain": "Arts, Design & Media"
+  },
+  "edit-and-export-a-promotional-video": {
+    "task_key": "ART-003",
+    "occupational_domain": "Arts, Design & Media"
+  },
+  "plan-website-launch": {
+    "task_key": "BUS-001",
+    "occupational_domain": "Management & Business Operations"
+  },
+  "sales-leads-revenue-dashboards": {
+    "task_key": "BUS-002",
+    "occupational_domain": "Management & Business Operations"
+  },
+  "set-up-a-website-redesign-project": {
+    "task_key": "BUS-003",
+    "occupational_domain": "Management & Business Operations"
+  },
+  "set-up-a-sales-workspace-and-log-activities": {
+    "task_key": "BUS-004",
+    "occupational_domain": "Management & Business Operations"
+  },
+  "manage-the-spring-campaign-launch": {
+    "task_key": "BUS-005",
+    "occupational_domain": "Management & Business Operations"
+  },
+  "survey-data-frequency-analyses": {
+    "task_key": "COM-001",
+    "occupational_domain": "Computer & Mathematical"
+  },
+  "summarize-city-performance-by-state": {
+    "task_key": "COM-002",
+    "occupational_domain": "Computer & Mathematical"
+  },
+  "build-an-executive-sales-dashboard": {
+    "task_key": "COM-003",
+    "occupational_domain": "Computer & Mathematical"
+  },
+  "update-class-gradebook": {
+    "task_key": "EDU-001",
+    "occupational_domain": "Education"
+  },
+  "create-and-grade-a-course-assignment": {
+    "task_key": "EDU-002",
+    "occupational_domain": "Education"
+  },
+  "floor-plan-architectural-details": {
+    "task_key": "ENG-001",
+    "occupational_domain": "Architecture & Engineering"
+  },
+  "draw-a-four-room-floor-plan": {
+    "task_key": "ENG-002",
+    "occupational_domain": "Architecture & Engineering"
+  },
+  "draft-and-publish-a-residential-floor-plan": {
+    "task_key": "ENG-003",
+    "occupational_domain": "Architecture & Engineering"
+  },
+  "reconcile-business-bank-account": {
+    "task_key": "FIN-001",
+    "occupational_domain": "Finance & Accounting"
+  },
+  "reconcile-the-june-bank-statement": {
+    "task_key": "FIN-002",
+    "occupational_domain": "Finance & Accounting"
+  },
+  "complete-sign-clinical-note": {
+    "task_key": "MED-001",
+    "occupational_domain": "Healthcare"
+  },
+  "create-an-administrative-map-of-mamuju": {
+    "task_key": "SCI-001",
+    "occupational_domain": "Life, Physical & Social Science"
+  }
+}

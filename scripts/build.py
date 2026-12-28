@@ -10,7 +10,9 @@ import json
 import re
 import shutil
 from functools import partial
+from itertools import groupby
 from pathlib import Path
+from urllib.parse import quote
 
 from agent_runs import load_agent_runs, render_agent_runs
 from harbor_tasks import load_harbor_tasks
@@ -199,7 +201,27 @@ def parse_tasks(source: str) -> list[dict]:
 
 def load_tasks():
     tasks = parse_tasks(SOURCE.read_text(encoding="utf-8"))
-    return tasks + load_harbor_tasks(ROOT, tasks)
+    tasks.extend(load_harbor_tasks(ROOT, tasks))
+    identities = json.loads((ROOT / "task-keys.json").read_text(encoding="utf-8"))
+    if identities.keys() != {task["slug"] for task in tasks}:
+        raise ValueError("task-keys.json must cover exactly the published task slugs")
+    seen = set()
+    for task in tasks:
+        identity = identities[task["slug"]]
+        key = identity["task_key"]
+        domain = identity["occupational_domain"]
+        if not re.fullmatch(r"[A-Z]{3}-[0-9]{3}", key) or key in seen or not domain.strip():
+            raise ValueError(f"Invalid or duplicate task identity for {task['slug']}")
+        seen.add(key)
+        # Numeric source IDs still join each task to its support files.
+        task.update(task_key=key, occupational_domain=domain)
+        _, body = task["markdown"].split("\n", 1)
+        task["markdown"] = f"# {key} · {task['title']}\n\n{domain}\n{body}"
+    return sorted(tasks, key=lambda t: (t["occupational_domain"], t["task_key"]))
+
+
+def domain_groups(tasks):
+    return {domain: list(group) for domain, group in groupby(tasks, key=lambda t: t["occupational_domain"])}
 
 
 ICONS = {
@@ -256,30 +278,41 @@ def page(title: str, description: str, content: str, prefix: str = "./", home: b
 '''
 
 
-def build_catalog(tasks: list[dict]) -> str:
-    rows = []
-    for task in tasks:
-        search = plain_text(" ".join([task["title"], task["category"], task["instruction"], *task["materials"],
-                                      *[r["criterion"] + " " + ", ".join(s["name"] for s in r.get("sources", [{"name": r["source"]}])) for r in task["rubrics"]]]))
-        material_count = len(task["materials"])
-        material_meta = (f"<span>{material_count} support {'file' if material_count == 1 else 'files'}</span>"
-                         if "checklist_path" not in task or material_count else "")
-        rows.append(f'''<li class="task-row" data-category="{esc(task['category'])}" data-search="{esc(search.lower())}">
+def catalog_row(task: dict) -> str:
+    search = plain_text(" ".join([task["task_key"], task["occupational_domain"], task["title"],
+                                  task["category"], task["instruction"], *task["materials"],
+                                  *[r["criterion"] + " " + ", ".join(s["name"] for s in r.get("sources", [{"name": r["source"]}])) for r in task["rubrics"]]]))
+    material_count = len(task["materials"])
+    material_meta = (f"<span>{material_count} support {'file' if material_count == 1 else 'files'}</span>"
+                     if "checklist_path" not in task or material_count else "")
+    return f'''<li class="task-row" data-task-key="{task['task_key']}" data-search="{esc(' '.join(search.lower().split()))}">
           <a class="task-card" href="./tasks/{task['slug']}/index.html">
-            <span class="task-id">TASK {task['id']:02d}</span>
-            <div class="task-card-body"><span class="category-label">{esc(task['category'])}</span><h2>{esc(task['title'])}</h2></div>
+            <span class="task-id">{task['task_key']}</span>
+            <div class="task-card-body"><span class="category-label">{esc(task['category'])}</span><h3>{esc(task['title'])}</h3></div>
             <div class="task-card-meta"><span><strong>{len(task['rubrics'])}</strong> criteria</span>{material_meta}<span class="view-task">View task</span></div>
           </a>
-        </li>''')
-    options = "".join(f'<option value="{esc(c)}">{esc(c)}</option>' for c in dict.fromkeys(t["category"] for t in tasks))
+        </li>'''
+
+
+def build_catalog(tasks: list[dict]) -> str:
+    groups = domain_groups(tasks)
+    sections = []
+    for domain, members in groups.items():
+        heading = "domain-" + members[0]["task_key"].split("-")[0].lower()
+        sections.append(f'''<section class="domain-group" data-domain="{esc(domain)}" aria-labelledby="{heading}">
+          <div class="domain-heading"><h2 id="{heading}">{esc(domain)}</h2>
+            <span class="domain-count">{len(members)} {'task' if len(members) == 1 else 'tasks'}</span></div>
+          <ul class="task-list">{''.join(map(catalog_row, members))}</ul>
+        </section>''')
+    options = "".join(f'<option value="{esc(domain)}">{esc(domain)}</option>' for domain in groups)
     content = f'''<main id="main" class="container catalog-page" tabindex="-1">
       <section id="tasks" aria-labelledby="tasks-heading">
-        <div class="section-heading"><h1 id="tasks-heading">Explore tasks</h1><span class="section-meta" id="result-count" role="status" aria-live="polite">{len(tasks)} tasks</span></div>
+        <div class="section-heading"><h1 id="tasks-heading">Explore tasks</h1><span class="section-meta" id="result-count" role="status" aria-live="polite">{len(tasks)} tasks · {len(groups)} domains</span></div>
         <form class="catalog-controls" role="search" hidden>
-          <div class="search-field">{icon('search')}<label class="sr-only" for="task-search">Search task titles, instructions, rubrics, and materials</label><input type="search" id="task-search" placeholder="Search tasks, instructions, or rubrics…" autocomplete="off"><kbd aria-hidden="true">/</kbd></div>
+          <div class="search-field">{icon('search')}<label class="sr-only" for="task-search">Search task keys, domains, titles, instructions, rubrics, and materials</label><input type="search" id="task-search" placeholder="Task key, domain, or keyword…" autocomplete="off"><kbd aria-hidden="true">/</kbd></div>
           <div class="filter-field"><label class="sr-only" for="category-filter">Filter by work domain</label><select id="category-filter"><option value="">All domains</option>{options}</select></div>
         </form>
-        <ol class="task-list">{''.join(rows)}</ol>
+        {''.join(sections)}
         <div class="empty-state" hidden><h2>No matching tasks</h2><p>Try another keyword or work domain.</p><button type="button" class="button reset-filters">Clear filters</button></div>
       </section>
     </main>'''
@@ -467,18 +500,22 @@ def build_task(task: dict, tasks: list[dict]) -> str:
         download = esc(download_url(material, prefix))
         materials.append(f'''<li class="material-row">{icon('file')}<div><div class="material-title"><a class="material-name" href="{preview}">{esc(name)}</a><span class="file-type">{esc(extension)}</span><span class="material-size">{file_size(material['bytes'])}</span></div><code class="material-path">{esc(path)}</code><div class="material-actions"><a href="{preview}" aria-label="Open {esc(name)}">Open</a><a href="{download}" download aria-label="Download {esc(name)}">Download original</a></div></div><button type="button" class="icon-button copy-button" data-copy="{esc(path)}" aria-label="Copy path for {esc(name)}" title="Copy file path" hidden>{icon('copy')}</button></li>''')
     materials_html = ('<ul class="material-list">' + "".join(materials) + '</ul>') if materials else '<div class="no-materials"><span class="empty-symbol" aria-hidden="true">—</span><div><strong>No support materials</strong><p>This task does not list any support materials.</p></div></div>'
-    prev_task = tasks[task["id"] - 2] if task["id"] > 1 else None
-    next_task = tasks[task["id"]] if task["id"] < len(tasks) else None
+    position = tasks.index(task)
+    prev_task = tasks[position - 1] if position else None
+    next_task = tasks[position + 1] if position + 1 < len(tasks) else None
     pagination = []
     for other, direction in [(prev_task, "Previous task"), (next_task, "Next task")]:
         if other:
-            pagination.append(f'<a class="pagination-link" href="../{other["slug"]}/index.html"><span>{direction} · {other["id"]:02d}</span><strong>{esc(other["title"])}</strong></a>')
+            pagination.append(f'<a class="pagination-link" href="../{other["slug"]}/index.html"><span>{direction} · {other["task_key"]}</span><strong>{esc(other["title"])}</strong></a>')
         else:
             pagination.append('<a class="pagination-link" href="../../index.html#tasks"><span>Task collection</span><strong>Browse all tasks</strong></a>')
     task_links = []
-    for other in tasks:
-        current = 'aria-current="page"' if other["id"] == task["id"] else ""
-        task_links.append(f'<li><a href="../{other["slug"]}/index.html" {current}><span>{other["id"]:02d}</span>{esc(other["title"])}</a></li>')
+    for domain, members in domain_groups(tasks).items():
+        task_links.append(f'<li><h3>{esc(domain)}</h3><ul>')
+        for other in members:
+            current = 'aria-current="page"' if other is task else ""
+            task_links.append(f'<li><a href="../{other["slug"]}/index.html" {current}><span>{other["task_key"]}</span>{esc(other["title"])}</a></li>')
+        task_links.append('</ul></li>')
     run_link = '<a href="#agent-run">Agent run</a>' if "instruction_run" in task else ""
     coverage_section = requirements_section(task)
     coverage_link = '<a href="#requirements-coverage">Requirements Coverage</a>' if coverage_section else ""
@@ -492,8 +529,8 @@ def build_task(task: dict, tasks: list[dict]) -> str:
                       if checklist else "")
     content = f'''<main id="main" class="container detail-page" tabindex="-1">
       <header class="task-hero">
-        <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html#tasks">Tasks</a></li><li>{esc(task['category'])}</li><li aria-current="page">Task {task['id']:02d}</li></ol></nav>
-        <p class="eyebrow"><span class="accent-line" aria-hidden="true"></span> TASK {task['id']:02d} / {len(tasks)}</p>
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html#tasks">Tasks</a></li><li><a href="../../index.html?domain={quote(task['occupational_domain'])}#tasks">{esc(task['occupational_domain'])}</a></li></ol></nav>
+        <p class="eyebrow" aria-current="page"><span class="accent-line" aria-hidden="true"></span>{task['task_key']}</p>
         <h1>{esc(task['title'])}</h1>
 {tutorial_section(task)}
         <div class="task-badges"><span class="badge category-badge">{esc(task['category'])}</span><a class="badge" href="#rubrics">{len(task['rubrics'])} outcome criteria</a>{materials_badge}</div>
@@ -515,7 +552,7 @@ def build_task(task: dict, tasks: list[dict]) -> str:
         <aside class="task-sidebar" aria-label="Task page navigation"><div class="sidebar-sticky"><nav class="section-nav" aria-label="On this page"><h2>On this page</h2><a href="#instruction" class="current" aria-current="location">Task instruction</a>{coverage_link}<a href="#rubrics">Outcome rubric <span>{len(task['rubrics'])}</span></a>{materials_link}{run_link}</nav><a class="button download-task" href="../../data/{task['slug']}.md" download>{icon('download')} Download task</a>{checklist_link}<details class="browse-tasks" open><summary>In this collection</summary><ol>{''.join(task_links)}</ol></details></div></aside>
       </div>
     </main>'''
-    return page(f"{task['title']} | AAB Benchmark", task["summary"], content, prefix, task_count=len(tasks))
+    return page(f"{task['task_key']} · {task['title']} | AAB Benchmark", task["summary"], content, prefix, task_count=len(tasks))
 
 
 def write_previous_page(path: Path, target: str, title: str) -> None:

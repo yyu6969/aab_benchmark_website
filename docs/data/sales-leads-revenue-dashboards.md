@@ -1,4 +1,6 @@
-## **9. Manage Sales Leads and Build Revenue Dashboards**
+# BUS-002 · Manage Sales Leads and Build Revenue Dashboards
+
+Management & Business Operations
 
 ### **Task instruction**
 

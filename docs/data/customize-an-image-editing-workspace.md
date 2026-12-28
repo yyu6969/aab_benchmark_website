@@ -1,4 +1,6 @@
-# Customize an Image Editing Workspace
+# ART-002 · Customize an Image Editing Workspace
+
+Arts, Design & Media
 
 ## Task instruction
 

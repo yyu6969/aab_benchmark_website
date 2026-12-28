@@ -24,6 +24,8 @@ class Page(HTMLParser):
         self.path = path
         self.links = []
         self.mp4_sources = []
+        self.catalog_order = []
+        self.domain = None
         self.ids = set()
         self.section_ids = []
         self.evidence_groups = {}
@@ -54,6 +56,12 @@ class Page(HTMLParser):
         if tag == "source" and attrs.get("type") == "video/mp4":
             self.mp4_sources.append(attrs["src"])
         classes = attrs.get("class", "").split()
+        if "domain-group" in classes:
+            self.domain = attrs["data-domain"]
+        if "task-row" in classes:
+            key = attrs["data-task-key"]
+            assert key.lower() in attrs["data-search"]
+            self.catalog_order.append((self.domain, key))
         if "data-evidence-ids" in attrs:
             assert tag == "button" and self.score_row_id and attrs["aria-haspopup"] == "dialog"
             group = self.evidence_groups.setdefault((self.run_condition, self.score_row_id), {})
@@ -157,6 +165,9 @@ def check():
     exported = json.loads((OUTPUT / "data/tasks.json").read_text(encoding="utf-8"))
     assert exported == [{k: v for k, v in task.items() if k != "markdown"} for task in tasks], "JSON differs from source"
     pages = {path.resolve(): Page(path) for path in OUTPUT.rglob("*.html")}
+    order = [(task["occupational_domain"], task["task_key"]) for task in tasks]
+    assert pages[(OUTPUT / "index.html").resolve()].catalog_order == sorted(order)
+    assert len({key for _, key in order}) == len(tasks)
     redirects = {}
     for task in tasks:
         if previous := task.get("previous_slug"):
@@ -195,6 +206,9 @@ def check():
     for task in tasks:
         path = (OUTPUT / "tasks" / task["slug"] / "index.html").resolve()
         page = pages[path]
+        assert task["task_key"] in path.read_text(encoding="utf-8").split("</title>")[0]
+        download = OUTPUT / "data" / (task["slug"] + ".md")
+        assert download.read_text(encoding="utf-8").startswith(f"# {task['task_key']} · ")
         video = task.get("tutorial") or task["recording"]
         assert video["url"] in page.mp4_sources and page.links.count(video["url"]) == 2, f"Missing tutorial player or download in {path}"
         assert f"../../assets/tutorial-posters/{task['slug']}.jpg" in page.links

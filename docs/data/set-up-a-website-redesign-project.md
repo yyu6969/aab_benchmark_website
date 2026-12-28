@@ -1,4 +1,6 @@
-# Set Up a Website Redesign Project
+# BUS-003 · Set Up a Website Redesign Project
+
+Management & Business Operations
 
 ## Task instruction
 

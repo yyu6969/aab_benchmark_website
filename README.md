@@ -2,7 +2,9 @@
 
 A static website for the tasks in `new_10_tasks.md` and `harbor-tasks/`, inspired by the typography and task-page structure of [TimelineBench](https://timelinebench.tensortest.com/tasks/klug-brand-story).
 
-The site includes a searchable task catalog, 25 permanent task pages, complete instructions, outcome criteria with sources and video clips, and 48 openable support materials. It also includes light and dark themes, copy controls, Markdown and JSON downloads, responsive layouts, and print styles.
+The site groups 25 tasks into nine occupational domains. Search by task key (for example, `FIN-002`), domain, title, instruction, rubric or material. Each permanent task page includes the complete instruction, outcome criteria with sources and video clips, and links to applicable support materials. The site also includes light and dark themes, copy controls, Markdown and JSON downloads, responsive layouts, and print styles.
+
+`task-keys.json` maps each permanent page slug to the benchmark's `task_key` and `occupational_domain` from the v1 and v2 task maps. Add the corresponding entry when publishing a task. The catalog, task navigation and downloads use the same ordering by domain and key. The original numeric IDs remain available for matching source materials.
 
 Support materials have dedicated preview pages and original-file downloads. PDFs open in the browser, Word documents have text previews that show tracked insertions and deletions, the style guide is rendered as Markdown, and audio and video have native playback controls. DWG files download for opening in a compatible CAD application.
 
@@ -60,6 +62,7 @@ The Google Classroom gradebook is excluded from the public downloads.
 | --- | --- |
 | `new_10_tasks.md` | Reviewed collection of ten tasks, including instructions, rubrics, and material paths |
 | `harbor-tasks/` | Catalog metadata, exported instructions, reviewed checklists, and criterion evidence for additional tasks |
+| `task-keys.json` | Public task keys and occupational domains by page slug |
 | `scripts/build.py` | Dependency-free site generator; edit summaries, categories, or slugs here |
 | `assets/` | Original site styles, browser scripts, icon, and self-hosted fonts |
 | `assets/materials/` | Original small support files and browser-compatible video previews |

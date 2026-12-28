@@ -1,4 +1,6 @@
-# Set Up a Sales Workspace and Log Activities
+# BUS-004 · Set Up a Sales Workspace and Log Activities
+
+Management & Business Operations
 
 ## Task instruction
 

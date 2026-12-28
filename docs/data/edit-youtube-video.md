@@ -1,4 +1,6 @@
-## **7. Edit a YouTube Video with Visual Effects**
+# ART-001 · Edit a YouTube Video with Visual Effects
+
+Arts, Design & Media
 
 ### **Task instruction**
 

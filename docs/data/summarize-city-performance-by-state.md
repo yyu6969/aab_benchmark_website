@@ -1,4 +1,6 @@
-# Summarize City Performance by State
+# COM-002 · Summarize City Performance by State
+
+Computer & Mathematical
 
 ## Task instruction
 

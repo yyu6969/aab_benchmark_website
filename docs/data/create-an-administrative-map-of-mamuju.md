@@ -1,4 +1,6 @@
-# Create an Administrative Map of Mamuju
+# SCI-001 · Create an Administrative Map of Mamuju
+
+Life, Physical & Social Science
 
 ## Task instruction
 
