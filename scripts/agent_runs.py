@@ -327,6 +327,22 @@ def render_instruction_run(task, run, index, prefix, inline):
         heading = f'{escape(run["solver"])} · Task instruction only · Job {escape(run["job"].split("_")[-1])}'
         status = "Criterion results"
         review_info += render_recording_review(run, scored)
+    if review and (audit := review.get("manual_audit")):
+        # A targeted audit is a second opinion. Preserve every original verifier score.
+        passed = sum(scored)
+        changed = sum(score != run["rows"][key]["score"] for key, score in audit.items())
+        adjusted = passed + sum(score - run["rows"][key]["score"] for key, score in audit.items())
+        heading = (f'{escape(run["solver"])} · Task instruction only · Job {escape(run["job"].split("_")[-1])}'
+                   f' · {escape(review["version"])} · {passed} / {total} ({100 * passed / total:g}%)')
+        status = "Criterion results"
+        review_info += (
+            f'<div class="run-comparison"><p><strong>Harbor · {escape(review["version"])} · '
+            f'{passed} / {total} ({100 * passed / total:g}%)</strong><br>'
+            f'Each criterion is worth one point. The judge evaluated the submitted project, film and run records '
+            f'on {escape(review["completed_utc"][:10])}.</p>'
+            f'<p><strong>Manual audit · {len(audit)} rechecked · {changed} disputed</strong><br>'
+            f'Applying these changes would give {adjusted} / {total} ({100 * adjusted / total:.1f}%). '
+            'The table retains the Harbor scores and marks the audited rows with review notes.</p></div>')
     if setup := run.get("setup_failure"):
         review_info += (f'<p class="section-meta">Earlier job {escape(setup.split("_")[-1])} stopped during setup '
                         'before the solver started and received no score.</p>')

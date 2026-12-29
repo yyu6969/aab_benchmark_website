@@ -468,8 +468,10 @@ def requirements_section(task: dict) -> str:
 def outcome_text(rubric: dict) -> str:
     if rubric.get("scoring") != "binary":
         return inline(rubric["criterion"])
-    content = (f'<strong>{esc(rubric["criterion"])}</strong> '
-               f'<p class="outcome-description">{esc(rubric["description"])}</p>')
+    content = f'<strong>{esc(rubric["criterion"])}</strong>'
+    for line in rubric["description"].splitlines():
+        text = re.sub(r"^(Pass \(1\):|Fail \(0\):)", r"<strong>\1</strong>", esc(line))
+        content += f' <p class="outcome-description">{text}</p>'
     if rubric["evidence"]:
         notes = " ".join(f'<p>{esc(note)}</p>' for note in rubric["evidence"])
         content += (f' <details class="reviewer-guidance"><summary>Reviewer guidance</summary> '

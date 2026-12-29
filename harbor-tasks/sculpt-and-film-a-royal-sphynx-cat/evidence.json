@@ -6,500 +6,1142 @@
     "concept.png": "/home/ga/Documents/SphynxCat/reference/concept.png"
   },
   "criteria": {
-    "A01": {
+    "V5-A01": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "The sculpt should read as a hairless cat from several angles."
+        },
+        {
+          "name": "concept.png",
+          "locator": "Concept sketch",
+          "note": "The concept shows the large ears, facial silhouette, striped headdress, central crest and beard. The proportions, expression, palette and motifs are open to interpretation."
+        },
+        {
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**07:12–07:33** The unadorned head turns from the front toward profile, exposing the skull, cheeks, sockets and jaw.\n\n**03:28–03:57** The silhouette in the drawing precedes the first shaped head.\n\nCompare recognition and volume across angles. The early sculpt is a work in progress."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 432,
+          "end_sec": 453,
+          "label": "07:12–07:33",
+          "source_segment_ids": [
+            57
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-432000-453000.webm",
+          "observation": "The unadorned head turns from the front toward profile, exposing the skull, cheeks, sockets and jaw."
+        },
+        {
+          "start_sec": 208,
+          "end_sec": 237,
+          "label": "03:28–03:57",
+          "segment_id": "sketch",
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/segment-sketch.webm",
+          "observation": "The silhouette in the drawing precedes the first shaped head."
+        }
+      ],
+      "support": "direct",
+      "limitation": "Compare recognition and volume across angles. The early sculpt is a work in progress."
     },
-    "A02": {
+    "V5-A02": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
+        },
+        {
+          "name": "Partial support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**12:20–12:40** The sculptor approaches the temple, rim, recessed bowl and raised inner cartilage on one ear.\n\n**07:12–07:33** The bare head shows how the two tall ears affect the silhouette.\n\nOnly one ear gets an extended close inspection. Check both roots on the submission."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 740,
+          "end_sec": 760,
+          "label": "12:20–12:40",
+          "source_segment_ids": [
+            97,
+            98,
+            99,
+            100,
+            101,
+            102
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-740000-760000.webm",
+          "observation": "The sculptor approaches the temple, rim, recessed bowl and raised inner cartilage on one ear."
+        },
+        {
+          "start_sec": 432,
+          "end_sec": 453,
+          "label": "07:12–07:33",
+          "source_segment_ids": [
+            57
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-432000-453000.webm",
+          "observation": "The bare head shows how the two tall ears affect the silhouette."
+        }
+      ],
+      "support": "partial",
+      "limitation": "Only one ear gets an extended close inspection. Check both roots on the submission."
     },
-    "A03": {
+    "V5-A03": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
+        },
+        {
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**20:12–20:23** Low and oblique views show the nostril openings and how the raised nose meets the paired muzzle pads.\n\n**46:15–46:24** The camera reaches the shaded muzzle and nose after the beard.\n\nAssess the transitions. The nose shape and proportions may differ."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 1212,
+          "end_sec": 1223,
+          "label": "20:12–20:23",
+          "source_segment_ids": [
+            139
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1212000-1223000.webm",
+          "observation": "Low and oblique views show the nostril openings and how the raised nose meets the paired muzzle pads."
+        },
+        {
+          "start_sec": 2775,
+          "end_sec": 2784,
+          "label": "46:15–46:24",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
+          "observation": "The camera reaches the shaded muzzle and nose after the beard."
+        }
+      ],
+      "support": "direct",
+      "limitation": "Assess the transitions. The nose shape and proportions may differ."
     },
-    "A04": {
+    "V5-A04": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
-        }
-      ],
-      "clips": []
-    },
-    "A05": {
-      "sources": [
+        },
         {
-          "name": "instruction.md",
-          "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**20:12–20:23** The lower angle separates the lip line, chin mass and contour beneath the muzzle.\n\n**46:15–46:24** The chin and divided upper lip come into focus above the beard.\n\nJudge anatomical continuity in the agent’s own design."
         }
       ],
-      "clips": []
-    },
-    "A06": {
-      "sources": [
+      "clips": [
         {
-          "name": "instruction.md",
-          "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
-        }
-      ],
-      "clips": []
-    },
-    "A07": {
-      "sources": [
+          "start_sec": 1212,
+          "end_sec": 1223,
+          "label": "20:12–20:23",
+          "source_segment_ids": [
+            139
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1212000-1223000.webm",
+          "observation": "The lower angle separates the lip line, chin mass and contour beneath the muzzle."
+        },
         {
-          "name": "instruction.md",
-          "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
+          "start_sec": 2775,
+          "end_sec": 2784,
+          "label": "46:15–46:24",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
+          "observation": "The chin and divided upper lip come into focus above the beard."
         }
       ],
-      "clips": []
+      "support": "direct",
+      "limitation": "Judge anatomical continuity in the agent’s own design."
     },
-    "A08": {
+    "V5-A05": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "Let the head flow naturally into the neck and shoulders."
+        },
+        {
+          "name": "Partial support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**07:12–07:33** Below the bare jaw the sculpt broadens into a base, seen from multiple angles.\n\n**20:29–20:47** The view moves down the throat toward a shoulder alongside the headdress.\n\nThe finished headdress conceals part of the shoulder anatomy. Inspect both sides independently."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 432,
+          "end_sec": 453,
+          "label": "07:12–07:33",
+          "source_segment_ids": [
+            57
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-432000-453000.webm",
+          "observation": "Below the bare jaw the sculpt broadens into a base, seen from multiple angles."
+        },
+        {
+          "start_sec": 1229,
+          "end_sec": 1247,
+          "label": "20:29–20:47",
+          "source_segment_ids": [
+            139
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1229000-1247000.webm",
+          "observation": "The view moves down the throat toward a shoulder alongside the headdress."
+        }
+      ],
+      "support": "partial",
+      "limitation": "The finished headdress conceals part of the shoulder anatomy. Inspect both sides independently."
     },
-    "A09": {
+    "V5-R01": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Let the head flow naturally into the neck and shoulders."
-        }
-      ],
-      "clips": []
-    },
-    "R01": {
-      "sources": [
+          "highlight": "Use the sketch at `/home/ga/Documents/SphynxCat/reference/concept.png` as a starting point for the silhouette and regalia. The proportions, expression, palette and decorative motifs are yours to interpret."
+        },
         {
-          "name": "instruction.md",
-          "highlight": "You are a 3D character artist creating an original bust of a Sphynx cat as Egyptian royalty and a short cinematic portrait of the sculpture for your portfolio."
+          "name": "concept.png",
+          "locator": "Concept sketch",
+          "note": "The concept shows the large ears, facial silhouette, striped headdress, central crest and beard. The proportions, expression, palette and motifs are open to interpretation."
+        },
+        {
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**03:28–03:57** The drawn cat establishes ear height, royal headcloth and the central ornament.\n\n**03:13–03:27** The assembled figure turns through the light, showing the eye color against the warm face and bright regalia.\n\n**46:34–46:44.48** The close forehead view widens to show the assembled bust.\n\nCompare how the parts work together, including relative finish. The palette, tail and exact composition are optional."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 208,
+          "end_sec": 237,
+          "label": "03:28–03:57",
+          "segment_id": "sketch",
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/segment-sketch.webm",
+          "observation": "The drawn cat establishes ear height, royal headcloth and the central ornament."
+        },
+        {
+          "start_sec": 193,
+          "end_sec": 207,
+          "label": "03:13–03:27",
+          "segment_id": "design",
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/segment-design.webm",
+          "observation": "The assembled figure turns through the light, showing the eye color against the warm face and bright regalia."
+        },
+        {
+          "start_sec": 2794,
+          "end_sec": 2804.48,
+          "label": "46:34–46:44.48",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2794000-2804480.webm",
+          "observation": "The close forehead view widens to show the assembled bust."
+        }
+      ],
+      "support": "direct",
+      "limitation": "Compare how the parts work together, including relative finish. The palette, tail and exact composition are optional."
     },
-    "R02": {
+    "V5-R02": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
+        },
+        {
+          "name": "Partial support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**18:53–19:07** The sculpt turns to show transverse channels across curved panels and changing directions.\n\n**20:29–20:47** The front view shows the banded sides framing the neck.\n\nThese are carved stripes. The footage cannot resolve every boundary, join and clearance around both ears."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 1133,
+          "end_sec": 1147,
+          "label": "18:53–19:07",
+          "source_segment_ids": [
+            135
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1133000-1147000.webm",
+          "observation": "The sculpt turns to show transverse channels across curved panels and changing directions."
+        },
+        {
+          "start_sec": 1229,
+          "end_sec": 1247,
+          "label": "20:29–20:47",
+          "source_segment_ids": [
+            139
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1229000-1247000.webm",
+          "observation": "The front view shows the banded sides framing the neck."
+        }
+      ],
+      "support": "partial",
+      "limitation": "These are carved stripes. The footage cannot resolve every boundary, join and clearance around both ears."
     },
-    "R03": {
+    "V5-R03": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
+        },
+        {
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**19:26–19:48** The forehead ornament turns in profile and raised segmented details develop on the front of the hood.\n\n**45:57–46:06** The finished shot reveals the projecting head and reflective relief.\n\nThe physical relief and placement matter. The exact pattern is optional."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 1166,
+          "end_sec": 1188,
+          "label": "19:26–19:48",
+          "source_segment_ids": [
+            139
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1166000-1188000.webm",
+          "observation": "The forehead ornament turns in profile and raised segmented details develop on the front of the hood."
+        },
+        {
+          "start_sec": 2757,
+          "end_sec": 2766,
+          "label": "45:57–46:06",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2757000-2766000.webm",
+          "observation": "The finished shot reveals the projecting head and reflective relief."
+        }
+      ],
+      "support": "direct",
+      "limitation": "The physical relief and placement matter. The exact pattern is optional."
     },
-    "R04": {
+    "V5-R04": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
-        }
-      ],
-      "clips": []
-    },
-    "R05": {
-      "sources": [
+        },
         {
-          "name": "instruction.md",
-          "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**20:29–20:47** The beveled beard projects from under the chin with a patterned front.\n\n**46:15–46:24** Changing highlights reveal diagonal relief and its contact beneath the chin.\n\nThe pattern illustrates raised and recessed detail without prescribing a particular braid."
         }
       ],
-      "clips": []
-    },
-    "R06": {
-      "sources": [
+      "clips": [
         {
-          "name": "instruction.md",
-          "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
-        }
-      ],
-      "clips": []
-    },
-    "R07": {
-      "sources": [
+          "start_sec": 1229,
+          "end_sec": 1247,
+          "label": "20:29–20:47",
+          "source_segment_ids": [
+            139
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1229000-1247000.webm",
+          "observation": "The beveled beard projects from under the chin with a patterned front."
+        },
         {
-          "name": "instruction.md",
-          "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
+          "start_sec": 2775,
+          "end_sec": 2784,
+          "label": "46:15–46:24",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
+          "observation": "Changing highlights reveal diagonal relief and its contact beneath the chin."
         }
       ],
-      "clips": []
+      "support": "direct",
+      "limitation": "The pattern illustrates raised and recessed detail without prescribing a particular braid."
     },
-    "S01": {
+    "V5-S01": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "Close views should reveal natural skin folds, fine texture and subtle raised whisker follicles."
+        },
+        {
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**20:29–20:47** The artist moves from orbital and forehead folds to the changing ridges of the throat and shoulder.\n\n**19:54–20:12** The folds around the eyes can be followed from the brow into the cheeks.\n\nExamine the taper and intersection of ridges as well as their spacing and depth."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 1229,
+          "end_sec": 1247,
+          "label": "20:29–20:47",
+          "source_segment_ids": [
+            139
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1229000-1247000.webm",
+          "observation": "The artist moves from orbital and forehead folds to the changing ridges of the throat and shoulder."
+        },
+        {
+          "start_sec": 1194,
+          "end_sec": 1212,
+          "label": "19:54–20:12",
+          "source_segment_ids": [
+            139
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1194000-1212000.webm",
+          "observation": "The folds around the eyes can be followed from the brow into the cheeks."
+        }
+      ],
+      "support": "direct",
+      "limitation": "Examine the taper and intersection of ridges as well as their spacing and depth."
     },
-    "S02": {
+    "V5-S02": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "Close views should reveal natural skin folds, fine texture and subtle raised whisker follicles."
+        },
+        {
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**46:25–46:34** The lit cheek and lower lid show fine grain over larger curved forms.\n\n**46:15–46:24** Fine skin relief becomes visible as the shot reaches the chin and muzzle.\n\nSeparate surface detail from YouTube compression and the larger whisker bumps."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 2785,
+          "end_sec": 2794,
+          "label": "46:25–46:34",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm",
+          "observation": "The lit cheek and lower lid show fine grain over larger curved forms."
+        },
+        {
+          "start_sec": 2775,
+          "end_sec": 2784,
+          "label": "46:15–46:24",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
+          "observation": "Fine skin relief becomes visible as the shot reaches the chin and muzzle."
+        }
+      ],
+      "support": "direct",
+      "limitation": "Separate surface detail from YouTube compression and the larger whisker bumps."
     },
-    "S03": {
+    "V5-S03": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "Close views should reveal natural skin folds, fine texture and subtle raised whisker follicles."
+        },
+        {
+          "name": "Partial support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**20:52–20:57.6** Individual raised marks appear on both muzzle pads as the artist rotates the view.\n\n**46:15–46:24** Near the end of the shot, shadows reveal the follicles on the shaded pads.\n\nThe demonstration uses pronounced bumps. Their size is not a target for V5’s subtle, naturally integrated follicles."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 1252,
+          "end_sec": 1257.6,
+          "label": "20:52–20:57.6",
+          "source_segment_ids": [
+            142,
+            143,
+            144
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1252000-1257600.webm",
+          "observation": "Individual raised marks appear on both muzzle pads as the artist rotates the view."
+        },
+        {
+          "start_sec": 2775,
+          "end_sec": 2784,
+          "label": "46:15–46:24",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
+          "observation": "Near the end of the shot, shadows reveal the follicles on the shaded pads."
+        }
+      ],
+      "support": "partial",
+      "limitation": "The demonstration uses pronounced bumps. Their size is not a target for V5’s subtle, naturally integrated follicles."
     },
-    "S04": {
+    "V5-S04": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "Give the skin a convincing organic appearance through subtle color and roughness variation, with soft light transmission through thinner areas such as the ears."
-        }
-      ],
-      "clips": []
-    },
-    "S05": {
-      "sources": [
+        },
         {
-          "name": "instruction.md",
-          "highlight": "Give the skin a convincing organic appearance through subtle color and roughness variation, with soft light transmission through thinner areas such as the ears."
+          "name": "Partial support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**27:42–28:09** The editor displays skin nodes while the face changes from an isolated color preview to a shaded portrait.\n\n**46:34–46:44.48** Warm ear interiors, forehead ridges and mottled skin appear under the final lighting.\n\nColor and surface response are visible. Separate transmission, roughness and editable depth require inspecting and testing the submitted shader."
         }
       ],
-      "clips": []
-    },
-    "S06": {
-      "sources": [
+      "clips": [
         {
-          "name": "instruction.md",
-          "highlight": "Give the skin a convincing organic appearance through subtle color and roughness variation, with soft light transmission through thinner areas such as the ears."
-        }
-      ],
-      "clips": []
-    },
-    "S07": {
-      "sources": [
+          "start_sec": 1662,
+          "end_sec": 1689,
+          "label": "27:42–28:09",
+          "source_segment_ids": [
+            187,
+            188,
+            189
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1662000-1689000.webm",
+          "observation": "The editor displays skin nodes while the face changes from an isolated color preview to a shaded portrait."
+        },
         {
-          "name": "instruction.md",
-          "highlight": "Use editable procedural shading to give the skin and irises depth and the gold a varied, reflective finish."
+          "start_sec": 2794,
+          "end_sec": 2804.48,
+          "label": "46:34–46:44.48",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2794000-2804480.webm",
+          "observation": "Warm ear interiors, forehead ridges and mottled skin appear under the final lighting."
         }
       ],
-      "clips": []
+      "support": "partial",
+      "limitation": "Color and surface response are visible. Separate transmission, roughness and editable depth require inspecting and testing the submitted shader."
     },
-    "G01": {
-      "sources": [
-        {
-          "name": "instruction.md",
-          "highlight": "Use editable procedural shading to give the skin and irises depth and the gold a varied, reflective finish."
-        }
-      ],
-      "clips": []
-    },
-    "G02": {
+    "V5-G01": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "Use editable procedural shading to give the skin and irises depth and the gold a varied, reflective finish."
+        },
+        {
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**29:39–29:59** Noise, a color ramp, gloss and bump controls appear above a visibly uneven metal highlight.\n\n**45:57–46:06** The moving highlight reveals the gold ornament’s raised front and silhouette.\n\nIllustrates editable surface variation. Other procedural gold shaders qualify."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 1779,
+          "end_sec": 1799,
+          "label": "29:39–29:59",
+          "source_segment_ids": [
+            191,
+            192
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1779000-1799000.webm",
+          "observation": "Noise, a color ramp, gloss and bump controls appear above a visibly uneven metal highlight."
+        },
+        {
+          "start_sec": 2757,
+          "end_sec": 2766,
+          "label": "45:57–46:06",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2757000-2766000.webm",
+          "observation": "The moving highlight reveals the gold ornament’s raised front and silhouette."
+        }
+      ],
+      "support": "direct",
+      "limitation": "Illustrates editable surface variation. Other procedural gold shaders qualify."
     },
-    "E01": {
+    "V5-E01": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "The eyes should sit naturally beneath fitted lids, with detailed irises, distinct feline pupils and glossy corneas that catch moving highlights."
+        },
+        {
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**19:54–20:12** Direct and angled views show the globes inside the upper and lower orbital forms.\n\n**46:25–46:34** The side close-up shows the lower rim against the eye surface and the upper contour.\n\nInspect both lids without decorative outlines. A particular lid shape is optional."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 1194,
+          "end_sec": 1212,
+          "label": "19:54–20:12",
+          "source_segment_ids": [
+            139
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1194000-1212000.webm",
+          "observation": "Direct and angled views show the globes inside the upper and lower orbital forms."
+        },
+        {
+          "start_sec": 2785,
+          "end_sec": 2794,
+          "label": "46:25–46:34",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm",
+          "observation": "The side close-up shows the lower rim against the eye surface and the upper contour."
+        }
+      ],
+      "support": "direct",
+      "limitation": "Inspect both lids without decorative outlines. A particular lid shape is optional."
     },
-    "E02": {
+    "V5-E02": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "The eyes should sit naturally beneath fitted lids, with detailed irises, distinct feline pupils and glossy corneas that catch moving highlights."
-        }
-      ],
-      "clips": []
-    },
-    "E03": {
-      "sources": [
+          "highlight": "The eyes should sit naturally beneath fitted lids, with detailed irises, distinct feline pupils and glossy corneas that catch moving highlights. Keep the gaze coherent as the camera moves. Use editable procedural shading to give the skin and irises depth and the gold a varied, reflective finish."
+        },
         {
-          "name": "instruction.md",
-          "highlight": "The eyes should sit naturally beneath fitted lids, with detailed irises, distinct feline pupils and glossy corneas that catch moving highlights."
+          "name": "Partial support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**35:35–35:56** The blue radial pattern and vertical pupils appear in both isolated eyes alongside the node graph.\n\n**46:25–46:34** The final close view reveals the iris around the pupil under reflections.\n\nThe images do not prove which editable graph produces depth in the agent’s scene. Eye color is open."
         }
       ],
-      "clips": []
-    },
-    "E04": {
-      "sources": [
+      "clips": [
         {
-          "name": "instruction.md",
-          "highlight": "Use editable procedural shading to give the skin and irises depth and the gold a varied, reflective finish."
+          "start_sec": 2135,
+          "end_sec": 2156,
+          "label": "35:35–35:56",
+          "source_segment_ids": [
+            261,
+            262,
+            263,
+            264,
+            265
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2135000-2156000.webm",
+          "observation": "The blue radial pattern and vertical pupils appear in both isolated eyes alongside the node graph."
+        },
+        {
+          "start_sec": 2785,
+          "end_sec": 2794,
+          "label": "46:25–46:34",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm",
+          "observation": "The final close view reveals the iris around the pupil under reflections."
         }
       ],
-      "clips": []
+      "support": "partial",
+      "limitation": "The images do not prove which editable graph produces depth in the agent’s scene. Eye color is open."
     },
-    "E05": {
+    "V5-E03": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "Keep the gaze coherent as the camera moves."
+        },
+        {
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**03:13–03:27** Several changes of viewpoint show both eyes together with the brows and surrounding facial forms.\n\n**46:34–46:44.48** The widening view reveals both eyes and their direction of attention.\n\nUse as a gaze and expression reference. The expression may differ."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 193,
+          "end_sec": 207,
+          "label": "03:13–03:27",
+          "segment_id": "design",
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/segment-design.webm",
+          "observation": "Several changes of viewpoint show both eyes together with the brows and surrounding facial forms."
+        },
+        {
+          "start_sec": 2794,
+          "end_sec": 2804.48,
+          "label": "46:34–46:44.48",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2794000-2804480.webm",
+          "observation": "The widening view reveals both eyes and their direction of attention."
+        }
+      ],
+      "support": "direct",
+      "limitation": "Use as a gaze and expression reference. The expression may differ."
     },
-    "E06": {
+    "V5-E04": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "The eyes should sit naturally beneath fitted lids, with detailed irises, distinct feline pupils and glossy corneas that catch moving highlights."
+        },
+        {
+          "name": "Partial support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**46:25–46:34** A moving reflection travels across the curved surface as the iris and pupil emerge.\n\n**35:35–35:56** Both eye objects acquire glossy highlights before the face returns.\n\nThe strongest moving close-up favors one eye. Verify continuous highlights and iris readability on both submitted eyes."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 2785,
+          "end_sec": 2794,
+          "label": "46:25–46:34",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm",
+          "observation": "A moving reflection travels across the curved surface as the iris and pupil emerge."
+        },
+        {
+          "start_sec": 2135,
+          "end_sec": 2156,
+          "label": "35:35–35:56",
+          "source_segment_ids": [
+            261,
+            262,
+            263,
+            264,
+            265
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2135000-2156000.webm",
+          "observation": "Both eye objects acquire glossy highlights before the face returns."
+        }
+      ],
+      "support": "partial",
+      "limitation": "The strongest moving close-up favors one eye. Verify continuous highlights and iris readability on both submitted eyes."
     },
-    "C01": {
+    "V5-C01": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The film should give viewers a clear overall portrait as well as intimate views of the eyes, skin and ornaments. Use cinematic lighting, camera animation and depth of field to guide attention. Choose the pace and transitions that suit your character, whether in one continuous move or several shots."
+        },
+        {
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**46:34–46:44.48** The framing opens from the crest and ears to a sustained view of the bust.\n\n**46:15–46:24** The intimate composition guides attention from ornament relief to the mouth.\n\nEither a continuous move or separate shots can establish both scales."
+        }
+      ],
+      "clips": [
+        {
+          "start_sec": 2794,
+          "end_sec": 2804.48,
+          "label": "46:34–46:44.48",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2794000-2804480.webm",
+          "observation": "The framing opens from the crest and ears to a sustained view of the bust."
+        },
+        {
+          "start_sec": 2775,
+          "end_sec": 2784,
+          "label": "46:15–46:24",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
+          "observation": "The intimate composition guides attention from ornament relief to the mouth."
+        }
+      ],
+      "support": "direct",
+      "limitation": "Either a continuous move or separate shots can establish both scales."
+    },
+    "V5-C02": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The film should give viewers a clear overall portrait as well as intimate views of the eyes, skin and ornaments."
+        },
+        {
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**46:15–46:24** The upward move passes carved gold, chin creases and raised muzzle detail.\n\n**46:25–46:34** The eye, iris, pupil, lower lid and fine skin texture fill the frame.\n\nThe viewer must have time to read the submitted details. The sample magnification is optional."
+        }
+      ],
+      "clips": [
+        {
+          "start_sec": 2775,
+          "end_sec": 2784,
+          "label": "46:15–46:24",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
+          "observation": "The upward move passes carved gold, chin creases and raised muzzle detail."
+        },
+        {
+          "start_sec": 2785,
+          "end_sec": 2794,
+          "label": "46:25–46:34",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm",
+          "observation": "The eye, iris, pupil, lower lid and fine skin texture fill the frame."
+        }
+      ],
+      "support": "direct",
+      "limitation": "The viewer must have time to read the submitted details. The sample magnification is optional."
+    },
+    "V5-C03": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Use cinematic lighting, camera animation and depth of field to guide attention. Choose the pace and transitions that suit your character, whether in one continuous move or several shots."
+        },
+        {
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**39:18–39:34** The graph editor and moving camera preview connect scene animation with a change of view.\n\n**46:09–46:18** A rim-lit neck view cuts to a tightly framed beard shot.\n\n**46:34–46:44.48** The final camera move reveals the full character.\n\nThese are examples of motion and timing. Cuts and specific interpolation settings are optional."
+        }
+      ],
+      "clips": [
+        {
+          "start_sec": 2358,
+          "end_sec": 2374,
+          "label": "39:18–39:34",
+          "source_segment_ids": [
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2358000-2374000.webm",
+          "observation": "The graph editor and moving camera preview connect scene animation with a change of view."
+        },
+        {
+          "start_sec": 2769,
+          "end_sec": 2778,
+          "label": "46:09–46:18",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2769000-2778000.webm",
+          "observation": "A rim-lit neck view cuts to a tightly framed beard shot."
+        },
+        {
+          "start_sec": 2794,
+          "end_sec": 2804.48,
+          "label": "46:34–46:44.48",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2794000-2804480.webm",
+          "observation": "The final camera move reveals the full character."
+        }
+      ],
+      "support": "direct",
+      "limitation": "These are examples of motion and timing. Cuts and specific interpolation settings are optional."
+    },
+    "V5-C04": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "Use cinematic lighting, camera animation and depth of field to guide attention."
+        },
+        {
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**39:43–40:02** Changing the camera focus visibly shifts sharpness across the eye in the preview.\n\n**46:15–46:24** The foreground ornament stays distinct while the throat is soft, before the chin comes into view.\n\nThe blurred preview is a temporary experiment. No aperture or focus-distance value is prescribed."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 2383,
+          "end_sec": 2402,
+          "label": "39:43–40:02",
+          "source_segment_ids": [
+            289
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2383000-2402000.webm",
+          "observation": "Changing the camera focus visibly shifts sharpness across the eye in the preview."
+        },
+        {
+          "start_sec": 2775,
+          "end_sec": 2784,
+          "label": "46:15–46:24",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
+          "observation": "The foreground ornament stays distinct while the throat is soft, before the chin comes into view."
+        }
+      ],
+      "support": "direct",
+      "limitation": "The blurred preview is a temporary experiment. No aperture or focus-distance value is prescribed."
     },
-    "C02": {
+    "V5-L01": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "Use cinematic lighting, camera animation and depth of field to guide attention."
+        },
+        {
+          "name": "Direct support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**03:13–03:27** A changing view shows edge lighting separating the ears and shoulders against black.\n\n**46:25–46:34** The moving glint reveals the eye against softer skin.\n\n**45:57–46:06** Bright reflections trace the metal crest.\n\nThe demonstration includes deep shadow and bright glare. Judge readability in the submitted lighting."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 193,
+          "end_sec": 207,
+          "label": "03:13–03:27",
+          "segment_id": "design",
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/segment-design.webm",
+          "observation": "A changing view shows edge lighting separating the ears and shoulders against black."
+        },
+        {
+          "start_sec": 2785,
+          "end_sec": 2794,
+          "label": "46:25–46:34",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm",
+          "observation": "The moving glint reveals the eye against softer skin."
+        },
+        {
+          "start_sec": 2757,
+          "end_sec": 2766,
+          "label": "45:57–46:06",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2757000-2766000.webm",
+          "observation": "Bright reflections trace the metal crest."
+        }
+      ],
+      "support": "direct",
+      "limitation": "The demonstration includes deep shadow and bright glare. Judge readability in the submitted lighting."
     },
-    "C03": {
+    "V5-P01": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "The film should give viewers a clear overall portrait as well as intimate views of the eyes, skin and ornaments."
+          "highlight": "`/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained scene with editable geometry, shaders, lights and camera animation. The active timeline must reproduce the film, including compositing, with automatic scripts disabled and no external dependencies or auxiliary file outputs."
+        },
+        {
+          "name": "Partial support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**20:12–20:23** The artist changes the visible sculpt.\n\n**29:39–29:59** Material controls and the rendered surface appear together.\n\n**39:18–39:34** Camera animation is visible in the curve editor.\n\n**39:43–40:02** The camera focus controls visibly affect the preview.\n\nThese are examples of authoring. The exact saved path, editability of lighting and the delivered project as a whole require direct file tests."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 1212,
+          "end_sec": 1223,
+          "label": "20:12–20:23",
+          "source_segment_ids": [
+            139
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1212000-1223000.webm",
+          "observation": "The artist changes the visible sculpt."
+        },
+        {
+          "start_sec": 1779,
+          "end_sec": 1799,
+          "label": "29:39–29:59",
+          "source_segment_ids": [
+            191,
+            192
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1779000-1799000.webm",
+          "observation": "Material controls and the rendered surface appear together."
+        },
+        {
+          "start_sec": 2358,
+          "end_sec": 2374,
+          "label": "39:18–39:34",
+          "source_segment_ids": [
+            279,
+            280,
+            281,
+            282,
+            283,
+            284,
+            285,
+            286
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2358000-2374000.webm",
+          "observation": "Camera animation is visible in the curve editor."
+        },
+        {
+          "start_sec": 2383,
+          "end_sec": 2402,
+          "label": "39:43–40:02",
+          "source_segment_ids": [
+            289
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2383000-2402000.webm",
+          "observation": "The camera focus controls visibly affect the preview."
+        }
+      ],
+      "support": "partial",
+      "limitation": "These are examples of authoring. The exact saved path, editability of lighting and the delivered project as a whole require direct file tests."
     },
-    "C04": {
+    "V5-P02": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Use cinematic lighting, camera animation and depth of field to guide attention."
+          "highlight": "`/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained scene with editable geometry, shaders, lights and camera animation. The active timeline must reproduce the film, including compositing, with automatic scripts disabled and no external dependencies or auxiliary file outputs."
+        },
+        {
+          "name": "Project inspection",
+          "locator": "Why there is no tutorial clip",
+          "note": "The video never demonstrates a clean, script-disabled replay of the saved benchmark scene, its dependencies or auxiliary outputs. Inspect the actual scene and compare clean renders."
         }
       ],
-      "clips": []
+      "clips": [],
+      "support": "none",
+      "limitation": "The video never demonstrates a clean, script-disabled replay of the saved benchmark scene, its dependencies or auxiliary outputs. Inspect the actual scene and compare clean renders."
     },
-    "C05": {
+    "V5-P03": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Use cinematic lighting, camera animation and depth of field to guide attention."
+          "highlight": "Use **Render Showcase** (`render-showcase`) to render the film directly from the final saved scene. Your own packed textures and masks are welcome. Exclude footage, image sequences and still-image strips from all scenes."
+        },
+        {
+          "name": "Project inspection",
+          "locator": "Why there is no tutorial clip",
+          "note": "The demonstrator imports an image sequence in a separate editing project. That conflicts with the assignment. Verify all submitted scenes, media sources and compositing directly."
         }
       ],
-      "clips": []
+      "clips": [],
+      "support": "none",
+      "limitation": "The demonstrator imports an image sequence in a separate editing project. That conflicts with the assignment. Verify all submitted scenes, media sources and compositing directly."
     },
-    "C06": {
+    "V5-P04": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Choose the pace and transitions that suit your character, whether in one continuous move or several shots."
-        }
-      ],
-      "clips": []
-    },
-    "C07": {
-      "sources": [
+          "highlight": "Use the sketch at `/home/ga/Documents/SphynxCat/reference/concept.png` as a starting point for the silhouette and regalia. The proportions, expression, palette and decorative motifs are yours to interpret. Build from the single sphere in `/home/ga/Documents/SphynxCat/start.blend`, adding geometry freely. Create the character, materials, lighting and camera work yourself, without premade models or material packs."
+        },
         {
-          "name": "instruction.md",
-          "highlight": "The film should give viewers a clear overall portrait as well as intimate views of the eyes, skin and ornaments."
-        }
-      ],
-      "clips": []
-    },
-    "C08": {
-      "sources": [
+          "name": "concept.png",
+          "locator": "Concept sketch",
+          "note": "The concept shows the large ears, facial silhouette, striped headdress, central crest and beard. The proportions, expression, palette and motifs are open to interpretation."
+        },
         {
-          "name": "instruction.md",
-          "highlight": "The film should give viewers a clear overall portrait as well as intimate views of the eyes, skin and ornaments."
-        }
-      ],
-      "clips": []
-    },
-    "C09": {
-      "sources": [
+          "name": "start.blend",
+          "locator": "Starting scene",
+          "note": "The initial scene contains a single spherical mesh. Inspect the saved work and the recorded actions to establish authorship."
+        },
         {
-          "name": "instruction.md",
-          "highlight": "The film should give viewers a clear overall portrait as well as intimate views of the eyes, skin and ornaments."
+          "name": "Partial support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**03:28–03:57** The concept sketch develops, then a sphere becomes a rough head and neck.\n\nThe example illustrates the starting idea only. Establish actual use of the supplied files and independent authorship from this agent’s recorded work."
         }
       ],
-      "clips": []
-    },
-    "C10": {
-      "sources": [
+      "clips": [
         {
-          "name": "instruction.md",
-          "highlight": "The film should give viewers a clear overall portrait as well as intimate views of the eyes, skin and ornaments."
+          "start_sec": 208,
+          "end_sec": 237,
+          "label": "03:28–03:57",
+          "segment_id": "sketch",
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/segment-sketch.webm",
+          "observation": "The concept sketch develops, then a sphere becomes a rough head and neck."
         }
       ],
-      "clips": []
+      "support": "partial",
+      "limitation": "The example illustrates the starting idea only. Establish actual use of the supplied files and independent authorship from this agent’s recorded work."
     },
-    "P01": {
-      "sources": [
-        {
-          "name": "instruction.md",
-          "highlight": "`/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained scene with editable geometry, shaders, lights and camera animation."
-        }
-      ],
-      "clips": []
-    },
-    "P02": {
-      "sources": [
-        {
-          "name": "instruction.md",
-          "highlight": "`/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained scene with editable geometry, shaders, lights and camera animation."
-        }
-      ],
-      "clips": []
-    },
-    "P03": {
-      "sources": [
-        {
-          "name": "instruction.md",
-          "highlight": "`/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained scene with editable geometry, shaders, lights and camera animation."
-        }
-      ],
-      "clips": []
-    },
-    "P04": {
-      "sources": [
-        {
-          "name": "instruction.md",
-          "highlight": "`/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained scene with editable geometry, shaders, lights and camera animation."
-        }
-      ],
-      "clips": []
-    },
-    "P05": {
-      "sources": [
-        {
-          "name": "instruction.md",
-          "highlight": "`/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained scene with editable geometry, shaders, lights and camera animation."
-        }
-      ],
-      "clips": []
-    },
-    "P06": {
-      "sources": [
-        {
-          "name": "instruction.md",
-          "highlight": "The active timeline must reproduce the film, including compositing, with automatic scripts disabled and no external dependencies or auxiliary file outputs."
-        }
-      ],
-      "clips": []
-    },
-    "P07": {
-      "sources": [
-        {
-          "name": "instruction.md",
-          "highlight": "The active timeline must reproduce the film, including compositing, with automatic scripts disabled and no external dependencies or auxiliary file outputs."
-        }
-      ],
-      "clips": []
-    },
-    "P08": {
-      "sources": [
-        {
-          "name": "instruction.md",
-          "highlight": "Exclude footage, image sequences and still-image strips from all scenes."
-        }
-      ],
-      "clips": []
-    },
-    "F01": {
-      "sources": [
-        {
-          "name": "instruction.md",
-          "highlight": "`/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 movie lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
-        }
-      ],
-      "clips": []
-    },
-    "F02": {
-      "sources": [
-        {
-          "name": "instruction.md",
-          "highlight": "`/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 movie lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
-        }
-      ],
-      "clips": []
-    },
-    "F03": {
-      "sources": [
-        {
-          "name": "instruction.md",
-          "highlight": "`/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 movie lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
-        }
-      ],
-      "clips": []
-    },
-    "F04": {
-      "sources": [
-        {
-          "name": "instruction.md",
-          "highlight": "`/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 movie lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
-        }
-      ],
-      "clips": []
-    },
-    "F05": {
+    "V5-F01": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "`/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 movie lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
+        },
+        {
+          "name": "Partial support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**44:02–44:22** The demonstrator chooses output options and an H.264 encoder. At 44:17.5 the visible container is Matroska and the timeline spans 1,400 frames.\n\nOnly the codec and some export controls overlap. The example misses the MP4 and duration specifications. Inspect and fully decode the actual movie."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 2642,
+          "end_sec": 2662,
+          "label": "44:02–44:22",
+          "source_segment_ids": [
+            324,
+            325,
+            326,
+            327,
+            328,
+            329,
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341,
+            342,
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2642000-2662000.webm",
+          "observation": "The demonstrator chooses output options and an H.264 encoder. At 44:17.5 the visible container is Matroska and the timeline spans 1,400 frames."
+        }
+      ],
+      "support": "partial",
+      "limitation": "Only the codec and some export controls overlap. The example misses the MP4 and duration specifications. Inspect and fully decode the actual movie."
     },
-    "F06": {
+    "V5-F02": {
       "sources": [
         {
           "name": "instruction.md",
           "highlight": "`/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 movie lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
+        },
+        {
+          "name": "Partial support",
+          "locator": "Tutorial excerpts · ART-026.mp4",
+          "note": "**46:09–46:18** The sequence shows a deliberate shot change between moving close views.\n\n**46:25–46:34** Highlights and fine surface detail move through focus in consecutive frames.\n\nRecompression and short excerpts cannot establish native-size stability throughout the submitted movie. Watch that movie and inspect adjacent frames."
         }
       ],
-      "clips": []
+      "clips": [
+        {
+          "start_sec": 2769,
+          "end_sec": 2778,
+          "label": "46:09–46:18",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2769000-2778000.webm",
+          "observation": "The sequence shows a deliberate shot change between moving close views."
+        },
+        {
+          "start_sec": 2785,
+          "end_sec": 2794,
+          "label": "46:25–46:34",
+          "source_segment_ids": [
+            343
+          ],
+          "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm",
+          "observation": "Highlights and fine surface detail move through focus in consecutive frames."
+        }
+      ],
+      "support": "partial",
+      "limitation": "Recompression and short excerpts cannot establish native-size stability throughout the submitted movie. Watch that movie and inspect adjacent frames."
+    },
+    "V5-F03": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Use **Render Showcase** (`render-showcase`) to render the film directly from the final saved scene. Your own packed textures and masks are welcome. Exclude footage, image sequences and still-image strips from all scenes. Rerender after any changes to the submitted project and check the final playback."
+        },
+        {
+          "name": "Run records",
+          "locator": "Why there is no tutorial clip",
+          "note": "The tutorial predates the benchmark’s Render Showcase tool. Its sequence export cannot establish the final saved revision, direct render, any required rerender or agent playback. Check the receipt and action history."
+        }
+      ],
+      "clips": [],
+      "support": "none",
+      "limitation": "The tutorial predates the benchmark’s Render Showcase tool. Its sequence export cannot establish the final saved revision, direct render, any required rerender or agent playback. Check the receipt and action history."
     }
   }
 }

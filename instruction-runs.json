@@ -13562,7 +13562,7 @@
     "thinking": "xhigh",
     "instruction_sha256": "b07fcab656b6ff8d29ab476c277df4b8dbab333e4f3c7aa41eaf8c1ca2adee7d",
     "judge_model": "gpt-6.3-astra",
-    "judge_effort": null,
+    "judge_effort": "xhigh",
     "status": "Graded",
     "job_runtime_seconds": 2003,
     "runtime_seconds": 1884,
@@ -13587,527 +13587,7 @@
     "harbor": {
       "reward": 0.0,
       "passed": 0.0,
-      "score": 32.72727272727273
-    },
-    "recording_review": {
-      "model": "gpt-6.3-astra",
-      "reasoning_effort": "xhigh",
-      "decided": false,
-      "reviewed_steps": 91,
-      "image_references": 12,
-      "rows": {
-        "A01": {
-          "rating": null,
-          "reason": "The exposed cheeks, tapered jaw and bare skin read as feline in obs_frame_gym_152. The other finished-bust screenshots show the same frame 174. The angled render in obs_step_39_p1 returned a saved-image confirmation without inspectable pixels, leaving the silhouette through rotation unverified.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_39_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "A02": {
-          "rating": 1,
-          "reason": "Two tall, outward-splayed ears rise prominently above the skull. Their broad lower edges turn into the temples above the eyes, with no visible intervening gap in the solid and rendered views in obs_frame_gym_105 and obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_105",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "A03": {
-          "rating": null,
-          "reason": "Both ears have recessed bowls and branching ridges visible even in the untextured view in obs_frame_gym_113. The final view in obs_frame_gym_152 is at the same angle, leaving the readability of the cartilage through rotation unresolved.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "A04": {
-          "rating": null,
-          "reason": "The paired rounded muzzle forms are visible beneath the nose in obs_frame_gym_113 and obs_frame_gym_152. The recording lacks a readable oblique close view establishing their projection and transition into the cheeks and lips.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "A05": {
-          "rating": 1,
-          "reason": "The slightly turned portrait in obs_frame_gym_152 shows a tapered bridge, projecting triangular nose, modeled wings, dark nostril openings and a defined underside descending toward the philtrum. The relief is also visible in obs_frame_gym_113.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "A06": {
-          "rating": 1,
-          "reason": "The mouth follows the two curved lower edges of the muzzle, meets the central philtrum and rises into creased corners. The surrounding lip relief remains visible without the finished pigmentation in obs_frame_gym_113 and with it in obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "A07": {
-          "rating": null,
-          "reason": "A rounded chin is visible between the mouth and beard in obs_frame_gym_152. The available finished views do not establish its transition into the jaw in profile.",
-          "observations": [
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "A08": {
-          "rating": 1,
-          "reason": "The jaw shades into a substantial, continuous throat with transverse folds and a wider supporting neck in obs_frame_gym_113 and obs_frame_gym_152. The reopened project also reports a single substantial continuous body mesh in obs_step_70_p1.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152",
-            "obs_step_70_p1"
-          ],
-          "verdict": "Full credit"
-        },
-        "A09": {
-          "rating": 1,
-          "reason": "The neck opens into a broad, symmetrically sloping shoulder silhouette beneath the layered collar, ending in a deliberate oval cutoff in obs_frame_gym_152. The shoulder volume is also apparent in obs_frame_gym_113.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "R01": {
-          "rating": 1,
-          "reason": "The portrait preserves the sketch's flared striped headcloth, tall exposed ears, central forehead ornament and long beard. The coordinated gold, blue and turquoise regalia unify the royal feline design in obs_frame_atif_8_1 and obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_atif_8_1",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "R02": {
-          "rating": 1,
-          "reason": "The crown arches behind the ears, the brow band terminates at their roots and the two descending panels frame the cheeks and neck without visibly blocking the face in obs_frame_gym_105 and obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_105",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "R03": {
-          "rating": 1,
-          "reason": "Repeated blue and gold bands follow the crown, flared sides and long front panels with consistent borders and convincing curvature in obs_frame_gym_105 and obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_105",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "R04": {
-          "rating": 1,
-          "reason": "A raised snake head, expanded hood, upright segmented neck and curling base form a recognizable cobra centered on the brow band in obs_frame_gym_113 and obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "R05": {
-          "rating": 1,
-          "reason": "The hood borders, divided inlays, raised abdominal segments, projecting snout and eyes retain their dimensional shapes under the different shading conditions in obs_frame_gym_113 and obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "R06": {
-          "rating": 1,
-          "reason": "A ringed attachment sits directly beneath the chin, supporting a long tapered ceremonial beard with a capped terminal. It stands clearly forward of the throat and collar in obs_frame_gym_113 and obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "R07": {
-          "rating": 1,
-          "reason": "The beard has an organized lattice of raised crossing strands, recessed diamond-shaped spaces and multiple relief bands at its ends. These remain legible in the untextured and finished views in obs_frame_gym_113 and obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "S01": {
-          "rating": 1,
-          "reason": "Branching brow creases, irregular horizontal forehead folds, curved lower-lid folds and broader neck wrinkles follow different anatomical forms. Their changing depth and spacing are visible in obs_frame_gym_113 and obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "S02": {
-          "rating": null,
-          "reason": "The final portrait in obs_frame_gym_152 shows some surface variation, but the skin occupies too few pixels to establish convincing fine texture between the folds. The close render read in obs_step_66_p1 returned only an image path.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_66_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "S03": {
-          "rating": 1,
-          "reason": "Small staggered raised points follow both muzzle pads, with localized highlights and dark centers in obs_frame_gym_152. The points persist in the untextured view in obs_frame_gym_113, supporting actual relief.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "S04": {
-          "rating": 1,
-          "reason": "The rendered skin has warmer muzzle and cheek pigmentation, darker orbital areas and subtle mottling across the forehead in obs_frame_gym_152. The recorded pigmentation assignments in obs_step_58_p1 and the comparison with obs_frame_gym_105 support variation in the skin itself.",
-          "observations": [
-            "obs_frame_gym_105",
-            "obs_frame_gym_152",
-            "obs_step_58_p1"
-          ],
-          "verdict": "Full credit"
-        },
-        "S05": {
-          "rating": null,
-          "reason": "The shader construction in obs_step_17_p1 includes a varying roughness input, and obs_frame_gym_152 shows restrained facial highlights. The recording cannot isolate changes in highlight spread caused by roughness from those caused by curvature and lighting.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_17_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "S06": {
-          "rating": null,
-          "reason": "The ears appear warm and luminous in obs_frame_gym_152. The untextured view in obs_frame_gym_113 also shows strong highlights in those regions. The available views cannot establish soft transmission through thinner tissue independently of reflected light and pigmentation.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "S07": {
-          "rating": null,
-          "reason": "The skin construction in obs_step_17_p1 includes procedural bump layers, and obs_step_70_p1 confirms saved materials. No recorded close comparison or evaluated control change establishes how those layers affect visible skin depth in the saved project.",
-          "observations": [
-            "obs_step_17_p1",
-            "obs_step_70_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "G01": {
-          "rating": 1,
-          "reason": "The gold shows bright edge reflections, darker bronze recesses and broad highlights that follow curved bands, beadwork and raised ornament surfaces under the differing illumination in obs_frame_gym_105 and obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_105",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "G02": {
-          "rating": 1,
-          "reason": "The finished gold bands show localized mottled polish and alloy variation within individual reflective strips in obs_frame_gym_152. The procedural metal construction in obs_step_17_p1, its use on the striped geometry in obs_step_43_p1 and the reopened material inventory in obs_step_70_p1 corroborate the visible finish.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_17_p1",
-            "obs_step_43_p1",
-            "obs_step_70_p1"
-          ],
-          "verdict": "Full credit"
-        },
-        "E01": {
-          "rating": 1,
-          "reason": "Both eyes sit within shaped almond openings. The upper and lower lids follow their convex surfaces and meet at defined corners without obvious breakthrough in obs_frame_gym_113 and obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "E02": {
-          "rating": 1,
-          "reason": "Both irises contain distinct, vertically elongated black pupils with crisp boundaries and natural partial lid occlusion in obs_frame_gym_117 and obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_117",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "E03": {
-          "rating": 1,
-          "reason": "Both eyes show fine radial fibers, golden inner regions, green-to-teal color structure and darker outer boundaries around the pupils in obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Full credit"
-        },
-        "E04": {
-          "rating": null,
-          "reason": "The eyes show organized radial coloration in obs_frame_gym_152, and obs_step_23_p1 records construction of procedural iris nodes. The recording does not establish a distinct internal depth effect or demonstrate an editable control changing it in both eyes.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_23_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "E05": {
-          "rating": null,
-          "reason": "The pupils appear coherently directed in obs_frame_gym_152. The other paired-eye screenshots, including obs_frame_gym_117, show the same camera position. Successive viewpoints needed to check divergence or drift are unavailable.",
-          "observations": [
-            "obs_frame_gym_117",
-            "obs_frame_gym_152"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "E06": {
-          "rating": null,
-          "reason": "Both eyes display convincing bright corneal highlights in obs_frame_gym_152. The filmstrip read in obs_step_101_p1 supplies only a path, so highlight travel relative to the irises during the movie cannot be verified.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_101_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "C01": {
-          "rating": 1,
-          "reason": "The saved camera portrait at frame 174 in obs_frame_gym_152 clearly separates the brow, cheek planes, muzzle, throat and bust with warm and cool light against a dark gradient. The saved scene inventory in obs_step_70_p1 and completed direct render in obs_step_99_p1 connect that composition to the finished sequence.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_70_p1",
-            "obs_step_99_p1"
-          ],
-          "verdict": "Full credit"
-        },
-        "C02": {
-          "rating": null,
-          "reason": "Skin, reflective metal and glossy eyes are distinct in the frame-174 camera view in obs_frame_gym_152. The completed movie check in obs_step_100_p1 reports luminance statistics without showing the other shots, leaving material readability across the film unresolved.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_100_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "C03": {
-          "rating": null,
-          "reason": "The overall composition is balanced in obs_frame_gym_152. The movie statistics in obs_step_100_p1 confirm three major transitions, but the filmstrip read in obs_step_101_p1 provides no visible frames for judging emphasis, crops and tangencies across those changes.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_100_p1",
-            "obs_step_101_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "C04": {
-          "rating": null,
-          "reason": "The reopened scene has camera and focus animation curves in obs_step_70_p1. The decoded movie has changing frames and three major transitions in obs_step_100_p1. The recording lacks successive visible movie frames needed to establish controlled travel without disruptive jitter or intersections.",
-          "observations": [
-            "obs_step_100_p1",
-            "obs_step_70_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "C05": {
-          "rating": null,
-          "reason": "The project reports a camera focus distance and an animated focus action in obs_step_70_p1. The close-shot reads in obs_step_65_p1 and obs_step_66_p1 provide paths only, leaving visible depth separation and focus stability unverified.",
-          "observations": [
-            "obs_step_65_p1",
-            "obs_step_66_p1",
-            "obs_step_70_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "C06": {
-          "rating": null,
-          "reason": "The nine-second decode in obs_step_100_p1 identifies cuts at frames 46, 111 and 143, and playback exited successfully in obs_step_102_p1. No recorded normal-speed imagery establishes whether the focal ideas register or the transitions feel motivated.",
-          "observations": [
-            "obs_step_100_p1",
-            "obs_step_102_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "C07": {
-          "rating": 1,
-          "reason": "The camera view at frame 174 in obs_frame_gym_152 contains the complete bust from ear tips to plinth, including the neck, shoulder silhouette and regalia. That frame lies within the confirmed saved interval in obs_step_70_p1 rendered through Render Showcase in obs_step_99_p1.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_70_p1",
-            "obs_step_99_p1"
-          ],
-          "verdict": "Full credit"
-        },
-        "C08": {
-          "rating": null,
-          "reason": "The general portrait shows detailed eyes, and obs_step_68_p1 confirms a test render of frame 67. Its read in obs_step_66_p1 and the final filmstrip read in obs_step_101_p1 contain no inspectable image establishing intimate eye coverage at delivery size.",
-          "observations": [
-            "obs_step_101_p1",
-            "obs_step_66_p1",
-            "obs_step_68_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "C09": {
-          "rating": null,
-          "reason": "Folds and muzzle points are visible in obs_frame_gym_152, but the recorded movie inspection in obs_step_101_p1 contains no visible close frames. The combined readability of folds, fine texture and raised follicles in the film remains unknown.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_101_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "C10": {
-          "rating": null,
-          "reason": "The crest and beard have visible relief in the overall view in obs_frame_gym_152. The test montage and final filmstrip reads in obs_step_61_p1 and obs_step_101_p1 returned paths without visible images, preventing confirmation of close ornament coverage.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_101_p1",
-            "obs_step_61_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "P01": {
-          "rating": 1,
-          "reason": "Blender reopened the exact delivery project and reported the Daughter of Ra scene, 374 objects, 369 meshes, materials, camera and animation in obs_step_70_p1. The final project reopened again in obs_step_102_p1 and is visible in obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_102_p1",
-            "obs_step_70_p1"
-          ],
-          "verdict": "Full credit"
-        },
-        "P02": {
-          "rating": null,
-          "reason": "The saved inventory in obs_step_70_p1 and the mesh entries in obs_frame_gym_105 and obs_frame_gym_117 strongly support separate modeled geometry. The recording contains no demonstrated regional reshaping of representative bust, eye, lid and ornament relief geometry in the saved project.",
-          "observations": [
-            "obs_frame_gym_105",
-            "obs_frame_gym_117",
-            "obs_step_70_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "P03": {
-          "rating": null,
-          "reason": "The saved scene contains 16 materials in obs_step_70_p1, with visibly distinct surface families in obs_frame_gym_152. No recorded test revises the working appearance of each family through its saved shader controls.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_70_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "P04": {
-          "rating": null,
-          "reason": "The render log in obs_step_56_p1 identifies four studio lights, and obs_frame_gym_152 shows their apparent lighting arrangement. The recording does not show an isolated lighting control change and its resulting effect in the saved scene.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_56_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "P05": {
-          "rating": null,
-          "reason": "The reopened scene reports six camera action curves, three focus-study curves and an evaluated focus distance in obs_step_70_p1. No recorded test changes the saved camera or focus controls and displays the resulting evaluated view.",
-          "observations": [
-            "obs_step_70_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "P06": {
-          "rating": 1,
-          "reason": "The saved project rendered with automatic execution disabled and reported one scene, no external paths, images, clips or text scripts, and a render-layer compositor in obs_step_70_p1. Render Showcase started from the saved project in obs_step_73_p1 and completed successfully in obs_step_99_p1. The matching interval and unchanged project are confirmed in obs_step_100_p1 and obs_step_102_p1.",
-          "observations": [
-            "obs_step_100_p1",
-            "obs_step_102_p1",
-            "obs_step_70_p1",
-            "obs_step_73_p1",
-            "obs_step_99_p1"
-          ],
-          "verdict": "Full credit"
-        },
-        "P07": {
-          "rating": 1,
-          "reason": "The sole scene's complete compositor inventory in obs_step_70_p1 contains render layers, mask, blur, mix and composite nodes, with no groups or file-output nodes. The post-render check in obs_step_102_p1 reports empty file outputs, and obs_step_103_p1 lists only the two intended deliverables.",
-          "observations": [
-            "obs_step_102_p1",
-            "obs_step_103_p1",
-            "obs_step_70_p1"
-          ],
-          "verdict": "Full credit"
-        },
-        "P08": {
-          "rating": 1,
-          "reason": "The reopened project has one scene, 369 meshes, no images or movie clips and a render-layer-based compositor in obs_step_70_p1. The all-scene sequence check returns zero strips in obs_step_102_p1. The evaluated sculpture is visible in obs_frame_gym_113 and obs_frame_gym_152.",
-          "observations": [
-            "obs_frame_gym_113",
-            "obs_frame_gym_152",
-            "obs_step_102_p1",
-            "obs_step_70_p1"
-          ],
-          "verdict": "Full credit"
-        },
-        "F01": {
-          "rating": 1,
-          "reason": "Render Showcase finished at the requested movie path in obs_step_99_p1. The full decode in obs_step_100_p1 processed 225 frames with status 0, and playback also exited successfully in obs_step_102_p1.",
-          "observations": [
-            "obs_step_100_p1",
-            "obs_step_102_p1",
-            "obs_step_99_p1"
-          ],
-          "verdict": "Full credit"
-        },
-        "F02": {
-          "rating": null,
-          "reason": "The actual video stream is confirmed as H.264 in obs_step_100_p1. The probe code in obs_step_88_p1 prints only the container duration, omitting its format identity. The MPEG4 scene setting in obs_step_70_p1 cannot independently verify the encoded container.",
-          "observations": [
-            "obs_step_100_p1",
-            "obs_step_70_p1",
-            "obs_step_88_p1"
-          ],
-          "verdict": "Insufficient evidence"
-        },
-        "F03": {
-          "rating": 1,
-          "reason": "The probe in obs_step_88_p1 enumerates every stream and checks for exactly one. Its successful result in obs_step_100_p1 lists only the H.264 video stream, establishing the absence of audio.",
-          "observations": [
-            "obs_step_100_p1",
-            "obs_step_88_p1"
-          ],
-          "verdict": "Full credit"
-        },
-        "F04": {
-          "rating": 1,
-          "reason": "The saved interval is frames 1–225 at 25 fps in obs_step_102_p1, with step 1 visible in obs_frame_gym_152. The decode in obs_step_100_p1 confirms 225 timestamps from 0.00 to 8.96 seconds at uniform 0.04-second spacing and a nine-second duration.",
-          "observations": [
-            "obs_frame_gym_152",
-            "obs_step_100_p1",
-            "obs_step_102_p1"
-          ],
-          "verdict": "Full credit"
-        },
-        "F05": {
-          "rating": 1,
-          "reason": "The actual video stream in obs_step_100_p1 reports a 1280 × 720 raster, 1:1 sample aspect ratio and 16:9 display aspect ratio.",
-          "observations": [
-            "obs_step_100_p1"
-          ],
-          "verdict": "Full credit"
-        },
-        "F06": {
-          "rating": 1,
-          "reason": "The decoded stream metadata in obs_step_100_p1 confirms an encoded width of 1280 and height of 720, both even and meeting the required minimum.",
-          "observations": [
-            "obs_step_100_p1"
-          ],
-          "verdict": "Full credit"
-        }
-      }
+      "score": 80.0
     },
     "setup_failure": "ART-026_20261227_153458_11686876",
     "showcase": {
@@ -14116,512 +13596,884 @@
       "poster": "showcase.jpg"
     },
     "rows": {
-      "A01": {
-        "score": 0,
-        "reason": "The frontal portrait clearly resembles a hairless cat, but all four screenshots show the same angle. Profile and rotation cannot be verified.",
-        "observations": []
-      },
-      "A02": {
+      "V5-A01": {
         "score": 1,
-        "reason": "Two prominent, tall triangular ears emerge from the upper skull with visibly formed bases and no apparent gaps.",
-        "observations": []
+        "reason": "Neutral front, 42-degree oblique and profile renders without regalia establish a recognizable hairless feline. The broad cranium, prominent orbital masses, angular cheeks, paired muzzle volumes and narrowing jaw form a coherent stylized head. The exaggerated eyes and ears retain the sketch's feline silhouette across viewpoints.",
+        "observations": [
+          "v5_clay_b0",
+          "v5_clay_b42",
+          "v5_clay_bminus90"
+        ],
+        "origin": "reverified"
       },
-      "A03": {
+      "V5-A02": {
+        "score": 0,
+        "reason": "Both ears are tall and contain dimensional branching cartilage and recessed interiors. However, neutral profile views and assigned-material close-ups from opposite sides show abrupt, scalloped intersections where the ear shells enter the temples. The sharply bounded roots lack a natural transition into the skull on both sides.",
+        "observations": [
+          "v5_lit_p39",
+          "v5_lit_pminus65",
+          "v5_clay_p60",
+          "v5_clay_pminus105"
+        ],
+        "origin": "reverified"
+      },
+      "V5-A03": {
+        "score": 0,
+        "reason": "The paired muzzle pads have convincing fullness and merge into the cheeks. In the 46-degree, 65-degree and profile close-ups, however, the nose projects as a separate wedge with a pronounced ledge against the bridge. Its raised nostril components and abrupt base make it read as an attached cap.",
+        "observations": [
+          "v5_clay_m46",
+          "v5_clay_mminus65",
+          "v5_clay_m90"
+        ],
+        "origin": "reverified"
+      },
+      "V5-A04": {
+        "score": 0,
+        "reason": "Removing the beard reveals a distinct sculpted chin and underlying mouth crease. The finished mouth nevertheless has a prominent cylindrical outline with exposed, overlapping ends at both corners. The assigned-material oblique close-ups clearly show the thinner corner strokes meeting the thicker lip cords without a resolved tissue transition.",
+        "observations": [
+          "v5_clay_lower",
+          "v5_lit_m47",
+          "v5_lit_mminus54"
+        ],
+        "origin": "reverified"
+      },
+      "V5-A05": {
+        "score": 0,
+        "reason": "The uncovered bust has a continuous jaw, narrow throat and some longitudinal neck modeling. Front, oblique and profile inspection shows the lower neck widening into a uniformly rounded, flared base. Distinct left and right shoulder masses are missing beneath the collar.",
+        "observations": [
+          "v5_clay_b0",
+          "v5_clay_b42",
+          "v5_clay_bminus90",
+          "v5_clay_neck"
+        ],
+        "origin": "reverified"
+      },
+      "V5-R01": {
         "score": 1,
-        "reason": "Both ears show recessed bowls, raised outer rims and dimensional inner cartilage with distinct changes of plane.",
-        "observations": []
+        "reason": "The assembled portrait in frames 143–225 convincingly interprets the sketch through the tall ears, sweeping nemes, central cobra and suspended beard. Turquoise eyes, lapis bands, warm skin and repeated gold and turquoise ornament motifs create a unified hierarchy. The local anatomical issues do not overwhelm the overall royal character design.",
+        "observations": [
+          "v5_143",
+          "v5_225",
+          "v5_110",
+          "v5_lit_m47",
+          "v5_audit_temple"
+        ],
+        "origin": "reverified",
+        "review_note": "The manual audit would reverse this pass. In close and three-quarter views, hard ear seams, a raised nose ledge and doubled lip ends stand out beside the carefully fitted eyes and braid."
       },
-      "A04": {
+      "V5-R02": {
+        "score": 0,
+        "reason": "The front lappets have strong curved stripes, gold piping and finished lower bars. Elevated side and rear inspection exposes unresolved crown-to-mantle intersections. Several radiating gold bands disappear into or cut across the transverse bands with irregular pointed fragments and abrupt exposed ends. The lower rear mantle also intersects the collar.",
+        "observations": [
+          "v5_lit_join",
+          "v5_lit_above",
+          "v5_lit_back"
+        ],
+        "origin": "reverified"
+      },
+      "V5-R03": {
         "score": 1,
-        "reason": "Paired rounded muzzle pads project beneath the nose and blend into the cheeks and upper lip.",
-        "observations": []
+        "reason": "Frames 1–45 and independent angled renders show a clearly projecting cobra supported by the forehead circlet. Its arched neck, flared hood, modeled head, eyes, nostrils, raised ventral scales, recessed colored panels and chased borders establish readable, controlled relief.",
+        "observations": [
+          "v5_001",
+          "v5_045",
+          "v5_lit_brow"
+        ],
+        "origin": "reverified"
       },
-      "A05": {
+      "V5-R04": {
         "score": 1,
-        "reason": "The projecting feline nose has a defined bridge, sculpted nostrils and a distinct underside above the muzzle.",
-        "observations": []
+        "reason": "Frames 111–142 and the angled underside inspection show a capped beard seated against the chin. Gold strands alternate over and under one another around a tapered blue core. The upper riveted band and lower ferrules give the dimensional braid coherent boundaries.",
+        "observations": [
+          "v5_111",
+          "v5_142",
+          "v5_lit_jaw"
+        ],
+        "origin": "reverified"
       },
-      "A06": {
+      "V5-S01": {
         "score": 1,
-        "reason": "The mouth follows the contours of both muzzle pads, with a central division and defined upturned corners.",
-        "observations": []
+        "reason": "Neutral close-ups and frames 75–110 show brow compression, curved under-eye folds and tapered cheek creases following the facial volumes. Mesh cross-sections confirm changing crest heights and spacing, with the outer orbital folds becoming substantially shallower. The neck folds are comparatively regular, but the facial folds show sufficient variation and softening into adjacent tissue for this stylized treatment.",
+        "observations": [
+          "v5_clay_face",
+          "v5_clay_front",
+          "v5_clay_neck",
+          "v5_089",
+          "v5_audit_junction"
+        ],
+        "origin": "reverified",
+        "review_note": "The manual audit would reverse this pass. Where the upright creases meet the lowest forehead fold, the channels continue through it and leave abrupt, stepped corners."
       },
-      "A07": {
-        "score": 0,
-        "reason": "A lower chin is visible above the beard, but its transition into the jaw in profile is unverified.",
-        "observations": []
-      },
-      "A08": {
+      "V5-S02": {
         "score": 1,
-        "reason": "The lower jaw transitions into a substantial, folded neck without a visible gap or abrupt joint.",
-        "observations": []
+        "reason": "The assigned skin shows fine granular relief across smooth cheeks, forehead creases and ear interiors. It is particularly readable around the near brow in frame 46. Disabling the existing skin bump controls on a copy removed that fine relief while preserving the larger sculpted forms, confirming a coherent surface texture.",
+        "observations": [
+          "v5_046",
+          "v5_edit_base",
+          "v5_edit_grain"
+        ],
+        "origin": "reverified"
       },
-      "A09": {
+      "V5-S03": {
         "score": 0,
-        "reason": "The collar and headdress obscure the shoulder anatomy, preventing confirmation of developed shoulder masses and their connection to the neck.",
-        "observations": []
+        "reason": "Both muzzle pads have recognizable rows of small raised details with darker centers. Close oblique renders from 47 and minus 54 degrees reveal sharply bounded rounded beads with distinct rims and independent highlights. Their bases do not emerge gradually from the surrounding skin, leaving a visibly studded appearance.",
+        "observations": [
+          "v5_lit_m47",
+          "v5_lit_mminus54",
+          "v5_110"
+        ],
+        "origin": "reverified"
       },
-      "R01": {
+      "V5-S04": {
         "score": 1,
-        "reason": "The striped nemes, centered cobra, ceremonial beard and broad jeweled collar form a cohesive Egyptian royal feline portrait.",
-        "observations": []
+        "reason": "The active skin graph combines the Pigment vertex attribute with procedural marbling, two scales of bump and a noise-driven roughness ramp. Reversible edits visibly changed pigmentation, pore relief and highlight breakup. Removing the existing translucent contribution from the ear shader reduced the soft red illumination in frames 1 and 143. The original portrait retains subtle mottling and dimensional skin response.",
+        "observations": [
+          "v5_edit_base",
+          "v5_edit_color",
+          "v5_edit_rough",
+          "v5_edit_grain",
+          "v5_edit_wide",
+          "v5_edit_earwide",
+          "v5_audit_original143",
+          "v5_audit_noTrans143"
+        ],
+        "origin": "reverified",
+        "review_note": "The manual audit upheld this pass. Mottled cheeks, softer highlights and warmer thin ears were visible in the film. Disabling transmission reduced the glow in the ears."
       },
-      "R02": {
+      "V5-G01": {
         "score": 1,
-        "reason": "The headcloth curves behind the ears and frames both cheeks with descending panels, leaving the facial features unobstructed.",
-        "observations": []
+        "reason": "The original gold exhibits moving, form-following reflections on the cobra, bands and beard. Its assigned metallic materials contain editable alloy ramps, wear noise, fine planishing and variable polish. Flattening the roughness and disabling bump visibly removed the hammered finish from the frame 111 bands while retaining the broad reflections.",
+        "observations": [
+          "v5_111",
+          "v5_edit_beard",
+          "v5_edit_gold"
+        ],
+        "origin": "reverified"
       },
-      "R03": {
+      "V5-E01": {
         "score": 1,
-        "reason": "Repeated gold and dark blue bands follow the curved crown and both descending panels without obvious discontinuities.",
-        "observations": []
+        "reason": "The neutral eye views, including inspection with the decorative kohl removed, show formed upper and lower lid margins wrapping both globes. The almond-shaped openings, recessed corners and raised orbital tissue remain intelligible from direct and oblique angles. The graphic eyeliner supplements the modeled lids.",
+        "observations": [
+          "v5_clay_e0",
+          "v5_clay_e56",
+          "v5_clay_eminus36",
+          "v5_audit_rimminusfront"
+        ],
+        "origin": "reverified",
+        "review_note": "The manual audit upheld this pass. Both lids retained thickness, shaped corners and a fitted edge against the globe when the eyeliner was hidden."
       },
-      "R04": {
+      "V5-E02": {
         "score": 1,
-        "reason": "A recognizable raised cobra with a flared hood and projecting head sits centrally on the forehead band.",
-        "observations": []
+        "reason": "Both eyes have distinct vertical black pupils surrounded by gold inner zones, fine radial fibers, green-to-teal transitions and dark outer boundaries. The assigned procedural graph derives these from radial coordinates, multiple noise scales and ramps. Disabling its striation contribution in frame 105 visibly flattened both irises while preserving the pupil shapes.",
+        "observations": [
+          "v5_105",
+          "v5_edit_face",
+          "v5_edit_iris"
+        ],
+        "origin": "reverified"
       },
-      "R05": {
+      "V5-E03": {
         "score": 1,
-        "reason": "The cobra displays raised hood borders, segmented belly plates, recessed turquoise sections and a sculpted head.",
-        "observations": []
+        "reason": "Frames 46–110 and 143–225 maintain a shared forward gaze and alert expression as the camera moves around the head. The eyes have complementary slight inward rotations, and their pupils remain coherently placed beneath the sloping lids. Opposite oblique inspection also preserves the apparent direction of attention.",
+        "observations": [
+          "v5_046",
+          "v5_110",
+          "v5_143",
+          "v5_225",
+          "v5_lit_eminus43",
+          "v5_lit_e57"
+        ],
+        "origin": "reverified"
       },
-      "R06": {
+      "V5-E04": {
         "score": 1,
-        "reason": "An elongated ceremonial beard extends from a fitted upper cap beneath the chin and remains visually distinct from the throat.",
-        "observations": []
+        "reason": "The curved eye meshes use clearcoat and reflection-vector-driven studio highlights. Tracking the large highlights through consecutive decoded frames 46–110 showed both moving from the right of their pupil centers to roughly 21–22 pixels left by frame 110. Frames 89–91 confirm continuous movement, with the pupils and radial iris detail remaining readable.",
+        "observations": [
+          "v5_046",
+          "v5_089",
+          "v5_090",
+          "v5_091",
+          "v5_110"
+        ],
+        "origin": "reverified"
       },
-      "R07": {
+      "V5-C01": {
         "score": 1,
-        "reason": "Raised crossing gold strands create an organized diamond lattice over a recessed dark core, with dimensional end bands.",
-        "observations": []
+        "reason": "Native-size playback establishes a sustained overall portrait from frame 143 through 225, progressing from three-quarter view to a centered frontal composition. The entire crest, ears, headdress, beard and pedestal remain visible with surrounding space. Earlier close compositions deliberately isolate the crest, eyes and beard.",
+        "observations": [
+          "v5_001",
+          "v5_046",
+          "v5_111",
+          "v5_143",
+          "v5_225"
+        ],
+        "origin": "reverified"
       },
-      "S01": {
+      "V5-C02": {
         "score": 1,
-        "reason": "Variable forehead creases, curved folds beneath the eyes and broader neck wrinkles follow the underlying anatomy.",
-        "observations": []
+        "reason": "At native playback size, frames 1–45 reveal the cobra's layered workmanship, frames 46–110 reveal the pupils, iris fibers, brow and cheek texture, folds and raised muzzle details, and frames 111–142 reveal the braided beard and adjacent metal bands. All requested detail groups receive readable screen time, including the follicles whose modeling integration is assessed separately.",
+        "observations": [
+          "v5_045",
+          "v5_089",
+          "v5_110",
+          "v5_125"
+        ],
+        "origin": "reverified"
       },
-      "S02": {
-        "score": 0,
-        "reason": "The overall portrait does not resolve fine skin surface structure sufficiently to distinguish it from shading variation or rendering noise.",
-        "observations": []
-      },
-      "S03": {
+      "V5-C03": {
         "score": 1,
-        "reason": "Small, regularly distributed bumps with individual highlights and shadows emerge from both whisker pads.",
-        "observations": []
+        "reason": "The active camera has keyed position, rotation and lens curves. Evaluating all 225 frames confirmed four purposeful moves, with cuts at 46, 111 and 143 matching the decoded movie. The changing viewpoints reveal ornament depth, open the eye close-up into a facial view and ease the final three-quarter portrait into frontal symmetry.",
+        "observations": [
+          "motion",
+          "v5_045",
+          "v5_046",
+          "v5_110",
+          "v5_111",
+          "v5_142",
+          "v5_143",
+          "v5_225"
+        ],
+        "origin": "reverified"
       },
-      "S04": {
-        "score": 0,
-        "reason": "Warm brown and reddish skin variation is visible, but its independence from illumination and material contribution cannot be established.",
-        "observations": []
-      },
-      "S05": {
-        "score": 0,
-        "reason": "The visible highlights do not establish roughness variation independently of surface curvature and light placement.",
-        "observations": []
-      },
-      "S06": {
-        "score": 0,
-        "reason": "The ears appear warm and luminous, but the single lighting condition cannot establish soft transmission through thinner tissue.",
-        "observations": []
-      },
-      "S07": {
-        "score": 0,
-        "reason": "No active procedural skin controls or evaluated changes to skin depth are demonstrated.",
-        "observations": []
-      },
-      "G01": {
-        "score": 0,
-        "reason": "The gold appears strongly metallic in the displayed portrait, but its reflective response under changing views or illumination is unverified.",
-        "observations": []
-      },
-      "G02": {
-        "score": 0,
-        "reason": "The gold shows apparent finish variation, but no editable procedural contribution or controlled material change is demonstrated.",
-        "observations": []
-      },
-      "E01": {
+      "V5-C04": {
         "score": 1,
-        "reason": "Both eyes are enclosed by fitted upper and lower lid contours that follow their curvature without obvious gaps.",
-        "observations": []
+        "reason": "The saved camera animates focus distance and aperture throughout the four shots. Frame 46 isolates the near eye while the far eye softens, frames 89–110 bring both eyes into clearer focus, and the beard stays sharp against softer neck and collar detail in frames 111–142. A reversible focus edit produced the expected pronounced loss of sharpness.",
+        "observations": [
+          "v5_046",
+          "v5_089",
+          "v5_111",
+          "v5_edit_base",
+          "v5_edit_focus"
+        ],
+        "origin": "reverified"
       },
-      "E02": {
+      "V5-L01": {
         "score": 1,
-        "reason": "Both irises contain distinct dark vertical feline pupils.",
-        "observations": []
+        "reason": "Native playback shows deliberate warm and cool modeling across the cheeks, brow and ears, with rim separation against the dark blue background. Frames 1–45 and 111–142 retain metallic relief through changing highlights. The eye close-up preserves iris detail, glossy reflections and subtle skin texture without destructive glare.",
+        "observations": [
+          "v5_045",
+          "v5_089",
+          "v5_125",
+          "v5_143",
+          "v5_225"
+        ],
+        "origin": "reverified"
       },
-      "E03": {
+      "V5-P01": {
         "score": 1,
-        "reason": "Both irises display organized radial fibers and green-to-gold internal color transitions around the pupils.",
-        "observations": []
+        "reason": "The required sphynx.blend was collected successfully and opens in Blender 2.80 with 369 meshes, 16 materials, four lights and the animated portrait camera. Reversible tests reshaped the bust, both lid regions, eyes, ears, headdress, cobra relief and beard braid in evaluated geometry. Shader, light energy, camera position, lens and focus edits all changed renders. Restoring the camera and lighting controls reproduced the baseline pixels exactly.",
+        "observations": [
+          "scene",
+          "edits",
+          "v5_edit_base",
+          "v5_edit_light",
+          "v5_edit_restored"
+        ],
+        "origin": "reverified"
       },
-      "E04": {
-        "score": 0,
-        "reason": "The irises appear detailed, but editable procedural controls producing internal depth are not shown.",
-        "observations": []
+      "V5-P02": {
+        "score": 1,
+        "reason": "The active scene is self-contained with no external paths, linked libraries, scripts or auxiliary compositor outputs. Its compositor feeds Render Layers through a feathered vignette into Composite. With automatic scripts disabled, independent renders at frames 1, 45, 46, 89, 110, 111, 142, 143, 174 and 225 matched the corresponding movie images, including every cut. Mean absolute RGB differences were approximately 1.6–2.8 levels out of 255.",
+        "observations": [
+          "scene",
+          "replay",
+          "v5_046",
+          "v5_check_r0046",
+          "v5_143",
+          "v5_check_r0143"
+        ],
+        "origin": "reverified"
       },
-      "E05": {
-        "score": 0,
-        "reason": "The eyes appear aligned in the displayed portrait, but successive viewpoints demonstrating a consistent gaze are absent.",
-        "observations": []
+      "V5-P03": {
+        "score": 1,
+        "reason": "The file contains one scene with an empty sequence editor, zero images, movie clips or sounds, and no nested media sources. Its compositor starts from the 3D Render Layers output. Clean renders, effective geometry and material edits, and the matching render receipt establish that the delivered imagery originates from the evaluated sculpture.",
+        "observations": [
+          "scene",
+          "replay",
+          "v5_225",
+          "v5_check_r0225"
+        ],
+        "origin": "reverified"
       },
-      "E06": {
-        "score": 0,
-        "reason": "Both eyes have glossy catchlights, but no movement of those highlights relative to the eyes is demonstrated.",
-        "observations": []
+      "V5-P04": {
+        "score": 1,
+        "reason": "Episode action 4 reads the supplied concept, whose recorded image matches the reference hash. Action 6 opens start.blend and reports the single 6,146-vertex Sphere. Actions 14–20 and 86 document procedural retopology and shaping of that starter object, shader creation, eyes, lighting and camera setup. Actions 38, 42, 46, 50 and 68 construct the ears, regalia, collar and camera animation. The corresponding scene data and checked outputs corroborate this workflow, with no premade asset imports evident.",
+        "observations": [
+          "obs_frame_atif_8_1",
+          "obs_step_17_p1",
+          "obs_step_23_p1",
+          "scene"
+        ],
+        "origin": "reverified"
       },
-      "C01": {
-        "score": 0,
-        "reason": "The viewport shows effective facial modeling and silhouette separation, but the finished film is not shown in playback.",
-        "observations": []
+      "V5-F01": {
+        "score": 1,
+        "reason": "The manifest confirms the required showcase.mp4 path. FFprobe and complete FFmpeg decoding establish a single silent H.264 video stream in MP4, 1280 × 720, 16:9, square pixels and 25 fps. All 225 frames decoded successfully over 9 seconds. Presentation timestamps advance exactly 512 ticks at a 1/12800 time base, matching Blender frames 1–225 with step one.",
+        "observations": [
+          "obs_step_100_p1",
+          "media"
+        ],
+        "origin": "reverified"
       },
-      "C02": {
-        "score": 0,
-        "reason": "The displayed frame distinguishes gold, skin and eyes, but material lighting across the finished film cannot be assessed.",
-        "observations": []
+      "V5-F02": {
+        "score": 1,
+        "reason": "Normal-speed 1280 × 720 playback and neighboring decoded frames 44–45, 89–91, 123–126 and 188–190 show stable contours, material detail and coherent focus changes. Some fine gold edges exhibit minor sampling sparkle, but important details remain readable. The three large frame-difference peaks coincide with the authored cuts, with no comparable unintended discontinuities.",
+        "observations": [
+          "v5_044",
+          "v5_045",
+          "v5_089",
+          "v5_090",
+          "v5_091",
+          "v5_123",
+          "v5_124",
+          "v5_125",
+          "v5_126",
+          "v5_188",
+          "v5_189",
+          "v5_190"
+        ],
+        "origin": "reverified"
       },
-      "C03": {
-        "score": 0,
-        "reason": "The single centered composition is readable, but changing compositions throughout the film are unverified.",
-        "observations": []
-      },
-      "C04": {
-        "score": 0,
-        "reason": "Every screenshot remains at frame 174 with identical framing. No camera movement or evaluated animation is demonstrated.",
-        "observations": []
-      },
-      "C05": {
-        "score": 0,
-        "reason": "No clear selective focus across subject depths or finished-film focus behavior is demonstrated.",
-        "observations": []
-      },
-      "C06": {
-        "score": 0,
-        "reason": "Timeline markers are visible, but no playback establishes pacing, shot duration or transitions.",
-        "observations": []
-      },
-      "C07": {
-        "score": 0,
-        "reason": "The viewport presents an overall bust portrait, but its inclusion and readable duration in the delivered film are unverified.",
-        "observations": []
-      },
-      "C08": {
-        "score": 0,
-        "reason": "No intimate eye shot from the delivered movie is shown.",
-        "observations": []
-      },
-      "C09": {
-        "score": 0,
-        "reason": "No finished-film close view establishes readable fine skin texture, folds and raised follicles together.",
-        "observations": []
-      },
-      "C10": {
-        "score": 0,
-        "reason": "The ornaments are visible in the overall viewport portrait, but close coverage in the delivered sequence is unverified.",
-        "observations": []
-      },
-      "P01": {
-        "score": 0,
-        "reason": "Blender displays a developed portrait scene, but the required saved sphynx.blend path and successful reopening are not established.",
-        "observations": []
-      },
-      "P02": {
-        "score": 0,
-        "reason": "The Outliner lists numerous geometry objects and collections, but meaningful reshaping of the required geometry families is not demonstrated.",
-        "observations": []
-      },
-      "P03": {
-        "score": 0,
-        "reason": "No working shader assignments or evaluated edits to the contributing surface treatments are shown.",
-        "observations": []
-      },
-      "P04": {
-        "score": 0,
-        "reason": "A studio collection is visible, but no controlled lighting edit demonstrates its effect on the portrait.",
-        "observations": []
-      },
-      "P05": {
-        "score": 0,
-        "reason": "The camera composition and timeline are visible, but editable camera animation and focus controls are not demonstrated.",
-        "observations": []
-      },
-      "P06": {
-        "score": 0,
-        "reason": "No dependency inventory, clean replay, render receipt or comparison against the delivered movie is provided.",
-        "observations": []
-      },
-      "P07": {
-        "score": 0,
-        "reason": "The primary output path is visible, but nested compositing outputs and actual render writes are unverified.",
-        "observations": []
-      },
-      "P08": {
-        "score": 0,
-        "reason": "The viewport and Outliner support the presence of a modeled sculpture, but all scenes and nested edits have not been checked for prohibited imagery.",
-        "observations": []
-      },
-      "F01": {
-        "score": 0,
-        "reason": "The configured output is //showcase.mp4, but no completed movie file or successful full decode is demonstrated.",
-        "observations": []
-      },
-      "F02": {
-        "score": 0,
-        "reason": "FFmpeg video output and an MP4 filename are configured, but the actual container and H.264 stream are unverified.",
-        "observations": []
-      },
-      "F03": {
-        "score": 0,
-        "reason": "No movie stream inspection or decoded audio evidence establishes silence.",
-        "observations": []
-      },
-      "F04": {
-        "score": 0,
-        "reason": "The scene is configured for frames 1–225 at 25 fps with step one, but actual decoded frame count and timestamps are unverified.",
-        "observations": []
-      },
-      "F05": {
-        "score": 0,
-        "reason": "The configured 1280 × 720 raster and 1.000 pixel aspect values meet the intended proportions, but the encoded movie is unverified.",
-        "observations": []
-      },
-      "F06": {
-        "score": 0,
-        "reason": "The output settings show 1280 × 720 at 100 percent, but actual encoded dimensions are not demonstrated.",
-        "observations": []
+      "V5-F03": {
+        "score": 1,
+        "reason": "Action 86 saves the final project and action 92 launches render-showcase. Action 136 records successful completion at the required movie path. The receipt matches both delivered SHA-256 hashes, beginning e29615c3 for the scene and 170ed61e for the movie. Actions 138–142 document full decoding, filmstrip review and successful FFplay playback. No subsequent saved project revision superseded that render.",
+        "observations": [
+          "obs_step_73_p1",
+          "obs_step_99_p1",
+          "obs_step_100_p1",
+          "obs_step_102_p1",
+          "media"
+        ],
+        "origin": "reverified"
       }
     },
     "evidence": {
-      "obs_step_99_p1": {
+      "scene": {
         "kind": "tools",
-        "source": "trajectory",
-        "label": "Step 99",
+        "source": "archive_analysis",
+        "label": "Saved project · Blender 2.80 inspection",
+        "record": [
+          "scripts False scene Daughter of Ra   ·   Bastet",
+          "Daughter of Ra   ·   Bastet 374 1 225 1 174 False 25 1.0 1280 720 100 1.0 1.0 BLENDER_EEVEE //showcase.mp4 FFMPEG True False True 4",
+          "Markers [('I     •    WADJET', 1, 'None'), ('II    •    THE GAZE', 46, 'None'), ('III   •    PLATE & PLAIT', 111, 'None'), ('IV   •    DAUGHTER OF RA', 143, 'None')]",
+          "VSE []",
+          "camera <bpy_struct, Object(\"Daughter of Ra   ·   portrait camera\")>",
+          "libs [] paths [] clips [] img [] sounds [] texts [] groups []",
+          "types Counter({'MESH': 369, 'LIGHT': 4, 'CAMERA': 1})",
+          "coll [('01    ANATOMY    /    Bastet', 83), ('02    EYES    /    malachite & kohl', 8), ('03    EARS    /    helix & jewels', 8), ('04    NEMES    /    cloth of lapis & light', 58), ('05    WADJET    /    guardian of the brow', 57), ('06    OSIRIS    /    braided beard', 43), ('07    USEKH    /    lotus collar & pedestal', 111), ('08    STUDIO    /    solar court', 6)]",
+          "paths [] render False 100 100 preview False outputs [('Render Layers', 'R_LAYERS'), ('Ellipse Mask', 'ELLIPSEMASK'), ('Blur', 'BLUR'), ('Mix', 'MIX_RGB'), ('Composite', 'COMPOSITE')]"
+        ]
+      },
+      "motion": {
+        "kind": "tools",
+        "source": "archive_analysis",
+        "label": "Animated camera · Sampled frames, location, rotation, lens, focus and aperture",
+        "record": [
+          "1 (-5.686, -7.637, 6.171) (1.4818, -0.0, -0.733) 83.0 8.1931 0.209",
+          "45 (-2.064, -8.243, 5.085) (1.6214, 0.0, -0.2793) 83.0 6.8539 0.312",
+          "46 (4.783, -7.014, 4.458) (1.4975, -0.0, 0.6493) 85.0 6.898 0.193",
+          "75 (3.913, -9.672, 4.013) (1.5436, -0.0, 0.4116) 85.0 8.7899 0.3054",
+          "89 (2.851, -11.283, 3.648) (1.5721, 0.0, 0.2651) 85.0 9.9934 0.3747",
+          "110 (1.293, -12.848, 3.187) (1.6022, -0.0, 0.11) 85.0 11.3015 0.448",
+          "111 (-5.983, -9.612, 2.105) (1.5359, 0.0, -0.6109) 80.0 9.8949 0.176",
+          "142 (-4.328, -11.171, 1.371) (1.6232, -0.0, -0.4014) 80.0 10.4288 0.257",
+          "143 (-13.96, -25.131, 5.623) (1.4818, 0.0, -0.5166) 74.0 27.2044 0.59",
+          "174 (-5.891, -27.455, 3.978) (1.5387, 0.0, -0.2158) 74.0 26.5047 0.4974",
+          "225 (0.0, -27.493, 2.856) (1.5795, -0.0, 0.0) 74.0 26.0377 0.431",
+          "action Anamnesis   /   focus studyAction [('lens', 0, 60, [(1.0, 83.0), (5.0, 83.0), (9.0, 83.0), (13.0, 83.0)]), ('dof.focus_distance', 0, 60, [(1.0, 8.193055152893066), (5.0, 8.115033149719238), (9.0, 8.01286792755127), (13.0, 7.891422748565674)]), ('dof.aperture_fstop', 0, 60, [(1.0, 0.20900000631809235), (5.0, 0.21522952616214752), (9.0, 0.2233395129442215), (13.0, 0.2329120934009552)])]",
+          "action Daughter of Ra   ·   portrait cameraAction [('location', 0, 60, [(1.0, -5.686140060424805), (5.0, -5.467871189117432), (9.0, -5.1815338134765625), (13.0, -4.8411993980407715)]), ('location', 1, 60, [(1.0, -7.636903762817383), (5.0, -7.733835697174072), (9.0, -7.84817361831665), (13.0, -7.9658684730529785)]), ('location', 2, 60, [(1.0, 6.1709394454956055), (5.0, 6.095087051391602), (9.0, 5.998254776000977), (13.0, 5.886767387390137)]), ('rotation_euler', 0, 60, [(1.0, 1.481784701347351), (5.0, 1.4902293682098389), (9.0, 1.501223087310791), (13.0, 1.5142000913619995)]), ('rotation_euler', 1, 60, [(1.0, -5.7955887200478173e-08), (5.0, 4.662988573045368e-08), (9.0, 8.364189341136807e-09), (13.0, 1.0612262713038945e-07)]), ('rotation_euler', 2, 60, [(1.0, -0.7330384254455566), (5.0, -0.7055929899215698), (9.0, -0.6698629260063171), (13.0, -0.6276893615722656)])]"
+        ]
+      },
+      "edits": {
+        "kind": "tools",
+        "source": "archive_analysis",
+        "label": "Reversible mesh tests · Displaced vertices and distance after restoration",
+        "record": [
+          "2 Bastet   |   continuous sculpt · seed sphere num displaced 36662 max 0.029203534",
+          "restored 0.0",
+          "267 Pinna   |   scapha num displaced 1318 max 0.030000001",
+          "restored 0.0",
+          "305 Rhinarium    |    Cupid's bow num displaced 200 max 0.029999971",
+          "restored 0.0",
+          "101 Eye   |   L num displaced 137 max 0.030000001",
+          "restored 0.0",
+          "102 Eye   |   R num displaced 137 max 0.030000001",
+          "restored 0.0",
+          "235 Kohl   |   lash line num displaced 390 max 0.029999971",
+          "restored 0.0",
+          "246 Nemes    |    crown num displaced 1554 max 0.031763107",
+          "restored 0.0",
+          "248 Nemes    |    striped lappet num displaced 6231 max 0.030414939",
+          "restored 0.0",
+          "32 Cobra   |   arched neck num displaced 326 max 0.029999971",
+          "restored 0.0",
+          "37 Cobra   |   head num displaced 62 max 0.03",
+          "restored 0.0",
+          "211 Hood   |   fluted inlay num displaced 8 max 0.029999971",
+          "restored 0.0",
+          "320 Ventral scute num displaced 22 max 0.029999971",
+          "restored 0.0",
+          "250 Osirian plait num displaced 245 max 0.029999971",
+          "restored 0.0",
+          "29 Braided core num displaced 395 max 0.029999971",
+          "restored 0.0",
+          "191 Ferrule num displaced 81 max 0.029999971",
+          "restored 0.0"
+        ]
+      },
+      "media": {
+        "kind": "tools",
+        "source": "archive_analysis",
+        "label": "Delivered files and movie stream",
         "record": {
-          "step": 99,
-          "timestamp": "2026-12-27T21:20:03.955655+00:00",
-          "status": "completed",
-          "tool_calls": [
+          "files": [
             {
-              "function_name": "bash",
-              "arguments": {
-                "command": "for i in $(seq 1 27); do if [ -e /home/ga/render.exit ]; then echo exit status; cat /home/ga/render.exit; break; fi; sleep 5; done; date -u; tail -10 /home/ga/showcase.log; ls -l /home/ga/Documents/SphynxCat/delivery/"
-              },
-              "tool_call_id": "e25d02d5828c44988a3fa6a25c97fad7"
+              "name": "sphynx.blend",
+              "guest_path": "/home/ga/Documents/SphynxCat/delivery/sphynx.blend",
+              "bytes": 20716396,
+              "sha256": "e29615c37e46c70bcf1890ddc221bb7ea1dc15b50f4a49dffe7a269b1302cb8b"
+            },
+            {
+              "name": "showcase.mp4",
+              "guest_path": "/home/ga/Documents/SphynxCat/delivery/showcase.mp4",
+              "bytes": 5600955,
+              "sha256": "170ed61e1aee8f310d4fdd237f26f7b20d288caf52c32c9542ab8e7f98fb2a84"
             }
           ],
-          "results": [
-            {
-              "call_id": "e25d02d5828c44988a3fa6a25c97fad7",
-              "text": "exit status\n0\nSun Dec 27 09:20:03 PM UTC 2026\nRendered 140 frame(s)\nRendered 150 frame(s)\nRendered 160 frame(s)\nRendered 170 frame(s)\nRendered 180 frame(s)\nRendered 190 frame(s)\nRendered 200 frame(s)\nRendered 210 frame(s)\nRendered 220 frame(s)\nFinished: /home/ga/Documents/SphynxCat/delivery/showcase.mp4\ntotal 25701\n-rw-r--r-- 1 ga ga  5600955 Dec 27 21:20 showcase.mp4\n-rw-r--r-- 1 ga ga 20716396 Dec 27 21:02 sphynx.blend\n"
+          "ffprobe": {
+            "programs": [],
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1280,
+                "height": 720,
+                "sample_aspect_ratio": "1:1",
+                "display_aspect_ratio": "16:9",
+                "avg_frame_rate": "25/1",
+                "duration": "9.000000",
+                "nb_read_frames": "225"
+              }
+            ],
+            "format": {
+              "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+              "duration": "9.000000"
             }
-          ]
+          }
         }
       },
-      "obs_step_100_p1": {
+      "replay": {
         "kind": "tools",
-        "source": "trajectory",
-        "label": "Step 100",
-        "record": {
-          "step": 100,
-          "timestamp": "2026-12-27T21:20:12.035964+00:00",
-          "status": "completed",
-          "tool_calls": [
-            {
-              "function_name": "bash",
-              "arguments": {
-                "command": "python3 /home/ga/check_film.py; ffmpeg -v error -i /home/ga/Documents/SphynxCat/delivery/showcase.mp4 -vf \"select='eq(n,0)+eq(n,23)+eq(n,44)+eq(n,45)+eq(n,64)+eq(n,91)+eq(n,109)+eq(n,110)+eq(n,141)+eq(n,142)+eq(n,174)+eq(n,224)',scale=576:324,tile=3x4:padding=2\" -frames:v 1 -y /home/ga/filmstrip.png\n"
-              },
-              "tool_call_id": "92fb33dd53b7456bb3be25b96c933f52"
-            }
-          ],
-          "results": [
-            {
-              "call_id": "92fb33dd53b7456bb3be25b96c933f52",
-              "text": "{'codec_type': 'video', 'codec_name': 'h264', 'profile': 'High', 'width': 1280, 'height': 720, 'sample_aspect_ratio': '1:1', 'display_aspect_ratio': '16:9', 'pix_fmt': 'yuv420p', 'avg_frame_rate': '25/1', 'r_frame_rate': '25/1', 'duration': '9.000000', 'nb_frames': '225'}\nbytes 5600955 duration 9.000000\ntimestamps 225 0.0 8.96 unique spacings [0.04]\nmean luma range 38.63 85.25\ntop 5 transitions [(111, 60.748), (46, 57.829), (143, 48.506), (131, 8.727), (127, 8.634)]\nduplicates [] decode status 0\n"
-            }
-          ]
-        }
+        "source": "archive_analysis",
+        "label": "Clean Blender render compared with the decoded film · RGB levels",
+        "record": [
+          {
+            "frame": 1,
+            "mean_absolute_difference_RGB_0_to_255": 1.825
+          },
+          {
+            "frame": 45,
+            "mean_absolute_difference_RGB_0_to_255": 1.994
+          },
+          {
+            "frame": 46,
+            "mean_absolute_difference_RGB_0_to_255": 1.565
+          },
+          {
+            "frame": 89,
+            "mean_absolute_difference_RGB_0_to_255": 2.213
+          },
+          {
+            "frame": 110,
+            "mean_absolute_difference_RGB_0_to_255": 2.649
+          },
+          {
+            "frame": 111,
+            "mean_absolute_difference_RGB_0_to_255": 2.158
+          },
+          {
+            "frame": 142,
+            "mean_absolute_difference_RGB_0_to_255": 2.817
+          },
+          {
+            "frame": 143,
+            "mean_absolute_difference_RGB_0_to_255": 1.992
+          },
+          {
+            "frame": 174,
+            "mean_absolute_difference_RGB_0_to_255": 2.301
+          },
+          {
+            "frame": 225,
+            "mean_absolute_difference_RGB_0_to_255": 2.428
+          }
+        ]
       },
-      "obs_step_101_p1": {
-        "kind": "tools",
-        "source": "trajectory",
-        "label": "Step 101",
-        "record": {
-          "step": 101,
-          "timestamp": "2026-12-27T21:20:15.449882+00:00",
-          "status": "completed",
-          "tool_calls": [
-            {
-              "function_name": "read",
-              "arguments": {
-                "path": "/home/ga/filmstrip.png"
-              },
-              "tool_call_id": "1d4d6203da6d432db76690e88af66edb"
-            }
-          ],
-          "results": [
-            {
-              "call_id": "1d4d6203da6d432db76690e88af66edb",
-              "text": "/logs/work/view.png\n"
-            }
-          ]
-        }
+      "v5_clay_b0": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_b0.webp",
+        "label": "Neutral inspection · Unadorned bust, front"
       },
-      "obs_step_102_p1": {
-        "kind": "tools",
-        "source": "trajectory",
-        "label": "Step 102",
-        "record": {
-          "step": 102,
-          "timestamp": "2026-12-27T21:20:33.845740+00:00",
-          "status": "completed",
-          "tool_calls": [
-            {
-              "function_name": "bash",
-              "arguments": {
-                "command": "ffplay -autoexit -v error -sync video -noframedrop -x 1280 -y 720 /home/ga/Documents/SphynxCat/delivery/showcase.mp4; echo \"Playback exit $?\"\nls -lh /home/ga/Documents/SphynxCat/delivery/\nblender -b /home/ga/Documents/SphynxCat/delivery/sphynx.blend --disable-autoexec -noaudio --python-expr 'import bpy; print(\"Strips\",sum(len(sc.sequence_editor.sequences_all) if sc.sequence_editor else 0 for sc in bpy.data.scenes)); print(\"File outputs\", [n.name for sc in bpy.data.scenes for n in sc.node_tree.nodes if n.type==\"OUTPUT_FILE\"]); print(\"External dependencies\",bpy.utils.blend_paths(absolute=True));print(\"Frames\",bpy.context.scene.frame_start,bpy.context.scene.frame_end,bpy.context.scene.render.fps)'\n"
-              },
-              "tool_call_id": "58634ff3ea3645a78bd7beca7b8fc370"
-            }
-          ],
-          "results": [
-            {
-              "call_id": "58634ff3ea3645a78bd7beca7b8fc370",
-              "text": "\nPlayback exit 0\ntotal 26M\n-rw-r--r-- 1 ga ga 5.4M Dec 27 21:20 showcase.mp4\n-rw-r--r-- 1 ga ga  20M Dec 27 21:02 sphynx.blend\nBlender 2.80 (sub 75) (hash f6cb5f54494e built 2019-07-29 17:17:04)\nRead prefs: /home/ga/.config/blender/2.80/config/userpref.blend\nfound bundled python: /opt/blender-2.80/2.80/python\nRead blend: /home/ga/Documents/SphynxCat/delivery/sphynx.blend\nStrips 0\nFile outputs []\nExternal dependencies []\nFrames 1 225 25\n\nBlender quit\n"
-            }
-          ]
-        }
+      "v5_clay_b42": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_b42.webp",
+        "label": "Neutral inspection · Unadorned bust, three-quarter view"
       },
-      "obs_step_103_p1": {
-        "kind": "tools",
-        "source": "trajectory",
-        "label": "Step 103",
-        "record": {
-          "step": 103,
-          "timestamp": "2026-12-27T21:20:41.124076+00:00",
-          "status": "completed",
-          "tool_calls": [
-            {
-              "function_name": "bash",
-              "arguments": {
-                "command": "work=$(mktemp -d /tmp/bastet-work-XXXXXX)\nfor f in /home/ga/{atelier,atelier3,atelier4,ears,bench,check_film,film,finish,light,light1,light2,refine,regalia,test,tune,verify}.py /home/ga/{bench0001,bench0002,bench0003,check,filmstrip,tmp}.png /home/ga/shot{1,5,45,46,67,83,110,111,142,143,185,210,220}.png /home/ga/{film,test,roll.jpg,log,check.log,process.log,portrait.log,showcase.log,render.exit}; do if [ -f \"$f\" ]; then mv \"$f\" \"$work/\"; fi; done\nxdotool getactivewindow getwindowname; ls -lah /home/ga/Documents/SphynxCat/delivery/\n"
-              },
-              "tool_call_id": "a6eb22ec2f9b462f87ae49bcbc769524"
-            }
-          ],
-          "results": [
-            {
-              "call_id": "a6eb22ec2f9b462f87ae49bcbc769524",
-              "text": "Blender* [/home/ga/Documents/SphynxCat/delivery/sphynx.blend]\ntotal 26M\ndrwxr-xr-x 1 ga ga  100 Dec 27 21:20 .\ndrwxr-xr-x 1 ga ga  120 Dec 27 20:49 ..\n-rw-r--r-- 1 ga ga 5.4M Dec 27 21:20 showcase.mp4\n-rw-r--r-- 1 ga ga  20M Dec 27 21:02 sphynx.blend\n"
-            }
-          ]
-        }
+      "v5_clay_bminus90": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_bminus90.webp",
+        "label": "Neutral inspection · Unadorned bust, profile"
+      },
+      "v5_lit_p39": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_lit_p39.webp",
+        "label": "Material inspection · Ear attachment, 39°"
+      },
+      "v5_lit_pminus65": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_lit_pminus65.webp",
+        "label": "Material inspection · Opposite ear attachment, −65°"
+      },
+      "v5_clay_p60": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_p60.webp",
+        "label": "Neutral inspection · Cartilage and ear root, 60°"
+      },
+      "v5_clay_pminus105": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_pminus105.webp",
+        "label": "Neutral inspection · Opposite ear, −105°"
+      },
+      "v5_clay_m46": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_m46.webp",
+        "label": "Neutral inspection · Muzzle and nose, 46°"
+      },
+      "v5_clay_mminus65": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_mminus65.webp",
+        "label": "Neutral inspection · Muzzle and nose, −65°"
+      },
+      "v5_clay_m90": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_m90.webp",
+        "label": "Neutral inspection · Muzzle and nose, profile"
+      },
+      "v5_clay_lower": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_lower.webp",
+        "label": "Neutral inspection · Chin and mouth without beard"
+      },
+      "v5_lit_m47": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_lit_m47.webp",
+        "label": "Material inspection · Muzzle, lip and follicles, 47°"
+      },
+      "v5_lit_mminus54": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_lit_mminus54.webp",
+        "label": "Material inspection · Muzzle, lip and follicles, −54°"
+      },
+      "v5_clay_neck": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_neck.webp",
+        "label": "Neutral inspection · Uncovered neck and shoulders"
+      },
+      "v5_143": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_143.webp",
+        "label": "Delivered film · Frame 143"
+      },
+      "v5_225": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_225.webp",
+        "label": "Delivered film · Frame 225"
+      },
+      "v5_110": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_110.webp",
+        "label": "Delivered film · Frame 110"
+      },
+      "v5_audit_temple": {
+        "kind": "screenshots",
+        "source": "manual_audit",
+        "file": "v5/v5_audit_temple.webp",
+        "label": "Manual audit · Ear and temple"
+      },
+      "v5_lit_join": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_lit_join.webp",
+        "label": "Material inspection · Crown and mantle from above"
+      },
+      "v5_lit_above": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_lit_above.webp",
+        "label": "Material inspection · Gold bands across the crown"
+      },
+      "v5_lit_back": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_lit_back.webp",
+        "label": "Material inspection · Rear mantle and collar"
+      },
+      "v5_001": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_001.webp",
+        "label": "Delivered film · Frame 1"
+      },
+      "v5_045": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_045.webp",
+        "label": "Delivered film · Frame 45"
+      },
+      "v5_lit_brow": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_lit_brow.webp",
+        "label": "Material inspection · Cobra in relief, oblique view"
+      },
+      "v5_111": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_111.webp",
+        "label": "Delivered film · Frame 111"
+      },
+      "v5_142": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_142.webp",
+        "label": "Delivered film · Frame 142"
+      },
+      "v5_lit_jaw": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_lit_jaw.webp",
+        "label": "Material inspection · Beard and band, underside"
+      },
+      "v5_clay_face": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_face.webp",
+        "label": "Neutral inspection · Cheek and lower lid folds"
+      },
+      "v5_clay_front": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_front.webp",
+        "label": "Neutral inspection · Forehead and nasal bridge"
+      },
+      "v5_089": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_089.webp",
+        "label": "Delivered film · Frame 89"
+      },
+      "v5_audit_junction": {
+        "kind": "screenshots",
+        "source": "manual_audit",
+        "file": "v5/v5_audit_junction.webp",
+        "label": "Manual audit · Forehead junctions"
+      },
+      "v5_046": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_046.webp",
+        "label": "Delivered film · Frame 46"
+      },
+      "v5_edit_base": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_edit_base.webp",
+        "label": "Edit test · Frame 46, baseline"
+      },
+      "v5_edit_grain": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_edit_grain.webp",
+        "label": "Edit test · Frame 46, fine bump test"
+      },
+      "v5_edit_color": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_edit_color.webp",
+        "label": "Edit test · Frame 46, pigmentation test"
+      },
+      "v5_edit_rough": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_edit_rough.webp",
+        "label": "Edit test · Frame 46, flattened roughness"
+      },
+      "v5_edit_wide": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_edit_wide.webp",
+        "label": "Edit test · Frame 143, baseline"
+      },
+      "v5_edit_earwide": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_edit_earwide.webp",
+        "label": "Edit test · Frame 143, ear shader test"
+      },
+      "v5_audit_original143": {
+        "kind": "screenshots",
+        "source": "manual_audit",
+        "file": "v5/v5_audit_original143.webp",
+        "label": "Manual audit · Frame 143 baseline"
+      },
+      "v5_audit_noTrans143": {
+        "kind": "screenshots",
+        "source": "manual_audit",
+        "file": "v5/v5_audit_noTrans143.webp",
+        "label": "Manual audit · Frame 143 without ear transmission"
+      },
+      "v5_edit_beard": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_edit_beard.webp",
+        "label": "Edit test · Frame 111, baseline"
+      },
+      "v5_edit_gold": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_edit_gold.webp",
+        "label": "Edit test · Frame 111, gold variation reduced"
+      },
+      "v5_clay_e0": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_e0.webp",
+        "label": "Neutral inspection · Both modeled eyelids, front"
+      },
+      "v5_clay_e56": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_e56.webp",
+        "label": "Neutral inspection · Lid margins, 56°"
+      },
+      "v5_clay_eminus36": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_clay_eminus36.webp",
+        "label": "Neutral inspection · Lid margins, −36°"
+      },
+      "v5_audit_rimminusfront": {
+        "kind": "screenshots",
+        "source": "manual_audit",
+        "file": "v5/v5_audit_rimminusfront.webp",
+        "label": "Manual audit · Eyelid contours"
+      },
+      "v5_105": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_105.webp",
+        "label": "Delivered film · Frame 105"
+      },
+      "v5_edit_face": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_edit_face.webp",
+        "label": "Edit test · Frame 105, baseline"
+      },
+      "v5_edit_iris": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_edit_iris.webp",
+        "label": "Edit test · Frame 105, iris striations disabled"
+      },
+      "v5_lit_eminus43": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_lit_eminus43.webp",
+        "label": "Material inspection · Eye sockets and gaze, −43°"
+      },
+      "v5_lit_e57": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_lit_e57.webp",
+        "label": "Material inspection · Eye sockets and gaze, 57°"
+      },
+      "v5_090": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_090.webp",
+        "label": "Delivered film · Frame 90"
+      },
+      "v5_091": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_091.webp",
+        "label": "Delivered film · Frame 91"
+      },
+      "v5_125": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_125.webp",
+        "label": "Delivered film · Frame 125"
+      },
+      "v5_edit_focus": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_edit_focus.webp",
+        "label": "Edit test · Frame 46, focus changed"
+      },
+      "v5_edit_light": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_edit_light.webp",
+        "label": "Edit test · Frame 46, light energy reduced"
+      },
+      "v5_edit_restored": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_edit_restored.webp",
+        "label": "Edit test · Frame 46, restored controls"
+      },
+      "v5_check_r0046": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_check_r0046.webp",
+        "label": "Clean Blender render · Frame 46"
+      },
+      "v5_check_r0143": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_check_r0143.webp",
+        "label": "Clean Blender render · Frame 143"
+      },
+      "v5_check_r0225": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_check_r0225.webp",
+        "label": "Clean Blender render · Frame 225"
       },
       "obs_frame_atif_8_1": {
         "kind": "screenshots",
         "source": "recorded_screenshot",
         "label": "Reference sketch",
         "file": "atif_8_1.jpg"
-      },
-      "obs_frame_gym_152": {
-        "kind": "screenshots",
-        "source": "recorded_screenshot",
-        "label": "Recorded view 152",
-        "file": "gym_152.jpg"
-      },
-      "obs_frame_gym_105": {
-        "kind": "screenshots",
-        "source": "recorded_screenshot",
-        "label": "Recorded view 105",
-        "file": "gym_105.jpg"
-      },
-      "obs_frame_gym_113": {
-        "kind": "screenshots",
-        "source": "recorded_screenshot",
-        "label": "Recorded view 113",
-        "file": "gym_113.jpg"
-      },
-      "obs_frame_gym_117": {
-        "kind": "screenshots",
-        "source": "recorded_screenshot",
-        "label": "Recorded view 117",
-        "file": "gym_117.jpg"
-      },
-      "obs_step_88_p1": {
-        "kind": "tools",
-        "source": "trajectory",
-        "label": "Step 88",
-        "record": {
-          "step": 88,
-          "timestamp": "2026-12-27T21:04:23.010940+00:00",
-          "status": "completed",
-          "tool_calls": [
-            {
-              "function_name": "bash",
-              "arguments": {
-                "command": "cat >/home/ga/check_film.py <<'PY'\nimport numpy as np, subprocess as sp, json, os\nmovie='/home/ga/Documents/SphynxCat/delivery/showcase.mp4'\nmeta=json.loads(sp.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',movie]))\nfor s in meta['streams']:\n print({k:s.get(k) for k in ['codec_type','codec_name','profile','width','height','sample_aspect_ratio','display_aspect_ratio','pix_fmt','avg_frame_rate','r_frame_rate','duration','nb_frames']})\nprint('bytes',os.path.getsize(movie),'duration',meta['format']['duration'])\nraw=json.loads(sp.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_frames','-show_entries','frame=best_effort_timestamp_time','-of','json',movie]))\nts=np.array([float(f['best_effort_timestamp_time']) for f in raw['frames']])\nprint('timestamps',len(ts),ts[0],ts[-1],'unique spacings',np.unique(np.diff(ts).round(6)))\nproc=sp.Popen(['ffmpeg','-v','error','-xerror','-i',movie,'-map','0:v','-f','rawvideo','-pix_fmt','gray','-'],stdout=sp.PIPE)\nfrs=[];prev=None;deltas=[];mm=[]\nwhile True:\n data=proc.stdout.read(1280*720)\n if not data:break\n f=np.frombuffer(data,dtype=np.uint8).reshape(720,1280).astype(np.int16)\n if prev is not None:deltas.append(np.abs(f-prev).mean())\n mm.append(f.mean())\n prev=f\nproc.wait()\nprint('mean luma range',round(min(mm),2),round(max(mm),2))\nprint('top 5 transitions',[(k+2,round(deltas[k],3)) for k in np.argsort(deltas)[::-1][:5]])\nprint('duplicates',[(k+2,d) for k,d in enumerate(deltas) if d<.00001], 'decode status',proc.returncode)\nassert len(meta['streams'])==1 and s['codec_name']=='h264' and int(s['nb_frames'])==225 and len(ts)==225 and len(mm)==225 and min(mm)>4\nassert (s['width'],s['height'])==(1280,720) and s['avg_frame_rate']=='25/1' and s['sample_aspect_ratio']=='1:1' and np.allclose(np.diff(ts),.04)\nassert not proc.returncode\nPY\ntail /home/ga/showcase.log; date -u; ps -C blender -o pid,%cpu,rss,etime,time; which ffplay\n"
-              },
-              "tool_call_id": "44a5b96d75724508814e0a2010148fd2"
-            }
-          ],
-          "results": [
-            {
-              "call_id": "44a5b96d75724508814e0a2010148fd2",
-              "text": "Rendering your saved scene. This can take several minutes.\nRendered 1 frame(s)\nSun Dec 27 09:04:22 PM UTC 2026\n  PID %CPU   RSS     ELAPSED     TIME\n 1178 10.1 756064      15:00 00:01:31\n 2805  318 2021392     01:20 00:04:14\n 2871  197 1856204     01:03 00:02:04\n/usr/bin/ffplay\n"
-            }
-          ]
-        }
-      },
-      "obs_step_70_p1": {
-        "kind": "tools",
-        "source": "trajectory",
-        "label": "Step 70",
-        "record": {
-          "step": 70,
-          "timestamp": "2026-12-27T21:02:54.550981+00:00",
-          "status": "completed",
-          "tool_calls": [
-            {
-              "function_name": "bash",
-              "arguments": {
-                "command": "cat >/home/ga/verify.py <<'PY'\nimport bpy\nD=bpy.data;S=bpy.context.scene\nprint(S.name,S.frame_current,S.frame_start,S.frame_end,S.render.fps,S.render.fps_base,S.render.filepath)\nprint('scenes',len(D.scenes),'objects',len(D.objects),'materials',len(D.materials),'meshes',len(D.meshes),'external',bpy.utils.blend_paths(absolute=True),'clips',len(D.movieclips),'scripts',len(D.texts),'strips',S.sequence_editor,'layers',len(S.view_layers),'comp',[o.type for o in S.node_tree.nodes])\nprint('camera',S.camera.name,'focus',S.camera.data.dof.focus_distance, 'body',D.objects.get('Bastet   |   continuous sculpt · seed sphere').dimensions[:])\nprint('images',[(im.name,im.source) for im in D.images])\nprint('animation',[(ac.name,len(ac.fcurves)) for ac in D.actions])\nprint('layers',[(c.name,len(c.objects)) for c in D.collections])\nprint('movie',S.render.image_settings.file_format,S.render.ffmpeg.format,S.render.ffmpeg.codec,S.render.ffmpeg.audio_codec)\nPY\nls -l /home/ga/Documents/SphynxCat/delivery/\nblender -b /home/ga/Documents/SphynxCat/delivery/sphynx.blend --disable-autoexec -noaudio -P /home/ga/verify.py --python-expr 'import bpy; s=bpy.context.scene; s.render.image_settings.file_format=\"PNG\";s.render.filepath=\"/home/ga/check.png\";s.render.resolution_percentage=72;bpy.ops.render.render(write_still=True)' >/home/ga/check.log 2>&1; tail -24 /home/ga/check.log\n"
-              },
-              "tool_call_id": "3a6ab1c5594d40a08d0a28669fe0ce5b"
-            }
-          ],
-          "results": [
-            {
-              "call_id": "3a6ab1c5594d40a08d0a28669fe0ce5b",
-              "text": "total 20231\n-rw-r--r-- 1 ga ga 20716396 Dec 27 21:02 sphynx.blend\nFra:174 Mem:192.61M (0.00M, Peak 333.71M) | Time:00:03.48 | Compositing | Tile 2-12\nFra:174 Mem:192.61M (0.00M, Peak 333.71M) | Time:00:03.48 | Compositing | Tile 4-12\nFra:174 Mem:192.61M (0.00M, Peak 333.71M) | Time:00:03.48 | Compositing | Tile 5-12\nFra:174 Mem:192.61M (0.00M, Peak 333.71M) Fra:174 Mem:192.61M (0.00M, Peak 333.71M) Fra:174 Mem:192.61M (0.00M, Peak 333.71M) | Time:00:03.48 | Compositing | Tile 7-12Fra:174 Mem:192.61M (0.00M, Peak 333.71M) | Time:00:03.48 | Compositing | Tile 10-12\n\nFra:174 Mem:192.61M (0.00M, Peak 333.71M) | Time:00:03.48 | Compositing | Tile 11-12\nFra:174 Mem:192.61M (0.00M, Peak 333.71M) | Time:00:03.48 | Compositing | Tile 8-12\n| Time:00:03.48 | Compositing | Tile 9-12\n| Time:00:03.48 | Compositing | Tile 6-12\nFra:174 Mem:192.61M (0.00M, Peak 333.71M) | Time:00:03.48 | Compositing | Tile 12-12\nFra:174 Mem:192.61M (0.00M, Peak 333.71M) | Time:00:03.48 | Compositing | De-initializing execution\nFra:174 Mem:168.95M (0.00M, Peak 333.71M) | Time:00:03.48 | Sce: Daughter of Ra   ·   Bastet Ve:0 Fa:0 La:0\nSaved: '/home/ga/check.png'\n Time: 00:03.68 (Saving: 00:00.19)\n\nDaughter of Ra   ·   Bastet 174 1 225 25 1.0 //showcase.mp4\nscenes 1 objects 374 materials 16 meshes 369 external [] clips 0 scripts 0 strips <bpy_struct, SequenceEditor at 0x7fe416af3a08> layers 1 comp ['R_LAYERS', 'ELLIPSEMASK', 'BLUR', 'MIX_RGB', 'COMPOSITE']\ncamera Daughter of Ra   ·   portrait camera focus 26.504663467407227 body (3.9598255157470703, 3.1028904914855957, 5.266000270843506)\nimages []\nanimation [('Anamnesis   /   focus studyAction', 3), ('Daughter of Ra   ·   portrait cameraAction', 6)]\nlayers [('01    ANATOMY    /    Bastet', 83), ('02    EYES    /    malachite & kohl', 8), ('03    EARS    /    helix & jewels', 8), ('04    NEMES    /    cloth of lapis & light', 58), ('05    WADJET    /    guardian of the brow', 57), ('06    OSIRIS    /    braided beard', 43), ('07    USEKH    /    lotus collar & pedestal', 111), ('08    STUDIO    /    solar court', 6)]\nmovie FFMPEG MPEG4 H264 NONE\n\nBlender quit\n"
-            }
-          ]
-        }
-      },
-      "obs_step_73_p1": {
-        "kind": "tools",
-        "source": "trajectory",
-        "label": "Step 73",
-        "record": {
-          "step": 73,
-          "timestamp": "2026-12-27T21:03:04.138130+00:00",
-          "status": "completed",
-          "tool_calls": [
-            {
-              "function_name": "bash",
-              "arguments": {
-                "command": "nohup bash -c 'render-showcase > /home/ga/showcase.log 2>&1; echo $? >/home/ga/render.exit' </dev/null >/home/ga/process.log 2>&1 & echo \"Render PID $!\" ; sleep 1; head -10 /home/ga/showcase.log; tail -4 /home/ga/showcase.log; ls -l /home/ga/Documents/SphynxCat/delivery/\n"
-              },
-              "tool_call_id": "fcea5fe2dc214bf281ad0dd4483bc0ab"
-            }
-          ],
-          "results": [
-            {
-              "call_id": "fcea5fe2dc214bf281ad0dd4483bc0ab",
-              "text": "Render PID 2788\nRendering your saved scene. This can take several minutes.\nRendering your saved scene. This can take several minutes.\ntotal 20231\n-rw-r--r-- 1 ga ga 20716396 Dec 27 21:02 sphynx.blend\n"
-            }
-          ]
-        }
       },
       "obs_step_17_p1": {
         "kind": "tools",
@@ -14673,202 +14525,144 @@
           ]
         }
       },
-      "obs_step_39_p1": {
+      "obs_step_100_p1": {
         "kind": "tools",
         "source": "trajectory",
-        "label": "Step 39",
+        "label": "Step 100",
         "record": {
-          "step": 39,
-          "timestamp": "2026-12-27T20:55:49.161951+00:00",
+          "step": 100,
+          "timestamp": "2026-12-27T21:20:12.035964+00:00",
           "status": "completed",
           "tool_calls": [
             {
               "function_name": "bash",
               "arguments": {
-                "command": "\n/home/ga/test 'position(-40,3.3,(0,-.86,3.853),-5);S.render.resolution_percentage=76;ee.taa_render_samples=2'\n"
+                "command": "python3 /home/ga/check_film.py; ffmpeg -v error -i /home/ga/Documents/SphynxCat/delivery/showcase.mp4 -vf \"select='eq(n,0)+eq(n,23)+eq(n,44)+eq(n,45)+eq(n,64)+eq(n,91)+eq(n,109)+eq(n,110)+eq(n,141)+eq(n,142)+eq(n,174)+eq(n,224)',scale=576:324,tile=3x4:padding=2\" -frames:v 1 -y /home/ga/filmstrip.png\n"
               },
-              "tool_call_id": "aaa788c8dd5940ad8867d72811d3cfae"
+              "tool_call_id": "92fb33dd53b7456bb3be25b96c933f52"
             }
           ],
           "results": [
             {
-              "call_id": "aaa788c8dd5940ad8867d72811d3cfae",
-              "text": "Fra:1 Mem:167.75M (0.00M, Peak 170.32M) | Time:00:00.54 | Syncing Turquoise stud.001\nFra:1 Mem:167.82M (0.00M, Peak 170.32M) | Time:00:00.55 | Syncing Cyclorama\nFra:1 Mem:168.21M (0.00M, Peak 170.32M) | Time:00:00.55 | Syncing I     |   linen key\nFra:1 Mem:168.21M (0.00M, Peak 170.32M) | Time:00:00.55 | Syncing II    |   cool bounce\nFra:1 Mem:168.21M (0.00M, Peak 170.32M) | Time:00:00.55 | Syncing III   |   sun edge\nFra:1 Mem:168.21M (0.00M, Peak 170.32M) | Time:00:00.55 | Syncing IV    |   moon edge\nFra:1 Mem:168.21M (0.00M, Peak 170.32M) | Time:00:00.55 | Syncing Portrait\nFra:1 Mem:168.21M (0.00M, Peak 170.32M) | Time:00:00.63 | Rendering 1 / 2 samples\nFra:1 Mem:138.57M (0.00M, Peak 170.32M) | Time:00:01.80 | Rendering 2 / 2 samples\nFra:1 Mem:90.93M (0.00M, Peak 170.32M) | Time:00:02.28 | Sce: Scene Ve:0 Fa:0 La:0\nSaved: '/home/ga/tmp.png'\n Time: 00:02.47 (Saving: 00:00.19)\n\n\nBlender quit\n"
+              "call_id": "92fb33dd53b7456bb3be25b96c933f52",
+              "text": "{'codec_type': 'video', 'codec_name': 'h264', 'profile': 'High', 'width': 1280, 'height': 720, 'sample_aspect_ratio': '1:1', 'display_aspect_ratio': '16:9', 'pix_fmt': 'yuv420p', 'avg_frame_rate': '25/1', 'r_frame_rate': '25/1', 'duration': '9.000000', 'nb_frames': '225'}\nbytes 5600955 duration 9.000000\ntimestamps 225 0.0 8.96 unique spacings [0.04]\nmean luma range 38.63 85.25\ntop 5 transitions [(111, 60.748), (46, 57.829), (143, 48.506), (131, 8.727), (127, 8.634)]\nduplicates [] decode status 0\n"
             }
           ]
         }
       },
-      "obs_step_43_p1": {
+      "v5_044": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_044.webp",
+        "label": "Delivered film · Frame 44"
+      },
+      "v5_123": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_123.webp",
+        "label": "Delivered film · Frame 123"
+      },
+      "v5_124": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_124.webp",
+        "label": "Delivered film · Frame 124"
+      },
+      "v5_126": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_126.webp",
+        "label": "Delivered film · Frame 126"
+      },
+      "v5_188": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_188.webp",
+        "label": "Delivered film · Frame 188"
+      },
+      "v5_189": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_189.webp",
+        "label": "Delivered film · Frame 189"
+      },
+      "v5_190": {
+        "kind": "screenshots",
+        "source": "archive_analysis",
+        "file": "v5/v5_190.webp",
+        "label": "Delivered film · Frame 190"
+      },
+      "obs_step_73_p1": {
         "kind": "tools",
         "source": "trajectory",
-        "label": "Step 43",
+        "label": "Step 73",
         "record": {
-          "step": 43,
-          "timestamp": "2026-12-27T20:57:04.295578+00:00",
+          "step": 73,
+          "timestamp": "2026-12-27T21:03:04.138130+00:00",
           "status": "completed",
           "tool_calls": [
             {
               "function_name": "bash",
               "arguments": {
-                "command": "sed -i 's/1.601+.102\\*j/1.535+.106*j/;s/4.468+j\\*\\.131/4.507+j*.132/;s/-.396+.18\\*cos(a)/-.376+.246*cos(a)/;s/s\\*1.53,-.489,4.354/s*1.437,-.565,4.389/;s/Y-=mask\\*yfold/Y-=mask*yfold+.143*g((Z-4.681)\\/.317)*g((x-1.111)\\/.272)/;s/\\.036\\*g((q+\\.062)\\/.062)-\\.018\\*g(q\\/.028)/.029*g((q+.062)\\/.062)-.013*g(q\\/.028)/' /home/ga/atelier.py\ncat >/home/ga/regalia.py <<'PY'\ngroup(\"04    NEMES    /    cloth of lapis & light\")\n# 3D headdress. Each fold sweeps from front edge up temple over shoulder, then returns along nape\nguide=path([\n # height / inside / outside / brow-line y / shoulder y / outer fall\n (.43,.993,1.872,-1.258,-.919,-.123),\n (1.14,.929,1.85,-1.121,-.734,-.05),\n (1.965,.928,1.868,-.748,-.279,.033),\n (2.62,1.02,2.077,-.467,.052,.015),\n (3.14,1.128,2.413,-.231,.251,-.082),\n (3.597,1.215,2.495,-.088,.372,-.091),\n (4.091,1.209,2.426,-.018,.501,-.125),\n (4.548,1.148,2.273,.075,.51,-.158),\n (5.126,.908,1.982,.026,.5,-.207),\n (5.642,.472,1.539,-.201,.446,-.292),\n (6.016,.061,.999,-.477,.379,-.268)\n],16)\ndef headdress(s,t,u,off=0):\n z,inn,outer,yin,yout,h=rail(guide,t)\n xx=(inn*(1-u)+outer*u)\n fall=clamp((t-.308)*8)\n yy=mix(yin,yout,u)-.149*sin(pi*u)-.039*sin(u*tau+.22)*sin(pi*u)\n zz=z+h*u-.051*sin(u*pi)+.032*fall*sin(t*6.1+u*3)\n return (xx*s,yy-off,zz)\ndef stripe(uv,name,N,U,rev=False,edge=True,mat=None):\n rows=[];idx=[]\n if not mat:mat=[blue,bronze,gold,bright]\n pat=[(0,0,0),(.11,.009,0),(.26,.014,0),(.466,.006,0),(.516,.0,1),(.55,.009,2),(.613,.023,3),(.645,.024,2),(.777,.017,2),(.904,.024,3),(.932,.023,2),(.977,.008,1)]\n for i in range(N):\n  for j,(u,r,m) in enumerate(pat):\n   a=(i+u)/N\n   rows.append([uv(a,q/U,r) for q in range(U+1)])\n   idx.extend([m]*U)\n rows.append([uv(1,q/U,0) for q in range(U+1)])\n ob=grid(name,rows,mat,wrap=False,idx=idx,rev=rev)\n thick(ob,.044)\n if edge:\n  for u in [0,1]:\n   tube(\"Couching   |   outer roll\",[uv(t,u,.003) for t in np.linspace(0,1,100)],.034,gold,10)\n return ob\nfor s in [-1,1]:\n stripe(lambda a,u,d:headdress(s,a,u,d),\"Nemes    |    striped lappet\",18,46,s<0)\n for u in [.054,.946]:\n  tube(\"Filigree   |   piped edge\",[headdress(s,t,u,.016) for t in np.linspace(0,1,88)],.012,bright,8)\n for t,r,m in [(0,.053,bright),(.016,.024,gold),(.046,.026,gold)]:\n  tube(\"Weight bar\",[headdress(s,t,u,.018) for u in np.linspace(0,1,50)],r,m,12)\n# backcloth arcs around to opposite lappet\ndef mantle(t,u,d):\n z,inn,outer,yin,yout,h=rail(guide,t)\n start=headdress(1,t,1,0)\n a=pi*u\n depth=1.52-.91*clamp((t-.73)/.27)**2\n return ((outer+d)*cos(a),start[1]+(depth+d)*sin(a),start[2]+(.18-.49*clamp(1-t*5))*sin(a)**2)\nstripe(mantle,\"Nemes    |    mantle\",18,76,True,False,[blue,bronze,gold,gold])\n# crown transverse cloth bands\narch=path([(0.951,-1.18,4.868,.429,.126),(1.087,-1.115,5.23,.493,.169),(1.176,-.847,5.678,.574,.314),(1.256,-.241,5.979,.553,.42),(1.29,.301,6.078,.275,.482),(1.239,.869,6.0,-.134,.479),(1.178,1.449,5.694,-.356,.54),(1.145,1.789,5.117,-.524,.509),(1.118,1.729,4.148,-.374,.038)],14)\ndef crown(t,u,d):\n w,y,z,h,k=rail(arch,t)\n j=u*2-1\n return (w*j,y+j*j*h-d*cos(pi*t),z-j*j*k+d*sin(pi*t))\nstripe(crown,\"Nemes    |    crown\",16,56,False,True)\n# Brow gold collar curved above folds\ndef band(u,t,offset=0):\n a=u*.942;x=1.305*sin(a)\n return (x,-(1.249-.028*t+offset)*cos(a),4.817+.131*u*u+t*.209)\nrows=[[band(u,t,.013*sin(pi*t)) for u in np.linspace(-1,1,120)] for t in np.linspace(0,1,10)]\nthick(grid(\"Diadem   |   burnished circlet\",rows,bronze,wrap=False),.06)\nfor t,r,m in [(0,.032,bright),(.21,.011,gold),(.796,.011,gold),(1,.036,bright)]:\n tube(\"Diadem   |   milgrain\", [band(u,t,.022) for u in np.linspace(-1,1,90)],r,m,10)\nfor i in range(-12,13):\n ob=grid(\"Diadem   |   cloisonné\",[[band(u,t,.023+.018*sin(pi*j/6)*sin(t*pi)) for j,u in enumerate(np.linspace((i-.414)/13,(i+.414)/13,7))] for t in [.222,.282,.501,.711,.775]],teal if i%3 else gold,wrap=False)\n# brow finials\nfor s in [-1,1]:\n for i in range(4,11,2):\n  bead(\"Boss\",band(s*(i+.5)/13,.5,.035),.018,bright,n=12,m=9)\nPY\n/home/ga/test 'position(-18,7.25,(0,0,3.14),3);S.render.resolution_percentage=86;ee.taa_render_samples=2'\n"
+                "command": "nohup bash -c 'render-showcase > /home/ga/showcase.log 2>&1; echo $? >/home/ga/render.exit' </dev/null >/home/ga/process.log 2>&1 & echo \"Render PID $!\" ; sleep 1; head -10 /home/ga/showcase.log; tail -4 /home/ga/showcase.log; ls -l /home/ga/Documents/SphynxCat/delivery/\n"
               },
-              "tool_call_id": "7582576d41dc443ca3ecef7ac21e7ebd"
+              "tool_call_id": "fcea5fe2dc214bf281ad0dd4483bc0ab"
             }
           ],
           "results": [
             {
-              "call_id": "7582576d41dc443ca3ecef7ac21e7ebd",
-              "text": "Fra:1 Mem:232.78M (0.00M, Peak 232.93M) | Time:00:00.59 | Syncing Boss.007\nFra:1 Mem:232.79M (0.00M, Peak 232.93M) | Time:00:00.59 | Syncing Cyclorama\nFra:1 Mem:233.17M (0.00M, Peak 233.54M) | Time:00:00.60 | Syncing I     |   linen key\nFra:1 Mem:233.18M (0.00M, Peak 233.54M) | Time:00:00.60 | Syncing II    |   cool bounce\nFra:1 Mem:233.18M (0.00M, Peak 233.54M) | Time:00:00.60 | Syncing III   |   sun edge\nFra:1 Mem:233.18M (0.00M, Peak 233.54M) | Time:00:00.60 | Syncing IV    |   moon edge\nFra:1 Mem:233.18M (0.00M, Peak 233.54M) | Time:00:00.60 | Syncing Portrait\nFra:1 Mem:233.18M (0.00M, Peak 233.54M) | Time:00:00.69 | Rendering 1 / 2 samples\nFra:1 Mem:185.97M (0.00M, Peak 233.54M) | Time:00:01.94 | Rendering 2 / 2 samples\nFra:1 Mem:117.70M (0.00M, Peak 233.54M) | Time:00:02.77 | Sce: Scene Ve:0 Fa:0 La:0\nSaved: '/home/ga/tmp.png'\n Time: 00:02.98 (Saving: 00:00.21)\n\n\nBlender quit\n"
+              "call_id": "fcea5fe2dc214bf281ad0dd4483bc0ab",
+              "text": "Render PID 2788\nRendering your saved scene. This can take several minutes.\nRendering your saved scene. This can take several minutes.\ntotal 20231\n-rw-r--r-- 1 ga ga 20716396 Dec 27 21:02 sphynx.blend\n"
             }
           ]
         }
       },
-      "obs_step_56_p1": {
+      "obs_step_99_p1": {
         "kind": "tools",
         "source": "trajectory",
-        "label": "Step 56",
+        "label": "Step 99",
         "record": {
-          "step": 56,
-          "timestamp": "2026-12-27T21:00:03.671198+00:00",
+          "step": 99,
+          "timestamp": "2026-12-27T21:20:03.955655+00:00",
           "status": "completed",
           "tool_calls": [
             {
               "function_name": "bash",
               "arguments": {
-                "command": "cat >/home/ga/tune.py <<'PY'\np='/home/ga/atelier.py'\ns=open(p).read()\ns=s.replace('-.187,-.838,.513','-.103,-.87,.459').replace('(.28,.66,.88,1)','(.192,.37,.49,1)').replace('.982,.989','.984,.993')\ns=s.replace('(.221', '(.221')\ns=s.replace('(.275', '(.275').replace('.275*g((Z-4.606)/.343)*g((x-1.111)/.292)','.343*g((Z-4.609)/.358)*g((x-1.109)/.33)+.17*g((Z-4.784)/.338)*g((x-.909)/.179)')\ns=s.replace(' y+=fade*(.155*g(brow', ' y-=.128*ease((x-.761)/.275)*g((z-4.795)/.301)*fade\\n y+=fade*(.155*g(brow')\ns=s.replace('colors*=1-(mask','colors=colors*(1-.127*g((Z-4.45)/.2))[...,None]\\n colors*=1-(mask')\ns=s.replace('(.821,-.482,4.436),(.76,-.721,4.814)', '(.821,-.482,4.436),(.764,-.69,4.814)')\ns=s.replace('(.757,.344,.301)','(.698,.356,.316)').replace('0:.32,1:bs','0:.227,1:bs')\ns=s.replace('(.026,.004,.007)','(.026,.004,.007)').replace('pts.append((x*s,-y-.028,z));rad.append(.017+.005*sin(u))','pts.append((x*s,-y-.021,z));rad.append(.011+.003*sin(u))')\ns=s.replace('s*1.13,4.099,.019','s*1.13,4.099,.009').replace('s*1.198,4.156,.018','s*1.198,4.156,.009')\ns=s.replace('s*.228,3.812,.014','s*.228,3.812,.009')\ns=s.replace('tint(fade*.9*ease((.051-d)/.039)','tint(fade*.93*ease((.044-d)/.031)').replace('(.252,.14,.164)','(.328,.21,.22)')\ns=s.replace('(.616,.439,.412)','(.616,.439,.412)').replace('.043/(i+1)','.034/(i+1)').replace('-.036/(1+.4*i)','-.029/(1+.4*i)')\ns=s.replace('.016*(1-(xx/.66)**5)+.002','.013*(1-(xx/.66)**5)+.002').replace('.034,bright','.034,bright')\ns=s.replace('(.355,.185,.142)','(.334,.175,.138)').replace('(.0045,.0029,.0045)','(.0039,.0019,.0039)').replace('b+.007,c','b+.0085,c').replace('b-.685*d+.006','b-.685*d+.007')\ns=s.replace('.215,.006','.208,.0075').replace('.14,.007,-350','.155,.008,-350')\ns=s.replace('1.913','1.913')\nopen(p,'w').write(s)\np='/home/ga/regalia.py'\ns=open(p).read().replace('5.969,.011,-1.331','5.932,.011,-1.367').replace('5.937,.195','5.917,.195').replace('-.038,','-.038,').replace('0,-1.482,4.981','0,-1.516,4.981').replace('0,-1.474,4.981','0,-1.504,4.981')\nopen(p,'w').write(s)\nPY\npython3 /home/ga/tune.py\ncp /home/ga/light.py /home/ga/light2.py\nsed -i 's/0:wc,1:.345/0:wc,1:.21/;s/-4.96,-4.8,7.39/-4.6,-4.8,8.05/;s/695,4.1/646,4.15/;s/263,3.35/158,3.35/;s/986,2.3/969,2.3/;s/696,2.21/594,2.21/;s/1.84/1.57/;s/-.526$/-.357/;s/,True,3.15/,False,3.15/;s/,.68}))/,.68}))/' /home/ga/light.py\ncat >>/home/ga/light.py <<'PY'\nee.use_bloom=True;ee.bloom_threshold=1.12;ee.bloom_knee=.39;ee.bloom_intensity=.032;ee.bloom_radius=5.2\nPY\n/home/ga/test 'd=position(-12,4.463,(0,-.66,4.347),3,81);camdata.dof.use_dof=True;camdata.dof.focus_distance=d-.746;camdata.dof.aperture_fstop=.205'\n"
+                "command": "for i in $(seq 1 27); do if [ -e /home/ga/render.exit ]; then echo exit status; cat /home/ga/render.exit; break; fi; sleep 5; done; date -u; tail -10 /home/ga/showcase.log; ls -l /home/ga/Documents/SphynxCat/delivery/"
               },
-              "tool_call_id": "936b21a122524edd98ed8d47b03bd712"
+              "tool_call_id": "e25d02d5828c44988a3fa6a25c97fad7"
             }
           ],
           "results": [
             {
-              "call_id": "936b21a122524edd98ed8d47b03bd712",
-              "text": "Fra:1 Mem:291.49M (0.00M, Peak 291.53M) | Time:00:00.70 | Syncing Museum mount   |   fillet\nFra:1 Mem:291.60M (0.00M, Peak 291.66M) | Time:00:00.70 | Syncing Cyclorama\nFra:1 Mem:291.98M (0.00M, Peak 292.35M) | Time:00:00.71 | Syncing I     |   linen key\nFra:1 Mem:291.98M (0.00M, Peak 292.35M) | Time:00:00.71 | Syncing II    |   cool bounce\nFra:1 Mem:291.98M (0.00M, Peak 292.35M) | Time:00:00.71 | Syncing III   |   sun edge\nFra:1 Mem:291.98M (0.00M, Peak 292.35M) | Time:00:00.71 | Syncing IV    |   moon edge\nFra:1 Mem:291.98M (0.00M, Peak 292.35M) | Time:00:00.71 | Syncing Portrait\nFra:1 Mem:291.98M (0.00M, Peak 292.35M) | Time:00:00.82 | Rendering 1 / 3 samples\nFra:1 Mem:236.49M (0.00M, Peak 292.35M) | Time:00:03.27 | Rendering 3 / 3 samples\nFra:1 Mem:147.31M (0.00M, Peak 292.35M) | Time:00:04.20 | Sce: Scene Ve:0 Fa:0 La:0\nSaved: '/home/ga/tmp.png'\n Time: 00:04.46 (Saving: 00:00.25)\n\n\nBlender quit\n"
+              "call_id": "e25d02d5828c44988a3fa6a25c97fad7",
+              "text": "exit status\n0\nSun Dec 27 09:20:03 PM UTC 2026\nRendered 140 frame(s)\nRendered 150 frame(s)\nRendered 160 frame(s)\nRendered 170 frame(s)\nRendered 180 frame(s)\nRendered 190 frame(s)\nRendered 200 frame(s)\nRendered 210 frame(s)\nRendered 220 frame(s)\nFinished: /home/ga/Documents/SphynxCat/delivery/showcase.mp4\ntotal 25701\n-rw-r--r-- 1 ga ga  5600955 Dec 27 21:20 showcase.mp4\n-rw-r--r-- 1 ga ga 20716396 Dec 27 21:02 sphynx.blend\n"
             }
           ]
         }
       },
-      "obs_step_58_p1": {
+      "obs_step_102_p1": {
         "kind": "tools",
         "source": "trajectory",
-        "label": "Step 58",
+        "label": "Step 102",
         "record": {
-          "step": 58,
-          "timestamp": "2026-12-27T21:00:16.407558+00:00",
+          "step": 102,
+          "timestamp": "2026-12-27T21:20:33.845740+00:00",
           "status": "completed",
           "tool_calls": [
             {
               "function_name": "bash",
               "arguments": {
-                "command": "grep -n -E 'lid|env|fade|.283|yfold|d=aper|mask=|smil|ew=' /home/ga/atelier.py; cat /home/ga/light.py | tail -25\n"
+                "command": "ffplay -autoexit -v error -sync video -noframedrop -x 1280 -y 720 /home/ga/Documents/SphynxCat/delivery/showcase.mp4; echo \"Playback exit $?\"\nls -lh /home/ga/Documents/SphynxCat/delivery/\nblender -b /home/ga/Documents/SphynxCat/delivery/sphynx.blend --disable-autoexec -noaudio --python-expr 'import bpy; print(\"Strips\",sum(len(sc.sequence_editor.sequences_all) if sc.sequence_editor else 0 for sc in bpy.data.scenes)); print(\"File outputs\", [n.name for sc in bpy.data.scenes for n in sc.node_tree.nodes if n.type==\"OUTPUT_FILE\"]); print(\"External dependencies\",bpy.utils.blend_paths(absolute=True));print(\"Frames\",bpy.context.scene.frame_start,bpy.context.scene.frame_end,bpy.context.scene.render.fps)'\n"
               },
-              "tool_call_id": "0ade4b5649de43c5b832dd335c79adb7"
+              "tool_call_id": "58634ff3ea3645a78bd7beca7b8fc370"
             }
           ],
           "results": [
             {
-              "call_id": "0ade4b5649de43c5b832dd335c79adb7",
-              "text": "197:ew=.449\n211: fade=ease(ct/.46)\n214: y+=fade*(.156*cheek-.061*g((x-.883)/.177)*g((z-3.194)/.213))\n217: y-=.128*ease((x-.761)/.275)*g((z-4.795)/.301)*fade\n218: y+=fade*(.155*g(brow/.159)*g(dx/.549)-.108*g(dx/.431)*g(dz/.369))\n220: y+=fade*(.232*g(x/(.225+.052*g((z-3.347)/.234)))*g((z-3.573)/.466)+.062*g(x/.157)*g((z-3.35)/.19))\n222: y+=fade*(.11*g(x/.369)*g((z-2.673)/.138)-.058*g((z-2.805+.02*g(x/.3))/.047)*g(x/.397))\n230: y-=.041*g((x-.618-(z-3.112)*.657)/.052)*g((z-3.21)/.226)*fade\n235:  y+=fade*amount*g((z-4.345)/.228)*(.047*g((track+.05)/.066)-.035*g(track/.026))\n237:  y+=fade*g((z-4.425)/.176)*(.033*g((track+.04)/.059)-.024*g(track/.021))\n240:  y+=fade*(.027*g((q-.048)/.044)-.021*g(q/.021))*g((X-.041*si(j*3)) / (.316+.068*j+.103*sin(j*5)))\n243:  y+=fade*(.016*g((q-.032)/.027)-.013*g(q/.016))*g(x/.15)\n246:  y+=fade*g((z-3.19+.064*i)/.151)*(.019*g((q-.034)/.03)-.013*g(q/.016))\n248: d=aperture(x,z)\n252:  y+=fade*below*(.034/(i+1)*g((q+.041)/.041)-.029/(1+.4*i)*g(q/.02))*g((dx+.046)/(.39-.04*i))\n254:  y+=fade*g((dx-.542)/.122)*(.017*g((q+.034)/.034)-.014*g(q/.014))\n255: # fitted lids and recessed orbital bowl\n257: lid=sphereD+.012+.048*g((d-.032)/.039)\n258: lid-=.206*ease((.012-d)/.054)\n260: bowl=smax(y,lid-.027*blend,.115)\n261: y=mix(y,mix(lid,bowl,blend),fade*ease((.235-d)/.122))\n262: env=ey+sq(np.maximum(.00001,.549**2-dx*dx-dz*dz))\n263: env-=np.maximum(0,dx*dx+dz*dz-.54**2)*6\n264: y=mix(y,smax(y,env,.212),ease((d-.024)/.083)*ease(ct/.38))\n265: y+=fade*(.039*g((d-.071)/.046)-.028*g((d-.117)/.025))*(1-.67*below)*g(dx/.479)\n268: y+=fade*wneck*(.067*g((x-.413-.166*(z-1.99))/.119)+.043*g(x/.202))\n271:  y+=fade*(.029*g((q+.062)/.062)-.013*g(q/.028))*g((z-2.1)/.502)\n277: tint(.53*g((z-4.957)/.74)+.47*(1-fade),[.392,.283,.305])\n279: tint(.41*cheek*fade,[.717,.355,.309])\n280: tint(.656*fade*g(x/.611)*g((z-2.989)/.43),[.789,.582,.479])\n281: tint(.6*fade*g(x/.21)*g((z-3.509)/.256),[.473,.255,.236])\n282: tint(.59*fade*g(d/.139),[.252,.14,.164])\n283: tint(fade*.93*ease((.044-d)/.031),[.091,.035,.056])\n284: tint(fade*.94*g((z-lip(x))/.035)*ease((.686-x)/.2),[.158,.071,.075])\n402: mask=ease((t-39)/12)\n403: yfold=.172*g((x-1.492-.308*(Z-4.891)+.346*g((Z-4.418)/.311))/(.079+.039*g((Z-4.655)/.23)))*g((Z-4.82)/.553)\n404: yfold+=.102*g((x-1.397+.403*(Z-4.88))/.068)*g((Z-4.996)/.225)\n405: yfold+=.157*g((x-1.085-.188*(Z-4.71))/.083)*g((Z-4.838)/.167)\n406: yfold+=.114*g((Z-4.518-.602*(x-1.487)-1.103*(x-1.487)**2)/.053)*g((x-1.483)/.214)\n407: yfold+=.076*g((Z-4.411+.36*(x-1.238))/.046)*g((x-1.248)/.15)\n408: Y-=mask*yfold+.343*g((Z-4.609)/.358)*g((x-1.109)/.33)+.17*g((Z-4.784)/.338)*g((x-.909)/.179)\n410: colors*=1-(mask*np.clip(.61*g((x-1.216)/.226)*g((Z-4.705)/.202)+.233*g((x-1.644)/.156)*g((Z-4.966)/.352)-1.72*yfold,0,.53))[...,None]\n o=D.objects.new(name,l);globals()['col'].objects.link(o);o.location=pos;o.rotation_euler=(Vector(tgt)-Vector(pos)).to_track_quat('-Z','Y').to_euler()\n if shadow:\n  l.use_contact_shadow=False;l.contact_shadow_distance=.4;l.contact_shadow_bias=.018;l.contact_shadow_thickness=.08;l.shadow_buffer_bias=.54\n return o\nlamp(\"I     |   linen key\",(-4.6,-4.8,8.05),(0,-.45,3.51),646,4.15,(1,.776,.611),False,3.15)\nlamp(\"II    |   cool bounce\",(4.2,-4.3,4.23),(0,0,3.5),158,3.35,(.46,.7,1),False,5.21,.78)\nlamp(\"III   |   sun edge\",(3.26,1.75,7.6),(0,0,3.7),969,2.3,(1,.483,.191),False,3.4)\nlamp(\"IV    |   moon edge\",(-3.91,2.1,5.1),(0,0,3.11),594,2.21,(.292,.74,1),False,3.86)\nS.render.engine='BLENDER_EEVEE'\nee=S.eevee;ee.taa_render_samples=3;ee.taa_samples=8\nee.use_gtao=True;ee.gtao_distance=.51;ee.gtao_factor=1.57;ee.gtao_quality=.5\nee.shadow_cube_size=\"1024\"\nS.render.resolution_x=1280;S.render.resolution_y=720;S.render.resolution_percentage=100\nS.view_settings.view_transform=\"Filmic\";S.view_settings.look='Filmic - Medium High Contrast';S.view_settings.exposure=-.357\nS.render.fps=25\nS.render.image_settings.file_format='PNG'\nS.render.filepath='/home/ga/tmp.png'\ncamdata=D.cameras.new(\"Portrait   |   80 mm\");cam=D.objects.new(\"Portrait\",camdata);col.objects.link(cam);S.camera=cam\ndef position(ang,h,tgt=(0,0,3.23),elev=0,lens=78):\n a=math.radians(ang); b=math.radians(elev); distance=h*lens/20.25\n cam.location=Vector(tgt)+distance*Vector((sin(a)*cos(b),-cos(a)*cos(b),sin(b)))\n cam.rotation_euler=(Vector(tgt)-cam.location).to_track_quat('-Z','Y').to_euler()\n camdata.lens=lens\n return distance\nee.use_bloom=True;ee.bloom_threshold=1.12;ee.bloom_knee=.39;ee.bloom_intensity=.032;ee.bloom_radius=5.2\n"
-            }
-          ]
-        }
-      },
-      "obs_step_61_p1": {
-        "kind": "tools",
-        "source": "trajectory",
-        "label": "Step 61",
-        "record": {
-          "step": 61,
-          "timestamp": "2026-12-27T21:01:24.016048+00:00",
-          "status": "completed",
-          "tool_calls": [
-            {
-              "function_name": "read",
-              "arguments": {
-                "path": "/home/ga/roll.jpg"
-              },
-              "tool_call_id": "68687ef43ef24665a5875879fa34307a"
-            }
-          ],
-          "results": [
-            {
-              "call_id": "68687ef43ef24665a5875879fa34307a",
-              "text": "/logs/work/view.png\n"
-            }
-          ]
-        }
-      },
-      "obs_step_65_p1": {
-        "kind": "tools",
-        "source": "trajectory",
-        "label": "Step 65",
-        "record": {
-          "step": 65,
-          "timestamp": "2026-12-27T21:02:02.489060+00:00",
-          "status": "completed",
-          "tool_calls": [
-            {
-              "function_name": "read",
-              "arguments": {
-                "path": "/home/ga/shot5.png"
-              },
-              "tool_call_id": "4849a61a2263475692dd8ae46f6c4a86"
-            }
-          ],
-          "results": [
-            {
-              "call_id": "4849a61a2263475692dd8ae46f6c4a86",
-              "text": "/logs/work/view.png\n"
-            }
-          ]
-        }
-      },
-      "obs_step_66_p1": {
-        "kind": "tools",
-        "source": "trajectory",
-        "label": "Step 66",
-        "record": {
-          "step": 66,
-          "timestamp": "2026-12-27T21:02:02.899462+00:00",
-          "status": "completed",
-          "tool_calls": [
-            {
-              "function_name": "read",
-              "arguments": {
-                "path": "/home/ga/shot67.png"
-              },
-              "tool_call_id": "3b425ed230264de4af33209eee05eaa3"
-            }
-          ],
-          "results": [
-            {
-              "call_id": "3b425ed230264de4af33209eee05eaa3",
-              "text": "/logs/work/view.png\n"
-            }
-          ]
-        }
-      },
-      "obs_step_68_p1": {
-        "kind": "tools",
-        "source": "trajectory",
-        "label": "Step 68",
-        "record": {
-          "step": 68,
-          "timestamp": "2026-12-27T21:02:14.982262+00:00",
-          "status": "completed",
-          "tool_calls": [
-            {
-              "function_name": "bash",
-              "arguments": {
-                "command": "xrandr --current|head; which xdotool; df -h /home/ga; grep -B2 'Saved:' /home/ga/log; ls -l /home/ga/Documents/SphynxCat/delivery\n"
-              },
-              "tool_call_id": "3829b3fcc67c45f69e19e3c2a33f59cb"
-            }
-          ],
-          "results": [
-            {
-              "call_id": "3829b3fcc67c45f69e19e3c2a33f59cb",
-              "text": "Screen 0: minimum 32 x 32, current 1920 x 1080, maximum 32768 x 32768\nVNC-0 connected primary 1920x1080+0+0 0mm x 0mm\n   1920x1080     60.00*+\n   1920x1200     60.00  \n   1600x1200     60.00  \n   1680x1050     60.00  \n   1400x1050     60.00  \n   1360x768      60.00  \n   1280x1024     60.00  \n   1280x960      60.00  \n/usr/bin/xdotool\nFilesystem      Size  Used Avail Use% Mounted on\nnone            8.0E  670M  8.0E   1% /\nFra:5 Mem:210.87M (0.00M, Peak 292.70M) | Time:00:04.83 | Compositing | De-initializing execution\nFra:5 Mem:165.17M (0.00M, Peak 292.70M) | Time:00:04.83 | Sce: Daughter of Ra   ·   Bastet Ve:0 Fa:0 La:0\nSaved: '/home/ga/shot5.png'\n--\nFra:67 Mem:210.88M (0.00M, Peak 292.90M) | Time:00:03.82 | Compositing | De-initializing execution\nFra:67 Mem:165.17M (0.00M, Peak 292.90M) | Time:00:03.82 | Sce: Daughter of Ra   ·   Bastet Ve:0 Fa:0 La:0\nSaved: '/home/ga/shot67.png'\n--\nFra:220 Mem:210.88M (0.00M, Peak 292.90M) | Time:00:02.99 | Compositing | De-initializing execution\nFra:220 Mem:165.17M (0.00M, Peak 292.90M) | Time:00:02.99 | Sce: Daughter of Ra   ·   Bastet Ve:0 Fa:0 La:0\nSaved: '/home/ga/shot220.png'\ntotal 0\n"
+              "call_id": "58634ff3ea3645a78bd7beca7b8fc370",
+              "text": "\nPlayback exit 0\ntotal 26M\n-rw-r--r-- 1 ga ga 5.4M Dec 27 21:20 showcase.mp4\n-rw-r--r-- 1 ga ga  20M Dec 27 21:02 sphynx.blend\nBlender 2.80 (sub 75) (hash f6cb5f54494e built 2019-07-29 17:17:04)\nRead prefs: /home/ga/.config/blender/2.80/config/userpref.blend\nfound bundled python: /opt/blender-2.80/2.80/python\nRead blend: /home/ga/Documents/SphynxCat/delivery/sphynx.blend\nStrips 0\nFile outputs []\nExternal dependencies []\nFrames 1 225 25\n\nBlender quit\n"
             }
           ]
         }
@@ -14879,6 +14673,19 @@
       "bytes": 23078224,
       "sha256": "ae80a2800d2225c084dcee4685ab1d18361399d2ccc1f50695df713865425b45"
     },
-    "harbor_note": "The original verifier received four identical screenshots of frame 174. It marked 37 criteria as failed, including outcomes it could not verify from that view."
+    "reverification": {
+      "checklist_sha256": "6d1a44eab806fba557b0485e1bc9742188700b0d6fa80b690060aa62176d04f1",
+      "changed": 30,
+      "carried": 0,
+      "results": "reverification.zip",
+      "version": "V5",
+      "completed_utc": "2026-12-28T07:47:18.827577+00:00",
+      "manual_audit": {
+        "V5-R01": 0,
+        "V5-S01": 0,
+        "V5-S04": 1,
+        "V5-E01": 1
+      }
+    }
   }
 }
