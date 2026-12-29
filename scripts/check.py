@@ -312,12 +312,20 @@ def check():
                             assert all(item[k] == rubric[k] for k in ("id", "criterion", "description"))
                     if audit := review.get("manual_audit"):
                         ratings = {key: row["score"] for key, row in run["rows"].items()}
-                        assert set(audit) == {key for key, row in run["rows"].items() if row.get("review_note")}
+                        original = json.loads(bundle.read("harbor/verification.json"))
+                        before = {item["id"]: item["score"] for item in original["criteria"]}
+                        assert before.keys() == ratings.keys() and audit.keys() <= before.keys()
                         assert all(type(score) is int and score in (0, 1) for score in audit.values())
-                        assert verification["manual_audit"] == {"applied_to_score": False, "ratings": audit}
-                        assert verification["passed"] == sum(ratings.values())
-                        assert verification["count"] == len(ratings)
-                        assert verification["percent"] == run["harbor"]["score"] == 100 * sum(ratings.values()) / len(ratings)
+                        assert ratings == {**before, **audit}
+                        assert original["percent"] == run["harbor"]["score"] == 100 * sum(before.values()) / len(before)
+                        assert json.loads(bundle.read("harbor/reward.json")) == run["harbor"]
+                        assert verification["manual_audit"] == {"applied_to_score": True, "ratings": audit}
+                        assert verification["passed"] == review["passed"] == sum(ratings.values())
+                        assert verification["count"] == review["count"] == len(ratings)
+                        percent = 100 * sum(ratings.values()) / len(ratings)
+                        assert verification["percent"] == review["percent"] == percent
+                        assert json.loads(bundle.read("reward.json"))["score"] == percent
+                        assert f'{sum(ratings.values())} / {len(ratings)} ({percent:.2f}%)' in path.read_text(encoding="utf-8")
                         assert hashlib.sha256(bundle.read("checklist.json")).hexdigest() == sha256(OUTPUT / task["checklist_path"])
                         assert hashlib.sha256(bundle.read("instruction.md")).hexdigest() == run["instruction_sha256"]
                     assert verification["observations"] == run["evidence"]

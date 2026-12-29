@@ -43,7 +43,7 @@ The original ten tasks have reviewed rubrics. The sixteen additional Harbor task
 
 ## Agent runs
 
-ART-026 shows the V5 Harbor evaluation of Codex job 11687112. Each of the 30 binary criteria carries one point. The judge awarded 24 points (80%). A separate manual audit rechecked four passes, upholding two and disputing two. Its notes do not change the recorded verdicts. The revised verification ZIP includes the checklist, instruction, verdicts, supporting images and selected records. The original run ZIP retains the earlier assessments and submitted files.
+ART-026 shows the reviewed result for Codex job 11687112. A manual review of four decisions reversed two passes and confirmed two. The other 26 decisions are unchanged. The revised verification ZIP includes the reviewed score of 22/30 (73.33%), all 30 decisions and their evidence. The `harbor/` folder retains the original automated assessment of 24/30 (80%).
 
 The ART-026 table shows each criterion, its source files and any video timestamps. The downloadable checklist contains pass and fail descriptions and reviewer guidance. The tutorial illustrates 27 of the 30 criteria. The other three require project, render or playback records. The 57 timestamp links share 21 silent excerpts with two seconds of context on each side. They illustrate the brief. Assess the submission using the film, saved scene and run evidence. The V5 checklist has no separate unscored process checks.
 

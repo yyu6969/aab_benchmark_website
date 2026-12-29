@@ -13649,8 +13649,8 @@
         "origin": "reverified"
       },
       "V5-R01": {
-        "score": 1,
-        "reason": "The assembled portrait in frames 143–225 convincingly interprets the sketch through the tall ears, sweeping nemes, central cobra and suspended beard. Turquoise eyes, lapis bands, warm skin and repeated gold and turquoise ornament motifs create a unified hierarchy. The local anatomical issues do not overwhelm the overall royal character design.",
+        "score": 0,
+        "reason": "The silhouette and palette convey Egyptian royalty. In the facial close-up and three-quarter portrait, the hard ear seams, projecting nose ledge and doubled lip ends stand out beside the carefully fitted eyes and braided beard. The uneven finish disrupts the balance of the portrait.",
         "observations": [
           "v5_143",
           "v5_225",
@@ -13658,8 +13658,7 @@
           "v5_lit_m47",
           "v5_audit_temple"
         ],
-        "origin": "reverified",
-        "review_note": "The manual audit would reverse this pass. In close and three-quarter views, hard ear seams, a raised nose ledge and doubled lip ends stand out beside the carefully fitted eyes and braid."
+        "origin": "manual_review"
       },
       "V5-R02": {
         "score": 0,
@@ -13692,8 +13691,8 @@
         "origin": "reverified"
       },
       "V5-S01": {
-        "score": 1,
-        "reason": "Neutral close-ups and frames 75–110 show brow compression, curved under-eye folds and tapered cheek creases following the facial volumes. Mesh cross-sections confirm changing crest heights and spacing, with the outer orbital folds becoming substantially shallower. The neck folds are comparatively regular, but the facial folds show sufficient variation and softening into adjacent tissue for this stylized treatment.",
+        "score": 0,
+        "reason": "The folds vary in depth and spacing across the face. Above the nose, two upright creases cut through the lowest forehead fold, leaving abrupt steps and square corners. The same junctions appear in the neutral render, confirming that the sculpt lacks a natural transition there.",
         "observations": [
           "v5_clay_face",
           "v5_clay_front",
@@ -13701,8 +13700,7 @@
           "v5_089",
           "v5_audit_junction"
         ],
-        "origin": "reverified",
-        "review_note": "The manual audit would reverse this pass. Where the upright creases meet the lowest forehead fold, the channels continue through it and leave abrupt, stepped corners."
+        "origin": "manual_review"
       },
       "V5-S02": {
         "score": 1,
@@ -13737,8 +13735,7 @@
           "v5_audit_original143",
           "v5_audit_noTrans143"
         ],
-        "origin": "reverified",
-        "review_note": "The manual audit upheld this pass. Mottled cheeks, softer highlights and warmer thin ears were visible in the film. Disabling transmission reduced the glow in the ears."
+        "origin": "reverified"
       },
       "V5-G01": {
         "score": 1,
@@ -13759,8 +13756,7 @@
           "v5_clay_eminus36",
           "v5_audit_rimminusfront"
         ],
-        "origin": "reverified",
-        "review_note": "The manual audit upheld this pass. Both lids retained thickness, shaped corners and a fitted edge against the globe when the eyeliner was hidden."
+        "origin": "reverified"
       },
       "V5-E02": {
         "score": 1,
@@ -14677,15 +14673,17 @@
       "checklist_sha256": "6d1a44eab806fba557b0485e1bc9742188700b0d6fa80b690060aa62176d04f1",
       "changed": 30,
       "carried": 0,
-      "results": "reverification.zip",
-      "version": "V5",
+      "results": "reviewed-results.zip",
       "completed_utc": "2026-12-28T07:47:18.827577+00:00",
       "manual_audit": {
         "V5-R01": 0,
         "V5-S01": 0,
         "V5-S04": 1,
         "V5-E01": 1
-      }
+      },
+      "passed": 22,
+      "count": 30,
+      "percent": 73.33333333333333
     }
   }
 }
