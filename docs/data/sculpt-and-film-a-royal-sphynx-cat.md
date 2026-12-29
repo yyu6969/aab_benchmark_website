@@ -36,7 +36,7 @@ Inspect original geometry from front, profile, oblique and other representative 
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, concept.png, Direct support
+instruction.md, concept.png
 
 [07:12–07:33](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-432000-453000.webm?context=2)
 
@@ -55,7 +55,7 @@ Inspect original geometry from front, profile, oblique and other representative 
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Partial support
+instruction.md
 
 [12:20–12:40](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-740000-760000.webm?context=2)
 
@@ -74,7 +74,7 @@ Inspect original geometry from front, profile, oblique and other representative 
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Direct support
+instruction.md
 
 [20:12–20:23](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1212000-1223000.webm?context=2)
 
@@ -93,7 +93,7 @@ Inspect original geometry from front, profile, oblique and other representative 
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Direct support
+instruction.md
 
 [20:12–20:23](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1212000-1223000.webm?context=2)
 
@@ -112,7 +112,7 @@ Inspect original geometry from front, profile, oblique and other representative 
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Partial support
+instruction.md
 
 [07:12–07:33](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-432000-453000.webm?context=2)
 
@@ -135,7 +135,7 @@ Watch the actual film at native resolution and normal speed, then examine repres
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, concept.png, Direct support
+instruction.md, concept.png
 
 [03:28–03:57](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/segment-sketch.webm?context=2)
 
@@ -158,7 +158,7 @@ Inspect assigned, unmodified materials and representative rendered close views. 
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Partial support
+instruction.md
 
 [18:53–19:07](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1133000-1147000.webm?context=2)
 
@@ -179,7 +179,7 @@ Inspect assigned, unmodified materials and representative rendered close views. 
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Direct support
+instruction.md
 
 [19:26–19:48](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1166000-1188000.webm?context=2)
 
@@ -200,7 +200,7 @@ Inspect assigned, unmodified materials and representative rendered close views. 
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Direct support
+instruction.md
 
 [20:29–20:47](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1229000-1247000.webm?context=2)
 
@@ -221,7 +221,7 @@ Inspect assigned, unmodified materials and representative rendered close views. 
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Direct support
+instruction.md
 
 [20:29–20:47](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1229000-1247000.webm?context=2)
 
@@ -242,7 +242,7 @@ For geometric detail only, inspect original geometry from front, profile, obliqu
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Direct support
+instruction.md
 
 [46:25–46:34](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm?context=2)
 
@@ -263,7 +263,7 @@ Inspect assigned, unmodified materials and representative rendered close views. 
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Partial support
+instruction.md
 
 [20:52–20:57.6](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1252000-1257600.webm?context=2)
 
@@ -284,7 +284,7 @@ Inspect active nodes and test reversible parameter edits on a disposable copy; t
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Partial support
+instruction.md
 
 [27:42–28:09](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1662000-1689000.webm?context=2)
 
@@ -305,7 +305,7 @@ Inspect active nodes and test reversible parameter edits on a disposable copy; t
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Direct support
+instruction.md
 
 [29:39–29:59](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1779000-1799000.webm?context=2)
 
@@ -326,7 +326,7 @@ Inspect assigned, unmodified materials and representative rendered close views. 
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Direct support
+instruction.md
 
 [19:54–20:12](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1194000-1212000.webm?context=2)
 
@@ -347,7 +347,7 @@ Inspect active nodes and test reversible parameter edits on a disposable copy; t
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Partial support
+instruction.md
 
 [35:35–35:56](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2135000-2156000.webm?context=2)
 
@@ -370,7 +370,7 @@ Watch the actual film at native resolution and normal speed, then examine repres
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Direct support
+instruction.md
 
 [03:13–03:27](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/segment-design.webm?context=2)
 
@@ -391,7 +391,7 @@ Watch the actual film at native resolution and normal speed, then examine repres
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Partial support
+instruction.md
 
 [46:25–46:34](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm?context=2)
 
@@ -410,7 +410,7 @@ Watch the actual film at native resolution and normal speed, then examine repres
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Direct support
+instruction.md
 
 [46:34–46:44.48](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2794000-2804480.webm?context=2)
 
@@ -429,7 +429,7 @@ Watch the actual film at native resolution and normal speed, then examine repres
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Direct support
+instruction.md
 
 [46:15–46:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm?context=2)
 
@@ -450,7 +450,7 @@ Open a disposable copy with scripts disabled, inspect active data, and test smal
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Direct support
+instruction.md
 
 [39:18–39:34](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2358000-2374000.webm?context=2)
 
@@ -473,7 +473,7 @@ Open a disposable copy with scripts disabled, inspect active data, and test smal
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Direct support
+instruction.md
 
 [39:43–40:02](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2383000-2402000.webm?context=2)
 
@@ -492,7 +492,7 @@ Watch the actual film at native resolution and normal speed, then examine repres
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Direct support
+instruction.md
 
 [03:13–03:27](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/segment-design.webm?context=2)
 
@@ -517,7 +517,7 @@ Inspect active nodes and test reversible parameter edits on a disposable copy; t
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Partial support
+instruction.md
 
 [20:12–20:23](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1212000-1223000.webm?context=2)
 
@@ -542,7 +542,7 @@ Open a disposable copy with scripts disabled, inspect active data, and test smal
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Project inspection
+instruction.md
 
 ### 26. The film imagery originates from the evaluated 3D scene, and every scene is free of prohibited footage, image sequences, and still-image strips.
 
@@ -559,7 +559,7 @@ Inspect the exact submitted files, renderer record and dependency/output checks;
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Project inspection
+instruction.md
 
 ### 27. The character is built from the supplied starter sphere using the supplied concept sketch as a design reference, with independently authored geometry, materials, lighting, and camera work and without premade character models or material packs.
 
@@ -576,7 +576,7 @@ Open a disposable copy with scripts disabled, inspect active data, and test smal
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, concept.png, start.blend, Partial support
+instruction.md, concept.png, start.blend
 
 [03:28–03:57](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/segment-sketch.webm?context=2)
 
@@ -597,7 +597,7 @@ Inspect the exact submitted files, renderer record and dependency/output checks;
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Partial support
+instruction.md
 
 [44:02–44:22](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2642000-2662000.webm?context=2)
 
@@ -616,7 +616,7 @@ Apply this criterion as written. Require affirmative evidence for every necessar
 
 For a headless display, run normal-speed movie playback at native size with a virtual display, and capture representative playback frames as well as checking decoded neighbors.
 
-instruction.md, Partial support
+instruction.md
 
 [46:09–46:18](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2769000-2778000.webm?context=2)
 
@@ -639,4 +639,4 @@ Watch the actual film at native resolution and normal speed, then examine repres
 
 Apply this criterion as written. Require affirmative evidence for every necessary condition. Name the specific views, frames or tests supporting the verdict and address material counterevidence. Resolve inspection failures before scoring.
 
-instruction.md, Run records
+instruction.md

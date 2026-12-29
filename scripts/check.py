@@ -221,15 +221,12 @@ def check():
             assert "../../" + task["checklist_path"] in page.links
             checklist = json.loads(raw.read_bytes())
             if checklist["schema_version"] == "binary_outcome_checklist":
-                for item, rubric, row in zip(checklist["items"], task["rubrics"], expected, strict=True):
+                files = {"instruction.md"} | {file["name"] for file in task["material_files"]}
+                for item, rubric in zip(checklist["items"], task["rubrics"], strict=True):
                     assert all(rubric[k] == item[k] for k in ("id", "criterion", "description", "scoring", "evidence"))
-                    parts = [item["criterion"], item["description"]]
-                    if item["evidence"]:
-                        parts.extend(["Reviewer guidance", *item["evidence"]])
-                    row[1] = compact(" ".join(parts))
                     assert item["description"] in task["markdown"]
                     assert all(note in task["markdown"] for note in item["evidence"])
-                    assert all(src["name"] != f'{item["id"]} · Scoring guide' for src in rubric["sources"])
+                    assert all(source["name"] in files for source in rubric["sources"])
         boxes = []
         for r in task["rubrics"]:
             for index, source in enumerate(r.get("sources", []), 1):
