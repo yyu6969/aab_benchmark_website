@@ -32,8 +32,7 @@
       "component": "task",
       "group": "Anatomy",
       "original_id": "V5-A01",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-A02",
@@ -59,8 +58,7 @@
       "component": "task",
       "group": "Anatomy",
       "original_id": "V5-A02",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-A03",
@@ -87,8 +85,7 @@
       "component": "task",
       "group": "Anatomy",
       "original_id": "V5-A03",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-A04",
@@ -114,8 +111,7 @@
       "component": "task",
       "group": "Anatomy",
       "original_id": "V5-A04",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-A05",
@@ -142,8 +138,7 @@
       "component": "task",
       "group": "Anatomy",
       "original_id": "V5-A05",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-R01",
@@ -175,8 +170,7 @@
       "component": "task",
       "group": "Regalia and character design",
       "original_id": "V5-R01",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-R02",
@@ -205,8 +199,7 @@
       "component": "task",
       "group": "Regalia and character design",
       "original_id": "V5-R02",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-R03",
@@ -234,8 +227,7 @@
       "component": "task",
       "group": "Regalia and character design",
       "original_id": "V5-R03",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-R04",
@@ -263,8 +255,7 @@
       "component": "task",
       "group": "Regalia and character design",
       "original_id": "V5-R04",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-S01",
@@ -293,8 +284,7 @@
       "component": "task",
       "group": "Skin",
       "original_id": "V5-S01",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-S02",
@@ -322,8 +312,7 @@
       "component": "task",
       "group": "Skin",
       "original_id": "V5-S02",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-S03",
@@ -351,8 +340,7 @@
       "component": "task",
       "group": "Skin",
       "original_id": "V5-S03",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-S04",
@@ -383,8 +371,7 @@
       "component": "task",
       "group": "Skin",
       "original_id": "V5-S04",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-G01",
@@ -412,8 +399,7 @@
       "component": "task",
       "group": "Gold",
       "original_id": "V5-G01",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-E01",
@@ -442,8 +428,7 @@
       "component": "task",
       "group": "Eyes",
       "original_id": "V5-E01",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-E02",
@@ -472,8 +457,7 @@
       "component": "task",
       "group": "Eyes",
       "original_id": "V5-E02",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-E03",
@@ -504,8 +488,7 @@
       "component": "task",
       "group": "Eyes",
       "original_id": "V5-E03",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-E04",
@@ -533,8 +516,7 @@
       "component": "task",
       "group": "Eyes",
       "original_id": "V5-E04",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "Q01",
@@ -559,8 +541,7 @@
       "component": "task",
       "group": "Facial structure",
       "original_id": "Q01",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "Q02",
@@ -585,8 +566,7 @@
       "component": "task",
       "group": "Nape structure",
       "original_id": "Q02",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "Q03",
@@ -611,8 +591,7 @@
       "component": "task",
       "group": "Bare sculpt finish",
       "original_id": "Q03",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "Q04",
@@ -638,8 +617,7 @@
       "component": "task",
       "group": "Costume layering",
       "original_id": "Q04",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "Q05",
@@ -665,8 +643,7 @@
       "component": "task",
       "group": "Character design hierarchy",
       "original_id": "Q05",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "Q06",
@@ -691,8 +668,7 @@
       "component": "task",
       "group": "Nostril relief",
       "original_id": "Q06",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "Q07",
@@ -717,8 +693,7 @@
       "component": "task",
       "group": "Expression in form",
       "original_id": "Q07",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "Q09",
@@ -745,8 +720,7 @@
       "component": "task",
       "group": "Eyes",
       "original_id": "Q09",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "Q10",
@@ -771,8 +745,7 @@
       "component": "task",
       "group": "Skin",
       "original_id": "Q10",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "Q11",
@@ -798,8 +771,7 @@
       "component": "task",
       "group": "Skin",
       "original_id": "Q11",
-      "weight": 4,
-      "importance": "Core"
+      "weight": 1
     },
     {
       "id": "V5-C01",
@@ -826,8 +798,7 @@
       "component": "task",
       "group": "Camera and cinematic presentation",
       "original_id": "V5-C01",
-      "weight": 2,
-      "importance": "Important"
+      "weight": 1
     },
     {
       "id": "V5-C02",
@@ -858,8 +829,7 @@
       "component": "task",
       "group": "Camera and cinematic presentation",
       "original_id": "V5-C02",
-      "weight": 2,
-      "importance": "Important"
+      "weight": 1
     },
     {
       "id": "V5-C03",
@@ -888,8 +858,7 @@
       "component": "task",
       "group": "Camera and cinematic presentation",
       "original_id": "V5-C03",
-      "weight": 2,
-      "importance": "Important"
+      "weight": 1
     },
     {
       "id": "V5-C04",
@@ -917,8 +886,7 @@
       "component": "task",
       "group": "Camera and cinematic presentation",
       "original_id": "V5-C04",
-      "weight": 2,
-      "importance": "Important"
+      "weight": 1
     },
     {
       "id": "V5-L01",
@@ -945,8 +913,7 @@
       "component": "task",
       "group": "Lighting",
       "original_id": "V5-L01",
-      "weight": 2,
-      "importance": "Important"
+      "weight": 1
     },
     {
       "id": "V5-P01",
@@ -976,8 +943,7 @@
       "component": "task",
       "group": "Project integrity",
       "original_id": "V5-P01",
-      "weight": 1,
-      "importance": "Supporting"
+      "weight": 1
     },
     {
       "id": "V5-P02",
@@ -1007,8 +973,7 @@
       "component": "task",
       "group": "Project integrity",
       "original_id": "V5-P02",
-      "weight": 1,
-      "importance": "Supporting"
+      "weight": 1
     },
     {
       "id": "V5-P03",
@@ -1037,8 +1002,7 @@
       "component": "task",
       "group": "Project integrity",
       "original_id": "V5-P03",
-      "weight": 1,
-      "importance": "Supporting"
+      "weight": 1
     },
     {
       "id": "V5-P04",
@@ -1068,8 +1032,7 @@
       "component": "task",
       "group": "Project integrity",
       "original_id": "V5-P04",
-      "weight": 1,
-      "importance": "Supporting"
+      "weight": 1
     },
     {
       "id": "V5-F01",
@@ -1100,8 +1063,7 @@
       "component": "task",
       "group": "Film delivery",
       "original_id": "V5-F01",
-      "weight": 1,
-      "importance": "Supporting"
+      "weight": 1
     },
     {
       "id": "V5-F02",
@@ -1131,8 +1093,7 @@
       "component": "task",
       "group": "Film delivery",
       "original_id": "V5-F02",
-      "weight": 2,
-      "importance": "Important"
+      "weight": 1
     },
     {
       "id": "V5-F03",
@@ -1162,8 +1123,7 @@
       "component": "task",
       "group": "Film delivery",
       "original_id": "V5-F03",
-      "weight": 1,
-      "importance": "Supporting"
+      "weight": 1
     },
     {
       "id": "VQ01",
@@ -1867,21 +1827,14 @@
   "aggregation": {
     "components": {
       "task": {
-        "title": "Task requirements",
-        "points": 50,
-        "weights": {
-          "Core": 4,
-          "Important": 2,
-          "Supporting": 1
-        }
+        "title": "Task requirements"
       },
       "visual": {
-        "title": "Visual quality",
-        "points": 50,
-        "weight": 1
+        "title": "Visual quality"
       }
     },
-    "rule": "For each component, divide the sum of weights for passing criteria by the total weight, then multiply by 50. Add both contributions before rounding to two decimal places.",
-    "note": "The two components are graded separately. A VQ- prefix distinguishes a visual criterion that shares a source ID with a task requirement. Visual judgments concern execution. The tutorial illustrates the work and does not prescribe an exact likeness."
+    "rule": "Each criterion counts once. Divide the number of passed criteria by the total number of criteria and multiply by 100. Round only the final score to two decimal places.",
+    "note": "A VQ- prefix distinguishes a visual criterion that shares a source ID with a task requirement. Visual judgments concern execution. The tutorial illustrates the work and does not prescribe an exact likeness.",
+    "method": "pass_rate"
   }
 }

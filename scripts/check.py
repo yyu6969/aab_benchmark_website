@@ -357,6 +357,10 @@ def check():
                         initial = json.loads(bundle.read("initial-visual-review.json"))
                         ratings = {k: v["score"] for k, v in run["rows"].items()}
                         assert review["passed"] == sum(ratings.values()) and review["count"] == len(ratings)
+                        if task["aggregation"].get("method") == "pass_rate":
+                            assert all(item["weight"] == 1 for item in verification["criteria"])
+                            assert result["percent"] == 100 * sum(ratings.values()) / len(ratings)
+                            assert f'{sum(ratings.values())} / {len(ratings)} passed · {result["percent"]:.2f}%' in path.read_text(encoding="utf-8")
                         baseline = {i["id"]: i["score"] for i in original + initial}
                         assert len(baseline) == len(original) + len(initial) == len(ratings)
                         assert ratings == {**baseline, **verification["overrides"]}

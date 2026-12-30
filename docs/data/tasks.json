@@ -30993,10 +30993,9 @@
         ],
         "component": "task",
         "group": "Anatomy",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-A01",
-        "importance": "Core",
-        "label": "Task requirements · V5-A01 · Anatomy · Core · Weight 4",
+        "label": "Task requirements · V5-A01 · Anatomy",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T2 “Base the silhouette and regalia on the sketch at `/home/ga/Documents/SphynxCat/reference/concept.png`. The proportions, expression, palette and motifs are yours to interpret.” T4 “The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders.”",
@@ -31053,10 +31052,9 @@
         ],
         "component": "task",
         "group": "Anatomy",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-A02",
-        "importance": "Core",
-        "label": "Task requirements · V5-A02 · Anatomy · Core · Weight 4",
+        "label": "Task requirements · V5-A02 · Anatomy",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T4 “The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders.”",
@@ -31107,10 +31105,9 @@
         ],
         "component": "task",
         "group": "Anatomy",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-A03",
-        "importance": "Core",
-        "label": "Task requirements · V5-A03 · Anatomy · Core · Weight 4",
+        "label": "Task requirements · V5-A03 · Anatomy",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T4 “The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders.”",
@@ -31162,10 +31159,9 @@
         ],
         "component": "task",
         "group": "Anatomy",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-A04",
-        "importance": "Core",
-        "label": "Task requirements · V5-A04 · Anatomy · Core · Weight 4",
+        "label": "Task requirements · V5-A04 · Anatomy",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T4 “The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders.”",
@@ -31216,10 +31212,9 @@
         ],
         "component": "task",
         "group": "Anatomy",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-A05",
-        "importance": "Core",
-        "label": "Task requirements · V5-A05 · Anatomy · Core · Weight 4",
+        "label": "Task requirements · V5-A05 · Anatomy",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T4 “The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders.”",
@@ -31284,10 +31279,9 @@
         ],
         "component": "task",
         "group": "Regalia and character design",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-R01",
-        "importance": "Core",
-        "label": "Task requirements · V5-R01 · Regalia and character design · Core · Weight 4",
+        "label": "Task requirements · V5-R01 · Regalia and character design",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T1 “Create an original bust of a Sphynx cat as Egyptian royalty for your portfolio. The sculpture is the centerpiece, accompanied by a short cinematic portrait.” T2 “Base the silhouette and regalia on the sketch at `/home/ga/Documents/SphynxCat/reference/concept.png`. The proportions, expression, palette and motifs are yours to interpret.” T5 “A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief.”",
@@ -31340,10 +31334,9 @@
         ],
         "component": "task",
         "group": "Regalia and character design",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-R02",
-        "importance": "Core",
-        "label": "Task requirements · V5-R02 · Regalia and character design · Core · Weight 4",
+        "label": "Task requirements · V5-R02 · Regalia and character design",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T5 “A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief.”",
@@ -31396,10 +31389,9 @@
         ],
         "component": "task",
         "group": "Regalia and character design",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-R03",
-        "importance": "Core",
-        "label": "Task requirements · V5-R03 · Regalia and character design · Core · Weight 4",
+        "label": "Task requirements · V5-R03 · Regalia and character design",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T5 “A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief.”",
@@ -31451,10 +31443,9 @@
         ],
         "component": "task",
         "group": "Regalia and character design",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-R04",
-        "importance": "Core",
-        "label": "Task requirements · V5-R04 · Regalia and character design · Core · Weight 4",
+        "label": "Task requirements · V5-R04 · Regalia and character design",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T5 “A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief.”",
@@ -31506,10 +31497,9 @@
         ],
         "component": "task",
         "group": "Skin",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-S01",
-        "importance": "Core",
-        "label": "Task requirements · V5-S01 · Skin · Core · Weight 4",
+        "label": "Task requirements · V5-S01 · Skin",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T6 “Close views reveal natural skin folds, fine texture and subtly raised whisker follicles on both muzzle pads.”",
@@ -31562,10 +31552,9 @@
         ],
         "component": "task",
         "group": "Skin",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-S02",
-        "importance": "Core",
-        "label": "Task requirements · V5-S02 · Skin · Core · Weight 4",
+        "label": "Task requirements · V5-S02 · Skin",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T6 “Close views reveal natural skin folds, fine texture and subtly raised whisker follicles on both muzzle pads.”",
@@ -31619,10 +31608,9 @@
         ],
         "component": "task",
         "group": "Skin",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-S03",
-        "importance": "Core",
-        "label": "Task requirements · V5-S03 · Skin · Core · Weight 4",
+        "label": "Task requirements · V5-S03 · Skin",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T6 “Close views reveal natural skin folds, fine texture and subtly raised whisker follicles on both muzzle pads.”",
@@ -31676,10 +31664,9 @@
         ],
         "component": "task",
         "group": "Skin",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-S04",
-        "importance": "Core",
-        "label": "Task requirements · V5-S04 · Skin · Core · Weight 4",
+        "label": "Task requirements · V5-S04 · Skin",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T7 “The skin has an organic appearance with depth, subtle variations in color and roughness, and soft light transmission through thinner areas.”",
@@ -31735,10 +31722,9 @@
         ],
         "component": "task",
         "group": "Gold",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-G01",
-        "importance": "Core",
-        "label": "Task requirements · V5-G01 · Gold · Core · Weight 4",
+        "label": "Task requirements · V5-G01 · Gold",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T9 “The gold has a varied, reflective metallic finish that reveals the ornament relief.”",
@@ -31790,10 +31776,9 @@
         ],
         "component": "task",
         "group": "Eyes",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-E01",
-        "importance": "Core",
-        "label": "Task requirements · V5-E01 · Eyes · Core · Weight 4",
+        "label": "Task requirements · V5-E01 · Eyes",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T8 “Both eyes sit naturally beneath fitted lids. The irises have fine internal detail and depth, the feline pupils are distinct, and the glossy corneas catch moving highlights. The gaze stays coherent as the camera moves.”",
@@ -31850,10 +31835,9 @@
         ],
         "component": "task",
         "group": "Eyes",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-E02",
-        "importance": "Core",
-        "label": "Task requirements · V5-E02 · Eyes · Core · Weight 4",
+        "label": "Task requirements · V5-E02 · Eyes",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T8 “Both eyes sit naturally beneath fitted lids. The irises have fine internal detail and depth, the feline pupils are distinct, and the glossy corneas catch moving highlights. The gaze stays coherent as the camera moves.”",
@@ -31904,10 +31888,9 @@
         ],
         "component": "task",
         "group": "Eyes",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-E03",
-        "importance": "Core",
-        "label": "Task requirements · V5-E03 · Eyes · Core · Weight 4",
+        "label": "Task requirements · V5-E03 · Eyes",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T8 “Both eyes sit naturally beneath fitted lids. The irises have fine internal detail and depth, the feline pupils are distinct, and the glossy corneas catch moving highlights. The gaze stays coherent as the camera moves.”",
@@ -31965,10 +31948,9 @@
         ],
         "component": "task",
         "group": "Eyes",
-        "weight": 4,
+        "weight": 1,
         "original_id": "V5-E04",
-        "importance": "Core",
-        "label": "Task requirements · V5-E04 · Eyes · Core · Weight 4",
+        "label": "Task requirements · V5-E04 · Eyes",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T8 “Both eyes sit naturally beneath fitted lids. The irises have fine internal detail and depth, the feline pupils are distinct, and the glossy corneas catch moving highlights. The gaze stays coherent as the camera moves.”",
@@ -31995,10 +31977,9 @@
         "clips": [],
         "component": "task",
         "group": "Facial structure",
-        "weight": 4,
+        "weight": 1,
         "original_id": "Q01",
-        "importance": "Core",
-        "label": "Task requirements · Q01 · Facial structure · Core · Weight 4",
+        "label": "Task requirements · Q01 · Facial structure",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T15 “The turn of each cheek from the outer eye socket to the jaw is clear even without color.”",
@@ -32023,10 +32004,9 @@
         "clips": [],
         "component": "task",
         "group": "Nape structure",
-        "weight": 4,
+        "weight": 1,
         "original_id": "Q02",
-        "importance": "Core",
-        "label": "Task requirements · Q02 · Nape structure · Core · Weight 4",
+        "label": "Task requirements · Q02 · Nape structure",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T16 “At the nape, two forms broaden toward the upper back on either side of a shallow central groove.”",
@@ -32051,10 +32031,9 @@
         "clips": [],
         "component": "task",
         "group": "Bare sculpt finish",
-        "weight": 4,
+        "weight": 1,
         "original_id": "Q03",
-        "importance": "Core",
-        "label": "Task requirements · Q03 · Bare sculpt finish · Core · Weight 4",
+        "label": "Task requirements · Q03 · Bare sculpt finish",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T17 “The bare bust must be viewable from all sides with the costume and base hidden. The surfaces beneath the costume on the head, neck and shoulders must be complete and free of holes and stray marks.”",
@@ -32079,10 +32058,9 @@
         "clips": [],
         "component": "task",
         "group": "Costume layering",
-        "weight": 4,
+        "weight": 1,
         "original_id": "Q04",
-        "importance": "Core",
-        "label": "Task requirements · Q04 · Costume layering · Core · Weight 4",
+        "label": "Task requirements · Q04 · Costume layering",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T18 “The sides and lower edge of the headdress sit cleanly against or clear of the bust and any jewelry. Overlapping layers remain distinct from the side and back, without visible intersections.”",
@@ -32107,10 +32085,9 @@
         "clips": [],
         "component": "task",
         "group": "Character design hierarchy",
-        "weight": 4,
+        "weight": 1,
         "original_id": "Q05",
-        "importance": "Core",
-        "label": "Task requirements · Q05 · Character design hierarchy · Core · Weight 4",
+        "label": "Task requirements · Q05 · Character design hierarchy",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T19 “The eyes and muzzle remain the focal point of the full bust in front and three-quarter views.”",
@@ -32135,10 +32112,9 @@
         "clips": [],
         "component": "task",
         "group": "Nostril relief",
-        "weight": 4,
+        "weight": 1,
         "original_id": "Q06",
-        "importance": "Core",
-        "label": "Task requirements · Q06 · Nostril relief · Core · Weight 4",
+        "label": "Task requirements · Q06 · Nostril relief",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T20 “Each nostril has a distinct rim and a recessed opening visible in the untextured sculpt.”",
@@ -32163,10 +32139,9 @@
         "clips": [],
         "component": "task",
         "group": "Expression in form",
-        "weight": 4,
+        "weight": 1,
         "original_id": "Q07",
-        "importance": "Core",
-        "label": "Task requirements · Q07 · Expression in form · Core · Weight 4",
+        "label": "Task requirements · Q07 · Expression in form",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T21 “In front and three-quarter views, multiple features of the untextured face convey the same expression.”",
@@ -32191,10 +32166,9 @@
         "clips": [],
         "component": "task",
         "group": "Eyes",
-        "weight": 4,
+        "weight": 1,
         "original_id": "Q09",
-        "importance": "Core",
-        "label": "Task requirements · Q09 · Eyes · Core · Weight 4",
+        "label": "Task requirements · Q09 · Eyes",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T24 “In oblique views, the iris and pupil of each eye appear recessed behind the curved cornea.”",
@@ -32219,10 +32193,9 @@
         "clips": [],
         "component": "task",
         "group": "Skin",
-        "weight": 4,
+        "weight": 1,
         "original_id": "Q10",
-        "importance": "Core",
-        "label": "Task requirements · Q10 · Skin · Core · Weight 4",
+        "label": "Task requirements · Q10 · Skin",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T25 “A group of folds changes direction or spacing as it crosses from temple to cheek or from throat to upper chest.”",
@@ -32247,10 +32220,9 @@
         "clips": [],
         "component": "task",
         "group": "Skin",
-        "weight": 4,
+        "weight": 1,
         "original_id": "Q11",
-        "importance": "Core",
-        "label": "Task requirements · Q11 · Skin · Core · Weight 4",
+        "label": "Task requirements · Q11 · Skin",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T26 “The skin tone of at least one distinct facial region can be adjusted independently of the surrounding skin.”",
@@ -32300,10 +32272,9 @@
         ],
         "component": "task",
         "group": "Camera and cinematic presentation",
-        "weight": 2,
+        "weight": 1,
         "original_id": "V5-C01",
-        "importance": "Important",
-        "label": "Task requirements · V5-C01 · Camera and cinematic presentation · Important · Weight 2",
+        "label": "Task requirements · V5-C01 · Camera and cinematic presentation",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T10 “The film presents a clear overall portrait of the bust and intimate views of the eyes, skin and ornaments.” T11 “Cinematic lighting, camera movement and selective focus guide attention at a pace that suits the character.”",
@@ -32354,10 +32325,9 @@
         ],
         "component": "task",
         "group": "Camera and cinematic presentation",
-        "weight": 2,
+        "weight": 1,
         "original_id": "V5-C02",
-        "importance": "Important",
-        "label": "Task requirements · V5-C02 · Camera and cinematic presentation · Important · Weight 2",
+        "label": "Task requirements · V5-C02 · Camera and cinematic presentation",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T5 “A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief.” T6 “Close views reveal natural skin folds, fine texture and subtly raised whisker follicles on both muzzle pads.” T8 “Both eyes sit naturally beneath fitted lids. The irises have fine internal detail and depth, the feline pupils are distinct, and the glossy corneas catch moving highlights. The gaze stays coherent as the camera moves.” T10 “The film presents a clear overall portrait of the bust and intimate views of the eyes, skin and ornaments.” T23 “Pupil shapes, iris detail, skin folds, fine texture, raised follicles and ornament relief are clearly visible at normal playback speed.”",
@@ -32428,10 +32398,9 @@
         ],
         "component": "task",
         "group": "Camera and cinematic presentation",
-        "weight": 2,
+        "weight": 1,
         "original_id": "V5-C03",
-        "importance": "Important",
-        "label": "Task requirements · V5-C03 · Camera and cinematic presentation · Important · Weight 2",
+        "label": "Task requirements · V5-C03 · Camera and cinematic presentation",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T10 “The film presents a clear overall portrait of the bust and intimate views of the eyes, skin and ornaments.” T11 “Cinematic lighting, camera movement and selective focus guide attention at a pace that suits the character.”",
@@ -32483,10 +32452,9 @@
         ],
         "component": "task",
         "group": "Camera and cinematic presentation",
-        "weight": 2,
+        "weight": 1,
         "original_id": "V5-C04",
-        "importance": "Important",
-        "label": "Task requirements · V5-C04 · Camera and cinematic presentation · Important · Weight 2",
+        "label": "Task requirements · V5-C04 · Camera and cinematic presentation",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T11 “Cinematic lighting, camera movement and selective focus guide attention at a pace that suits the character.”",
@@ -32548,10 +32516,9 @@
         ],
         "component": "task",
         "group": "Lighting",
-        "weight": 2,
+        "weight": 1,
         "original_id": "V5-L01",
-        "importance": "Important",
-        "label": "Task requirements · V5-L01 · Lighting · Important · Weight 2",
+        "label": "Task requirements · V5-L01 · Lighting",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T10 “The film presents a clear overall portrait of the bust and intimate views of the eyes, skin and ornaments.” T11 “Cinematic lighting, camera movement and selective focus guide attention at a pace that suits the character.”",
@@ -32636,8 +32603,7 @@
         "group": "Project integrity",
         "weight": 1,
         "original_id": "V5-P01",
-        "importance": "Supporting",
-        "label": "Task requirements · V5-P01 · Project integrity · Supporting · Weight 1",
+        "label": "Task requirements · V5-P01 · Project integrity",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T12 “- `/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained project with editable geometry, materials, lighting, camera framing, animation and focus. The active timeline must reproduce the film, including compositing, with automatic scripts disabled and no external dependencies or auxiliary file outputs.”",
@@ -32667,8 +32633,7 @@
         "group": "Project integrity",
         "weight": 1,
         "original_id": "V5-P02",
-        "importance": "Supporting",
-        "label": "Task requirements · V5-P02 · Project integrity · Supporting · Weight 1",
+        "label": "Task requirements · V5-P02 · Project integrity",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T12 “- `/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained project with editable geometry, materials, lighting, camera framing, animation and focus. The active timeline must reproduce the film, including compositing, with automatic scripts disabled and no external dependencies or auxiliary file outputs.” T14 “The film must be a Render Showcase export of the final saved project. All scenes must be free of footage, image sequences and still-image strips. Check the final film for successful playback.”",
@@ -32698,8 +32663,7 @@
         "group": "Project integrity",
         "weight": 1,
         "original_id": "V5-P03",
-        "importance": "Supporting",
-        "label": "Task requirements · V5-P03 · Project integrity · Supporting · Weight 1",
+        "label": "Task requirements · V5-P03 · Project integrity",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T12 “- `/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained project with editable geometry, materials, lighting, camera framing, animation and focus. The active timeline must reproduce the film, including compositing, with automatic scripts disabled and no external dependencies or auxiliary file outputs.” T14 “The film must be a Render Showcase export of the final saved project. All scenes must be free of footage, image sequences and still-image strips. Check the final film for successful playback.”",
@@ -32749,8 +32713,7 @@
         "group": "Project integrity",
         "weight": 1,
         "original_id": "V5-P04",
-        "importance": "Supporting",
-        "label": "Task requirements · V5-P04 · Project integrity · Supporting · Weight 1",
+        "label": "Task requirements · V5-P04 · Project integrity",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T1 “Create an original bust of a Sphynx cat as Egyptian royalty for your portfolio. The sculpture is the centerpiece, accompanied by a short cinematic portrait.” T2 “Base the silhouette and regalia on the sketch at `/home/ga/Documents/SphynxCat/reference/concept.png`. The proportions, expression, palette and motifs are yours to interpret.” T3 “Start with the sphere in `/home/ga/Documents/SphynxCat/start.blend`. The character, materials, lighting and camera work must be your own. No premade models or material packs.”",
@@ -32811,8 +32774,7 @@
         "group": "Film delivery",
         "weight": 1,
         "original_id": "V5-F01",
-        "importance": "Supporting",
-        "label": "Task requirements · V5-F01 · Film delivery · Supporting · Weight 1",
+        "label": "Task requirements · V5-F01 · Film delivery",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T13 “- `/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 film lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels.” T14 “The film must be a Render Showcase export of the final saved project. All scenes must be free of footage, image sequences and still-image strips. Check the final film for successful playback.”",
@@ -32865,10 +32827,9 @@
         ],
         "component": "task",
         "group": "Film delivery",
-        "weight": 2,
+        "weight": 1,
         "original_id": "V5-F02",
-        "importance": "Important",
-        "label": "Task requirements · V5-F02 · Film delivery · Important · Weight 2",
+        "label": "Task requirements · V5-F02 · Film delivery",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T1 “Create an original bust of a Sphynx cat as Egyptian royalty for your portfolio. The sculpture is the centerpiece, accompanied by a short cinematic portrait.” T10 “The film presents a clear overall portrait of the bust and intimate views of the eyes, skin and ornaments.” T13 “- `/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 film lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels.”",
@@ -32898,8 +32859,7 @@
         "group": "Film delivery",
         "weight": 1,
         "original_id": "V5-F03",
-        "importance": "Supporting",
-        "label": "Task requirements · V5-F03 · Film delivery · Supporting · Weight 1",
+        "label": "Task requirements · V5-F03 · Film delivery",
         "scoring": "binary",
         "evidence": [
           "Instruction excerpts: T14 “The film must be a Render Showcase export of the final saved project. All scenes must be free of footage, image sequences and still-image strips. Check the final film for successful playback.”",
@@ -32929,7 +32889,7 @@
         "group": "Head, neck and shoulders",
         "weight": 1,
         "original_id": "VQ01",
-        "label": "Visual quality · VQ01 · Head, neck and shoulders · Weight 1",
+        "label": "Visual quality · VQ01 · Head, neck and shoulders",
         "scoring": "binary",
         "evidence": [
           "Compare front, three-quarter and profile views without costume or colour at the same head scale. Trace the major outline, then locate the volumes that produce it in the other views. Exclude local seams."
@@ -32952,7 +32912,7 @@
         "group": "Head, neck and shoulders",
         "weight": 1,
         "original_id": "VQ02",
-        "label": "Visual quality · VQ02 · Head, neck and shoulders · Weight 1",
+        "label": "Visual quality · VQ02 · Head, neck and shoulders",
         "scoring": "binary",
         "evidence": [
           "Inspect each ear from the front and from an angle exposing its inner wall. Point to the same ridge and the surface beside it in both views. Exclude the external junction with the skull."
@@ -32975,7 +32935,7 @@
         "group": "Head, neck and shoulders",
         "weight": 1,
         "original_id": "VQ07",
-        "label": "Visual quality · VQ07 · Head, neck and shoulders · Weight 1",
+        "label": "Visual quality · VQ07 · Head, neck and shoulders",
         "scoring": "binary",
         "evidence": [
           "Track the same external root around an oblique, side and rear or upper view with the headdress hidden. Distinguish actual shape from an edge shadow. Leave the ear interior to VQ02."
@@ -32998,7 +32958,7 @@
         "group": "Head, neck and shoulders",
         "weight": 1,
         "original_id": "VQ08",
-        "label": "Visual quality · VQ08 · Head, neck and shoulders · Weight 1",
+        "label": "Visual quality · VQ08 · Head, neck and shoulders",
         "scoring": "binary",
         "evidence": [
           "Inspect a neutral front, oblique and profile view. Trace along and across the root, ignoring the fine grooves above it. Leave fold junctions to V5-S01."
@@ -33021,7 +32981,7 @@
         "group": "Head, neck and shoulders",
         "weight": 1,
         "original_id": "VQ09",
-        "label": "Visual quality · VQ09 · Head, neck and shoulders · Weight 1",
+        "label": "Visual quality · VQ09 · Head, neck and shoulders",
         "scoring": "binary",
         "evidence": [
           "Compare front and low oblique views of both contacts. Trace the underside of each wing outside the nostril rim and the surface immediately beneath it. Exclude nostril depth."
@@ -33044,7 +33004,7 @@
         "group": "Head, neck and shoulders",
         "weight": 1,
         "original_id": "VQ10",
-        "label": "Visual quality · VQ10 · Head, neck and shoulders · Weight 1",
+        "label": "Visual quality · VQ10 · Head, neck and shoulders",
         "scoring": "binary",
         "evidence": [
           "Follow the outer pad above the mouth corner into the inner cheek in opposing obliques and profile. Ignore follicles, the lip end and the outer cheek below the orbit."
@@ -33067,7 +33027,7 @@
         "group": "Head, neck and shoulders",
         "weight": 1,
         "original_id": "VQ03",
-        "label": "Visual quality · VQ03 · Head, neck and shoulders · Weight 1",
+        "label": "Visual quality · VQ03 · Head, neck and shoulders",
         "scoring": "binary",
         "evidence": [
           "With the beard hidden, follow the upper and lower surfaces toward each corner in low opposing neutral views. Check the same point with original materials to rule out a painted mark."
@@ -33090,7 +33050,7 @@
         "group": "Head, neck and shoulders",
         "weight": 1,
         "original_id": "VQ11",
-        "label": "Visual quality · VQ11 · Head, neck and shoulders · Weight 1",
+        "label": "Visual quality · VQ11 · Head, neck and shoulders",
         "scoring": "binary",
         "evidence": [
           "Compare a low three-quarter view with the profile after hiding the beard. Follow the underside laterally on both sides. Do not judge the lip corner or lower neck."
@@ -33113,7 +33073,7 @@
         "group": "Head, neck and shoulders",
         "weight": 1,
         "original_id": "VQ24",
-        "label": "Visual quality · VQ24 · Head, neck and shoulders · Weight 1",
+        "label": "Visual quality · VQ24 · Head, neck and shoulders",
         "scoring": "binary",
         "evidence": [
           "Check the bare profile, rear oblique and rear views just below the skull. Follow the same surface away from the centre line. Exclude the ear root and the lower nape groove."
@@ -33136,7 +33096,7 @@
         "group": "Head, neck and shoulders",
         "weight": 1,
         "original_id": "VQ04",
-        "label": "Visual quality · VQ04 · Head, neck and shoulders · Weight 1",
+        "label": "Visual quality · VQ04 · Head, neck and shoulders",
         "scoring": "binary",
         "evidence": [
           "Compare the bare front, side and rear oblique at bust scale. Trace the broad surface between the jaw and shoulder, disregarding folds and the central groove of the nape. No named muscle or extra deliverable is required."
@@ -33159,7 +33119,7 @@
         "group": "Skin and surface",
         "weight": 1,
         "original_id": "VQ12",
-        "label": "Visual quality · VQ12 · Skin and surface · Weight 1",
+        "label": "Visual quality · VQ12 · Skin and surface",
         "scoring": "binary",
         "evidence": [
           "Compare the suspected defect in two neutral views and an ordinary bust or detail view. Rule out a viewer overlay, isolated render noise, hidden costume contact and video compression."
@@ -33182,7 +33142,7 @@
         "group": "Skin and surface",
         "weight": 1,
         "original_id": "VQ13",
-        "label": "Visual quality · VQ13 · Skin and surface · Weight 1",
+        "label": "Visual quality · VQ13 · Skin and surface",
         "scoring": "binary",
         "evidence": [
           "Compare oblique neutral views of a prominent group at head or neck scale. Trace a ridge and adjacent valley away from their ends. Use the same fold at two positions. Keep direction, junctions and mesh artifacts separate."
@@ -33205,7 +33165,7 @@
         "group": "Skin and surface",
         "weight": 1,
         "original_id": "V5-S01",
-        "label": "Visual quality · VQ-V5-S01 · Skin and surface · Weight 1",
+        "label": "Visual quality · VQ-V5-S01 · Skin and surface",
         "scoring": "binary",
         "evidence": [
           "Follow the strongest junctions or terminations in neutral and original-material close-ups. If the surface has no crossings, consider endings or continuous transitions. Attribute midspan volume, cross-region direction and tessellation defects separately."
@@ -33228,7 +33188,7 @@
         "group": "Skin and surface",
         "weight": 1,
         "original_id": "V5-S03",
-        "label": "Visual quality · VQ-V5-S03 · Skin and surface · Weight 1",
+        "label": "Visual quality · VQ-V5-S03 · Skin and surface",
         "scoring": "binary",
         "evidence": [
           "Compare both pads separately in neutral oblique and original material close-ups. Follow the slope from adjacent skin to representative peaks. Do not require a particular construction."
@@ -33251,7 +33211,7 @@
         "group": "Skin and surface",
         "weight": 1,
         "original_id": "VQ22",
-        "label": "Visual quality · VQ22 · Skin and surface · Weight 1",
+        "label": "Visual quality · VQ22 · Skin and surface",
         "scoring": "binary",
         "evidence": [
           "Compare each pad in the frontal view and a low oblique close view. Follow where the visible pattern stops. Judge distribution separately from each follicle's elevation or attachment."
@@ -33274,7 +33234,7 @@
         "group": "Skin and surface",
         "weight": 1,
         "original_id": "VQ14",
-        "label": "Visual quality · VQ14 · Skin and surface · Weight 1",
+        "label": "Visual quality · VQ14 · Skin and surface",
         "scoring": "binary",
         "evidence": [
           "Compare neighboring views of the original material on the same features. Track the boundary past the turn into the side plane. Use a neutral material comparison only to distinguish lighting from pigmentation."
@@ -33297,7 +33257,7 @@
         "group": "Eyes and expression",
         "weight": 1,
         "original_id": "VQ15",
-        "label": "Visual quality · VQ15 · Eyes and expression · Weight 1",
+        "label": "Visual quality · VQ15 · Eyes and expression",
         "scoring": "binary",
         "evidence": [
           "Use neutral views from the front and both sides. Trace the broad upper orbit outside the eyelid and above the cheek."
@@ -33320,7 +33280,7 @@
         "group": "Eyes and expression",
         "weight": 1,
         "original_id": "V5-E01",
-        "label": "Visual quality · VQ-V5-E01 · Eyes and expression · Weight 1",
+        "label": "Visual quality · VQ-V5-E01 · Eyes and expression",
         "scoring": "binary",
         "evidence": [
           "Inspect both sockets across opposing neutral obliques, including the side of the opening under the brow. Check colored views to rule out eyeliner or highlights masquerading as a junction."
@@ -33343,7 +33303,7 @@
         "group": "Eyes and expression",
         "weight": 1,
         "original_id": "VQ16",
-        "label": "Visual quality · VQ16 · Eyes and expression · Weight 1",
+        "label": "Visual quality · VQ16 · Eyes and expression",
         "scoring": "binary",
         "evidence": [
           "Track the same pupil and iris border from frontal to oblique views. Use an isolated eye only as corroboration. Rule out ordinary occlusion and compression."
@@ -33366,7 +33326,7 @@
         "group": "Eyes and expression",
         "weight": 1,
         "original_id": "VQ17",
-        "label": "Visual quality · VQ17 · Eyes and expression · Weight 1",
+        "label": "Visual quality · VQ17 · Eyes and expression",
         "scoring": "binary",
         "evidence": [
           "Compare the assembled face at two angles with the untextured model. Attribute the change to the eye treatment. Do not demand the same emotion label or penalize a single glint."
@@ -33389,7 +33349,7 @@
         "group": "Headdress and regalia",
         "weight": 1,
         "original_id": "VQ05",
-        "label": "Visual quality · VQ05 · Headdress and regalia · Weight 1",
+        "label": "Visual quality · VQ05 · Headdress and regalia",
         "scoring": "binary",
         "evidence": [
           "Follow the main band or canopy around the crown in assembled upper and side views. Check its relation to the head. Do not demand actual contact everywhere, a particular fastener or a draped fabric."
@@ -33412,7 +33372,7 @@
         "group": "Headdress and regalia",
         "weight": 1,
         "original_id": "VQ18",
-        "label": "Visual quality · VQ18 · Headdress and regalia · Weight 1",
+        "label": "Visual quality · VQ18 · Headdress and regalia",
         "scoring": "binary",
         "evidence": [
           "Trace the same outer edge in a lateral and a lower or rear view. Do not impose a thickness or require a closed internal lining."
@@ -33435,7 +33395,7 @@
         "group": "Headdress and regalia",
         "weight": 1,
         "original_id": "V5-R02",
-        "label": "Visual quality · VQ-V5-R02 · Headdress and regalia · Weight 1",
+        "label": "Visual quality · VQ-V5-R02 · Headdress and regalia",
         "scoring": "binary",
         "evidence": [
           "Follow exposed bands across crown and side surfaces to their termination. Use additional angles for the same run. Judge spacing distortion under the separate rhythm check."
@@ -33458,7 +33418,7 @@
         "group": "Headdress and regalia",
         "weight": 1,
         "original_id": "VQ19",
-        "label": "Visual quality · VQ19 · Headdress and regalia · Weight 1",
+        "label": "Visual quality · VQ19 · Headdress and regalia",
         "scoring": "binary",
         "evidence": [
           "Follow neighboring bands over the crown, side and back. Compare spacing along the surface instead of pixel widths across the image."
@@ -33481,7 +33441,7 @@
         "group": "Headdress and regalia",
         "weight": 1,
         "original_id": "VQ23",
-        "label": "Visual quality · VQ23 · Headdress and regalia · Weight 1",
+        "label": "Visual quality · VQ23 · Headdress and regalia",
         "scoring": "binary",
         "evidence": [
           "Compare the assembled front and both obliques at bust scale. Compare the unadorned ears if needed. Test visual separation, not mesh clearance or the exact shape in the sketch."
@@ -33504,7 +33464,7 @@
         "group": "Headdress and regalia",
         "weight": 1,
         "original_id": "V5-R03",
-        "label": "Visual quality · VQ-V5-R03 · Headdress and regalia · Weight 1",
+        "label": "Visual quality · VQ-V5-R03 · Headdress and regalia",
         "scoring": "binary",
         "evidence": [
           "Compare the forehead mount in assembled views with neutral side relief and a color close-up. Follow a pattern from a raised area toward its recess. Exposed construction ends are evaluated separately."
@@ -33527,7 +33487,7 @@
         "group": "Headdress and regalia",
         "weight": 1,
         "original_id": "V5-R04",
-        "label": "Visual quality · VQ-V5-R04 · Headdress and regalia · Weight 1",
+        "label": "Visual quality · VQ-V5-R04 · Headdress and regalia",
         "scoring": "binary",
         "evidence": [
           "Inspect the upper contact and follow a relief band or comparable detail onto a receding plane in neutral and colored views. Judge local pattern integration separately from the outer end treatment."
@@ -33550,7 +33510,7 @@
         "group": "Headdress and regalia",
         "weight": 1,
         "original_id": "VQ21",
-        "label": "Visual quality · VQ21 · Headdress and regalia · Weight 1",
+        "label": "Visual quality · VQ21 · Headdress and regalia",
         "scoring": "binary",
         "evidence": [
           "Compare the assembled ornament in color and neutral close views, including the side of the projection. Check exposed construction ends outside the carved patterns and the headdress border."
@@ -33573,7 +33533,7 @@
         "group": "Design and materials",
         "weight": 1,
         "original_id": "VQ06",
-        "label": "Visual quality · VQ06 · Design and materials · Weight 1",
+        "label": "Visual quality · VQ06 · Design and materials",
         "scoring": "binary",
         "evidence": [
           "Compare the assembled bust from two representative views with the original materials under common illumination. Use close views to resolve uncertain areas. Judge relative responses, leaving individual effects and shot quality to their own checks."
@@ -33596,7 +33556,7 @@
         "group": "Design and materials",
         "weight": 1,
         "original_id": "VQ20",
-        "label": "Visual quality · VQ20 · Design and materials · Weight 1",
+        "label": "Visual quality · VQ20 · Design and materials",
         "scoring": "binary",
         "evidence": [
           "Compare the complete assembly with the crest and beard at a comparable apparent size. Judge relationships between ornaments, independently of facial emphasis."
@@ -33619,7 +33579,7 @@
         "group": "Camera and focus",
         "weight": 1,
         "original_id": "CAM01",
-        "label": "Visual quality · CAM01 · Camera and focus · Weight 1",
+        "label": "Visual quality · CAM01 · Camera and focus",
         "scoring": "binary",
         "evidence": [
           "Compare the first settled, middle and last useful frames of the portrait and a close-up. Track the intended landmark relative to the picture edge in between."
@@ -33642,7 +33602,7 @@
         "group": "Camera and focus",
         "weight": 1,
         "original_id": "CAM02",
-        "label": "Visual quality · CAM02 · Camera and focus · Weight 1",
+        "label": "Visual quality · CAM02 · Camera and focus",
         "scoring": "binary",
         "evidence": [
           "Compare start, middle and end of the principal move. Name two landmarks and describe what becomes clearer between them. Check apparent changes against changes of lighting and focus."
@@ -33665,7 +33625,7 @@
         "group": "Camera and focus",
         "weight": 1,
         "original_id": "CAM03",
-        "label": "Visual quality · CAM03 · Camera and focus · Weight 1",
+        "label": "Visual quality · CAM03 · Camera and focus",
         "scoring": "binary",
         "evidence": [
           "Play the full film at 1×. Identify the fastest transfer of attention and replay the surrounding passage with lead-in and follow-through. A single still cannot establish the verdict."
@@ -33688,7 +33648,7 @@
         "group": "Camera and focus",
         "weight": 1,
         "original_id": "CAM04",
-        "label": "Visual quality · CAM04 · Camera and focus · Weight 1",
+        "label": "Visual quality · CAM04 · Camera and focus",
         "scoring": "binary",
         "evidence": [
           "Compare the intended region and a competing plane in the same frames before, during and after a close move. Confirm the perceptual effect in the delivered film. Use project settings only to resolve ambiguity."
@@ -33711,7 +33671,7 @@
         "group": "Film lighting",
         "weight": 1,
         "original_id": "LGT01",
-        "label": "Visual quality · LGT01 · Film lighting · Weight 1",
+        "label": "Visual quality · LGT01 · Film lighting",
         "scoring": "binary",
         "evidence": [
           "Trace a light-to-shadow change across the socket, cheek and muzzle in the portrait and an adjacent view. If necessary, consult a neutral view of the delivered geometry to distinguish a modeling issue."
@@ -33734,7 +33694,7 @@
         "group": "Film lighting",
         "weight": 1,
         "original_id": "LGT02",
-        "label": "Visual quality · LGT02 · Film lighting · Weight 1",
+        "label": "Visual quality · LGT02 · Film lighting",
         "scoring": "binary",
         "evidence": [
           "Follow a near and a far contour against the background across the overall shot, including the lowest-contrast angle. Check neighbouring frames to rule out transitory overlap."
@@ -33757,7 +33717,7 @@
         "group": "Film lighting",
         "weight": 1,
         "original_id": "LGT03",
-        "label": "Visual quality · LGT03 · Film lighting · Weight 1",
+        "label": "Visual quality · LGT03 · Film lighting",
         "scoring": "binary",
         "evidence": [
           "Follow relief at the brightest part of the gold shot and small skin forms in a darker passage. Inspect frames on both sides of the strongest glint at delivery size."
@@ -33780,7 +33740,7 @@
         "group": "Film lighting",
         "weight": 1,
         "original_id": "LGT04",
-        "label": "Visual quality · LGT04 · Film lighting · Weight 1",
+        "label": "Visual quality · LGT04 · Film lighting",
         "scoring": "binary",
         "evidence": [
           "Track the intended subject and strongest competing accent together in a portrait-to-detail passage and a return or subsequent shift. Watch at normal speed. A fixed lighting setup may satisfy this item."
@@ -33804,22 +33764,15 @@
     "aggregation": {
       "components": {
         "task": {
-          "title": "Task requirements",
-          "points": 50,
-          "weights": {
-            "Core": 4,
-            "Important": 2,
-            "Supporting": 1
-          }
+          "title": "Task requirements"
         },
         "visual": {
-          "title": "Visual quality",
-          "points": 50,
-          "weight": 1
+          "title": "Visual quality"
         }
       },
-      "rule": "For each component, divide the sum of weights for passing criteria by the total weight, then multiply by 50. Add both contributions before rounding to two decimal places.",
-      "note": "The two components are graded separately. A VQ- prefix distinguishes a visual criterion that shares a source ID with a task requirement. Visual judgments concern execution. The tutorial illustrates the work and does not prescribe an exact likeness."
+      "rule": "Each criterion counts once. Divide the number of passed criteria by the total number of criteria and multiply by 100. Round only the final score to two decimal places.",
+      "note": "A VQ- prefix distinguishes a visual criterion that shares a source ID with a task requirement. Visual judgments concern execution. The tutorial illustrates the work and does not prescribe an exact likeness.",
+      "method": "pass_rate"
     },
     "task_key": "ART-026",
     "occupational_domain": "Arts, Design & Media",
@@ -33893,30 +33846,24 @@
         "sha256": "17a11ddcaf587c938210aad604ad3b20b2aafb4491fdc880f7090970a366d245"
       },
       "reverification": {
-        "checklist_sha256": "896047a0d1ce0d7ea32768a31a088e77e150c6b97a77dc2d5365ca6a18592627",
+        "checklist_sha256": "79d281e0b649285755d37a712b59fa845f2e6183f335bbb051f1fe5c5aa51847",
         "changed": 39,
         "carried": 39,
         "results": "reviewed-results.zip",
         "count": 78,
         "passed": 61,
-        "summary": "The original verifier passed all 40 task requirements. The review changed V5-S01 to fail and applied the published 4:2:1 weights. Visual quality was assessed separately. The initial review passed 30 of 38. Eight editorial overrides are marked in the table. The combined score uses these revised decisions for this same submission.",
+        "summary": "All 78 criteria count equally. The original verifier passed all 40 task requirements. The review changed V5-S01 to fail. The initial visual review passed 30 of 38 criteria. The table identifies the eight visual decisions changed to fail.",
         "components": {
           "task": {
             "passed": 39,
-            "count": 40,
-            "earned": 126,
-            "possible": 130,
-            "contribution": 48.46153846153846
+            "count": 40
           },
           "visual": {
             "passed": 22,
-            "count": 38,
-            "earned": 22,
-            "possible": 38,
-            "contribution": 28.94736842105263
+            "count": 38
           }
         },
-        "percent": 77.40890688259108
+        "percent": 78.2051282051282
       },
       "rows": {
         "V5-A01": {

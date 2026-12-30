@@ -358,13 +358,18 @@ def render_instruction_run(task, run, index, prefix, inline):
         breakdown = []
         for key, stats in result["components"].items():
             spec = method["components"][key]
+            if method.get("method") == "pass_rate":
+                breakdown.append(f'<li>{escape(spec["title"])} · {stats["passed"]} / {stats["count"]} passed</li>')
+                continue
             weighted = (f' · {stats["earned"]} / {stats["possible"]} weighted'
                         if "weights" in spec else "")
             breakdown.append(f'<li><strong>{escape(spec["title"])} · {stats["contribution"]:.2f} / '
                              f'{spec["points"]}</strong> · {stats["passed"]} / {stats["count"]} passed{weighted}</li>')
+        if method.get("method") == "pass_rate":
+            breakdown.append(f'<li><strong>Total · {sum(scored)} / {total} passed · {result["percent"]:.2f}%</strong></li>')
         review_info = f'<div class="prose"><ul>{"".join(breakdown)}</ul></div>' + review_info + outputs + preview
         outputs = preview = ""
-        status = f"Criterion results · {sum(scored)} / {total} passed before weighting"
+        status = f"Criterion results · {sum(scored)} / {total} passed"
     table = (f'<h4>{status}</h4>'
             '<div class="rubric-table-wrapper" role="region" aria-label="Agent run scores" tabindex="0">'
             f'<table class="rubric-table run-results"><caption class="sr-only">{heading} results</caption>'

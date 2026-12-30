@@ -61,8 +61,9 @@ def load_harbor_tasks(root, existing):
                 if "importance" in item:
                     rubric["importance"] = item["importance"]
                 level = f'{item["importance"]} · ' if "importance" in item else ""
-                rubric["label"] = (f'{spec["title"]} · {item["id"]} · {item["group"]} · '
-                                   f'{level}Weight {item["weight"]}')
+                rubric["label"] = f'{spec["title"]} · {item["id"]} · {item["group"]}'
+                if aggregation.get("method") != "pass_rate":
+                    rubric["label"] += f' · {level}Weight {item["weight"]}'
                 markdown.append(f'**{rubric["label"]}**')
             markdown.extend([f"### {index}. {item['criterion']}", item["description"]])
             if checklist["schema_version"] == "binary_outcome_checklist":

@@ -27,11 +27,11 @@ The film must be a Render Showcase export of the final saved project. All scenes
 
 ## Outcome rubric
 
-For each component, divide the sum of weights for passing criteria by the total weight, then multiply by 50. Add both contributions before rounding to two decimal places.
+Each criterion counts once. Divide the number of passed criteria by the total number of criteria and multiply by 100. Round only the final score to two decimal places.
 
-The two components are graded separately. A VQ- prefix distinguishes a visual criterion that shares a source ID with a task requirement. Visual judgments concern execution. The tutorial illustrates the work and does not prescribe an exact likeness.
+A VQ- prefix distinguishes a visual criterion that shares a source ID with a task requirement. Visual judgments concern execution. The tutorial illustrates the work and does not prescribe an exact likeness.
 
-**Task requirements · V5-A01 · Anatomy · Core · Weight 4**
+**Task requirements · V5-A01 · Anatomy**
 
 ### 1. The sculpture reads as a hairless feline bust from several angles and interprets the sketch silhouette.
 
@@ -60,7 +60,7 @@ instruction.md, concept.png
 
 [03:28–03:57](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/segment-sketch.webm?context=2)
 
-**Task requirements · V5-A02 · Anatomy · Core · Weight 4**
+**Task requirements · V5-A02 · Anatomy**
 
 ### 2. The cat has tall ears with sculpted inner cartilage.
 
@@ -87,7 +87,7 @@ instruction.md
 
 [07:12–07:33](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-432000-453000.webm?context=2)
 
-**Task requirements · V5-A03 · Anatomy · Core · Weight 4**
+**Task requirements · V5-A03 · Anatomy**
 
 ### 3. The muzzle has full pads and a clearly defined feline nose.
 
@@ -116,7 +116,7 @@ instruction.md
 
 [46:15–46:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm?context=2)
 
-**Task requirements · V5-A04 · Anatomy · Core · Weight 4**
+**Task requirements · V5-A04 · Anatomy**
 
 ### 4. The mouth and chin are each clearly defined on the bust.
 
@@ -143,7 +143,7 @@ instruction.md
 
 [46:15–46:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm?context=2)
 
-**Task requirements · V5-A05 · Anatomy · Core · Weight 4**
+**Task requirements · V5-A05 · Anatomy**
 
 ### 5. The head flows naturally into the neck and shoulders.
 
@@ -172,7 +172,7 @@ instruction.md
 
 [20:29–20:47](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1229000-1247000.webm?context=2)
 
-**Task requirements · V5-R01 · Regalia and character design · Core · Weight 4**
+**Task requirements · V5-R01 · Regalia and character design**
 
 ### 6. The assembled bust interprets the sketch as a Sphynx cat of Egyptian royalty.
 
@@ -205,7 +205,7 @@ instruction.md, concept.png
 
 [46:34–46:44.48](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2794000-2804480.webm?context=2)
 
-**Task requirements · V5-R02 · Regalia and character design · Core · Weight 4**
+**Task requirements · V5-R02 · Regalia and character design**
 
 ### 7. A striped headdress follows the sculpt and frames the face.
 
@@ -236,7 +236,7 @@ instruction.md
 
 [20:29–20:47](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1229000-1247000.webm?context=2)
 
-**Task requirements · V5-R03 · Regalia and character design · Core · Weight 4**
+**Task requirements · V5-R03 · Regalia and character design**
 
 ### 8. A recognizable three-dimensional cobra crest projects coherently from the forehead and incorporates resolved dimensional relief.
 
@@ -265,7 +265,7 @@ instruction.md
 
 [45:57–46:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2757000-2766000.webm?context=2)
 
-**Task requirements · V5-R04 · Regalia and character design · Core · Weight 4**
+**Task requirements · V5-R04 · Regalia and character design**
 
 ### 9. A distinct three-dimensional ceremonial beard fits coherently beneath the chin and incorporates resolved dimensional relief.
 
@@ -294,7 +294,7 @@ instruction.md
 
 [46:15–46:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm?context=2)
 
-**Task requirements · V5-S01 · Skin · Core · Weight 4**
+**Task requirements · V5-S01 · Skin**
 
 ### 10. Close views reveal natural skin folds.
 
@@ -325,7 +325,7 @@ instruction.md
 
 [19:54–20:12](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1194000-1212000.webm?context=2)
 
-**Task requirements · V5-S02 · Skin · Core · Weight 4**
+**Task requirements · V5-S02 · Skin**
 
 ### 11. The skin exhibits fine, appropriately scaled surface texture that follows smooth and folded regions without obscuring the underlying anatomical forms.
 
@@ -354,7 +354,7 @@ instruction.md
 
 [46:15–46:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm?context=2)
 
-**Task requirements · V5-S03 · Skin · Core · Weight 4**
+**Task requirements · V5-S03 · Skin**
 
 ### 12. Subtly raised whisker follicles on both muzzle pads are recognizable and visually integrated into the surrounding skin.
 
@@ -383,7 +383,7 @@ instruction.md
 
 [46:15–46:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm?context=2)
 
-**Task requirements · V5-S04 · Skin · Core · Weight 4**
+**Task requirements · V5-S04 · Skin**
 
 ### 13. The skin has visible depth, organic variations in color and roughness, and soft light transmission through thin tissue.
 
@@ -418,7 +418,7 @@ instruction.md
 
 [46:34–46:44.48](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2794000-2804480.webm?context=2)
 
-**Task requirements · V5-G01 · Gold · Core · Weight 4**
+**Task requirements · V5-G01 · Gold**
 
 ### 14. The gold looks metallic, with varied reflections that reveal both broad ornament forms and fine relief.
 
@@ -447,7 +447,7 @@ instruction.md
 
 [45:57–46:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2757000-2766000.webm?context=2)
 
-**Task requirements · V5-E01 · Eyes · Core · Weight 4**
+**Task requirements · V5-E01 · Eyes**
 
 ### 15. Both eyes sit naturally beneath fitted lids.
 
@@ -478,7 +478,7 @@ instruction.md
 
 [46:25–46:34](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm?context=2)
 
-**Task requirements · V5-E02 · Eyes · Core · Weight 4**
+**Task requirements · V5-E02 · Eyes**
 
 ### 16. Both eyes have distinct feline pupils and detailed irises with visible internal depth.
 
@@ -509,7 +509,7 @@ instruction.md
 
 [46:25–46:34](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm?context=2)
 
-**Task requirements · V5-E03 · Eyes · Core · Weight 4**
+**Task requirements · V5-E03 · Eyes**
 
 ### 17. Both eyes maintain a coherent shared gaze as the camera viewpoint changes.
 
@@ -542,7 +542,7 @@ instruction.md
 
 [46:34–46:44.48](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2794000-2804480.webm?context=2)
 
-**Task requirements · V5-E04 · Eyes · Core · Weight 4**
+**Task requirements · V5-E04 · Eyes**
 
 ### 18. The glossy corneas catch moving highlights in the film.
 
@@ -571,7 +571,7 @@ instruction.md
 
 [35:35–35:56](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2135000-2156000.webm?context=2)
 
-**Task requirements · Q01 · Facial structure · Core · Weight 4**
+**Task requirements · Q01 · Facial structure**
 
 ### 19. The sculpt describes the transition from each outer orbit across the cheek to the jaw at the scale of the face.
 
@@ -592,7 +592,7 @@ For each observation, cite a view, frame interval, file or test and state what i
 
 instruction.md
 
-**Task requirements · Q02 · Nape structure · Core · Weight 4**
+**Task requirements · Q02 · Nape structure**
 
 ### 20. Paired sculpted forms fan outward on either side of a shallow channel at the back of the neck.
 
@@ -613,7 +613,7 @@ For each observation, cite a view, frame interval, file or test and state what i
 
 instruction.md
 
-**Task requirements · Q03 · Bare sculpt finish · Core · Weight 4**
+**Task requirements · Q03 · Bare sculpt finish**
 
 ### 21. Hiding the costume and base reveals a complete, finished exterior on the underlying bust.
 
@@ -634,7 +634,7 @@ For each observation, cite a view, frame interval, file or test and state what i
 
 instruction.md
 
-**Task requirements · Q04 · Costume layering · Core · Weight 4**
+**Task requirements · Q04 · Costume layering**
 
 ### 22. The headdress sides and hem maintain intelligible layering against the bust and any nearby jewelry.
 
@@ -655,7 +655,7 @@ For each observation, cite a view, frame interval, file or test and state what i
 
 instruction.md
 
-**Task requirements · Q05 · Character design hierarchy · Core · Weight 4**
+**Task requirements · Q05 · Character design hierarchy**
 
 ### 23. The assembled design keeps the eyes and muzzle legible together as the focal area at full-bust scale.
 
@@ -676,7 +676,7 @@ For each observation, cite a view, frame interval, file or test and state what i
 
 instruction.md
 
-**Task requirements · Q06 · Nostril relief · Core · Weight 4**
+**Task requirements · Q06 · Nostril relief**
 
 ### 24. Each nostril has an inward turn and a recessed interior in the sculpted surface.
 
@@ -697,7 +697,7 @@ For each observation, cite a view, frame interval, file or test and state what i
 
 instruction.md
 
-**Task requirements · Q07 · Expression in form · Core · Weight 4**
+**Task requirements · Q07 · Expression in form**
 
 ### 25. Multiple features of the untextured face convey a consistent expression from the front and in three-quarter view.
 
@@ -718,7 +718,7 @@ For each observation, cite a view, frame interval, file or test and state what i
 
 instruction.md
 
-**Task requirements · Q09 · Eyes · Core · Weight 4**
+**Task requirements · Q09 · Eyes**
 
 ### 26. In oblique views, the iris and pupil of each eye sit visibly behind the outer corneal curve.
 
@@ -739,7 +739,7 @@ For each observation, cite a view, frame interval, file or test and state what i
 
 instruction.md
 
-**Task requirements · Q10 · Skin · Core · Weight 4**
+**Task requirements · Q10 · Skin**
 
 ### 27. A group of folds changes course or spacing across the temple and cheek or the throat and upper chest.
 
@@ -760,7 +760,7 @@ For each observation, cite a view, frame interval, file or test and state what i
 
 instruction.md
 
-**Task requirements · Q11 · Skin · Core · Weight 4**
+**Task requirements · Q11 · Skin**
 
 ### 28. A visible tint follows a facial region and can be changed locally in the saved project.
 
@@ -781,7 +781,7 @@ For each observation, cite a view, frame interval, file or test and state what i
 
 instruction.md
 
-**Task requirements · V5-C01 · Camera and cinematic presentation · Important · Weight 2**
+**Task requirements · V5-C01 · Camera and cinematic presentation**
 
 ### 29. The film establishes a clear overall portrait of the bust and uses purposeful framing and composition to guide attention across overall and intimate views.
 
@@ -808,7 +808,7 @@ instruction.md
 
 [46:15–46:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm?context=2)
 
-**Task requirements · V5-C02 · Camera and cinematic presentation · Important · Weight 2**
+**Task requirements · V5-C02 · Camera and cinematic presentation**
 
 ### 30. The delivered film gives intimate, readable views of the eyes, skin and ornaments.
 
@@ -837,7 +837,7 @@ instruction.md
 
 [46:25–46:34](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm?context=2)
 
-**Task requirements · V5-C03 · Camera and cinematic presentation · Important · Weight 2**
+**Task requirements · V5-C03 · Camera and cinematic presentation**
 
 ### 31. Camera animation guides attention between portrait and detail views at a pace that suits the character.
 
@@ -868,7 +868,7 @@ instruction.md
 
 [46:34–46:44.48](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2794000-2804480.webm?context=2)
 
-**Task requirements · V5-C04 · Camera and cinematic presentation · Important · Weight 2**
+**Task requirements · V5-C04 · Camera and cinematic presentation**
 
 ### 32. The delivered film uses selective depth of field to guide attention while keeping the intended subject and its relevant details readable.
 
@@ -897,7 +897,7 @@ instruction.md
 
 [46:15–46:24](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm?context=2)
 
-**Task requirements · V5-L01 · Lighting · Important · Weight 2**
+**Task requirements · V5-L01 · Lighting**
 
 ### 33. Cinematic lighting guides attention in the delivered portrait.
 
@@ -926,7 +926,7 @@ instruction.md
 
 [45:57–46:06](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2757000-2766000.webm?context=2)
 
-**Task requirements · V5-P01 · Project integrity · Supporting · Weight 1**
+**Task requirements · V5-P01 · Project integrity**
 
 ### 34. The Blender project is saved at the required path and retains meaningfully editable character geometry, materials, lighting, camera composition, animation, and focus.
 
@@ -961,7 +961,7 @@ instruction.md
 
 [39:43–40:02](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2383000-2402000.webm?context=2)
 
-**Task requirements · V5-P02 · Project integrity · Supporting · Weight 1**
+**Task requirements · V5-P02 · Project integrity**
 
 ### 35. The self-contained active timeline reproduces the delivered film, including compositing, with automatic scripts disabled.
 
@@ -988,7 +988,7 @@ For each observation, cite a view, frame interval, file or test and state what i
 
 instruction.md
 
-**Task requirements · V5-P03 · Project integrity · Supporting · Weight 1**
+**Task requirements · V5-P03 · Project integrity**
 
 ### 36. The film imagery originates from the evaluated 3D scene, and every scene is free of prohibited footage, image sequences, and still-image strips.
 
@@ -1013,7 +1013,7 @@ For each observation, cite a view, frame interval, file or test and state what i
 
 instruction.md
 
-**Task requirements · V5-P04 · Project integrity · Supporting · Weight 1**
+**Task requirements · V5-P04 · Project integrity**
 
 ### 37. The character is built from the supplied starter sphere using the supplied concept sketch as a design reference, with independently authored geometry, materials, lighting, and camera work and without premade character models or material packs.
 
@@ -1040,7 +1040,7 @@ instruction.md, concept.png, start.blend
 
 [03:28–03:57](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/segment-sketch.webm?context=2)
 
-**Task requirements · V5-F01 · Film delivery · Supporting · Weight 1**
+**Task requirements · V5-F01 · Film delivery**
 
 ### 38. The complete silent film is saved at the required path as a playable H.264 MP4 meeting every specified duration, frame rate, frame continuity, resolution, aspect ratio, dimension parity, and pixel aspect requirement.
 
@@ -1069,7 +1069,7 @@ instruction.md
 
 [44:02–44:22](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2642000-2662000.webm?context=2)
 
-**Task requirements · V5-F02 · Film delivery · Important · Weight 2**
+**Task requirements · V5-F02 · Film delivery**
 
 ### 39. The finished movie remains visually readable and stable during playback.
 
@@ -1100,7 +1100,7 @@ instruction.md
 
 [46:25–46:34](https://yyu6969.github.io/aab_benchmark_website/assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm?context=2)
 
-**Task requirements · V5-F03 · Film delivery · Supporting · Weight 1**
+**Task requirements · V5-F03 · Film delivery**
 
 ### 40. The finished film is rendered using Render Showcase directly from the final saved Blender scene, regenerated after subsequent project changes, and checked for successful playback.
 
@@ -1127,7 +1127,7 @@ For each observation, cite a view, frame interval, file or test and state what i
 
 instruction.md
 
-**Visual quality · VQ01 · Head, neck and shoulders · Weight 1**
+**Visual quality · VQ01 · Head, neck and shoulders**
 
 ### 41. In the bare bust the breadth of the upper head, the cheeks beneath the eyes and the projecting muzzle describe a Sphynx in both silhouette and depth.
 
@@ -1140,7 +1140,7 @@ Compare front, three-quarter and profile views without costume or colour at the 
 
 instruction.md
 
-**Visual quality · VQ02 · Head, neck and shoulders · Weight 1**
+**Visual quality · VQ02 · Head, neck and shoulders**
 
 ### 42. The inner cartilage shapes the recess of each ear. Its ridges and the adjoining wall describe how the ear opens at the rim and turns into the bowl near the base.
 
@@ -1153,7 +1153,7 @@ Inspect each ear from the front and from an angle exposing its inner wall. Point
 
 instruction.md
 
-**Visual quality · VQ07 · Head, neck and shoulders · Weight 1**
+**Visual quality · VQ07 · Head, neck and shoulders**
 
 ### 43. The front and rear of each outer ear root describe one attachment that carries the shell into the side of the skull.
 
@@ -1166,7 +1166,7 @@ Track the same external root around an oblique, side and rear or upper view with
 
 instruction.md
 
-**Visual quality · VQ08 · Head, neck and shoulders · Weight 1**
+**Visual quality · VQ08 · Head, neck and shoulders**
 
 ### 44. The bridge connects the forehead to the muzzle in profile while its side planes turn into the inner eye sockets.
 
@@ -1179,7 +1179,7 @@ Inspect a neutral front, oblique and profile view. Trace along and across the ro
 
 instruction.md
 
-**Visual quality · VQ09 · Head, neck and shoulders · Weight 1**
+**Visual quality · VQ09 · Head, neck and shoulders**
 
 ### 45. The wings of the nose seat into the upper curves of the two muzzle pads, with a contact that remains credible from below.
 
@@ -1192,7 +1192,7 @@ Compare front and low oblique views of both contacts. Trace the underside of eac
 
 instruction.md
 
-**Visual quality · VQ10 · Head, neck and shoulders · Weight 1**
+**Visual quality · VQ10 · Head, neck and shoulders**
 
 ### 46. The fullness of each whisker pad rolls back into the inner cheek, giving the muzzle a forward projection and a readable lateral return.
 
@@ -1205,7 +1205,7 @@ Follow the outer pad above the mouth corner into the inner cheek in opposing obl
 
 instruction.md
 
-**Visual quality · VQ03 · Head, neck and shoulders · Weight 1**
+**Visual quality · VQ03 · Head, neck and shoulders**
 
 ### 47. The mouth closes into the surrounding muzzle and lower lip at each corner, with a visible change in the adjacent tissue.
 
@@ -1218,7 +1218,7 @@ With the beard hidden, follow the upper and lower surfaces toward each corner in
 
 instruction.md
 
-**Visual quality · VQ11 · Head, neck and shoulders · Weight 1**
+**Visual quality · VQ11 · Head, neck and shoulders**
 
 ### 48. The chin continues laterally into a jaw underside that turns back toward the throat.
 
@@ -1231,7 +1231,7 @@ Compare a low three-quarter view with the profile after hiding the beard. Follow
 
 instruction.md
 
-**Visual quality · VQ24 · Head, neck and shoulders · Weight 1**
+**Visual quality · VQ24 · Head, neck and shoulders**
 
 ### 49. The volume at the back of the skull turns under and into the upper neck across the width of the head.
 
@@ -1244,7 +1244,7 @@ Check the bare profile, rear oblique and rear views just below the skull. Follow
 
 instruction.md
 
-**Visual quality · VQ04 · Head, neck and shoulders · Weight 1**
+**Visual quality · VQ04 · Head, neck and shoulders**
 
 ### 50. The side of the neck carries the head into the shoulder and chest masses, giving the bust a continuous supporting form.
 
@@ -1257,7 +1257,7 @@ Compare the bare front, side and rear oblique at bust scale. Trace the broad sur
 
 instruction.md
 
-**Visual quality · VQ12 · Skin and surface · Weight 1**
+**Visual quality · VQ12 · Skin and surface**
 
 ### 51. Exposed sculpted surfaces retain clean contours and relief at the intended inspection scale.
 
@@ -1270,7 +1270,7 @@ Compare the suspected defect in two neutral views and an ordinary bust or detail
 
 instruction.md
 
-**Visual quality · VQ13 · Skin and surface · Weight 1**
+**Visual quality · VQ13 · Skin and surface**
 
 ### 52. Across a visible change of underlying form, the body of a skin fold and the neighbouring slopes together describe compression and release.
 
@@ -1283,7 +1283,7 @@ Compare oblique neutral views of a prominent group at head or neck scale. Trace 
 
 instruction.md
 
-**Visual quality · VQ-V5-S01 · Skin and surface · Weight 1**
+**Visual quality · VQ-V5-S01 · Skin and surface**
 
 ### 53. Close views reveal natural skin folds whose endings and junctions resolve into the surrounding tissue.
 
@@ -1296,7 +1296,7 @@ Follow the strongest junctions or terminations in neutral and original-material 
 
 instruction.md
 
-**Visual quality · VQ-V5-S03 · Skin and surface · Weight 1**
+**Visual quality · VQ-V5-S03 · Skin and surface**
 
 ### 54. Subtly raised whisker follicles emerge from the tissue of both muzzle pads.
 
@@ -1309,7 +1309,7 @@ Compare both pads separately in neutral oblique and original material close-ups.
 
 instruction.md
 
-**Visual quality · VQ22 · Skin and surface · Weight 1**
+**Visual quality · VQ22 · Skin and surface**
 
 ### 55. The visible whisker follicle pattern belongs to the curved field of each muzzle pad.
 
@@ -1322,7 +1322,7 @@ Compare each pad in the frontal view and a low oblique close view. Follow where 
 
 instruction.md
 
-**Visual quality · VQ14 · Skin and surface · Weight 1**
+**Visual quality · VQ14 · Skin and surface**
 
 ### 56. Color zones stay attached to the skin and turn coherently around facial forms.
 
@@ -1335,7 +1335,7 @@ Compare neighboring views of the original material on the same features. Track t
 
 instruction.md
 
-**Visual quality · VQ15 · Eyes and expression · Weight 1**
+**Visual quality · VQ15 · Eyes and expression**
 
 ### 57. The outer brow and temple describe a socket that continues around the side of the head.
 
@@ -1348,7 +1348,7 @@ Use neutral views from the front and both sides. Trace the broad upper orbit out
 
 instruction.md
 
-**Visual quality · VQ-V5-E01 · Eyes and expression · Weight 1**
+**Visual quality · VQ-V5-E01 · Eyes and expression**
 
 ### 58. Both eyes sit naturally under fitted lids that resolve at the corners and turn into the sockets.
 
@@ -1361,7 +1361,7 @@ Inspect both sockets across opposing neutral obliques, including the side of the
 
 instruction.md
 
-**Visual quality · VQ16 · Eyes and expression · Weight 1**
+**Visual quality · VQ16 · Eyes and expression**
 
 ### 59. The pupil and iris retain a coherent projected shape within each eye as the viewpoint changes.
 
@@ -1374,7 +1374,7 @@ Track the same pupil and iris border from frontal to oblique views. Use an isola
 
 instruction.md
 
-**Visual quality · VQ17 · Eyes and expression · Weight 1**
+**Visual quality · VQ17 · Eyes and expression**
 
 ### 60. The painted and reflective eye treatment preserves a coherent expression with the surrounding face.
 
@@ -1387,7 +1387,7 @@ Compare the assembled face at two angles with the untextured model. Attribute th
 
 instruction.md
 
-**Visual quality · VQ05 · Headdress and regalia · Weight 1**
+**Visual quality · VQ05 · Headdress and regalia**
 
 ### 61. The headdress as a whole reads as worn by the head when the bust turns.
 
@@ -1400,7 +1400,7 @@ Follow the main band or canopy around the crown in assembled upper and side view
 
 instruction.md
 
-**Visual quality · VQ18 · Headdress and regalia · Weight 1**
+**Visual quality · VQ18 · Headdress and regalia**
 
 ### 62. The exposed borders of the headdress retain a legible edge treatment as they turn away from the face.
 
@@ -1413,7 +1413,7 @@ Trace the same outer edge in a lateral and a lower or rear view. Do not impose a
 
 instruction.md
 
-**Visual quality · VQ-V5-R02 · Headdress and regalia · Weight 1**
+**Visual quality · VQ-V5-R02 · Headdress and regalia**
 
 ### 63. A striped headdress frames the face and its visible stripe runs have legible starts, turns and terminations.
 
@@ -1426,7 +1426,7 @@ Follow exposed bands across crown and side surfaces to their termination. Use ad
 
 instruction.md
 
-**Visual quality · VQ19 · Headdress and regalia · Weight 1**
+**Visual quality · VQ19 · Headdress and regalia**
 
 ### 64. The spacing and width of the headdress stripes respond coherently to changes in surface direction.
 
@@ -1439,7 +1439,7 @@ Follow neighboring bands over the crown, side and back. Compare spacing along th
 
 instruction.md
 
-**Visual quality · VQ23 · Headdress and regalia · Weight 1**
+**Visual quality · VQ23 · Headdress and regalia**
 
 ### 65. The ears and headdress form a legible combined silhouette as the assembled portrait turns.
 
@@ -1452,7 +1452,7 @@ Compare the assembled front and both obliques at bust scale. Compare the unadorn
 
 instruction.md
 
-**Visual quality · VQ-V5-R03 · Headdress and regalia · Weight 1**
+**Visual quality · VQ-V5-R03 · Headdress and regalia**
 
 ### 66. A raised cobra crest at the forehead has a coherent support and detailed relief that turns with its form.
 
@@ -1465,7 +1465,7 @@ Compare the forehead mount in assembled views with neutral side relief and a col
 
 instruction.md
 
-**Visual quality · VQ-V5-R04 · Headdress and regalia · Weight 1**
+**Visual quality · VQ-V5-R04 · Headdress and regalia**
 
 ### 67. A distinct ceremonial beard fits under the chin and its detailed relief follows the volume of the beard.
 
@@ -1478,7 +1478,7 @@ Inspect the upper contact and follow a relief band or comparable detail onto a r
 
 instruction.md
 
-**Visual quality · VQ21 · Headdress and regalia · Weight 1**
+**Visual quality · VQ21 · Headdress and regalia**
 
 ### 68. Exposed ends and junctions of the regalia resolve as finished edges or intentional openings.
 
@@ -1491,7 +1491,7 @@ Compare the assembled ornament in color and neutral close views, including the s
 
 instruction.md
 
-**Visual quality · VQ06 · Design and materials · Weight 1**
+**Visual quality · VQ06 · Design and materials**
 
 ### 69. Skin, eye surfaces and gold retain distinct material identities when seen together on the bust.
 
@@ -1504,7 +1504,7 @@ Compare the assembled bust from two representative views with the original mater
 
 instruction.md
 
-**Visual quality · VQ20 · Design and materials · Weight 1**
+**Visual quality · VQ20 · Design and materials**
 
 ### 70. The headdress, forehead crest and ceremonial beard read as a designed set.
 
@@ -1517,7 +1517,7 @@ Compare the complete assembly with the crest and beard at a comparable apparent 
 
 instruction.md
 
-**Visual quality · CAM01 · Camera and focus · Weight 1**
+**Visual quality · CAM01 · Camera and focus**
 
 ### 71. The framing gives the intended portrait or detail a clear place in the image throughout each important hold or move.
 
@@ -1530,7 +1530,7 @@ Compare the first settled, middle and last useful frames of the portrait and a c
 
 instruction.md
 
-**Visual quality · CAM02 · Camera and focus · Weight 1**
+**Visual quality · CAM02 · Camera and focus**
 
 ### 72. Camera travel reveals a spatial relationship or surface structure of the sculpture.
 
@@ -1543,7 +1543,7 @@ Compare start, middle and end of the principal move. Name two landmarks and desc
 
 instruction.md
 
-**Visual quality · CAM03 · Camera and focus · Weight 1**
+**Visual quality · CAM03 · Camera and focus**
 
 ### 73. The timing of camera changes lets the viewer finish reading one subject and find the next at normal speed.
 
@@ -1556,7 +1556,7 @@ Play the full film at 1×. Identify the fastest transfer of attention and replay
 
 instruction.md
 
-**Visual quality · CAM04 · Camera and focus · Weight 1**
+**Visual quality · CAM04 · Camera and focus**
 
 ### 74. Selective focus gives priority to the intended feature as the framing evolves.
 
@@ -1569,7 +1569,7 @@ Compare the intended region and a competing plane in the same frames before, dur
 
 instruction.md
 
-**Visual quality · LGT01 · Film lighting · Weight 1**
+**Visual quality · LGT01 · Film lighting**
 
 ### 75. Light and shadow describe the depth and turning planes of the face in the portrait.
 
@@ -1582,7 +1582,7 @@ Trace a light-to-shadow change across the socket, cheek and muzzle in the portra
 
 instruction.md
 
-**Visual quality · LGT02 · Film lighting · Weight 1**
+**Visual quality · LGT02 · Film lighting**
 
 ### 76. Illumination preserves the silhouette that matters to the portrait against its surroundings.
 
@@ -1595,7 +1595,7 @@ Follow a near and a far contour against the background across the overall shot, 
 
 instruction.md
 
-**Visual quality · LGT03 · Film lighting · Weight 1**
+**Visual quality · LGT03 · Film lighting**
 
 ### 77. Lighting preserves the relief of featured details in highlights and shadows during their presentation.
 
@@ -1608,7 +1608,7 @@ Follow relief at the brightest part of the gold shot and small skin forms in a d
 
 instruction.md
 
-**Visual quality · LGT04 · Film lighting · Weight 1**
+**Visual quality · LGT04 · Film lighting**
 
 ### 78. The distribution of light directs attention to the current subject as emphasis changes.
 

@@ -13600,30 +13600,24 @@
       "sha256": "17a11ddcaf587c938210aad604ad3b20b2aafb4491fdc880f7090970a366d245"
     },
     "reverification": {
-      "checklist_sha256": "896047a0d1ce0d7ea32768a31a088e77e150c6b97a77dc2d5365ca6a18592627",
+      "checklist_sha256": "79d281e0b649285755d37a712b59fa845f2e6183f335bbb051f1fe5c5aa51847",
       "changed": 39,
       "carried": 39,
       "results": "reviewed-results.zip",
       "count": 78,
       "passed": 61,
-      "summary": "The original verifier passed all 40 task requirements. The review changed V5-S01 to fail and applied the published 4:2:1 weights. Visual quality was assessed separately. The initial review passed 30 of 38. Eight editorial overrides are marked in the table. The combined score uses these revised decisions for this same submission.",
+      "summary": "All 78 criteria count equally. The original verifier passed all 40 task requirements. The review changed V5-S01 to fail. The initial visual review passed 30 of 38 criteria. The table identifies the eight visual decisions changed to fail.",
       "components": {
         "task": {
           "passed": 39,
-          "count": 40,
-          "earned": 126,
-          "possible": 130,
-          "contribution": 48.46153846153846
+          "count": 40
         },
         "visual": {
           "passed": 22,
-          "count": 38,
-          "earned": 22,
-          "possible": 38,
-          "contribution": 28.94736842105263
+          "count": 38
         }
       },
-      "percent": 77.40890688259108
+      "percent": 78.2051282051282
     },
     "rows": {
       "V5-A01": {

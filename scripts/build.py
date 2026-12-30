@@ -486,8 +486,9 @@ def build_task(task: dict, tasks: list[dict]) -> str:
         parts = []
         for key, spec in method["components"].items():
             numbers = [r["number"] for r in task["rubrics"] if r["component"] == key]
+            points = f' · {spec["points"]} points' if "points" in spec else ""
             parts.append(f'<a class="text-link" href="#rubric-{numbers[0]}">'
-                         f'{esc(spec["title"])} · {len(numbers)} criteria · {spec["points"]} points</a>')
+                         f'{esc(spec["title"])} · {len(numbers)} criteria{points}</a>')
         scoring_intro = (f'<div class="prose"><p>{" &nbsp; ".join(parts)}</p>'
                          f'<p>{esc(method["rule"])}</p><p>{esc(method["note"])}</p></div>')
     for rubric in task["rubrics"]:
