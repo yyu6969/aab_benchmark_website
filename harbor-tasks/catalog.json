@@ -98,6 +98,7 @@
   },
   {
     "slug": "audit-ht-media-valuation",
+    "show_scoring_guide": false,
     "title": "Audit HT Media Ltd’s Valuation",
     "category": "Financial modeling",
     "workflow_tree_sha256": "9ffe2fe58123affc246128d9a154d9890f475377c622dbcad0ff85f0ea3bb9fb"
