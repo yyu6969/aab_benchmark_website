@@ -268,6 +268,10 @@ def check():
             if not navigation:
                 assert workflow["order"] not in path.read_text(encoding="utf-8")
             for stage in workflow["stages"]:
+                if not task.get("show_workflow_labels", True):
+                    title = f'{stage["node_path"][0] + 1:02} {stage["title"]}'
+                    assert f"## {title}\n" not in task["markdown"]
+                    assert all(not r.get("label", "").startswith(title) for r in task["rubrics"])
                 ids = stage["task"] + stage["visual"]
                 if ids:
                     start = next(r["number"] for r in task["rubrics"] if r["id"] == ids[0])
@@ -305,8 +309,8 @@ def check():
             assert checks["instruction_sha256"] == sha256(ROOT / "harbor-tasks" / task["slug"] / "instruction.md")
         has_clips = any(r.get("clips") for r in task["rubrics"])
         for row, rubric in zip(expected, task["rubrics"]):
-            if "label" in rubric:
-                content = [rubric["label"], rubric["criterion"]]
+            if "label" in rubric or "workflow_node" in rubric:
+                content = [rubric.get("label", ""), rubric["criterion"]]
                 if task.get("show_scoring_guide", True):
                     content.extend(["Scoring guide", rubric["description"], *rubric["evidence"]])
                 row[1] = compact(plain_text(" ".join(content)))

@@ -516,8 +516,9 @@ def build_task(task: dict, tasks: list[dict]) -> str:
                      for c in rubric["clips"]]
             detail_cell = '<td class="rubric-clips">' + (' '.join(links) or 'No direct clip') + '</td>'
         criterion = inline(rubric["criterion"])
-        if "label" in rubric:
-            criterion = f'<small>{esc(rubric["label"])}</small> <div class="outcome-description">{criterion}</div>'
+        if "label" in rubric or "workflow_node" in rubric:
+            label = f'<small>{esc(rubric["label"])}</small> ' if "label" in rubric else ""
+            criterion = f'{label}<div class="outcome-description">{criterion}</div>'
             if task.get("show_scoring_guide", True):
                 details = "".join(f"<p>{inline(line)}</p> " for line in
                                   [*rubric["description"].splitlines(), *rubric["evidence"]] if line)

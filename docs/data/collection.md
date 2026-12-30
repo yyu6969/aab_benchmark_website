@@ -3289,8 +3289,6 @@ The committee expects three editable workbooks in the working folder, with a bri
 
 ## Outcome rubric
 
-## 01 Source files
-
 ### 1. Preserve the original Bad Model Example.ods.
 
 **Weight 1 · Supporting**
@@ -3321,8 +3319,6 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-## 02 Worksheet directory
-
 ### 3. Refresh a linked worksheet directory using Generic Macros.ods.
 
 **Weight 2 · Important**
@@ -3339,8 +3335,6 @@ Respect a clear scope for hidden or utility sheets. Use a safe test sheet or an 
 Cite evidence for every required condition. Resolve evaluator access errors before scoring.
 
 instruction.md
-
-## 05 Statements
 
 ### 4. Link income, equity and cash flow across all three statements.
 
@@ -3403,8 +3397,6 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-## 06 WACC sensitivity
-
 ### 7. Demonstrate valuation sensitivity to WACC.
 
 **Weight 4 · Core**
@@ -3423,8 +3415,6 @@ For example test a 100 basis point WACC change and a separate 25 basis point gro
 Cite evidence for every required condition. Resolve evaluator access errors before scoring.
 
 instruction.md
-
-## 07 Historical data
 
 ### 8. Cover FY2006–FY2020 with FY2011 as the initial historical cutoff.
 
@@ -3545,8 +3535,6 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-## 08 Operating plan
-
 ### 15. Preserve material business detail in operating and investment schedules and reconcile revenue and expenses.
 
 **Weight 4 · Core**
@@ -3583,8 +3571,6 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-## 09 Dashboard
-
 ### 17. Select different financial metrics on the model dashboard.
 
 **Weight 2 · Important**
@@ -3618,8 +3604,6 @@ If a fixed comparison series is offered, compare its source periods with the dis
 Cite evidence for every required condition. Resolve evaluator access errors before scoring.
 
 instruction.md
-
-## 10 Capital spending
 
 ### 19. Reconcile capital spending to plant and cash flow.
 
@@ -3677,8 +3661,6 @@ Independently recompute applicable years including an actual, an early forecast 
 Cite evidence for every required condition. Resolve evaluator access errors before scoring.
 
 instruction.md
-
-## 11 Working capital and EBITDA
 
 ### 22. Reconcile operating working capital to its cash effects.
 
@@ -3758,8 +3740,6 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-## 12 Borrowing costs
-
 ### 26. Reconcile debt balances, financing flows and interest.
 
 **Weight 4 · Core**
@@ -3798,8 +3778,6 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-## 13 Market import
-
 ### 28. Run repeatable offline market refresh automation from Read Google from List.ods.
 
 **Weight 2 · Important**
@@ -3818,8 +3796,6 @@ Independently compute counts and adjusted-close arithmetic means from unique eli
 Cite evidence for every required condition. Resolve evaluator access errors before scoring.
 
 instruction.md
-
-## 14 Maintenance
 
 ### 29. Run the saved general utility repeatedly and safely offline.
 
@@ -3853,8 +3829,6 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-## 15 Returns
-
 ### 31. Compute ROIC on average invested capital.
 
 **Weight 4 · Core**
@@ -3887,8 +3861,6 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-## 17 Forecast switch
-
 ### 33. Switch actual amounts and forecasts across schedules and statements.
 
 **Weight 4 · Core**
@@ -3905,8 +3877,6 @@ With the changed cutoff still active, vary an eligible forecast driver and check
 Cite evidence for every required condition. Resolve evaluator access errors before scoring.
 
 instruction.md
-
-## 18 Depreciation and capital
 
 ### 34. Implement the original depreciation case.
 
@@ -4012,8 +3982,6 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-## 19 Annual comparisons
-
 ### 40. Compare annual forecast NOPAT and ROIC across the three depreciation methods.
 
 **Weight 4 · Core**
@@ -4030,8 +3998,6 @@ Simultaneous tables and reproducible selections both qualify. Check that a commo
 Cite evidence for every required condition. Resolve evaluator access errors before scoring.
 
 instruction.md
-
-## 20 Long-run returns
 
 ### 41. Support a forecast-based terminal ROIC case.
 
@@ -4086,8 +4052,6 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-## 21 Scenario controls
-
 ### 44. Select valuation scenarios interactively on the dashboard.
 
 **Weight 2 · Important**
@@ -4104,8 +4068,6 @@ On a copy vary the cutoff, select another available metric and switch cases. Rec
 Cite evidence for every required condition. Resolve evaluator access errors before scoring.
 
 instruction.md
-
-## 25 DCF and equity
 
 ### 45. Calculate unlevered free cash flows for the explicit forecast.
 
@@ -4249,8 +4211,6 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-## 27 Adjusted prices
-
 ### 53. Use the local split-adjusted closing price for each eligible trading date.
 
 **Weight 2 · Important**
@@ -4265,8 +4225,6 @@ Check the original 2,897 distinct dates, including the 325 dates where Close and
 Cite evidence for every required condition. Resolve evaluator access errors before scoring.
 
 instruction.md
-
-## 28 Annual averages
 
 ### 54. Identify coverage and support validation of the market series.
 
@@ -4301,8 +4259,6 @@ Independently compute counts and adjusted-close arithmetic means from unique eli
 Cite evidence for every required condition. Resolve evaluator access errors before scoring.
 
 instruction.md
-
-## 29 Market links
 
 ### 56. Identify fiscal alignment of calendar market observations.
 
@@ -4504,8 +4460,6 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-## 30 DCF consistency and tax
-
 ### 68. Keep the financial statements and valuation on the same scenario.
 
 **Weight 4 · Core**
@@ -4557,8 +4511,6 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-## 31 Case comparisons
-
 ### 71. Compare all six per-share valuations on a common basis and show the range.
 
 **Weight 4 · Core**
@@ -4596,8 +4548,6 @@ The matching pair within the six valuations can supply this comparison. An addit
 Cite evidence for every required condition. Resolve evaluator access errors before scoring.
 
 instruction.md
-
-## 32 Horizons and final review
 
 ### 73. Change the terminal year independently.
 

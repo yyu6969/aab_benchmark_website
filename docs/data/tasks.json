@@ -49934,6 +49934,7 @@
     "category": "Financial modeling",
     "workflow_tree_sha256": "9ffe2fe58123affc246128d9a154d9890f475377c622dbcad0ff85f0ea3bb9fb",
     "show_workflow_navigation": false,
+    "show_workflow_labels": false,
     "show_run_identifiers": false,
     "id": 27,
     "summary": "Audit HT Media Ltd’s Valuation",
@@ -49971,7 +49972,6 @@
           0
         ],
         "component": "task",
-        "label": "01 Source files",
         "weight": 1,
         "importance": "Supporting",
         "scoring": "binary",
@@ -50012,7 +50012,6 @@
           0
         ],
         "component": "task",
-        "label": "01 Source files",
         "weight": 1,
         "importance": "Supporting",
         "scoring": "binary",
@@ -50057,7 +50056,6 @@
           1
         ],
         "component": "task",
-        "label": "02 Worksheet directory",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -50103,7 +50101,6 @@
           4
         ],
         "component": "task",
-        "label": "05 Statements",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50150,7 +50147,6 @@
           4
         ],
         "component": "task",
-        "label": "05 Statements",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50202,7 +50198,6 @@
           4
         ],
         "component": "task",
-        "label": "05 Statements",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50246,7 +50241,6 @@
           5
         ],
         "component": "task",
-        "label": "06 WACC sensitivity",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50281,7 +50275,6 @@
           6
         ],
         "component": "task",
-        "label": "07 Historical data",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50318,7 +50311,6 @@
           6
         ],
         "component": "task",
-        "label": "07 Historical data",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50364,7 +50356,6 @@
           6
         ],
         "component": "task",
-        "label": "07 Historical data",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50405,7 +50396,6 @@
           6
         ],
         "component": "task",
-        "label": "07 Historical data",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50454,7 +50444,6 @@
           6
         ],
         "component": "task",
-        "label": "07 Historical data",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50505,7 +50494,6 @@
           6
         ],
         "component": "task",
-        "label": "07 Historical data",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50552,7 +50540,6 @@
           6
         ],
         "component": "task",
-        "label": "07 Historical data",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -50603,7 +50590,6 @@
           7
         ],
         "component": "task",
-        "label": "08 Operating plan",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50649,7 +50635,6 @@
           7
         ],
         "component": "task",
-        "label": "08 Operating plan",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50696,7 +50681,6 @@
           8
         ],
         "component": "task",
-        "label": "09 Dashboard",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -50746,7 +50730,6 @@
           8
         ],
         "component": "task",
-        "label": "09 Dashboard",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -50792,7 +50775,6 @@
           9
         ],
         "component": "task",
-        "label": "10 Capital spending",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50835,7 +50817,6 @@
           9
         ],
         "component": "task",
-        "label": "10 Capital spending",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50878,7 +50859,6 @@
           9
         ],
         "component": "task",
-        "label": "10 Capital spending",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50925,7 +50905,6 @@
           10
         ],
         "component": "task",
-        "label": "11 Working capital and EBITDA",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -50968,7 +50947,6 @@
           10
         ],
         "component": "task",
-        "label": "11 Working capital and EBITDA",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51012,7 +50990,6 @@
           10
         ],
         "component": "task",
-        "label": "11 Working capital and EBITDA",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51055,7 +51032,6 @@
           10
         ],
         "component": "task",
-        "label": "11 Working capital and EBITDA",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51098,7 +51074,6 @@
           11
         ],
         "component": "task",
-        "label": "12 Borrowing costs",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51141,7 +51116,6 @@
           11
         ],
         "component": "task",
-        "label": "12 Borrowing costs",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51192,7 +51166,6 @@
           12
         ],
         "component": "task",
-        "label": "13 Market import",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -51239,7 +51212,6 @@
           13
         ],
         "component": "task",
-        "label": "14 Maintenance",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -51281,7 +51253,6 @@
           13
         ],
         "component": "task",
-        "label": "14 Maintenance",
         "weight": 1,
         "importance": "Supporting",
         "scoring": "binary",
@@ -51318,7 +51289,6 @@
           14
         ],
         "component": "task",
-        "label": "15 Returns",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51360,7 +51330,6 @@
           14
         ],
         "component": "task",
-        "label": "15 Returns",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51405,7 +51374,6 @@
           16
         ],
         "component": "task",
-        "label": "17 Forecast switch",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51451,7 +51419,6 @@
           17
         ],
         "component": "task",
-        "label": "18 Depreciation and capital",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51494,7 +51461,6 @@
           17
         ],
         "component": "task",
-        "label": "18 Depreciation and capital",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51536,7 +51502,6 @@
           17
         ],
         "component": "task",
-        "label": "18 Depreciation and capital",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51574,7 +51539,6 @@
           17
         ],
         "component": "task",
-        "label": "18 Depreciation and capital",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51612,7 +51576,6 @@
           17
         ],
         "component": "task",
-        "label": "18 Depreciation and capital",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51649,7 +51612,6 @@
           17
         ],
         "component": "task",
-        "label": "18 Depreciation and capital",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51696,7 +51658,6 @@
           18
         ],
         "component": "task",
-        "label": "19 Annual comparisons",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51738,7 +51699,6 @@
           19
         ],
         "component": "task",
-        "label": "20 Long-run returns",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51784,7 +51744,6 @@
           19
         ],
         "component": "task",
-        "label": "20 Long-run returns",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51826,7 +51785,6 @@
           19
         ],
         "component": "task",
-        "label": "20 Long-run returns",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51877,7 +51835,6 @@
           20
         ],
         "component": "task",
-        "label": "21 Scenario controls",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -51915,7 +51872,6 @@
           24
         ],
         "component": "task",
-        "label": "25 DCF and equity",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51958,7 +51914,6 @@
           24
         ],
         "component": "task",
-        "label": "25 DCF and equity",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -51997,7 +51952,6 @@
           24
         ],
         "component": "task",
-        "label": "25 DCF and equity",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -52039,7 +51993,6 @@
           24
         ],
         "component": "task",
-        "label": "25 DCF and equity",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -52078,7 +52031,6 @@
           24
         ],
         "component": "task",
-        "label": "25 DCF and equity",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -52120,7 +52072,6 @@
           24
         ],
         "component": "task",
-        "label": "25 DCF and equity",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -52162,7 +52113,6 @@
           24
         ],
         "component": "task",
-        "label": "25 DCF and equity",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -52204,7 +52154,6 @@
           24
         ],
         "component": "task",
-        "label": "25 DCF and equity",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -52242,7 +52191,6 @@
           26
         ],
         "component": "task",
-        "label": "27 Adjusted prices",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -52283,7 +52231,6 @@
           27
         ],
         "component": "task",
-        "label": "28 Annual averages",
         "weight": 1,
         "importance": "Supporting",
         "scoring": "binary",
@@ -52317,7 +52264,6 @@
           27
         ],
         "component": "task",
-        "label": "28 Annual averages",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -52355,7 +52301,6 @@
           28
         ],
         "component": "task",
-        "label": "29 Market links",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -52392,7 +52337,6 @@
           28
         ],
         "component": "task",
-        "label": "29 Market links",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -52430,7 +52374,6 @@
           28
         ],
         "component": "task",
-        "label": "29 Market links",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -52464,7 +52407,6 @@
           28
         ],
         "component": "task",
-        "label": "29 Market links",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -52498,7 +52440,6 @@
           28
         ],
         "component": "task",
-        "label": "29 Market links",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -52532,7 +52473,6 @@
           28
         ],
         "component": "task",
-        "label": "29 Market links",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -52566,7 +52506,6 @@
           28
         ],
         "component": "task",
-        "label": "29 Market links",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -52600,7 +52539,6 @@
           28
         ],
         "component": "task",
-        "label": "29 Market links",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -52634,7 +52572,6 @@
           28
         ],
         "component": "task",
-        "label": "29 Market links",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -52668,7 +52605,6 @@
           28
         ],
         "component": "task",
-        "label": "29 Market links",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -52706,7 +52642,6 @@
           28
         ],
         "component": "task",
-        "label": "29 Market links",
         "weight": 2,
         "importance": "Important",
         "scoring": "binary",
@@ -52748,7 +52683,6 @@
           28
         ],
         "component": "task",
-        "label": "29 Market links",
         "weight": 1,
         "importance": "Supporting",
         "scoring": "binary",
@@ -52793,7 +52727,6 @@
           29
         ],
         "component": "task",
-        "label": "30 DCF consistency and tax",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -52835,7 +52768,6 @@
           29
         ],
         "component": "task",
-        "label": "30 DCF consistency and tax",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -52877,7 +52809,6 @@
           29
         ],
         "component": "task",
-        "label": "30 DCF consistency and tax",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -52931,7 +52862,6 @@
           30
         ],
         "component": "task",
-        "label": "31 Case comparisons",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -52987,7 +52917,6 @@
           30
         ],
         "component": "task",
-        "label": "31 Case comparisons",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -53029,7 +52958,6 @@
           31
         ],
         "component": "task",
-        "label": "32 Horizons and final review",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -53084,7 +53012,6 @@
           31
         ],
         "component": "task",
-        "label": "32 Horizons and final review",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -53126,7 +53053,6 @@
           31
         ],
         "component": "task",
-        "label": "32 Horizons and final review",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -53172,7 +53098,6 @@
           31
         ],
         "component": "task",
-        "label": "32 Horizons and final review",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -53227,7 +53152,6 @@
           31
         ],
         "component": "task",
-        "label": "32 Horizons and final review",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -53273,7 +53197,6 @@
           31
         ],
         "component": "task",
-        "label": "32 Horizons and final review",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -53307,7 +53230,6 @@
           31
         ],
         "component": "task",
-        "label": "32 Horizons and final review",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -53360,7 +53282,6 @@
           31
         ],
         "component": "task",
-        "label": "32 Horizons and final review",
         "weight": 4,
         "importance": "Core",
         "scoring": "binary",
@@ -53410,7 +53331,6 @@
           31
         ],
         "component": "task",
-        "label": "32 Horizons and final review",
         "weight": 1,
         "importance": "Supporting",
         "scoring": "binary",
@@ -53456,7 +53376,6 @@
           31
         ],
         "component": "task",
-        "label": "32 Horizons and final review",
         "weight": 1,
         "importance": "Supporting",
         "scoring": "binary",
@@ -53503,7 +53422,6 @@
           31
         ],
         "component": "task",
-        "label": "32 Horizons and final review",
         "weight": 1,
         "importance": "Supporting",
         "scoring": "binary",

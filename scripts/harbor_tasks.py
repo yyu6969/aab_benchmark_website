@@ -63,6 +63,7 @@ def load_harbor_tasks(root, existing):
             markdown.extend([aggregation["rule"], aggregation["note"]])
         if workflow and entry.get("show_workflow_navigation", True):
             markdown.append(workflow["order"])
+        show_stages = workflow and entry.get("show_workflow_labels", True)
         for index, item in enumerate(items, 1):
             detail = evidence["criteria"][item["id"]]
             sources, clips = detail["sources"], detail["clips"]
@@ -89,6 +90,7 @@ def load_harbor_tasks(root, existing):
                 node = stages[item["workflow_node"]]
                 rubric.update(workflow_node=node["node_id"], node_path=node["node_path"],
                               component=item["component"])
+            if show_stages:
                 stage = f'{node["node_path"][0] + 1:02} {node["title"]}'
                 if index == 1 or items[index-2]["workflow_node"] != node["node_id"]:
                     markdown.append(f"## {stage}")
@@ -100,7 +102,7 @@ def load_harbor_tasks(root, existing):
                     rubric["importance"] = item["importance"]
                 level = f'{item["importance"]} · ' if "importance" in item else ""
                 label = f'{spec["title"]} · {item["id"]}'
-                rubric["label"] = f'{stage} · {label}' if workflow else f'{label} · {item["group"]}'
+                rubric["label"] = f'{stage} · {label}' if show_stages else f'{label} · {item["group"]}'
                 if aggregation.get("method") != "pass_rate":
                     rubric["label"] += f' · {level}Weight {item["weight"]}'
                 markdown.append(f'**{rubric["label"]}**')
