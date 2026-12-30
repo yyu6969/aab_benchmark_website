@@ -295,8 +295,10 @@ def check():
         has_clips = any(r.get("clips") for r in task["rubrics"])
         for row, rubric in zip(expected, task["rubrics"]):
             if "label" in rubric:
-                row[1] = compact(plain_text(" ".join([rubric["label"], rubric["criterion"], "Scoring guide",
-                                                      rubric["description"], *rubric["evidence"]])))
+                content = [rubric["label"], rubric["criterion"]]
+                if task.get("show_scoring_guide", True):
+                    content.extend(["Scoring guide", rubric["description"], *rubric["evidence"]])
+                row[1] = compact(plain_text(" ".join(content)))
             if "sources" in rubric:
                 row[2] = " ".join(src["name"] for src in rubric["sources"])
                 for src in rubric["sources"]:

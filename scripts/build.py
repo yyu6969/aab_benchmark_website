@@ -512,10 +512,11 @@ def build_task(task: dict, tasks: list[dict]) -> str:
             detail_cell = '<td class="rubric-clips">' + (' '.join(links) or 'No direct clip') + '</td>'
         criterion = inline(rubric["criterion"])
         if "label" in rubric:
-            details = "".join(f"<p>{inline(line)}</p> " for line in
-                              [*rubric["description"].splitlines(), *rubric["evidence"]] if line)
-            criterion = (f'<small>{esc(rubric["label"])}</small> <div class="outcome-description">{criterion}</div> '
-                         f'<details class="reviewer-guidance"><summary>Scoring guide</summary> {details}</details>')
+            criterion = f'<small>{esc(rubric["label"])}</small> <div class="outcome-description">{criterion}</div>'
+            if task.get("show_scoring_guide", True):
+                details = "".join(f"<p>{inline(line)}</p> " for line in
+                                  [*rubric["description"].splitlines(), *rubric["evidence"]] if line)
+                criterion += f' <details class="reviewer-guidance"><summary>Scoring guide</summary> {details}</details>'
         rows.append(f'<tr id="rubric-{rubric["number"]}"><th scope="row"><a href="#rubric-{rubric["number"]}" aria-label="Criterion {rubric["number"]} permalink">{rubric["number"]:02d}</a></th><td>{criterion}</td><td class="rubric-source">{source}</td>{detail_cell}</tr>')
     evidence_ui = "".join(popovers)
     if has_clips:
