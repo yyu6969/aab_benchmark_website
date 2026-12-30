@@ -4,6 +4,7 @@ import json
 import re
 
 from rubric_clips import clip_file, playback_interval
+from workflow_order import workflow_items
 
 
 def load_harbor_tasks(root, existing):
@@ -25,6 +26,12 @@ def load_harbor_tasks(root, existing):
         items = checklist["items"]
         if not instruction or not items or len({item["id"] for item in items}) != len(items):
             raise ValueError(f"Missing instruction or missing or duplicate criteria in {slug}")
+        workflow = checklist.get("workflow")
+        if workflow or "workflow_tree_sha256" in entry:
+            ordered = workflow_items(checklist, entry["workflow_tree_sha256"])
+            if items != ordered:
+                raise ValueError(f"Checklist order differs from the workflow tree for {slug}")
+            stages = {s["node_id"]: s for s in workflow["stages"]}
         evidence = json.loads((directory / slug / "evidence.json").read_text(encoding="utf-8"))
         if evidence["criteria"].keys() != {item["id"] for item in items}:
             raise ValueError(f"Evidence must match the exported criterion IDs for {slug}")
@@ -33,6 +40,8 @@ def load_harbor_tasks(root, existing):
         aggregation = checklist.get("aggregation")
         if aggregation:
             markdown.extend([aggregation["rule"], aggregation["note"]])
+        if workflow:
+            markdown.append(workflow["order"])
         for index, item in enumerate(items, 1):
             detail = evidence["criteria"][item["id"]]
             sources, clips = detail["sources"], detail["clips"]
@@ -62,6 +71,14 @@ def load_harbor_tasks(root, existing):
                     rubric["importance"] = item["importance"]
                 level = f'{item["importance"]} · ' if "importance" in item else ""
                 rubric["label"] = f'{spec["title"]} · {item["id"]} · {item["group"]}'
+                if workflow:
+                    node = stages[item["workflow_node"]]
+                    rubric["workflow_node"] = node["node_id"]
+                    rubric["node_path"] = node["node_path"]
+                    stage = f'{node["node_path"][0] + 1:02} {node["title"]}'
+                    rubric["label"] = f'{stage} · {spec["title"]} · {item["id"]}'
+                    if index == 1 or items[index-2]["workflow_node"] != node["node_id"]:
+                        markdown.append(f"## {stage}")
                 if aggregation.get("method") != "pass_rate":
                     rubric["label"] += f' · {level}Weight {item["weight"]}'
                 markdown.append(f'**{rubric["label"]}**')
@@ -80,6 +97,8 @@ def load_harbor_tasks(root, existing):
                       "checklist_path": f"data/{slug}/checklist.json"})
         if aggregation:
             tasks[-1]["aggregation"] = aggregation
+        if workflow:
+            tasks[-1]["workflow"] = workflow
         if "requirements_coverage" in evidence:
             tasks[-1]["requirements_coverage"] = evidence["requirements_coverage"]
         if (directory / slug / "process-checks.json").is_file():

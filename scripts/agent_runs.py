@@ -4,6 +4,7 @@ import re
 from html import escape
 
 from component_scoring import component_score
+from workflow_order import workflow_links
 from materials import file_size, file_url
 
 
@@ -250,6 +251,8 @@ def render_instruction_run(task, run, index, prefix, inline):
     evidence_heading = "Recording review" if recording else "Evidence"
     reason_heading = "Harbor assessment" if recording else "Reason"
     graded = run.get("graded_rubrics", task["rubrics"]) if "rows" in run else []
+    workflow = task.get("workflow") if not historical and graded else None
+    result_prefix = f"{condition}-result-"
     for rubric in graded:
         key, number = rubric["id"], rubric["number"]
         record = run["rows"].get(key, {})
@@ -276,7 +279,8 @@ def render_instruction_run(task, run, index, prefix, inline):
         note = f'<p><strong>Review note</strong> {escape(review_note)}</p>' if review_note else ""
         reference = f'{number:02}' if historical else f'<a href="#rubric-{number}">{number:02}</a>'
         label = f'<small>{escape(rubric["label"])}</small> <br>' if "label" in rubric else ""
-        rows.append(f'<tr data-rubric-id="{escape(key)}"><th scope="row">{reference}</th>'
+        anchor = f' id="{result_prefix}{number}"' if workflow else ""
+        rows.append(f'<tr{anchor} data-rubric-id="{escape(key)}"><th scope="row">{reference}</th>'
                     f'<td>{label}{inline(rubric["criterion"])}</td><td data-label="Score"><strong>{value}</strong></td>'
                     f'<td data-label="{reason_heading}">{escape(reason)}{carried}{note}</td>'
                     f'<td data-label="{evidence_heading}">{refs}</td></tr>')
@@ -370,7 +374,8 @@ def render_instruction_run(task, run, index, prefix, inline):
         review_info = f'<div class="prose"><ul>{"".join(breakdown)}</ul></div>' + review_info + outputs + preview
         outputs = preview = ""
         status = f"Criterion results · {sum(scored)} / {total} passed"
-    table = (f'<h4>{status}</h4>'
+    links = workflow_links(workflow, result_prefix) if workflow else ""
+    table = (f'<h4>{status}</h4>{links}'
             '<div class="rubric-table-wrapper" role="region" aria-label="Agent run scores" tabindex="0">'
             f'<table class="rubric-table run-results"><caption class="sr-only">{heading} results</caption>'
             '<thead><tr><th scope="col">#</th><th scope="col">Outcome criterion</th><th scope="col">Score</th>'

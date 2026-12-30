@@ -224,6 +224,18 @@ def check():
             assert re.fullmatch(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}", url)
             assert page.links.count(url) == 1, f"Missing or repeated original video link in {path}"
         expected = [[f"{r['number']:02d}", compact(plain_text(r["criterion"])), compact(plain_text(r["source"]))] for r in task["rubrics"]]
+        if workflow := task.get("workflow"):
+            mapping = [(s["node_id"], kind, key) for s in workflow["stages"]
+                       for kind in ("task", "visual") for key in s[kind]]
+            assert mapping == [(r["workflow_node"], r["component"], r["id"]) for r in task["rubrics"]]
+            assert [key for _, _, key in mapping] == list(task["instruction_run"]["rows"])
+            assert [int(n) for n in re.findall(r"^### ([0-9]+)\. ", task["markdown"], re.M)] == list(range(1, len(mapping)+1))
+            for stage in workflow["stages"]:
+                ids = stage["task"] + stage["visual"]
+                if ids:
+                    start = next(r["number"] for r in task["rubrics"] if r["id"] == ids[0])
+                    assert f"#rubric-{start}" in page.links
+                    assert f"#instruction-only-result-{start}" in page.links
         if "checklist_path" in task:
             raw = ROOT / "harbor-tasks" / task["slug"] / "checklist.json"
             assert (OUTPUT / task["checklist_path"]).read_bytes() == raw.read_bytes()
@@ -380,6 +392,8 @@ def check():
                     for item, rubric in zip(verification["criteria"], graded):
                         assert item["criterion"] == plain_text(rubric["criterion"])
                         assert (item["id"], item["number"]) == (rubric["id"], rubric["number"])
+                        if "node_path" in rubric:
+                            assert item["workflow_node"] == rubric["workflow_node"]
                         assert all(item[key] == val for key, val in run["rows"][item["id"]].items())
                     for img in {e["file"] for e in run["evidence"].values() if "file" in e}:
                         assert bundle.read(img) == (OUTPUT / folder / img).read_bytes()

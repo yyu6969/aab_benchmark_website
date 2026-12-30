@@ -92,7 +92,8 @@
   {
     "slug": "sculpt-and-film-a-royal-sphynx-cat",
     "title": "Sculpt and Film a Royal Sphynx Cat",
-    "category": "3D modeling & animation"
+    "category": "3D modeling & animation",
+    "workflow_tree_sha256": "66b12bb39ba9584bab41c5ae13d208abcccadaff388aa703c7b63f7731c83953"
   },
   {
     "slug": "audit-ht-media-valuation",

@@ -16,6 +16,7 @@ from urllib.parse import quote
 
 from agent_runs import load_agent_runs, render_agent_runs
 from harbor_tasks import load_harbor_tasks
+from workflow_order import workflow_links
 from rubric_clips import CONTEXT_SECONDS, clip_file, playback_interval
 from materials import build_material_page, download_url, file_size, load_materials, sha256
 
@@ -482,7 +483,12 @@ def build_task(task: dict, tasks: list[dict]) -> str:
     checklist = task.get("checklist_path")
     sources = {material["name"]: material for material in task["material_files"]}
     scoring_intro = ""
-    if method := task.get("aggregation"):
+    method = task.get("aggregation")
+    if workflow := task.get("workflow"):
+        scoring_intro = (f'<div class="prose"><p>{esc(workflow["order"])}</p>'
+                         f'{workflow_links(workflow, "rubric-")}'
+                         f'<p>{esc(method["rule"])}</p><p>{esc(method["note"])}</p></div>')
+    elif method:
         parts = []
         for key, spec in method["components"].items():
             numbers = [r["number"] for r in task["rubrics"] if r["component"] == key]

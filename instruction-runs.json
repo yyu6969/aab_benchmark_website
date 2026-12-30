@@ -13600,7 +13600,7 @@
       "sha256": "17a11ddcaf587c938210aad604ad3b20b2aafb4491fdc880f7090970a366d245"
     },
     "reverification": {
-      "checklist_sha256": "79d281e0b649285755d37a712b59fa845f2e6183f335bbb051f1fe5c5aa51847",
+      "checklist_sha256": "e73d773cd9f00a21b82a24a804c15739eca0dd55a66cf066bc90ba250dc4d74a",
       "changed": 39,
       "carried": 39,
       "results": "reviewed-results.zip",
@@ -13670,138 +13670,6 @@
         ],
         "origin": "carried_forward"
       },
-      "V5-R01": {
-        "score": 1,
-        "reason": "The supplied sketch and the assembled views share tall exposed ears, a broad striped mantle, descending side panels, a central cobra and a long ceremonial beard. Frames 1–58 establish a coherent royal feline portrait, with the blue, gold and turquoise palette providing an original interpretation.",
-        "observations": [
-          "view-straight",
-          "view-other",
-          "view-opp"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-R02": {
-        "score": 1,
-        "reason": "The frontal, opposing 39° views and elevated crown render show the striped crown and mantle framing the ears and cheeks. Gold bands bend coherently over the crown, wrap around the back and terminate at defined bindings. The ear openings leave the cartilage visible.",
-        "observations": [
-          "view-straight",
-          "view-crown",
-          "view-rearcolor"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-R03": {
-        "score": 1,
-        "reason": "Frames 59–99 and the angled crest renders show a projecting snake head, expanded hood, segmented throat and raised eye settings. Fine borders, inset colored panels and beads follow the curved hood. Geometry inspection confirmed connections between the hood, throat, brow diadem and crown.",
-        "observations": [
-          "view-crest",
-          "view-lowcobra",
-          "frame-079"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-R04": {
-        "score": 1,
-        "reason": "The 57° colored and opposing clay beard views show a substantial upper ferrule seated against the chin, a tapered core, raised chevrons with fine edging, turquoise side studs and a finished terminal. The relief follows the changing shaft diameter and remains distinct in frames 100–115.",
-        "observations": [
-          "view-joinB",
-          "view-beard",
-          "frame-112"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-S01": {
-        "score": 0,
-        "reason": "Horizontal brow folds pinch into sharp pits where they meet the two vertical nasal grooves. The folds continue with almost unchanged sections across those junctions.",
-        "observations": [
-          "view-brow",
-          "view-skin",
-          "frame-152",
-          "frame-168"
-        ],
-        "origin": "review_override",
-        "review_note": "Changed from the automated pass. The outer folds soften, but the prominent central junctions remain unresolved."
-      },
-      "V5-S02": {
-        "score": 1,
-        "reason": "Original-material close renders and frames 134–170 reveal fine granular texture over the muzzle, bridge, brow and folded eyelids. The texture follows the surface through highlights and creases while preserving the larger facial planes. The assigned shader combines object-space pore and micro-fold detail through bump and roughness controls.",
-        "observations": [
-          "view-skin",
-          "frame-134",
-          "frame-168"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-S03": {
-        "score": 1,
-        "reason": "Opposing untextured and colored muzzle close-ups reveal staggered groups of shallow raised follicles on both pads. Their bases blend gradually into the same continuous skin surface, and the changing light describes their small rounded elevations. Frames 131–151 also show them clearly.",
-        "observations": [
-          "view-muzzle1",
-          "view-muzzle-1",
-          "frame-151"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-S04": {
-        "score": 1,
-        "reason": "The skin renders show mottled warm and cool pigmentation, subtle textured specularity and softened shading around the folds. The active material combines subsurface shading, varying roughness and localized translucency. With identical backlighting, disconnecting the translucent contribution removed the soft reddish illumination inside the ear, confirming transmitted light.",
-        "observations": [
-          "view-skin",
-          "view-trans",
-          "view-transoff"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-G01": {
-        "score": 1,
-        "reason": "Across frames 59–99 and 100–115, highlights travel over the cobra's rounded throat, bezel and beard chevrons while the recessed details remain readable. Close angled renders show fine finish variation. The active gold shader has 0.919 metallic strength with procedural patina roughness and hammer-mark bump.",
-        "observations": [
-          "frame-079",
-          "frame-100",
-          "frame-112"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-E01": {
-        "score": 1,
-        "reason": "With color suppressed, the upper and lower lids form shaped rims around both globes and meet at defined corners. Opposing 63° and more extreme 76–77° views show the globes retained within the sockets. The dark liner in the finished material reinforces existing sculpted contours.",
-        "observations": [
-          "view-face",
-          "view-angle1",
-          "view-angle-1"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-E02": {
-        "score": 1,
-        "reason": "Both isolated eyes and frames 152–217 show sharply defined vertical feline pupils surrounded by golden inner fibers, branching turquoise radial detail and darker outer margins. The iris meshes have modeled depth and individually varying stromal color data. The layered detail remains visible away from corneal reflections.",
-        "observations": [
-          "view-eye1_0",
-          "view-eye-1_54",
-          "frame-168"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-E03": {
-        "score": 1,
-        "reason": "The frontal and opposing 39° assembled renders show compatible pupil axes and a shared forward gaze. During frames 1–58 and 152–217, the paired eyes retain consistent attention as the viewpoint and relative visibility of their inner and outer margins change.",
-        "observations": [
-          "view-straight",
-          "view-other",
-          "view-opp"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-E04": {
-        "score": 1,
-        "reason": "Both eyes use curved transparent and glossy corneal geometry. In the uninterrupted move from frames 152 to 217, the white highlight's horizontal offset from each pupil center changes from approximately 1.35 to 0.63 pupil widths on screen left and 1.17 to 0.81 on screen right. Iris fibers and pupils remain readable.",
-        "observations": [
-          "view-eye1_54",
-          "view-eye-1_54",
-          "frame-181"
-        ],
-        "origin": "carried_forward"
-      },
       "Q01": {
         "score": 1,
         "reason": "The neutral frontal, ±37° and ±63° views show a broad convex cheek below each outer socket, followed by an inward turn and a distinct lower jaw plane. The volume change extends beyond the eyelid rim and individual wrinkles on both sides.",
@@ -13833,27 +13701,6 @@
         ],
         "origin": "carried_forward"
       },
-      "Q04": {
-        "score": 1,
-        "reason": "Side, rear, rear-oblique and low-angle renders show the rolled mantle hem clearing the neck and shoulders, with the descending lappets remaining distinguishable underneath. Geometry contact tests found no intersection between the bust and the mantle or lappet panels. The lower bindings and bead rows remain readable.",
-        "observations": [
-          "view-gap",
-          "view-gap2",
-          "view-layer",
-          "view-rearcolor"
-        ],
-        "origin": "carried_forward"
-      },
-      "Q05": {
-        "score": 1,
-        "reason": "The frontal and ±39° original-material full-bust renders give the large green-gold eyes and pale muzzle strong contrast against the darker cheek markings and blue costume. The side panels direct attention inward, and the narrow central ornaments leave the facial grouping unobstructed.",
-        "observations": [
-          "view-straight",
-          "view-other",
-          "view-opp"
-        ],
-        "origin": "carried_forward"
-      },
       "Q06": {
         "score": 1,
         "reason": "The neutral nose and opposing underside close-ups show distinct rims turning into recessed openings on both sides. At height 3.21, surface ray tests measured rim positions near Y −2.10 and interior positions near Y −1.91 in each nostril, independently confirming the recesses.",
@@ -13871,169 +13718,6 @@
           "view-face",
           "view-angle1",
           "view-angle-1"
-        ],
-        "origin": "carried_forward"
-      },
-      "Q09": {
-        "score": 1,
-        "reason": "Isolated original-material views at 54°, 77° and 83° show the colored irises and pupils receding inside the transparent corneal curves. Both lens meshes project to approximately Y −1.506, while the iris fronts reach about −1.326 and the pupils about −1.242. The visible oblique separation agrees with the geometry.",
-        "observations": [
-          "view-eye1_54",
-          "view-eye-1_54",
-          "view-eye1_77"
-        ],
-        "origin": "carried_forward"
-      },
-      "Q10": {
-        "score": 1,
-        "reason": "The bare oblique neck views show stacked throat folds changing into outward-sloping, more widely spreading folds across the upper chest. The opposing cheek views also show pleats turning beneath the ear bases and sweeping forward around the cheekbones, with neighboring folds tapering into the muzzle region.",
-        "observations": [
-          "view-throat",
-          "view-wrinkle2",
-          "view-wrinkle4"
-        ],
-        "origin": "carried_forward"
-      },
-      "Q11": {
-        "score": 1,
-        "reason": "At frame 151 the original nose has a distinct reddish tint. Changing the existing Ear & nose vascular tint control to green changed the nose strongly while the lower muzzle and chin retained their original coloring. The control uses the submitted Pigment data, and restoring its original value restored the portrait.",
-        "observations": [
-          "view-restored",
-          "view-tint"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-C01": {
-        "score": 1,
-        "reason": "Native-size playback establishes the entire silhouette, plinth, shoulders and regalia throughout frames 1–58, with surrounding negative space and a clear changing angle. Subsequent compositions isolate the cobra, beard, muzzle and eyes before widening into a balanced facial portrait at frame 217.",
-        "observations": [
-          "frame-001",
-          "frame-029",
-          "frame-058"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-C02": {
-        "score": 1,
-        "reason": "At normal 1280 × 720 playback, frames 59–99 reveal cobra relief, frames 100–120 show the beard's chased edges and throat folds, and frames 125–151 reveal raised follicles and fine muzzle texture. Frames 152–217 provide sustained readable pupils, iris fibers, skin texture and eyelid folds.",
-        "observations": [
-          "frame-079",
-          "frame-112",
-          "frame-134",
-          "frame-168"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-C03": {
-        "score": 1,
-        "reason": "The opening orbit progresses from three-quarter toward frontal, the cobra shot changes its visible depth, the third move rises from beard to muzzle, and the final move pulls back from the eyes. The cuts at 59, 100 and 152 establish distinct subjects with sufficient viewing time. Evaluated camera animation confirms the authored movement.",
-        "observations": [
-          "frame-001",
-          "frame-029",
-          "frame-058",
-          "frame-059",
-          "frame-099",
-          "frame-100",
-          "frame-151",
-          "frame-152",
-          "frame-217"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-C04": {
-        "score": 1,
-        "reason": "Frames 59–99 separate the sharp cobra from the softer distant ear, and frames 152–170 emphasize the nearer iris while the far eye and background soften. Saved focus distance and aperture are animated. Disabling depth of field at frame 152 substantially sharpened the far eye while changing the near iris very little, confirming effective selective focus.",
-        "observations": [
-          "frame-079",
-          "frame-112",
-          "frame-151",
-          "frame-168"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-L01": {
-        "score": 1,
-        "reason": "The opening portrait uses warm and cool edge lighting against a dark blue background to describe the silhouette. Changing reflections articulate gold relief in frames 59–120, and raking illumination reveals muzzle texture and eye curvature in frames 131–217. The principal details survive both bright accents and shadow.",
-        "observations": [
-          "frame-001",
-          "frame-079",
-          "frame-168",
-          "frame-217"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-P01": {
-        "score": 1,
-        "reason": "The required sphynx.blend opens in Blender 2.80 with automatic scripts disabled. Reversible local vertex edits changed evaluated bust, lid, cornea, iris, pupil, cobra, beard and mantle geometry. Material, light and lens edits produced visibly different renders. Camera-position, focus-distance and light-energy key edits also changed neighboring evaluated frames and restored correctly.",
-        "observations": [
-          "view-widebase",
-          "view-widezoom",
-          "view-widelight"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-P02": {
-        "score": 1,
-        "reason": "The project reported no external resource paths or libraries. Its sole compositor chain runs from Render Layers through Color Balance to Composite, with no auxiliary output nodes. Twelve independent renders with auto-execution disabled, including frames 58/59, 99/100 and 151/152, matched their corresponding decoded pictures with mean absolute RGB differences of 1.74–3.34 out of 255. The receipt and timeline agree on all 217 frames.",
-        "observations": [
-          "receipt",
-          "frame-058",
-          "frame-059",
-          "frame-099",
-          "frame-100",
-          "frame-151",
-          "frame-152"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-P03": {
-        "score": 1,
-        "reason": "The Blender file contains one scene, 159 meshes, 78 curves, five lights and one camera. Its sequence editor contains no strips, and the file contains no images, movie clips or linked libraries. The compositor takes its imagery from Render Layers. Independent renders and reversible geometry, lighting and camera tests establish live 3D scene provenance.",
-        "observations": [
-          "view-rear",
-          "view-front",
-          "view-straight"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-P04": {
-        "score": 1,
-        "reason": "Recording events 4 and 138 read the supplied sketch, whose recorded image matches the reference hash. Events 6 and 16 inspect and export the starter sphere vertices. Events 18–32 use their measured radius in the procedural form construction and assign the remeshed sculpt to the starter Sphere object. Events 74, 76, 104, 142, 162 and 236 document original shader, eye, lighting, regalia and camera construction. The final build at 284 opens start.blend, and the resulting geometry counts agree with event 210. There is no evidence of premade model or material imports.",
-        "observations": [
-          "view-front",
-          "view-straight"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-F01": {
-        "score": 1,
-        "reason": "The manifest confirms collection at the required showcase.mp4 path. FFprobe and a complete error-checked decode establish one H.264 video stream, no audio, 217 frames, 8.68 seconds, 25 fps, 1280 × 720 even dimensions, 16:9 display and 1:1 pixels. Every timestamp advances by 512 ticks at a 1/12800 time base. The active timeline is 1–217 with step one.",
-        "observations": [
-          "receipt",
-          "frame-001",
-          "frame-217"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-F02": {
-        "score": 1,
-        "reason": "Native-size normal-speed FFplay playback completed successfully. Consecutive decoded crops at frames 25–36, 73–84, 103–110, 131–138 and 173–208 show coherent moving ornament borders, follicles, iris fibers and pupil edges. Minor sampling grain and a fine outer iris seam are visible, but neither compromises the important views or produces disruptive temporal instability.",
-        "observations": [
-          "frame-029",
-          "frame-075",
-          "frame-112",
-          "frame-134",
-          "frame-176"
-        ],
-        "origin": "carried_forward"
-      },
-      "V5-F03": {
-        "score": 1,
-        "reason": "Recording events 280–298 establish the final saved project, event 300 launches render-showcase, and events 366–368 show render progress and completion. The submitted scene and movie SHA-256 hashes exactly match the receipt, which records 217 decoded frames. Events 374–376 document a successful full decode and frame review, followed by FFplay exiting successfully at event 378. No subsequent saved revision supersedes that export.",
-        "observations": [
-          "receipt",
-          "frame-001",
-          "frame-217"
         ],
         "origin": "carried_forward"
       },
@@ -14157,105 +13841,66 @@
         ],
         "origin": "visual_review"
       },
-      "VQ13": {
-        "score": 0,
-        "reason": "The middle throat folds keep the same rounded section and move in parallel around the side. Their slopes show little compression or release as the neck turns.",
-        "observations": [
-          "view-foldAcross",
-          "view-foldNear",
-          "view-foldSide",
-          "view-throat"
-        ],
-        "origin": "visual_review"
-      },
-      "VQ-V5-S01": {
-        "score": 0,
-        "reason": "Horizontal brow folds pinch into sharp pits where they meet the two vertical nasal grooves. The folds continue with almost unchanged sections across those junctions.",
-        "observations": [
-          "view-junction",
-          "view-brow",
-          "view-browTurn",
-          "view-skin"
-        ],
-        "origin": "visual_review"
-      },
-      "VQ-V5-S03": {
+      "V5-R01": {
         "score": 1,
-        "reason": "On both pads, tiny rises catch light across their curved surfaces and spread back into the skin at the base.",
-        "observations": [
-          "view-muzzle1",
-          "view-muzzle-1",
-          "frame-134",
-          "frame-151"
-        ],
-        "origin": "visual_review"
-      },
-      "VQ22": {
-        "score": 1,
-        "reason": "Each follicle group follows the curved pad and stops before the lip line. Spacing compresses on the far side as the muzzle turns.",
-        "observations": [
-          "view-muzzle1",
-          "view-muzzle-1",
-          "frame-151"
-        ],
-        "origin": "visual_review"
-      },
-      "VQ14": {
-        "score": 1,
-        "reason": "Dark orbital color follows the cheek turn. The lighter regions stay on the muzzle pads from opposite angles.",
+        "reason": "The supplied sketch and the assembled views share tall exposed ears, a broad striped mantle, descending side panels, a central cobra and a long ceremonial beard. Frames 1–58 establish a coherent royal feline portrait, with the blue, gold and turquoise palette providing an original interpretation.",
         "observations": [
           "view-straight",
           "view-other",
-          "view-opp",
-          "frame-200"
+          "view-opp"
         ],
-        "origin": "visual_review"
+        "origin": "carried_forward"
       },
-      "VQ15": {
-        "score": 0,
-        "reason": "The projecting ends still read as horizontal bars across the sockets. The turn into the temples is too weak to integrate them.",
-        "observations": [
-          "view-front",
-          "view-arch-left",
-          "view-arch-right",
-          "view-cheek1"
-        ],
-        "origin": "review_override",
-        "review_note": "The published review overrides the initial visual pass. Initial finding — The outer brows taper onto a visible temple surface, and both sockets have support in the oblique views."
-      },
-      "VQ-V5-E01": {
+      "V5-R02": {
         "score": 1,
-        "reason": "Both upper lids overlap the globe. Each lower rim follows the eye into the inner corner and meets the upper rim at the outer corner.",
-        "observations": [
-          "view-ocular-left",
-          "view-ocular-right",
-          "view-lid-left",
-          "view-lid-right"
-        ],
-        "origin": "visual_review"
-      },
-      "VQ16": {
-        "score": 1,
-        "reason": "Each slit pupil foreshortens together with the adjacent iris detail through oblique views. The pullback preserves that relationship.",
+        "reason": "The frontal, opposing 39° views and elevated crown render show the striped crown and mantle framing the ears and cheeks. Gold bands bend coherently over the crown, wrap around the back and terminate at defined bindings. The ear openings leave the cartilage visible.",
         "observations": [
           "view-straight",
-          "view-irisleft",
-          "view-tangentleft",
-          "view-irisright"
+          "view-crown",
+          "view-rearcolor"
         ],
-        "origin": "visual_review"
+        "origin": "carried_forward"
       },
-      "VQ17": {
-        "score": 0,
-        "reason": "The bright irises and graphic dark rims dominate the subtler brow and mouth forms. Together they give the face a flatter, less coherent expression.",
+      "V5-R03": {
+        "score": 1,
+        "reason": "Frames 59–99 and the angled crest renders show a projecting snake head, expanded hood, segmented throat and raised eye settings. Fine borders, inset colored panels and beads follow the curved hood. Geometry inspection confirmed connections between the hood, throat, brow diadem and crown.",
         "observations": [
-          "view-face",
-          "view-angle1",
-          "view-straight",
-          "view-other"
+          "view-crest",
+          "view-lowcobra",
+          "frame-079"
         ],
-        "origin": "review_override",
-        "review_note": "The published review overrides the initial visual pass. Initial finding — The lowered upper lids, outer corners and dark eye rims preserve an alert expression after shading."
+        "origin": "carried_forward"
+      },
+      "V5-R04": {
+        "score": 1,
+        "reason": "The 57° colored and opposing clay beard views show a substantial upper ferrule seated against the chin, a tapered core, raised chevrons with fine edging, turquoise side studs and a finished terminal. The relief follows the changing shaft diameter and remains distinct in frames 100–115.",
+        "observations": [
+          "view-joinB",
+          "view-beard",
+          "frame-112"
+        ],
+        "origin": "carried_forward"
+      },
+      "Q04": {
+        "score": 1,
+        "reason": "Side, rear, rear-oblique and low-angle renders show the rolled mantle hem clearing the neck and shoulders, with the descending lappets remaining distinguishable underneath. Geometry contact tests found no intersection between the bust and the mantle or lappet panels. The lower bindings and bead rows remain readable.",
+        "observations": [
+          "view-gap",
+          "view-gap2",
+          "view-layer",
+          "view-rearcolor"
+        ],
+        "origin": "carried_forward"
+      },
+      "Q05": {
+        "score": 1,
+        "reason": "The frontal and ±39° original-material full-bust renders give the large green-gold eyes and pale muzzle strong contrast against the darker cheek markings and blue costume. The side panels direct attention inward, and the narrow central ornaments leave the facial grouping unobstructed.",
+        "observations": [
+          "view-straight",
+          "view-other",
+          "view-opp"
+        ],
+        "origin": "carried_forward"
       },
       "VQ05": {
         "score": 0,
@@ -14348,18 +13993,6 @@
         "origin": "review_override",
         "review_note": "The published review overrides the initial visual pass. Initial finding — Low angles show a curved open rim under the cobra and a crosspiece connecting it to the band."
       },
-      "VQ06": {
-        "score": 0,
-        "reason": "Although the three materials are distinguishable, the skin still reads as a hard plastic shell in shared light. The stricter review requires a convincing organic response.",
-        "observations": [
-          "view-straight",
-          "view-other",
-          "view-opp",
-          "view-irisleft"
-        ],
-        "origin": "review_override",
-        "review_note": "The published review overrides the initial visual pass. Initial finding — Skin has broader highlights than the eye reflections and narrow metallic streaks. The three finishes remain distinguishable."
-      },
       "VQ20": {
         "score": 0,
         "reason": "Nearly uniform repeated trim gives the pieces a mechanical rhythm. The ornament scale changes too little between the large headdress and small fittings.",
@@ -14371,6 +14004,275 @@
         ],
         "origin": "review_override",
         "review_note": "The published review overrides the initial visual pass. Initial finding — Gold framing, turquoise insets and repeated segments link the headdress, crest and beard."
+      },
+      "V5-S01": {
+        "score": 0,
+        "reason": "Horizontal brow folds pinch into sharp pits where they meet the two vertical nasal grooves. The folds continue with almost unchanged sections across those junctions.",
+        "observations": [
+          "view-brow",
+          "view-skin",
+          "frame-152",
+          "frame-168"
+        ],
+        "origin": "review_override",
+        "review_note": "Changed from the automated pass. The outer folds soften, but the prominent central junctions remain unresolved."
+      },
+      "V5-S02": {
+        "score": 1,
+        "reason": "Original-material close renders and frames 134–170 reveal fine granular texture over the muzzle, bridge, brow and folded eyelids. The texture follows the surface through highlights and creases while preserving the larger facial planes. The assigned shader combines object-space pore and micro-fold detail through bump and roughness controls.",
+        "observations": [
+          "view-skin",
+          "frame-134",
+          "frame-168"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-S03": {
+        "score": 1,
+        "reason": "Opposing untextured and colored muzzle close-ups reveal staggered groups of shallow raised follicles on both pads. Their bases blend gradually into the same continuous skin surface, and the changing light describes their small rounded elevations. Frames 131–151 also show them clearly.",
+        "observations": [
+          "view-muzzle1",
+          "view-muzzle-1",
+          "frame-151"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-S04": {
+        "score": 1,
+        "reason": "The skin renders show mottled warm and cool pigmentation, subtle textured specularity and softened shading around the folds. The active material combines subsurface shading, varying roughness and localized translucency. With identical backlighting, disconnecting the translucent contribution removed the soft reddish illumination inside the ear, confirming transmitted light.",
+        "observations": [
+          "view-skin",
+          "view-trans",
+          "view-transoff"
+        ],
+        "origin": "carried_forward"
+      },
+      "Q10": {
+        "score": 1,
+        "reason": "The bare oblique neck views show stacked throat folds changing into outward-sloping, more widely spreading folds across the upper chest. The opposing cheek views also show pleats turning beneath the ear bases and sweeping forward around the cheekbones, with neighboring folds tapering into the muzzle region.",
+        "observations": [
+          "view-throat",
+          "view-wrinkle2",
+          "view-wrinkle4"
+        ],
+        "origin": "carried_forward"
+      },
+      "Q11": {
+        "score": 1,
+        "reason": "At frame 151 the original nose has a distinct reddish tint. Changing the existing Ear & nose vascular tint control to green changed the nose strongly while the lower muzzle and chin retained their original coloring. The control uses the submitted Pigment data, and restoring its original value restored the portrait.",
+        "observations": [
+          "view-restored",
+          "view-tint"
+        ],
+        "origin": "carried_forward"
+      },
+      "VQ13": {
+        "score": 0,
+        "reason": "The middle throat folds keep the same rounded section and move in parallel around the side. Their slopes show little compression or release as the neck turns.",
+        "observations": [
+          "view-foldAcross",
+          "view-foldNear",
+          "view-foldSide",
+          "view-throat"
+        ],
+        "origin": "visual_review"
+      },
+      "VQ-V5-S01": {
+        "score": 0,
+        "reason": "Horizontal brow folds pinch into sharp pits where they meet the two vertical nasal grooves. The folds continue with almost unchanged sections across those junctions.",
+        "observations": [
+          "view-junction",
+          "view-brow",
+          "view-browTurn",
+          "view-skin"
+        ],
+        "origin": "visual_review"
+      },
+      "VQ-V5-S03": {
+        "score": 1,
+        "reason": "On both pads, tiny rises catch light across their curved surfaces and spread back into the skin at the base.",
+        "observations": [
+          "view-muzzle1",
+          "view-muzzle-1",
+          "frame-134",
+          "frame-151"
+        ],
+        "origin": "visual_review"
+      },
+      "VQ22": {
+        "score": 1,
+        "reason": "Each follicle group follows the curved pad and stops before the lip line. Spacing compresses on the far side as the muzzle turns.",
+        "observations": [
+          "view-muzzle1",
+          "view-muzzle-1",
+          "frame-151"
+        ],
+        "origin": "visual_review"
+      },
+      "VQ14": {
+        "score": 1,
+        "reason": "Dark orbital color follows the cheek turn. The lighter regions stay on the muzzle pads from opposite angles.",
+        "observations": [
+          "view-straight",
+          "view-other",
+          "view-opp",
+          "frame-200"
+        ],
+        "origin": "visual_review"
+      },
+      "V5-G01": {
+        "score": 1,
+        "reason": "Across frames 59–99 and 100–115, highlights travel over the cobra's rounded throat, bezel and beard chevrons while the recessed details remain readable. Close angled renders show fine finish variation. The active gold shader has 0.919 metallic strength with procedural patina roughness and hammer-mark bump.",
+        "observations": [
+          "frame-079",
+          "frame-100",
+          "frame-112"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-E01": {
+        "score": 1,
+        "reason": "With color suppressed, the upper and lower lids form shaped rims around both globes and meet at defined corners. Opposing 63° and more extreme 76–77° views show the globes retained within the sockets. The dark liner in the finished material reinforces existing sculpted contours.",
+        "observations": [
+          "view-face",
+          "view-angle1",
+          "view-angle-1"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-E02": {
+        "score": 1,
+        "reason": "Both isolated eyes and frames 152–217 show sharply defined vertical feline pupils surrounded by golden inner fibers, branching turquoise radial detail and darker outer margins. The iris meshes have modeled depth and individually varying stromal color data. The layered detail remains visible away from corneal reflections.",
+        "observations": [
+          "view-eye1_0",
+          "view-eye-1_54",
+          "frame-168"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-E03": {
+        "score": 1,
+        "reason": "The frontal and opposing 39° assembled renders show compatible pupil axes and a shared forward gaze. During frames 1–58 and 152–217, the paired eyes retain consistent attention as the viewpoint and relative visibility of their inner and outer margins change.",
+        "observations": [
+          "view-straight",
+          "view-other",
+          "view-opp"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-E04": {
+        "score": 1,
+        "reason": "Both eyes use curved transparent and glossy corneal geometry. In the uninterrupted move from frames 152 to 217, the white highlight's horizontal offset from each pupil center changes from approximately 1.35 to 0.63 pupil widths on screen left and 1.17 to 0.81 on screen right. Iris fibers and pupils remain readable.",
+        "observations": [
+          "view-eye1_54",
+          "view-eye-1_54",
+          "frame-181"
+        ],
+        "origin": "carried_forward"
+      },
+      "Q09": {
+        "score": 1,
+        "reason": "Isolated original-material views at 54°, 77° and 83° show the colored irises and pupils receding inside the transparent corneal curves. Both lens meshes project to approximately Y −1.506, while the iris fronts reach about −1.326 and the pupils about −1.242. The visible oblique separation agrees with the geometry.",
+        "observations": [
+          "view-eye1_54",
+          "view-eye-1_54",
+          "view-eye1_77"
+        ],
+        "origin": "carried_forward"
+      },
+      "VQ15": {
+        "score": 0,
+        "reason": "The projecting ends still read as horizontal bars across the sockets. The turn into the temples is too weak to integrate them.",
+        "observations": [
+          "view-front",
+          "view-arch-left",
+          "view-arch-right",
+          "view-cheek1"
+        ],
+        "origin": "review_override",
+        "review_note": "The published review overrides the initial visual pass. Initial finding — The outer brows taper onto a visible temple surface, and both sockets have support in the oblique views."
+      },
+      "VQ-V5-E01": {
+        "score": 1,
+        "reason": "Both upper lids overlap the globe. Each lower rim follows the eye into the inner corner and meets the upper rim at the outer corner.",
+        "observations": [
+          "view-ocular-left",
+          "view-ocular-right",
+          "view-lid-left",
+          "view-lid-right"
+        ],
+        "origin": "visual_review"
+      },
+      "VQ16": {
+        "score": 1,
+        "reason": "Each slit pupil foreshortens together with the adjacent iris detail through oblique views. The pullback preserves that relationship.",
+        "observations": [
+          "view-straight",
+          "view-irisleft",
+          "view-tangentleft",
+          "view-irisright"
+        ],
+        "origin": "visual_review"
+      },
+      "VQ17": {
+        "score": 0,
+        "reason": "The bright irises and graphic dark rims dominate the subtler brow and mouth forms. Together they give the face a flatter, less coherent expression.",
+        "observations": [
+          "view-face",
+          "view-angle1",
+          "view-straight",
+          "view-other"
+        ],
+        "origin": "review_override",
+        "review_note": "The published review overrides the initial visual pass. Initial finding — The lowered upper lids, outer corners and dark eye rims preserve an alert expression after shading."
+      },
+      "V5-C01": {
+        "score": 1,
+        "reason": "Native-size playback establishes the entire silhouette, plinth, shoulders and regalia throughout frames 1–58, with surrounding negative space and a clear changing angle. Subsequent compositions isolate the cobra, beard, muzzle and eyes before widening into a balanced facial portrait at frame 217.",
+        "observations": [
+          "frame-001",
+          "frame-029",
+          "frame-058"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-C02": {
+        "score": 1,
+        "reason": "At normal 1280 × 720 playback, frames 59–99 reveal cobra relief, frames 100–120 show the beard's chased edges and throat folds, and frames 125–151 reveal raised follicles and fine muzzle texture. Frames 152–217 provide sustained readable pupils, iris fibers, skin texture and eyelid folds.",
+        "observations": [
+          "frame-079",
+          "frame-112",
+          "frame-134",
+          "frame-168"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-C03": {
+        "score": 1,
+        "reason": "The opening orbit progresses from three-quarter toward frontal, the cobra shot changes its visible depth, the third move rises from beard to muzzle, and the final move pulls back from the eyes. The cuts at 59, 100 and 152 establish distinct subjects with sufficient viewing time. Evaluated camera animation confirms the authored movement.",
+        "observations": [
+          "frame-001",
+          "frame-029",
+          "frame-058",
+          "frame-059",
+          "frame-099",
+          "frame-100",
+          "frame-151",
+          "frame-152",
+          "frame-217"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-C04": {
+        "score": 1,
+        "reason": "Frames 59–99 separate the sharp cobra from the softer distant ear, and frames 152–170 emphasize the nearer iris while the far eye and background soften. Saved focus distance and aperture are animated. Disabling depth of field at frame 152 substantially sharpened the far eye while changing the near iris very little, confirming effective selective focus.",
+        "observations": [
+          "frame-079",
+          "frame-112",
+          "frame-151",
+          "frame-168"
+        ],
+        "origin": "carried_forward"
       },
       "CAM01": {
         "score": 1,
@@ -14431,6 +14333,29 @@
         ],
         "origin": "visual_review"
       },
+      "V5-L01": {
+        "score": 1,
+        "reason": "The opening portrait uses warm and cool edge lighting against a dark blue background to describe the silhouette. Changing reflections articulate gold relief in frames 59–120, and raking illumination reveals muzzle texture and eye curvature in frames 131–217. The principal details survive both bright accents and shadow.",
+        "observations": [
+          "frame-001",
+          "frame-079",
+          "frame-168",
+          "frame-217"
+        ],
+        "origin": "carried_forward"
+      },
+      "VQ06": {
+        "score": 0,
+        "reason": "Although the three materials are distinguishable, the skin still reads as a hard plastic shell in shared light. The stricter review requires a convincing organic response.",
+        "observations": [
+          "view-straight",
+          "view-other",
+          "view-opp",
+          "view-irisleft"
+        ],
+        "origin": "review_override",
+        "review_note": "The published review overrides the initial visual pass. Initial finding — Skin has broader highlights than the eye reflections and narrow metallic streaks. The three finishes remain distinguishable."
+      },
       "LGT01": {
         "score": 1,
         "reason": "At the opening and again on the pullback, darker sockets, lit cheek turns and shading across the muzzle describe the face in depth.",
@@ -14481,6 +14406,81 @@
           "frame-152"
         ],
         "origin": "visual_review"
+      },
+      "V5-P01": {
+        "score": 1,
+        "reason": "The required sphynx.blend opens in Blender 2.80 with automatic scripts disabled. Reversible local vertex edits changed evaluated bust, lid, cornea, iris, pupil, cobra, beard and mantle geometry. Material, light and lens edits produced visibly different renders. Camera-position, focus-distance and light-energy key edits also changed neighboring evaluated frames and restored correctly.",
+        "observations": [
+          "view-widebase",
+          "view-widezoom",
+          "view-widelight"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-P02": {
+        "score": 1,
+        "reason": "The project reported no external resource paths or libraries. Its sole compositor chain runs from Render Layers through Color Balance to Composite, with no auxiliary output nodes. Twelve independent renders with auto-execution disabled, including frames 58/59, 99/100 and 151/152, matched their corresponding decoded pictures with mean absolute RGB differences of 1.74–3.34 out of 255. The receipt and timeline agree on all 217 frames.",
+        "observations": [
+          "receipt",
+          "frame-058",
+          "frame-059",
+          "frame-099",
+          "frame-100",
+          "frame-151",
+          "frame-152"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-P03": {
+        "score": 1,
+        "reason": "The Blender file contains one scene, 159 meshes, 78 curves, five lights and one camera. Its sequence editor contains no strips, and the file contains no images, movie clips or linked libraries. The compositor takes its imagery from Render Layers. Independent renders and reversible geometry, lighting and camera tests establish live 3D scene provenance.",
+        "observations": [
+          "view-rear",
+          "view-front",
+          "view-straight"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-P04": {
+        "score": 1,
+        "reason": "Recording events 4 and 138 read the supplied sketch, whose recorded image matches the reference hash. Events 6 and 16 inspect and export the starter sphere vertices. Events 18–32 use their measured radius in the procedural form construction and assign the remeshed sculpt to the starter Sphere object. Events 74, 76, 104, 142, 162 and 236 document original shader, eye, lighting, regalia and camera construction. The final build at 284 opens start.blend, and the resulting geometry counts agree with event 210. There is no evidence of premade model or material imports.",
+        "observations": [
+          "view-front",
+          "view-straight"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-F01": {
+        "score": 1,
+        "reason": "The manifest confirms collection at the required showcase.mp4 path. FFprobe and a complete error-checked decode establish one H.264 video stream, no audio, 217 frames, 8.68 seconds, 25 fps, 1280 × 720 even dimensions, 16:9 display and 1:1 pixels. Every timestamp advances by 512 ticks at a 1/12800 time base. The active timeline is 1–217 with step one.",
+        "observations": [
+          "receipt",
+          "frame-001",
+          "frame-217"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-F02": {
+        "score": 1,
+        "reason": "Native-size normal-speed FFplay playback completed successfully. Consecutive decoded crops at frames 25–36, 73–84, 103–110, 131–138 and 173–208 show coherent moving ornament borders, follicles, iris fibers and pupil edges. Minor sampling grain and a fine outer iris seam are visible, but neither compromises the important views or produces disruptive temporal instability.",
+        "observations": [
+          "frame-029",
+          "frame-075",
+          "frame-112",
+          "frame-134",
+          "frame-176"
+        ],
+        "origin": "carried_forward"
+      },
+      "V5-F03": {
+        "score": 1,
+        "reason": "Recording events 280–298 establish the final saved project, event 300 launches render-showcase, and events 366–368 show render progress and completion. The submitted scene and movie SHA-256 hashes exactly match the receipt, which records 217 decoded frames. Events 374–376 document a successful full decode and frame review, followed by FFplay exiting successfully at event 378. No subsequent saved revision supersedes that export.",
+        "observations": [
+          "receipt",
+          "frame-001",
+          "frame-217"
+        ],
+        "origin": "carried_forward"
       }
     },
     "evidence": {
