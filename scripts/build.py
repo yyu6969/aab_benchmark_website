@@ -485,9 +485,9 @@ def build_task(task: dict, tasks: list[dict]) -> str:
     scoring_intro = ""
     method = task.get("aggregation")
     if workflow := task.get("workflow"):
+        rules = f'<p>{esc(method["rule"])}</p><p>{esc(method["note"])}</p>' if method else ""
         scoring_intro = (f'<div class="prose"><p>{esc(workflow["order"])}</p>'
-                         f'{workflow_links(workflow, "rubric-")}'
-                         f'<p>{esc(method["rule"])}</p><p>{esc(method["note"])}</p></div>')
+                         f'{workflow_links(workflow, "rubric-")}{rules}</div>')
     elif method:
         parts = []
         for key, spec in method["components"].items():

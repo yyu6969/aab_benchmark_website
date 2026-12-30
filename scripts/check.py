@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Check source fidelity and links in the generated static website."""
 
+import csv
 import hashlib
 import json
 import re
 from html.parser import HTMLParser
+from io import StringIO
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from zipfile import ZipFile
@@ -13,6 +15,34 @@ from component_scoring import component_score
 from agent_runs import EVIDENCE_TYPES, evidence_group, load_agent_runs, run_condition, task_runs
 from build import OUTPUT, ROOT, SOURCE, load_tasks, load_tutorials, plain_text
 from materials import file_url, load_materials, sha256
+
+
+def check_workflow_order(bundle, filename, graded, rows):
+    """Bind displayed numbers to the archived IDs and ordered recording steps."""
+    mapping = list(csv.DictReader(StringIO(bundle.read(filename).decode("utf-8"))))
+    original = json.loads(bundle.read("harbor/verification.json"))["criteria"]
+    numbers = {item["id"]: item["number"] for item in original}
+    assert len(mapping) == len(numbers) == len(original)
+    assert list(rows) == [item["id"] for item in graded]
+    last = None
+    closing = False
+    for i, (entry, rubric) in enumerate(zip(mapping, graded, strict=True), 1):
+        assert int(entry["Number"]) == rubric["number"] == i
+        assert entry["ID"] == rubric["id"] and entry["Criterion"] == plain_text(rubric["criterion"])
+        assert int(entry["Original"]) == numbers[rubric["id"]]
+        assert entry["Stage"] == rubric["workflow_node"]
+        if entry["Placement"] == "Boundary":
+            assert entry["Node"] == "root" and not entry["StartStep"] and not entry["EndStep"]
+            closing = last is not None
+            continue
+        assert not closing and entry["Placement"] in {"Direct", "Related"}
+        assert entry["Node"].startswith(entry["Stage"] + "_")
+        start, end = int(entry["StartStep"]), int(entry["EndStep"])
+        assert 0 <= start <= end
+        node = (start, end, entry["Node"])
+        assert last is None or last == node or last[1] < start
+        last = node
+    assert last is not None
 
 
 def compact(text):
@@ -324,6 +354,8 @@ def check():
                     verification = json.loads(bundle.read("verification.json"))
                     assert verification["original_trial"] == run["trial"]
                     assert verification["checklist_sha256"] == review["checklist_sha256"]
+                    if order := review.get("workflow_order"):
+                        check_workflow_order(bundle, order, graded, run["rows"])
                     if original := review.get("original_review_checklist_sha256"):
                         assert verification["original_review_checklist_sha256"] == original
                         assert verification["original_trial_instruction_sha256"] == run["instruction_sha256"]

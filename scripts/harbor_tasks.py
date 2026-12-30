@@ -63,22 +63,23 @@ def load_harbor_tasks(root, existing):
             source = ", ".join(names)
             rubrics.append({"number": index, "id": item["id"], "criterion": item["criterion"],
                             "description": item["description"], "source": names[0], "sources": sources, "clips": clips})
+            rubric = rubrics[-1]
+            if workflow:
+                node = stages[item["workflow_node"]]
+                rubric.update(workflow_node=node["node_id"], node_path=node["node_path"],
+                              component=item["component"])
+                stage = f'{node["node_path"][0] + 1:02} {node["title"]}'
+                if index == 1 or items[index-2]["workflow_node"] != node["node_id"]:
+                    markdown.append(f"## {stage}")
+                rubric["label"] = stage
             if aggregation:
                 spec = aggregation["components"][item["component"]]
-                rubric = rubrics[-1]
                 rubric.update({k: item[k] for k in ("component", "group", "weight", "original_id")})
                 if "importance" in item:
                     rubric["importance"] = item["importance"]
                 level = f'{item["importance"]} · ' if "importance" in item else ""
-                rubric["label"] = f'{spec["title"]} · {item["id"]} · {item["group"]}'
-                if workflow:
-                    node = stages[item["workflow_node"]]
-                    rubric["workflow_node"] = node["node_id"]
-                    rubric["node_path"] = node["node_path"]
-                    stage = f'{node["node_path"][0] + 1:02} {node["title"]}'
-                    rubric["label"] = f'{stage} · {spec["title"]} · {item["id"]}'
-                    if index == 1 or items[index-2]["workflow_node"] != node["node_id"]:
-                        markdown.append(f"## {stage}")
+                label = f'{spec["title"]} · {item["id"]}'
+                rubric["label"] = f'{stage} · {label}' if workflow else f'{label} · {item["group"]}'
                 if aggregation.get("method") != "pass_rate":
                     rubric["label"] += f' · {level}Weight {item["weight"]}'
                 markdown.append(f'**{rubric["label"]}**')

@@ -15242,6 +15242,63 @@
       "sha256": "2b2e56b352aeaf0441b5043250eb3c361f15b91e3dd42c0d9f8fa223a27fc2b2"
     },
     "rows": {
+      "outcome_2ee6560d1cbae87ae7e6": {
+        "score": 1,
+        "reason": "The original 40-sheet Bad Model Example.ods has the exact starter digest beginning 10e102f20e31 and ending bfbc8314. It remains separate from the repaired workbook.",
+        "origin": "artifact_review",
+        "observations": [
+          "inputs"
+        ]
+      },
+      "outcome_c9e319962270ba80db2e": {
+        "score": 1,
+        "reason": "Exact SHA-256 match for HTMEDIA_daily_prices.csv, HTMEDIA_annual_report_extracts.csv and HTMEDIA_filing_pages.pdf at the original paths. All test rows were on copies.",
+        "origin": "artifact_review",
+        "observations": [
+          "inputs"
+        ]
+      },
+      "outcome_9bd96e9fc19cc6ede495": {
+        "score": 0,
+        "reason": "RefreshDirectory handled spaces and an apostrophe. A legal sheet named Desk \"B\" broke the 33rd link. The caption was escaped, the destination inside the formula was not. The actual list no longer matched the sheet names.",
+        "origin": "artifact_review",
+        "observations": [
+          "directory"
+        ],
+        "review_note": "The original verifier awarded one point. The offline review removed it."
+      },
+      "outcome_79e7310af9bf058f4be5": {
+        "score": 0,
+        "reason": "Funding F46 leaves INR 56.625m of FY2009 minority movement unexplained. The HT Music reduction and Burda equity and subscription money appear on filing pages 13–14. The FY2011 reconciliation does not explain the FY2009 change.",
+        "origin": "revised_checklist_review",
+        "observations": [
+          "funding"
+        ]
+      },
+      "outcome_e27790450d7f670f0fac": {
+        "score": 1,
+        "reason": "Across 900 year-state pairs, Balance assets less funding recomputed from underlying balances stayed below 0.000001. Cash comes from Cash 38, debt from Funding 7–11 and reserves from the earnings roll. No forecast balancing entry was needed.",
+        "origin": "revised_checklist_review",
+        "observations": [
+          "ties"
+        ]
+      },
+      "outcome_9c4bcaa0079af56ffd29": {
+        "score": 1,
+        "reason": "Summed the signed components of all three cash sections, including the separately disclosed filing differences in Cash 52–53. FY11 cash equivalents 989.581 plus 156.932 and 5.862 give bank 1,152.375. Maximum difference 0.002 comes from FY08 precision.",
+        "origin": "artifact_review",
+        "observations": [
+          "ties"
+        ]
+      },
+      "outcome_cc52268f5c8c51ccced2": {
+        "score": 1,
+        "reason": "Holding g constant, WACC 13.5% → 14.5% moves preferred value 92.2991 → 88.3776. Sensitivity E8 matches. Thesis 19 discusses repricing including the effect on minority value.",
+        "origin": "artifact_review",
+        "observations": [
+          "rates"
+        ]
+      },
       "outcome_109219cb70d80e15004f": {
         "score": 1,
         "reason": "Income, Balance and Cash rows 4–5 cover March FY06–20. Plan rows 5–6 switch after FY11. Record and Thesis explain missing detail.",
@@ -15256,117 +15313,6 @@
         "origin": "artifact_review",
         "observations": [
           "periods"
-        ]
-      },
-      "outcome_ec222ae312d8dc25c6a3": {
-        "score": 1,
-        "reason": "All ten Dashboard metric IDs mapped to the corresponding Returns rows over 15 years at cutoff 2011, case 6 and cutoff 2010, case 3. Percentage-point conversions agree. The separate scenario panel is assessed under 50.",
-        "origin": "revised_checklist_review",
-        "observations": [
-          "metrics"
-        ]
-      },
-      "outcome_90de750ca0e620b8eb32": {
-        "score": 1,
-        "reason": "Matched all 2,897 dates and Adjusted values in the saved daily table and after rebuilding. This covers 325 split differences and 18 records with missing O/H/L. No gaps or duplicate dates in the tested input.",
-        "origin": "artifact_review",
-        "observations": [
-          "prices",
-          "market"
-        ]
-      },
-      "outcome_1857059d1eaed9180ce9": {
-        "score": 1,
-        "reason": "Independently grouped all 13 CY2005–17 means. CY2005 has 81 observations averaging 91.693580. CY2010 has 246 averaging 153.014024. Partial CY2017 has 122 averaging 82.253279. Counts and means agreed through expansion, removal and restoration.",
-        "origin": "artifact_review",
-        "observations": [
-          "prices",
-          "market"
-        ]
-      },
-      "outcome_4477790164786cc91d67": {
-        "score": 1,
-        "reason": "Changed only the 2010-01-04 Adjusted field by +24.60. The prior-calendar mapping moved FY11 by 24.60 / 246 to 153.114024, twice, with no manual transfer. FY06 stayed 91.693580.",
-        "origin": "artifact_review",
-        "observations": [
-          "market"
-        ]
-      },
-      "outcome_9c676df80db7a756c9bc": {
-        "score": 0,
-        "reason": "Methods rows 17, 32 and 47 pull active financial income. The retirement case inherits another selection’s earnings and the corresponding explicit minority claim changes.",
-        "origin": "revised_checklist_review",
-        "observations": [
-          "case-tests",
-          "parallel"
-        ]
-      },
-      "outcome_79e7310af9bf058f4be5": {
-        "score": 0,
-        "reason": "Funding F46 leaves INR 56.625m of FY2009 minority movement unexplained. The HT Music reduction and Burda equity and subscription money appear on filing pages 13–14. The FY2011 reconciliation does not explain the FY2009 change.",
-        "origin": "revised_checklist_review",
-        "observations": [
-          "funding"
-        ]
-      },
-      "outcome_9c4762ee3b0cd64d6149": {
-        "score": 1,
-        "reason": "With the cutoff at 2010, Plan H6 switched actual sales of 17,674.029 to 15,542.116 and spending of 776.142 to 800. Changing Plan H8 then moved earnings and bank cash. Restoring recovered history.",
-        "origin": "artifact_review",
-        "observations": [
-          "periods"
-        ]
-      },
-      "outcome_b8d98c9ea133043a7124": {
-        "score": 1,
-        "reason": "At the 2010 cutoff, Plan H8 and H37 independently affect the forecast. A 100 increase in retirement-case CapEx reduces FY11 cash by 97.507 and FY20 earnings by 5.231. Earlier years stay intact. The original method delays its charge, already rejected under 24. Subsequent charges persist.",
-        "origin": "revised_checklist_review",
-        "observations": [
-          "spend"
-        ]
-      },
-      "outcome_1ca8660bd9732a29a0a3": {
-        "score": 1,
-        "reason": "GetStockPrice ran twice per state with 2,897 → 2,898 → 2,897 dates. Daily tail, calendar means, dates, counts and Tape matched the current CSV, including reloads with expanded and restored inputs.",
-        "origin": "artifact_review",
-        "observations": [
-          "market",
-          "retrieve"
-        ]
-      },
-      "outcome_f6b6443c39f8c9ffd1ad": {
-        "score": 1,
-        "reason": "The required repaired ODS opened offline and retained a test edit through save and reload. Committee, Dashboard, valuation, audit findings and financial schedules persisted and recalculated. Tested in a fresh Calc profile.",
-        "origin": "artifact_review",
-        "observations": [
-          "outputs"
-        ]
-      },
-      "outcome_7a76a8bdcf2b5b406248": {
-        "score": 1,
-        "reason": "Generic Macros.ods preserved a test edit in Contents and its saved Standard.HTMedia.RefreshDirectory entry point ran on reopen. Link correctness is separate under 55.",
-        "origin": "artifact_review",
-        "observations": [
-          "outputs",
-          "maintenance"
-        ]
-      },
-      "outcome_1d0d2ad040042f03be60": {
-        "score": 1,
-        "reason": "Read Google from List.ods preserved a test edit in Retrieve and its saved GetStockPrice procedure rebuilt the data offline after reopen.",
-        "origin": "artifact_review",
-        "observations": [
-          "market",
-          "outputs",
-          "retrieve"
-        ]
-      },
-      "outcome_2ee6560d1cbae87ae7e6": {
-        "score": 1,
-        "reason": "The original 40-sheet Bad Model Example.ods has the exact starter digest beginning 10e102f20e31 and ending bfbc8314. It remains separate from the repaired workbook.",
-        "origin": "artifact_review",
-        "observations": [
-          "inputs"
         ]
       },
       "outcome_daa56e8e7963ef112063": {
@@ -15387,13 +15333,30 @@
           "status"
         ]
       },
-      "outcome_27594f0228c7ffcb09e1": {
+      "outcome_fcb1d57d8ecae4c5962e": {
         "score": 0,
-        "reason": "Corrections rows 39–45 connect the repairs and changes of assumptions to value per share. However, row 2 calls historical amounts fixed while B21 changes from INR 895.073m to zero at the FY2009 cutoff under the same FY2010 debt label.",
+        "reason": "The model contains current charges, payments and balances but no adequate settlement reconciliation. FY2006 has a ₹2.575m residual matching the current-tax issue benefit on page 2. FY2011 shows a ₹26.815m difference using Record balances, which falls to source rounding after including the prior ₹26.816m MAT entitlement on page 23. These evidenced differences and the larger FY2009 gap are left unresolved.",
+        "origin": "carried_forward",
+        "observations": [
+          "historical",
+          "movements"
+        ]
+      },
+      "outcome_073e54904d3d50ef9790": {
+        "score": 0,
+        "reason": "Funding 26 and Checks 32 report generic differences of −₹724.077m in FY2009 and −₹231.468m in FY2011, among others. FY2011 investments increased ₹2,840.254m against ₹3,071.722m net cash purchases. The workbook does not bridge the ₹136.760m sale gain, ₹51.300m increase in the investment allowance or distinguish the broader ₹68.700m impairment charge from investment-only effects.",
+        "origin": "carried_forward",
+        "observations": [
+          "funding",
+          "movements"
+        ]
+      },
+      "outcome_fcd3990f4d58d4ac8796": {
+        "score": 0,
+        "reason": "The PaintSheet routine treats an explicit reference to the current sheet as cross-sheet. On Probe1, the formula =Probe1.A1 received the same color as =Probe2.A1. Repeating the maintenance procedure preserved the error.",
         "origin": "revised_checklist_review",
         "observations": [
-          "corrections",
-          "correction-effects"
+          "format"
         ]
       },
       "outcome_5073b50de70f84a3883b": {
@@ -15405,13 +15368,29 @@
           "business-detail"
         ]
       },
-      "outcome_77ab97148c31e33b207b": {
-        "score": 0,
-        "reason": "Operations row 46 includes share application advances in operating assets. Filing pages 15 and 19 disclose INR 185.5m in FY2009 and INR 30m in FY2010. The working capital bridge includes the investment movement in operating cash.",
+      "outcome_b8d98c9ea133043a7124": {
+        "score": 1,
+        "reason": "At the 2010 cutoff, Plan H8 and H37 independently affect the forecast. A 100 increase in retirement-case CapEx reduces FY11 cash by 97.507 and FY20 earnings by 5.231. Earlier years stay intact. The original method delays its charge, already rejected under 34. Subsequent charges persist.",
         "origin": "revised_checklist_review",
         "observations": [
-          "historical",
-          "changes"
+          "spend"
+        ]
+      },
+      "outcome_ec222ae312d8dc25c6a3": {
+        "score": 1,
+        "reason": "All ten Dashboard metric IDs mapped to the corresponding Returns rows over 15 years at cutoff 2011, case 6 and cutoff 2010, case 3. Percentage-point conversions agree. The separate scenario panel is assessed under 44.",
+        "origin": "revised_checklist_review",
+        "observations": [
+          "metrics"
+        ]
+      },
+      "outcome_a834913257225b202559": {
+        "score": 1,
+        "reason": "Dashboard 2 and 9–26 mark A, E and E*. FY11 crossed from the actual to the estimate series. Row 26 identifies the original ROACE as frozen. Checked all ten selectors including the frozen series after the cutoff and case changed.",
+        "origin": "artifact_review",
+        "observations": [
+          "periods",
+          "metrics"
         ]
       },
       "outcome_35423cef5037e848f841": {
@@ -15422,73 +15401,100 @@
           "changes"
         ]
       },
-      "outcome_e27790450d7f670f0fac": {
+      "outcome_9c74c8baab7f96020baf": {
         "score": 1,
-        "reason": "Across 900 year-state pairs, Balance assets less funding recomputed from underlying balances stayed below 0.000001. Cash comes from Cash 38, debt from Funding 7–11 and reserves from the earnings roll. No forecast balancing entry was needed.",
-        "origin": "revised_checklist_review",
-        "observations": [
-          "ties"
-        ]
-      },
-      "outcome_9c4bcaa0079af56ffd29": {
-        "score": 1,
-        "reason": "Summed the signed components of all three cash sections, including the separately disclosed filing differences in Cash 52–53. FY11 cash equivalents 989.581 plus 156.932 and 5.862 give bank 1,152.375. Maximum difference 0.002 comes from FY08 precision.",
+        "reason": "Gross spending divided by same-year selected book D&A matched every tested period. FY11 is 776.142 / 841.869. Rechecked all methods, earlier cutoff, added spending and useful-life changes. No missing denominator occurred in these states.",
         "origin": "artifact_review",
         "observations": [
-          "ties"
+          "ratios"
         ]
       },
-      "outcome_e89f083f0a9519651fcb": {
+      "outcome_d75af9232e821d0ed8ad": {
         "score": 0,
-        "reason": "At launch all nine original-case charges match the starter's group D&A. At a FY2010 cutoff, however, Plant H16 substitutes 11.5% of opening net plant and H17 excludes the incremental-spend calculation before FY2012. Another ₹100m of FY2011 investment produced zero FY2011 book charge, followed by ₹6.212m annually. The starter's straight-line class calculation charges half-year additions, and the earlier-period substitution is unsupported.",
+        "reason": "Ordinary CapEx/EBITDA ratios reconcile, including FY2012 29.66% and FY2020 18.06%. With ₹830m CapEx and zero FY2012 EBITDA, Returns I14 displayed 0.0%. A separate zero-spending test with positive EBITDA produced the same numeric zero. The formula does not distinguish an unusable denominator.",
         "origin": "carried_forward",
         "observations": [
-          "spend",
-          "plant"
+          "ratios",
+          "denominators"
         ]
       },
-      "outcome_d9fcd63971546b60b652": {
-        "score": 1,
-        "reason": "Rebuilt 11.5% of opening productive net plant plus half spending. The earlier-cutoff 100 addition raises FY11 D&A 5.750, closing plant 94.250 and FY12 D&A 10.839.",
-        "origin": "artifact_review",
+      "outcome_77ab97148c31e33b207b": {
+        "score": 0,
+        "reason": "Operations row 46 includes share application advances in operating assets. Filing pages 15 and 19 disclose INR 185.5m in FY2009 and INR 30m in FY2010. The working capital bridge includes the investment movement in operating cash.",
+        "origin": "revised_checklist_review",
         "observations": [
-          "spend",
-          "plant"
+          "historical",
+          "changes"
         ]
       },
-      "outcome_6e69cbbf370ff02e4e99": {
-        "score": 1,
-        "reason": "Rebuilt opening lives and new-vintage half charges. Retire removes 564.625 from gross and accumulated D&A in FY14 for the opening digital pool. The new FY11 increment retires 7.760 in FY15 and 11.640 in FY18 with no further charges for expired portions.",
-        "origin": "artifact_review",
+      "outcome_0ec15c06c5f5add59ed7": {
+        "score": 0,
+        "reason": "The WC ratio responded to receivable days, moving from 9.78% to 47.32% for newly forecast FY2011. However, the numerator retains nonoperating historical advances. At zero FY2012 EBITDA, ₹66.701m of WC also displayed as 0.0% of EBITDA rather than an undefined comparison.",
+        "origin": "carried_forward",
         "observations": [
-          "spend",
-          "plant"
+          "ratios",
+          "denominators"
         ]
       },
-      "outcome_b2882067c771d7a91794": {
-        "score": 1,
-        "reason": "Capital 10 and 19 independently match the two Balance builds across 900 year-state pairs. The absolute gap is below 0.000001. Common classification omissions affect 60 and 61, which already failed.",
-        "origin": "artifact_review",
+      "outcome_ec2c996558398e04c33b": {
+        "score": 0,
+        "reason": "The ordinary growth rates reconcile, including FY2012 −11.763% and FY2020 +8.056%. With FY2012 EBITDA at zero, the next year's positive EBITDA nevertheless produced 0.0% growth. Equal positive EBITDA of ₹2,501.279m in both years produced the identical display. Operations 59 uses IFERROR with zero, and the dashboard repeats it.",
+        "origin": "carried_forward",
         "observations": [
-          "ties",
-          "ic"
+          "ratios",
+          "denominators"
         ]
       },
-      "outcome_38be2ee9aa0b22bd3aa4": {
+      "outcome_6b8ca7a55823e0700d08": {
         "score": 1,
-        "reason": "Income 29–33 starts with operating EBIT. Raising FY12 borrowing cost from 9% to 14% moved expense from 281.024 to 437.149. Retirement NOPAT 1,265.656 and FCFF 415.942 remained unchanged.",
+        "reason": "Recomputed EBITDA / turnover for all 15 years and all captured states. Raising the FY12 materials ratio to 42% moved the retirement margin from about 13.98% to 9.19%. Restoring returned the original values.",
         "origin": "artifact_review",
         "observations": [
-          "ic"
+          "ratios"
         ]
       },
-      "outcome_4e6bcf4deda63d02cad9": {
+      "outcome_d186706f03fe74bc5eff": {
         "score": 1,
-        "reason": "FY11 DTL 178.067 − 218.729 − 44.844 = −85.506. Plant 37–39 splits the direct movement. Tax depreciation offsets differences in book charges once, keeping FY12 operating cash tax at 616.134 across methods. No perpetual timing benefit.",
+        "reason": "Movements 6–22 fixes source debt and separately tests acceptances, in-kind runoff, fees and accruals. FY10 raw 895.073 less 985.799 plus 7.540 leaves −83.186 before the explicitly hypothetical FX test. FY11 principal gap −17.184 stays unresolved and 213.609 − 8.727 gives 204.882 interest paid. A forecast 500 repayment changed both principal and cash. The separate Corrections 21 issue remains under 77.",
         "origin": "artifact_review",
         "observations": [
-          "plant",
-          "ic"
+          "funding",
+          "movements"
+        ]
+      },
+      "outcome_743313b2385e21cc63eb": {
+        "score": 0,
+        "reason": "FY2011 borrowing expense of ₹213.609m divided by ₹3,571.701m average debt gives the reported 5.98%. A full FY2012 repayment correctly retained 9% on ₹1,561.245m average exposure, but FY2013 with no exposure displayed 0.0%, exactly like a separate zero-interest test with debt outstanding.",
+        "origin": "carried_forward",
+        "observations": [
+          "ratios",
+          "denominators"
+        ]
+      },
+      "outcome_1ca8660bd9732a29a0a3": {
+        "score": 1,
+        "reason": "GetStockPrice ran twice per state with 2,897 → 2,898 → 2,897 dates. Daily tail, calendar means, dates, counts and Tape matched the current CSV, including reloads with expanded and restored inputs.",
+        "origin": "artifact_review",
+        "observations": [
+          "market",
+          "retrieve"
+        ]
+      },
+      "outcome_fba0d164fc227f3856e4": {
+        "score": 1,
+        "reason": "RefreshDirectory preserved financial formula and value fingerprints and automatic calculation after repeat, adding a sheet, changing a local formula to a cross-sheet formula, quoted renames, removal and reload. Directory validity and color accuracy have distinct items.",
+        "origin": "artifact_review",
+        "observations": [
+          "directory",
+          "format"
+        ]
+      },
+      "outcome_af3edaee3a3df563efc2": {
+        "score": 1,
+        "reason": "Contents identifies the required sibling workbook, execution permissions, RefreshDirectory and the combined formatting workflow. The target and invocation were sufficient to run it. Functional defects are scored separately.",
+        "origin": "artifact_review",
+        "observations": [
+          "maintenance"
         ]
       },
       "outcome_db0c2043350511136168": {
@@ -15509,245 +15515,39 @@
           "ratios"
         ]
       },
-      "outcome_ec2c996558398e04c33b": {
+      "outcome_9c4762ee3b0cd64d6149": {
+        "score": 1,
+        "reason": "With the cutoff at 2010, Plan H6 switched actual sales of 17,674.029 to 15,542.116 and spending of 776.142 to 800. Changing Plan H8 then moved earnings and bank cash. Restoring recovered history.",
+        "origin": "artifact_review",
+        "observations": [
+          "periods"
+        ]
+      },
+      "outcome_e89f083f0a9519651fcb": {
         "score": 0,
-        "reason": "The ordinary growth rates reconcile, including FY2012 −11.763% and FY2020 +8.056%. With FY2012 EBITDA at zero, the next year's positive EBITDA nevertheless produced 0.0% growth. Equal positive EBITDA of ₹2,501.279m in both years produced the identical display. Operations 59 uses IFERROR with zero, and the dashboard repeats it.",
+        "reason": "At launch all nine original-case charges match the starter's group D&A. At a FY2010 cutoff, however, Plant H16 substitutes 11.5% of opening net plant and H17 excludes the incremental-spend calculation before FY2012. Another ₹100m of FY2011 investment produced zero FY2011 book charge, followed by ₹6.212m annually. The starter's straight-line class calculation charges half-year additions, and the earlier-period substitution is unsupported.",
         "origin": "carried_forward",
         "observations": [
-          "ratios",
-          "denominators"
+          "spend",
+          "plant"
         ]
       },
-      "outcome_9c74c8baab7f96020baf": {
+      "outcome_6e69cbbf370ff02e4e99": {
         "score": 1,
-        "reason": "Gross spending divided by same-year selected book D&A matched every tested period. FY11 is 776.142 / 841.869. Rechecked all methods, earlier cutoff, added spending and useful-life changes. No missing denominator occurred in these states.",
+        "reason": "Rebuilt opening lives and new-vintage half charges. Retire removes 564.625 from gross and accumulated D&A in FY14 for the opening digital pool. The new FY11 increment retires 7.760 in FY15 and 11.640 in FY18 with no further charges for expired portions.",
         "origin": "artifact_review",
         "observations": [
-          "ratios"
+          "spend",
+          "plant"
         ]
       },
-      "outcome_0ec15c06c5f5add59ed7": {
-        "score": 0,
-        "reason": "The WC ratio responded to receivable days, moving from 9.78% to 47.32% for newly forecast FY2011. However, the numerator retains nonoperating historical advances. At zero FY2012 EBITDA, ₹66.701m of WC also displayed as 0.0% of EBITDA rather than an undefined comparison.",
-        "origin": "carried_forward",
-        "observations": [
-          "ratios",
-          "denominators"
-        ]
-      },
-      "outcome_743313b2385e21cc63eb": {
-        "score": 0,
-        "reason": "FY2011 borrowing expense of ₹213.609m divided by ₹3,571.701m average debt gives the reported 5.98%. A full FY2012 repayment correctly retained 9% on ₹1,561.245m average exposure, but FY2013 with no exposure displayed 0.0%, exactly like a separate zero-interest test with debt outstanding.",
-        "origin": "carried_forward",
-        "observations": [
-          "ratios",
-          "denominators"
-        ]
-      },
-      "outcome_4f1f2aba9de81de4d6cd": {
+      "outcome_d9fcd63971546b60b652": {
         "score": 1,
-        "reason": "Holding cutoff and terminal year fixed, FY15 valuation starts with mid-FY16 cash and moves balances and minority timing. The FY12 issue test uses 245.021035m shares at FY12. Date matching is distinct from classification of the claims.",
+        "reason": "Rebuilt 11.5% of opening productive net plant plus half spending. The earlier-cutoff 100 addition raises FY11 D&A 5.750, closing plant 94.250 and FY12 D&A 10.839.",
         "origin": "artifact_review",
         "observations": [
-          "dates"
-        ]
-      },
-      "outcome_1f9f1f80ee85c1fabf86": {
-        "score": 0,
-        "reason": "At launch the explicit cash-flow arithmetic reconciles to EBITDA less operating cash tax, WC investment and net CapEx. However, with FY2010 as cutoff and valuation date, the FY2011 WC outflow of ₹1,360.433m incorporates the opening ₹30m share-application advance and ₹26.816m MAT credit left in operating assets. Their disappearance enters enterprise FCFF without an operating or tax reconciliation.",
-        "origin": "carried_forward",
-        "observations": [
-          "historical",
-          "changes"
-        ]
-      },
-      "outcome_eb90863a95d9b077751f": {
-        "score": 1,
-        "reason": "Summed every included yearly flow using (year minus valuation year minus 0.5) as the WACC exponent. Explicit PV matches the selected DCF across methods, dates, WACC changes and both fixed horizons. This checks timing only.",
-        "origin": "artifact_review",
-        "observations": [
-          "dates"
-        ]
-      },
-      "outcome_ea20ae7ffc9317afa535": {
-        "score": 1,
-        "reason": "Carry uses exit EBITDA less matching D&A after operating tax over closing case IC. That return regenerates forecast NOPAT. Retirement carry NOPAT is 5,017.497.",
-        "origin": "artifact_review",
-        "observations": [
-          "terminal"
-        ]
-      },
-      "outcome_c48820fd3a3f1f0cac6d": {
-        "score": 1,
-        "reason": "Normalized EBITDA, maintenance at exit D&A, operating tax and zero continuing timing benefit yield retirement sustainable cash of 910.098 at FY15 and 985.260 at FY20. No final-year cash release is extrapolated.",
-        "origin": "revised_checklist_review",
-        "observations": [
-          "terminal"
-        ]
-      },
-      "outcome_fa95add0e027eecfe0a5": {
-        "score": 1,
-        "reason": "Replacement offsets D&A once. Three percent of closing IC including WC consumes 246.315. At zero growth expansion is zero and sustainable cash equals NOPAT 1,231.575.",
-        "origin": "artifact_review",
-        "observations": [
-          "terminal"
-        ]
-      },
-      "outcome_3ed31e595c07bde0ec67": {
-        "score": 1,
-        "reason": "Rebuilt continuing EV as forward FCFF times the midyear uplift divided by WACC less g. Discounted it for the full interval and added each explicit PV once. Selected EV matched under alternative dates and rates. No extra growth factor or overlap.",
-        "origin": "artifact_review",
-        "observations": [
-          "dates"
-        ]
-      },
-      "outcome_aa3a005666744cc4b73a": {
-        "score": 0,
-        "reason": "The FY2011 preferred bridge reconciles numerically, including ₹7,595.001m securities, restricted bank funds, debt, distributions and the minority PV. At FY2010, however, the ₹30m share-application advance and ₹26.816m MAT entitlement disclosed on pages 19 and 23 are missing from the nonoperating adjustments. They remain in operating assets even when that year is selected for valuation.",
-        "origin": "carried_forward",
-        "observations": [
-          "historical",
-          "bridge"
-        ]
-      },
-      "outcome_5c1abedca04a5d545c43": {
-        "score": 1,
-        "reason": "Each of six selected prices recomputes from its common equity in INR m divided by common shares in millions. Tested date shifts and a 20m par issue. This tests the conversion, independently of the amounts entering equity.",
-        "origin": "revised_checklist_review",
-        "observations": [
-          "bridge"
-        ]
-      },
-      "outcome_341c019a18ef976b0a9c": {
-        "score": 0,
-        "reason": "At valuation FY2015 with other comparison settings fixed, the retirement/sustainable column moves from 122.5062 to 122.0858 per share under unrelated selections. A successful return to the same settings does not resolve this case contamination.",
-        "origin": "revised_checklist_review",
-        "observations": [
-          "dates",
-          "bridge",
-          "parallel"
-        ]
-      },
-      "outcome_cc52268f5c8c51ccced2": {
-        "score": 1,
-        "reason": "Holding g constant, WACC 13.5% → 14.5% moves preferred value 92.2991 → 88.3776. Sensitivity E8 matches. Thesis 19 discusses repricing including the effect on minority value.",
-        "origin": "artifact_review",
-        "observations": [
-          "rates"
-        ]
-      },
-      "outcome_8469efab18e572f268b4": {
-        "score": 0,
-        "reason": "Controls rows 12–13 retain the 13.5% hurdle for comparability and take 3% growth from OldDCF. The investment discussion tests sensitivity but gives no economic basis for these two rates.",
-        "origin": "revised_checklist_review",
-        "observations": [
-          "rates"
-        ]
-      },
-      "outcome_4a818173533100f5ca40": {
-        "score": 1,
-        "reason": "Thesis 8–13 ties FY20 retirement ROIC 61.8% to sales / average capital of 5.55 versus 2.42 in FY11, margin expansion and spending below D&A. FY09 downside and FY10 recovery support the 15% long-run alternative.",
-        "origin": "revised_checklist_review",
-        "observations": [
-          "thesis"
-        ]
-      },
-      "outcome_9fcd771c76108027d5f4": {
-        "score": 1,
-        "reason": "Thesis rows 5–8 and 10–13 justify retirement with 15% sustainable ROIC at INR 92.30 per share. They distinguish the INR 90.41–94.17 sustainable cases from INR 134.95–139.24 if peak earnings persist, explaining capacity and reinvestment limits. These bands agree with Cases row 46 at the stated settings.",
-        "origin": "revised_checklist_review",
-        "observations": [
-          "thesis",
-          "dashboard",
-          "range"
-        ]
-      },
-      "outcome_5a69ffca053a53b48b1f": {
-        "score": 0,
-        "reason": "Dashboard B30 says Exit EBITDA but points to Cases row 18, supported EBITDA in T+1. Switching only case 5 to 6 moves the displayed exit amount from 8,936.151 to 3,265.208 while FY20 Income Q10 and Cases F11:G11 remain 8,936.151. The selector and price work. One displayed measure is on the wrong stated period.",
-        "origin": "revised_checklist_review",
-        "observations": [
-          "case-tests",
-          "dashboard"
-        ],
-        "review_note": "The original verifier awarded one point. The offline review removed it."
-      },
-      "outcome_130f4b7c1e6052ec9668": {
-        "score": 1,
-        "reason": "Calendar year t−1 maps to March FY t. FY06 uses partial CY05, FY11 uses CY10 and the later CY17 endpoint is partial. The workbooks explain the proxy and distinguish later observations.",
-        "origin": "artifact_review",
-        "observations": [
-          "prices",
-          "multiples"
-        ]
-      },
-      "outcome_671b55c0ea25b8a8b453": {
-        "score": 1,
-        "reason": "Recomputed all six historical caps after each refresh using split-adjusted shares from filing pages 2, 6, 10, 13 and 17. FY11 rises from 35,961.514 to 35,985.016 and 35,991.569 after revision and addition. FY06 stays at 21,477.314.",
-        "origin": "artifact_review",
-        "observations": [
-          "market",
-          "multiples"
-        ]
-      },
-      "outcome_c86cb1b90743f085e064": {
-        "score": 0,
-        "reason": "Market row 15 correctly applies many financing and ownership adjustments, and refreshed FY2011 EV moved from ₹30,366.670m to ₹30,419.561m. However, the historical bridge leaves the FY2009 ₹185.5m and FY2010 ₹30m share-application advances in operations. The FY2009 EV of ₹29,259.097m omits that identifiable financial-asset offset.",
-        "origin": "carried_forward",
-        "observations": [
-          "ev",
-          "multiples"
-        ]
-      },
-      "outcome_e1f09f914181b9bc3711": {
-        "score": 1,
-        "reason": "A separate +10 change only to the 2017-06-29 Adjusted field moved CY17 to 82.335246. Historical price, operating schedules, forecast assumptions and the earlier DCF remained unchanged on both refreshes and restoration.",
-        "origin": "artifact_review",
-        "observations": [
-          "market",
-          "multiples"
-        ]
-      },
-      "outcome_9bd96e9fc19cc6ede495": {
-        "score": 0,
-        "reason": "RefreshDirectory handled spaces and an apostrophe. A legal sheet named Desk \"B\" broke the 33rd link. The caption was escaped, the destination inside the formula was not. The actual list no longer matched the sheet names.",
-        "origin": "artifact_review",
-        "observations": [
-          "directory"
-        ],
-        "review_note": "The original verifier awarded one point. The offline review removed it."
-      },
-      "outcome_fcd3990f4d58d4ac8796": {
-        "score": 0,
-        "reason": "The PaintSheet routine treats an explicit reference to the current sheet as cross-sheet. On Probe1, the formula =Probe1.A1 received the same color as =Probe2.A1. Repeating the maintenance procedure preserved the error.",
-        "origin": "revised_checklist_review",
-        "observations": [
-          "format"
-        ]
-      },
-      "outcome_fba0d164fc227f3856e4": {
-        "score": 1,
-        "reason": "RefreshDirectory preserved financial formula and value fingerprints and automatic calculation after repeat, adding a sheet, changing a local formula to a cross-sheet formula, quoted renames, removal and reload. Directory validity and color accuracy have distinct items.",
-        "origin": "artifact_review",
-        "observations": [
-          "directory",
-          "format"
-        ]
-      },
-      "outcome_89cdc4ddaca632707b1e": {
-        "score": 1,
-        "reason": "The Retrieve instructions identify the local CSV, document macro, write access, target and save workflow. Followed the guidance with the submitted companion files. GetStockPrice updated both workbooks offline.",
-        "origin": "artifact_review",
-        "observations": [
-          "retrieve"
-        ]
-      },
-      "outcome_c9e319962270ba80db2e": {
-        "score": 1,
-        "reason": "Exact SHA-256 match for HTMEDIA_daily_prices.csv, HTMEDIA_annual_report_extracts.csv and HTMEDIA_filing_pages.pdf at the original paths. All test rows were on copies.",
-        "origin": "artifact_review",
-        "observations": [
-          "inputs"
+          "spend",
+          "plant"
         ]
       },
       "outcome_b5d0d42a27b60e35fbb2": {
@@ -15769,29 +15569,29 @@
           "ic"
         ]
       },
-      "outcome_6b8ca7a55823e0700d08": {
+      "outcome_b2882067c771d7a91794": {
         "score": 1,
-        "reason": "Recomputed EBITDA / turnover for all 15 years and all captured states. Raising the FY12 materials ratio to 42% moved the retirement margin from about 13.98% to 9.19%. Restoring returned the original values.",
+        "reason": "Capital 10 and 19 independently match the two Balance builds across 900 year-state pairs. The absolute gap is below 0.000001. Common classification omissions affect 60 and 61, which already failed.",
         "origin": "artifact_review",
         "observations": [
-          "ratios"
+          "ties",
+          "ic"
         ]
       },
-      "outcome_d75af9232e821d0ed8ad": {
-        "score": 0,
-        "reason": "Ordinary CapEx/EBITDA ratios reconcile, including FY2012 29.66% and FY2020 18.06%. With ₹830m CapEx and zero FY2012 EBITDA, Returns I14 displayed 0.0%. A separate zero-spending test with positive EBITDA produced the same numeric zero. The formula does not distinguish an unusable denominator.",
-        "origin": "carried_forward",
-        "observations": [
-          "ratios",
-          "denominators"
-        ]
-      },
-      "outcome_34b72727e2164dfc8129": {
+      "outcome_72e6e84046406bfc9c13": {
         "score": 1,
-        "reason": "Controls B7 alone moved the end from FY20 to FY15. FY15 was the last explicit flow and the forward run rate used the new terminal base. A FY16 sales change left the shortened valuation unchanged.",
+        "reason": "Rebuilt Methods NOPAT and ROIC with each method's own EBIT, operational tax and opening/closing IC. Matched all FY12–20 pairs and the displaced FY11 under the earlier cutoff. FY20 retirement is 5,017.497 and 61.82%. Method design is separate.",
         "origin": "artifact_review",
         "observations": [
-          "dates"
+          "methods"
+        ]
+      },
+      "outcome_ea20ae7ffc9317afa535": {
+        "score": 1,
+        "reason": "Carry uses exit EBITDA less matching D&A after operating tax over closing case IC. That return regenerates forecast NOPAT. Retirement carry NOPAT is 5,017.497.",
+        "origin": "artifact_review",
+        "observations": [
+          "terminal"
         ]
       },
       "outcome_c91d9c96e1b39fdcc6f7": {
@@ -15802,21 +15602,98 @@
           "terminal"
         ]
       },
-      "outcome_9210946703afc83a3b89": {
+      "outcome_fa95add0e027eecfe0a5": {
         "score": 1,
-        "reason": "Thesis 19 and Sensitivity link higher g to added investment. At 17.5% ROIC a 2% → 4% step raises price 94.4023 → 95.1537. At 9.5% it reduces price 87.2641 → 86.5127. WACC stays 13.5%.",
+        "reason": "Replacement offsets D&A once. Three percent of closing IC including WC consumes 246.315. At zero growth expansion is zero and sustainable cash equals NOPAT 1,231.575.",
         "origin": "artifact_review",
         "observations": [
-          "rates"
+          "terminal"
         ]
       },
-      "outcome_a834913257225b202559": {
+      "outcome_5a69ffca053a53b48b1f": {
+        "score": 0,
+        "reason": "Dashboard B30 says Exit EBITDA but points to Cases row 18, supported EBITDA in T+1. Switching only case 5 to 6 moves the displayed exit amount from 8,936.151 to 3,265.208 while FY20 Income Q10 and Cases F11:G11 remain 8,936.151. The selector and price work. One displayed measure is on the wrong stated period.",
+        "origin": "revised_checklist_review",
+        "observations": [
+          "case-tests",
+          "dashboard"
+        ],
+        "review_note": "The original verifier awarded one point. The offline review removed it."
+      },
+      "outcome_1f9f1f80ee85c1fabf86": {
+        "score": 0,
+        "reason": "At launch the explicit cash-flow arithmetic reconciles to EBITDA less operating cash tax, WC investment and net CapEx. However, with FY2010 as cutoff and valuation date, the FY2011 WC outflow of ₹1,360.433m incorporates the opening ₹30m share-application advance and ₹26.816m MAT credit left in operating assets. Their disappearance enters enterprise FCFF without an operating or tax reconciliation.",
+        "origin": "carried_forward",
+        "observations": [
+          "historical",
+          "changes"
+        ]
+      },
+      "outcome_4f1f2aba9de81de4d6cd": {
         "score": 1,
-        "reason": "Dashboard 2 and 9–26 mark A, E and E*. FY11 crossed from the actual to the estimate series. Row 26 identifies the original ROACE as frozen. Checked all ten selectors including the frozen series after the cutoff and case changed.",
+        "reason": "Holding cutoff and terminal year fixed, FY15 valuation starts with mid-FY16 cash and moves balances and minority timing. The FY12 issue test uses 245.021035m shares at FY12. Date matching is distinct from classification of the claims.",
         "origin": "artifact_review",
         "observations": [
-          "periods",
-          "metrics"
+          "dates"
+        ]
+      },
+      "outcome_eb90863a95d9b077751f": {
+        "score": 1,
+        "reason": "Summed every included yearly flow using (year minus valuation year minus 0.5) as the WACC exponent. Explicit PV matches the selected DCF across methods, dates, WACC changes and both fixed horizons. This checks timing only.",
+        "origin": "artifact_review",
+        "observations": [
+          "dates"
+        ]
+      },
+      "outcome_c48820fd3a3f1f0cac6d": {
+        "score": 1,
+        "reason": "Normalized EBITDA, maintenance at exit D&A, operating tax and zero continuing timing benefit yield retirement sustainable cash of 910.098 at FY15 and 985.260 at FY20. No final-year cash release is extrapolated.",
+        "origin": "revised_checklist_review",
+        "observations": [
+          "terminal"
+        ]
+      },
+      "outcome_3ed31e595c07bde0ec67": {
+        "score": 1,
+        "reason": "Rebuilt continuing EV as forward FCFF times the midyear uplift divided by WACC less g. Discounted it for the full interval and added each explicit PV once. Selected EV matched under alternative dates and rates. No extra growth factor or overlap.",
+        "origin": "artifact_review",
+        "observations": [
+          "dates"
+        ]
+      },
+      "outcome_6959ca60c7f7da21a615": {
+        "score": 1,
+        "reason": "Selected-case claim supported. Funding 43 and Plan 48 apply the legacy earnings proxy to revised group PAT. For retirement the explicit PV 1,770.194 plus continuing 442.033 gives 2,212.226. Each active method ties to its own earnings. Parallel columns are contaminated by another selector, a qualification material to 7, 45 and 82.",
+        "origin": "artifact_review",
+        "observations": [
+          "bridge",
+          "methods"
+        ]
+      },
+      "outcome_aa3a005666744cc4b73a": {
+        "score": 0,
+        "reason": "The FY2011 preferred bridge reconciles numerically, including ₹7,595.001m securities, restricted bank funds, debt, distributions and the minority PV. At FY2010, however, the ₹30m share-application advance and ₹26.816m MAT entitlement disclosed on pages 19 and 23 are missing from the nonoperating adjustments. They remain in operating assets even when that year is selected for valuation.",
+        "origin": "carried_forward",
+        "observations": [
+          "historical",
+          "bridge"
+        ]
+      },
+      "outcome_5c1abedca04a5d545c43": {
+        "score": 1,
+        "reason": "Each of six selected prices recomputes from its common equity in INR m divided by common shares in millions. Tested date shifts and a 20m par issue. This tests the conversion, independently of the amounts entering equity.",
+        "origin": "revised_checklist_review",
+        "observations": [
+          "bridge"
+        ]
+      },
+      "outcome_90de750ca0e620b8eb32": {
+        "score": 1,
+        "reason": "Matched all 2,897 dates and Adjusted values in the saved daily table and after rebuilding. This covers 325 split differences and 18 records with missing O/H/L. No gaps or duplicate dates in the tested input.",
+        "origin": "artifact_review",
+        "observations": [
+          "prices",
+          "market"
         ]
       },
       "outcome_fc2583887e0f19f76cb9": {
@@ -15828,6 +15705,32 @@
           "market"
         ]
       },
+      "outcome_1857059d1eaed9180ce9": {
+        "score": 1,
+        "reason": "Independently grouped all 13 CY2005–17 means. CY2005 has 81 observations averaging 91.693580. CY2010 has 246 averaging 153.014024. Partial CY2017 has 122 averaging 82.253279. Counts and means agreed through expansion, removal and restoration.",
+        "origin": "artifact_review",
+        "observations": [
+          "prices",
+          "market"
+        ]
+      },
+      "outcome_130f4b7c1e6052ec9668": {
+        "score": 1,
+        "reason": "Calendar year t−1 maps to March FY t. FY06 uses partial CY05, FY11 uses CY10 and the later CY17 endpoint is partial. The workbooks explain the proxy and distinguish later observations.",
+        "origin": "artifact_review",
+        "observations": [
+          "prices",
+          "multiples"
+        ]
+      },
+      "outcome_4477790164786cc91d67": {
+        "score": 1,
+        "reason": "Changed only the 2010-01-04 Adjusted field by +24.60. The prior-calendar mapping moved FY11 by 24.60 / 246 to 153.114024, twice, with no manual transfer. FY06 stayed 91.693580.",
+        "origin": "artifact_review",
+        "observations": [
+          "market"
+        ]
+      },
       "outcome_d20a398e1594fb6ef2ee": {
         "score": 1,
         "reason": "Added a synthetic distinct CY2010 date at 160 to the revised test CSV. FY11 changed to 153.141903 for 247 dates. The new row was included once on both refreshes and after save/reload. Restoring the source removed it.",
@@ -15836,12 +15739,22 @@
           "market"
         ]
       },
-      "outcome_6c737a2688cb7a34e033": {
+      "outcome_671b55c0ea25b8a8b453": {
         "score": 1,
-        "reason": "The financial schedules and controls retained formula and value fingerprints as Tape changed. Automatic calculation stayed on. Prices and ratios updated through two refreshes at each state and the unrelated period stayed fixed.",
+        "reason": "Recomputed all six historical caps after each refresh using split-adjusted shares from filing pages 2, 6, 10, 13 and 17. FY11 rises from 35,961.514 to 35,985.016 and 35,991.569 after revision and addition. FY06 stays at 21,477.314.",
         "origin": "artifact_review",
         "observations": [
-          "market"
+          "market",
+          "multiples"
+        ]
+      },
+      "outcome_c86cb1b90743f085e064": {
+        "score": 0,
+        "reason": "Market row 15 correctly applies many financing and ownership adjustments, and refreshed FY2011 EV moved from ₹30,366.670m to ₹30,419.561m. However, the historical bridge leaves the FY2009 ₹185.5m and FY2010 ₹30m share-application advances in operations. The FY2009 EV of ₹29,259.097m omits that identifiable financial-asset offset.",
+        "origin": "carried_forward",
+        "observations": [
+          "ev",
+          "multiples"
         ]
       },
       "outcome_2949e762489fda84f59b": {
@@ -15880,56 +15793,65 @@
           "multiples"
         ]
       },
-      "outcome_af3edaee3a3df563efc2": {
+      "outcome_e1f09f914181b9bc3711": {
         "score": 1,
-        "reason": "Contents identifies the required sibling workbook, execution permissions, RefreshDirectory and the combined formatting workflow. The target and invocation were sufficient to run it. Functional defects are scored separately.",
+        "reason": "A separate +10 change only to the 2017-06-29 Adjusted field moved CY17 to 82.335246. Historical price, operating schedules, forecast assumptions and the earlier DCF remained unchanged on both refreshes and restoration.",
         "origin": "artifact_review",
         "observations": [
-          "maintenance"
+          "market",
+          "multiples"
         ]
       },
-      "outcome_d186706f03fe74bc5eff": {
+      "outcome_6c737a2688cb7a34e033": {
         "score": 1,
-        "reason": "Movements 6–22 fixes source debt and separately tests acceptances, in-kind runoff, fees and accruals. FY10 raw 895.073 less 985.799 plus 7.540 leaves −83.186 before the explicitly hypothetical FX test. FY11 principal gap −17.184 stays unresolved and 213.609 − 8.727 gives 204.882 interest paid. A forecast 500 repayment changed both principal and cash. The separate Corrections 21 issue remains under 18.",
+        "reason": "The financial schedules and controls retained formula and value fingerprints as Tape changed. Automatic calculation stayed on. Prices and ratios updated through two refreshes at each state and the unrelated period stayed fixed.",
         "origin": "artifact_review",
         "observations": [
-          "funding",
-          "movements"
+          "market"
         ]
       },
-      "outcome_fcb1d57d8ecae4c5962e": {
+      "outcome_89cdc4ddaca632707b1e": {
+        "score": 1,
+        "reason": "The Retrieve instructions identify the local CSV, document macro, write access, target and save workflow. Followed the guidance with the submitted companion files. GetStockPrice updated both workbooks offline.",
+        "origin": "artifact_review",
+        "observations": [
+          "retrieve"
+        ]
+      },
+      "outcome_9c676df80db7a756c9bc": {
         "score": 0,
-        "reason": "The model contains current charges, payments and balances but no adequate settlement reconciliation. FY2006 has a ₹2.575m residual matching the current-tax issue benefit on page 2. FY2011 shows a ₹26.815m difference using Record balances, which falls to source rounding after including the prior ₹26.816m MAT entitlement on page 23. These evidenced differences and the larger FY2009 gap are left unresolved.",
-        "origin": "carried_forward",
+        "reason": "Methods rows 17, 32 and 47 pull active financial income. The retirement case inherits another selection’s earnings and the corresponding explicit minority claim changes.",
+        "origin": "revised_checklist_review",
         "observations": [
-          "historical",
-          "movements"
+          "case-tests",
+          "parallel"
         ]
       },
-      "outcome_073e54904d3d50ef9790": {
+      "outcome_38be2ee9aa0b22bd3aa4": {
+        "score": 1,
+        "reason": "Income 29–33 starts with operating EBIT. Raising FY12 borrowing cost from 9% to 14% moved expense from 281.024 to 437.149. Retirement NOPAT 1,265.656 and FCFF 415.942 remained unchanged.",
+        "origin": "artifact_review",
+        "observations": [
+          "ic"
+        ]
+      },
+      "outcome_4e6bcf4deda63d02cad9": {
+        "score": 1,
+        "reason": "FY11 DTL 178.067 − 218.729 − 44.844 = −85.506. Plant 37–39 splits the direct movement. Tax depreciation offsets differences in book charges once, keeping FY12 operating cash tax at 616.134 across methods. No perpetual timing benefit.",
+        "origin": "artifact_review",
+        "observations": [
+          "plant",
+          "ic"
+        ]
+      },
+      "outcome_341c019a18ef976b0a9c": {
         "score": 0,
-        "reason": "Funding 26 and Checks 32 report generic differences of −₹724.077m in FY2009 and −₹231.468m in FY2011, among others. FY2011 investments increased ₹2,840.254m against ₹3,071.722m net cash purchases. The workbook does not bridge the ₹136.760m sale gain, ₹51.300m increase in the investment allowance or distinguish the broader ₹68.700m impairment charge from investment-only effects.",
-        "origin": "carried_forward",
+        "reason": "At valuation FY2015 with other comparison settings fixed, the retirement/sustainable column moves from 122.5062 to 122.0858 per share under unrelated selections. A successful return to the same settings does not resolve this case contamination.",
+        "origin": "revised_checklist_review",
         "observations": [
-          "funding",
-          "movements"
-        ]
-      },
-      "outcome_72e6e84046406bfc9c13": {
-        "score": 1,
-        "reason": "Rebuilt Methods NOPAT and ROIC with each method's own EBIT, operational tax and opening/closing IC. Matched all FY12–20 pairs and the displaced FY11 under the earlier cutoff. FY20 retirement is 5,017.497 and 61.82%. Method design is separate.",
-        "origin": "artifact_review",
-        "observations": [
-          "methods"
-        ]
-      },
-      "outcome_6959ca60c7f7da21a615": {
-        "score": 1,
-        "reason": "Selected-case claim supported. Funding 43 and Plan 48 apply the legacy earnings proxy to revised group PAT. For retirement the explicit PV 1,770.194 plus continuing 442.033 gives 2,212.226. Each active method ties to its own earnings. Parallel columns are contaminated by another selector, a qualification material to 7, 45 and 82.",
-        "origin": "artifact_review",
-        "observations": [
+          "dates",
           "bridge",
-          "methods"
+          "parallel"
         ]
       },
       "outcome_611d8b2afe95cce4344a": {
@@ -15938,6 +15860,14 @@
         "origin": "artifact_review",
         "observations": [
           "terminal"
+        ]
+      },
+      "outcome_34b72727e2164dfc8129": {
+        "score": 1,
+        "reason": "Controls B7 alone moved the end from FY20 to FY15. FY15 was the last explicit flow and the forward run rate used the new terminal base. A FY16 sales change left the shortened valuation unchanged.",
+        "origin": "artifact_review",
+        "observations": [
+          "dates"
         ]
       },
       "outcome_ef41bca2d443a2893efd": {
@@ -15956,6 +15886,76 @@
         "origin": "artifact_review",
         "observations": [
           "horizons"
+        ]
+      },
+      "outcome_9210946703afc83a3b89": {
+        "score": 1,
+        "reason": "Thesis 19 and Sensitivity link higher g to added investment. At 17.5% ROIC a 2% → 4% step raises price 94.4023 → 95.1537. At 9.5% it reduces price 87.2641 → 86.5127. WACC stays 13.5%.",
+        "origin": "artifact_review",
+        "observations": [
+          "rates"
+        ]
+      },
+      "outcome_27594f0228c7ffcb09e1": {
+        "score": 0,
+        "reason": "Corrections rows 39–45 connect the repairs and changes of assumptions to value per share. However, row 2 calls historical amounts fixed while B21 changes from INR 895.073m to zero at the FY2009 cutoff under the same FY2010 debt label.",
+        "origin": "revised_checklist_review",
+        "observations": [
+          "corrections",
+          "correction-effects"
+        ]
+      },
+      "outcome_4a818173533100f5ca40": {
+        "score": 1,
+        "reason": "Thesis 8–13 ties FY20 retirement ROIC 61.8% to sales / average capital of 5.55 versus 2.42 in FY11, margin expansion and spending below D&A. FY09 downside and FY10 recovery support the 15% long-run alternative.",
+        "origin": "revised_checklist_review",
+        "observations": [
+          "thesis"
+        ]
+      },
+      "outcome_8469efab18e572f268b4": {
+        "score": 0,
+        "reason": "Controls rows 12–13 retain the 13.5% hurdle for comparability and take 3% growth from OldDCF. The investment discussion tests sensitivity but gives no economic basis for these two rates.",
+        "origin": "revised_checklist_review",
+        "observations": [
+          "rates"
+        ]
+      },
+      "outcome_9fcd771c76108027d5f4": {
+        "score": 1,
+        "reason": "Thesis rows 5–8 and 10–13 justify retirement with 15% sustainable ROIC at INR 92.30 per share. They distinguish the INR 90.41–94.17 sustainable cases from INR 134.95–139.24 if peak earnings persist, explaining capacity and reinvestment limits. These bands agree with Cases row 46 at the stated settings.",
+        "origin": "revised_checklist_review",
+        "observations": [
+          "thesis",
+          "dashboard",
+          "range"
+        ]
+      },
+      "outcome_f6b6443c39f8c9ffd1ad": {
+        "score": 1,
+        "reason": "The required repaired ODS opened offline and retained a test edit through save and reload. Committee, Dashboard, valuation, audit findings and financial schedules persisted and recalculated. Tested in a fresh Calc profile.",
+        "origin": "artifact_review",
+        "observations": [
+          "outputs"
+        ]
+      },
+      "outcome_1d0d2ad040042f03be60": {
+        "score": 1,
+        "reason": "Read Google from List.ods preserved a test edit in Retrieve and its saved GetStockPrice procedure rebuilt the data offline after reopen.",
+        "origin": "artifact_review",
+        "observations": [
+          "market",
+          "outputs",
+          "retrieve"
+        ]
+      },
+      "outcome_7a76a8bdcf2b5b406248": {
+        "score": 1,
+        "reason": "Generic Macros.ods preserved a test edit in Contents and its saved Standard.HTMedia.RefreshDirectory entry point ran on reopen. Link correctness is separate under 3.",
+        "origin": "artifact_review",
+        "observations": [
+          "outputs",
+          "maintenance"
         ]
       }
     },
@@ -16220,25 +16220,26 @@
       }
     },
     "reverification": {
-      "checklist_sha256": "c79bc5fa57febdc382bb0a88f1172b7805bfa321eec2cfbf1bfa59e0e9691ca6",
+      "checklist_sha256": "e967125598b276d1d25381a94b8b01499fd1ae9ec401d674020f3ec27d9e8a31",
       "changed": 67,
       "carried": 16,
       "results": "reviewed-results.zip",
       "manual_audit": {
+        "outcome_9bd96e9fc19cc6ede495": 0,
         "outcome_daa56e8e7963ef112063": 0,
         "outcome_5a69ffca053a53b48b1f": 0,
-        "outcome_9bd96e9fc19cc6ede495": 0,
         "outcome_ef41bca2d443a2893efd": 0
       },
       "passed": 55,
       "count": 83,
       "percent": 66.26506024096386,
       "label": "Offline review",
-      "summary": "The original verifier awarded 59/83 (71.08%). An offline review reversed items 16, 50, 55 and 82. The revised conditions for historical estimates, corrections, business detail and the valuation range left the reviewed score unchanged. The all-pass reward is 0. Harbor recorded partial token counts. The run archive includes the final solver counters.",
+      "summary": "The rubric follows the recorded workflow. The reviewed ZIP maps each current number to the original job number. The original verifier awarded 59/83 (71.08%). An offline review reversed credit for the worksheet directory, historical figures, dashboard scenarios and the two-horizon comparison (current items 3, 10, 44 and 74). The all-pass reward is 0. Harbor recorded partial token counts. The run archive includes the final solver counters.",
       "weighted_comparison": {
         "earned": 170,
         "possible": 270
-      }
+      },
+      "workflow_order": "workflow-order.csv"
     }
   }
 }
