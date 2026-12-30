@@ -15386,26 +15386,29 @@
       },
       "outcome_96bb484523a8e69e288a": {
         "score": 1,
-        "reason": "Record, Corrections 6, Movements 19, Returns 2 and Thesis 24–27 distinguish unavailable splits, legacy proxies, missing accruals and the starter FY06 ROACE placeholder. A 2013 cutoff produces E* for FY12–13.",
-        "origin": "artifact_review",
+        "reason": "Segment row 2 distinguishes historical model estimates from the reported segments. Record row 52 identifies the FY2009 proxy and its basis. Corrections row 6 flags the unavailable FY2006 title split. Thesis rows 24–27 and 31 explain source gaps and E* designations.",
+        "origin": "revised_checklist_review",
         "observations": [
-          "thesis"
+          "thesis",
+          "status"
         ]
       },
       "outcome_27594f0228c7ffcb09e1": {
         "score": 0,
-        "reason": "Corrections row 2 calls historical figures fixed. B21 changes from 895.073 to zero at the FY2009 cutoff while still describing the FY2010 historical comparison.",
+        "reason": "Corrections rows 39–45 connect the repairs and changes of assumptions to value per share. However, row 2 calls historical amounts fixed while B21 changes from INR 895.073m to zero at the FY2009 cutoff under the same FY2010 debt label.",
         "origin": "revised_checklist_review",
         "observations": [
-          "corrections"
+          "corrections",
+          "correction-effects"
         ]
       },
       "outcome_5073b50de70f84a3883b": {
         "score": 0,
-        "reason": "The original cons expenses rows 46–53 and 58–66 contain title and division newsprint and personnel costs. The repaired Operations rows 25–26 use aggregate materials and payroll percentages. Segment preserves advertising detail and paper volumes, but I found no corresponding cost-by-business aggregation or supported mapping. The consolidated sums alone cannot substantiate that detail.",
-        "origin": "carried_forward",
+        "reason": "Plan rows 37–40 preserve spending by business and purpose. Operations rows 54–56 reconcile FY2012 purchases to INR 830m. The title and division newsprint and staff costs from cons expenses rows 46–53 and 58–66 lack a corresponding business mapping to Operations rows 25–26. Group cost ratios do not preserve that detail.",
+        "origin": "revised_checklist_review",
         "observations": [
-          "detail"
+          "detail",
+          "business-detail"
         ]
       },
       "outcome_77ab97148c31e33b207b": {
@@ -15657,11 +15660,12 @@
       },
       "outcome_9fcd771c76108027d5f4": {
         "score": 1,
-        "reason": "Thesis 5–8 prefers retirement with 15% sustainable ROIC and FY20 exit at FY11. Price 92.2991 matches the selected case. Finite lives, press replacement and implausible persistent productivity support the choice.",
+        "reason": "Thesis rows 5–8 and 10–13 justify retirement with 15% sustainable ROIC at INR 92.30 per share. They distinguish the INR 90.41–94.17 sustainable cases from INR 134.95–139.24 if peak earnings persist, explaining capacity and reinvestment limits. These bands agree with Cases row 46 at the stated settings.",
         "origin": "revised_checklist_review",
         "observations": [
           "thesis",
-          "dashboard"
+          "dashboard",
+          "range"
         ]
       },
       "outcome_5a69ffca053a53b48b1f": {
@@ -16195,12 +16199,36 @@
         "source": "archive_analysis",
         "label": "Two valuation horizons · explicit and continuing value",
         "record": "Saved selection\nHorizons 6   A Valuation year   B 2,011   C 2,011\nHorizons 7   A Terminal year   B 2,015   C 2,020\nHorizons 11   A EBITDA at horizon   B 5,048.22584   C 8,936.150691\nHorizons 25   A TV at terminal close   B 9,234.142596   C 9,996.767946\nHorizons 26   A Implied exit EV / forecast EBITDA   B 1.829186   C 1.118688\nHorizons 28   A PV of explicit enterprise CF   B 5,261.756153   C 13,812.680353\nHorizons 29   A PV of continuing enterprise value   B 5,564.333231   C 3,198.135478\nHorizons 30   A Enterprise value   B 10,826.089384   C 17,010.815831\nHorizons 46   A Intrinsic value   /   ₹ per common share   B 70.637506   C 92.299063"
+      },
+      "status": {
+        "kind": "tools",
+        "source": "archive_analysis",
+        "label": "Historical scope, estimates and missing records",
+        "record": "Record 2   A   INR m   /   Extract and FlowSource links convert lakh ÷ 10. Packet pp 16 & 20 control FY09–11. FY07–08 use Legacy CFS-model classifications where filings are incomplete.\nRecord 52   A Isolated intangibles • memo   B 157.935   C 941.864   D 1,098.18   E 1,077.75   F 998.2   G 835.626   H 684.639   I FY09 model proxy. FY10/11 fixed note p22\nSegment 2   A   INR m   •   pp20, 24 consolidated segment note vs original analyst breakdown. Rows 20+ retain model estimates even for historical periods. No inferred segment actuals.\nSegment 19   A   ORIGINAL MODEL    /    Estimates and drivers   •   row reference in label\nCorrections 6   A FY06 turnover   B 8,210.105   C 8,214.451   D 4.346   E Extract, both income statements. Parent sales understate group turnover. FY06 title-level breakdown is unavailable.\nThesis 31   A Scenario controls   B Use Controls B5:B7 for last actual, valuation and terminal years. Plan C:H are fallback estimates when cutting history early. Price data do not supply accounts. A later cutoff retains E* for missing actuals. A valuation before the cutoff deliberately uses known intervening results. It is a hindsight test. Cases runs all six and Horizons fixes FY11 dates.\nLater historical cutoff\nIncome 4   A MARCH   /   INR m   B Open 05   C 2,006   D 2,007   E 2,008   F 2,009   G 2,010   H 2,011   I 2,012   J 2,013   K 2,014   L 2,015   M 2,016   N 2,017   O 2,018   P 2,019   Q 2,020\nIncome 5   A Basis   •   A actual   E estimate   B Base   C A   D A   E A   F A   G A   H A   I E*   J E*   K E   L E   M E   N E   O E   P E   Q E"
+      },
+      "correction-effects": {
+        "kind": "tools",
+        "source": "archive_analysis",
+        "label": "Corrections and changes of assumptions · impact on common value",
+        "record": "Corrections 37   A   04    /    Common equity bridge   •   FY11 anchor and FY20 exit. Separate timing, operating changes, NCI and terminal economics.\nCorrections 38   A Step   B ₹m change   C ₹ / share   D Running ₹   E Method   •   live retirement case at the selected discount rates\nCorrections 39   A OldDCF B34 basis   B 27,935.710328   C 118.864723   D 118.864723   E First column starts in FY12. The sensitivity anchor of ₹135.65 is a forward figure in D34. Here use the B34 price on corrected units.\nCorrections 40   A Share count   B -2.500319   C -0.010639   D 118.854085   E Reset the denominator to issued and paid split-adjusted shares at FY11.\nCorrections 41   A Timing & horizon   B -426.465916   C -1.814586   D 117.039499   E End explicit period at FY20 instead of FY21 and discount the legacy after-NCI flows at midyear using the current hurdle.\nCorrections 42   A Operations & NCI   B -568.613613   C -2.419416   D 114.620083   E Replace old after-minority cash flows with corrected enterprise FCFF less the projected earnings claim.\nCorrections 43   A TV • carry forecast   B 1,544.181429   C 6.570397   D 121.190479   E Replace mechanical FCF escalation with forecast EBITDA less tax, maintenance, growth funding and continuing NCI.\nCorrections 44   A Normalize earnings   B -10,590.489211   C -45.061878   D 76.128601   E Reset to sustainable earnings on closing invested capital. This is the largest challenge to the investment case.\nCorrections 45   A Financial bridge   B 3,800.398667   C 16.170462   D 92.299063   E Replace the old two-thirds investment convention with recoverable financial assets, restrictions, debt and outstanding claims.\nCorrections 46   A Proof • target less running value   D 0"
+      },
+      "business-detail": {
+        "kind": "tools",
+        "source": "archive_analysis",
+        "label": "Operating costs and print investment by business · FY2012",
+        "record": "Original model · column I\ncons expenses 45   A Newsprint costs\ncons expenses 46   A HT Delhi-NCR   I 2,258.976892\ncons expenses 47   A HT Mumbai   I 823.271578\ncons expenses 48   A HT Others   I 607.429122\ncons expenses 49   A HT Mint   I 305.899926\ncons expenses 50   A Hindustan   I 2,557.735256\ncons expenses 51   A Metro Now   I -0\ncons expenses 52   A HT-Burda JV   I 890.721\ncons expenses 53   A Newsprint costs (Rs mn)   I 7,444.033774\ncons expenses 57   A Employee costs\ncons expenses 58   A HT Delhi-NCR   I 1,067.22\ncons expenses 59   A HT Mumbai   I 455.202\ncons expenses 60   A HT Others   I 408.375\ncons expenses 61   A HT Mint   I 222.156\ncons expenses 62   A Hindustan   I 738.34872\ncons expenses 63   A Metro Now   I -0\ncons expenses 64   A HT-Burda JV   I 193.6\ncons expenses 65   A Fever FM   I 230.495541\ncons expenses 66   A Internet   I 232.32\ncapex est 4   A HTML\ncapex est 12   A New machine capex (Rs mn)   I 0\ncapex est 13   A Maintenance capex (Rs mn)   I 210\ncapex est 14   A Print capex estimate (Rs mn)   I 210\ncapex est 16   A HMVL\ncapex est 17   A New machine capex (Rs mn)   I 420\ncapex est 18   A Maintenance capex (Rs mn)   I 200\ncapex est 19   A Print capex estimate (Rs mn)   I 620\ncapex est 20   A HT Media print capex (Rs mn)   I 830\nRepaired model · column I\nPlan 37   A HTML new presses   I 0\nPlan 38   A HTML maintenance   I 210\nPlan 39   A HMVL new presses   I 420\nPlan 40   A HMVL maintenance   I 200\nOperations 25   A Materials net of stock   I 7,444.088107\nOperations 26   A Payroll   I 3,547.743156\nOperations 54   A Expansion plan   I 420\nOperations 55   A Upkeep plan   I 410\nOperations 56   A Total cash purchases   I 830"
+      },
+      "range": {
+        "kind": "tools",
+        "source": "archive_analysis",
+        "label": "Six-case comparison and recommended value at the saved settings",
+        "record": "Cases 4   A Case   /   method   B 01   Original   C 02   Original   D 03   Net plant   E 04   Net plant   F 05   Retire   G 06   Retire\nCases 5   A Terminal discipline   B Forecast   C Sustain   D Forecast   E Sustain   F Forecast   G Sustain\nCases 6   A Valuation year   B 2,011   C 2,011   D 2,011   E 2,011   F 2,011   G 2,011\nCases 7   A Terminal year   B 2,020   C 2,020   D 2,020   E 2,020   F 2,020   G 2,020\nCases 46   A Intrinsic value   /   ₹ per common share   B 134.953874   C 90.411167   D 139.243119   E 94.17477   F 137.360941   G 92.299063\nCommittee 4   A PREFERRED   /   RETIRE + SUSTAIN   C LOW   /   SIX CASES   E HIGH   /   SIX CASES   G REFERENCE   /   CY 2010\nCommittee 5   A 92.299063   C 90.411167   E 139.243119   G 153.014024\nCommittee 6   A   DECLINE AT THE HISTORICAL AVERAGE     /     FY2020 captures the press cycle. Underwrite 15% long-run ROIC. Treat peak EBITDA as upside only.\nCommittee 10   A Method   B Carry ₹   C Sustain ₹   D Reset cost ₹   E Exit ROIC   F Carry FCFF   G Reset FCFF   H EBITDA cut\nCommittee 11   A Original   B 134.953874   C 90.411167   D 44.542707   E 0.695411   F 4,549.532236   G 807.229606   H 5,605.606096\nCommittee 12   A Net plant   B 139.243119   C 94.17477   D 45.068348   E 0.55545   F 4,950.076627   G 1,163.611671   H 5,671.756975\nCommittee 13   A Retirement   B 137.360941   C 92.299063   D 45.061878   E 0.618172   F 4,771.181628   G 985.26029   H 5,670.942688"
       }
     },
     "reverification": {
-      "checklist_sha256": "d5c0f8991dba52148f64117582584c2a8b0783a2e28a58ee91ec801c7fea6660",
-      "changed": 66,
-      "carried": 17,
+      "checklist_sha256": "c79bc5fa57febdc382bb0a88f1172b7805bfa321eec2cfbf1bfa59e0e9691ca6",
+      "changed": 67,
+      "carried": 16,
       "results": "reviewed-results.zip",
       "manual_audit": {
         "outcome_daa56e8e7963ef112063": 0,
@@ -16212,7 +16240,7 @@
       "count": 83,
       "percent": 66.26506024096386,
       "label": "Offline review",
-      "summary": "The original verifier awarded 59/83 (71.08%). An offline review of the saved workbooks reversed items 16, 50, 55 and 82. Rechecking the 16 revised criteria left the result unchanged. The all-pass reward is 0. Harbor recorded partial token counts. The run archive includes the final solver counters.",
+      "summary": "The original verifier awarded 59/83 (71.08%). An offline review reversed items 16, 50, 55 and 82. The revised conditions for historical estimates, corrections, business detail and the valuation range left the reviewed score unchanged. The all-pass reward is 0. Harbor recorded partial token counts. The run archive includes the final solver counters.",
       "weighted_comparison": {
         "earned": 170,
         "possible": 270

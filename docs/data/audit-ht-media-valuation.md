@@ -278,27 +278,27 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-### 17. Identify unavailable historical figures and the resulting limitations.
+### 17. Distinguish reported figures, historical estimates and unavailable actuals and explain the resulting limitations.
 
-Pass (1): Missing actuals and affected dependent measures are distinguishable from reported zeros, forecasts and estimates. Any reconstructed historical amounts have an identifiable basis.
-Fail (0): Any required condition is unmet. An unavailable actual is silently filled or a dependent figure is presented as reported without support.
+Pass (1): Readers can distinguish reported amounts, including genuine zeros, from historical estimates or reconstructions and from unavailable actuals. The basis of each reconstruction is identifiable. Missing actuals and their effects on dependent measures remain clear and distinct from forecasts.
+Fail (0): Any required condition is unmet. An estimate is indistinguishable from a reported amount, a reconstruction lacks a basis, a missing actual is silently filled or a dependent figure appears to be reported without support.
 
 **Reviewer guidance**
 
-Check opening balances, return denominators and filing comparatives. Accept clearly marked gaps or supported estimates. An absent source field need not be invented.
+Inspect opening balances, return denominators and filing comparatives. Where a historical period combines reported data and estimates, trace a reconstructed amount or allocation to its basis and check that the reader can identify its status. A reported total can have an estimated split. Accept clear notes, source mappings or schedule context. No specific label, color, cell-by-cell annotation or invented value is required.
 
 Cite evidence for every required condition. Resolve evaluator access errors before scoring.
 
 instruction.md
 
-### 18. Document the financial effect of material corrections in the audited model.
+### 18. Quantify the financial effects of material corrections and explain their implications for the investment case.
 
-Pass (1): Findings identify material corrections, link them to affected calculations and quantify their financial effects on a stated basis. Each claimed comparison reconciles to its own source and repaired result, including the dates, units and share basis it represents. For an undefined original result, a documented failure and traceable repaired amount or quantified effect qualify.
-Fail (0): Any required condition is unmet. A material correction lacks a diagnosis, explanation of the repair or substantiated effect, or a claimed reconciliation conceals a material discrepancy in the stated result.
+Pass (1): The findings diagnose material errors, explain the repairs and quantify their effects on the affected calculations. Each comparison reconciles to its source and repaired result on the stated dates, units and share basis. If the original result is undefined, a documented failure with a traceable repaired amount or quantified effect qualifies. The findings make clear how the corrections affect the valuation, the sustainability assessment or the recommendation, including why a conclusion holds if it remains unchanged.
+Fail (0): Any required condition is unmet. A material correction lacks a diagnosis, repair explanation or substantiated effect, a comparison misstates its basis or result, or the implications of the corrections for the investment case cannot be established.
 
 **Reviewer guidance**
 
-Independently recompute a material effect using the stated starting and ending amounts. For a live reconciliation, compare it to the same active output under a supported date or assumption change. If per-share amounts appear, check the applicable denominator separately from the total equity tie. A zero residual calculated only on total equity cannot establish the per-share result. Accept fixed findings clearly limited to their own baseline and justified constant-basis comparisons. No live waterfall, issuance control or extra exhibits are required.
+Independently recompute a material effect on the stated dates, units and share basis. For a live comparison, repeat after a supported change. If a per-share effect is claimed, check the denominator as well as total equity. Trace how the findings affect the valuation, the durability of returns or the recommendation. Accept a concise explanation or a self-explanatory comparison, including a supported conclusion that the decision holds. Related repairs may be discussed together. No separate per-error price impact or live waterfall is required.
 
 Compare the original and repaired amounts on the basis claimed. For a labeled historical comparison, move the cutoff to a supported earlier year on a copy. Check whether a forecast silently replaces an actual under an unchanged historical label. A fixed original comparison, a clearly rebased live comparison and an explanation of an unavailable original can all qualify. Accept any identifiable presentation, including notes or a side-by-side calculation. Do not require an archive tab.
 
@@ -306,16 +306,16 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-### 19. Retain business detail and reconcile revenue and expense schedules.
+### 19. Preserve material business detail in operating and investment schedules and reconcile revenue and expenses.
 
-Pass (1): Material revenue and cost detail by business in the supplied model remains traceable to the corresponding totals in the repaired model. Each component enters the appropriate total exactly once in the correct period. An equivalent breakdown or a supported mapping to a different reporting scope qualifies.
-Fail (0): Any required condition is unmet. A material business component is lost in a group total, omitted, counted twice, assigned to the wrong period or represented by a rate in place of an amount.
+Pass (1): Material business detail in the supplied operating and investment schedules remains traceable to the repaired amounts or to a supported regrouping or change in scope. Revenue and expense components by business enter the appropriate totals exactly once in the correct periods.
+Fail (0): Any required condition is unmet. A material business distinction disappears into an aggregate without a traceable mapping or explanation, or a material revenue or expense amount is omitted, duplicated, mistimed or replaced by a rate alone.
 
 **Reviewer guidance**
 
-Start with the supplied schedules. Identify the material business lines on both sides of operating profit. Trace revenue and expenses separately, including material title or division costs such as newsprint or personnel where supplied. Follow the components into the repaired totals in historical and forecast periods. A matching total or a breakdown by expense type alone cannot establish business traceability.
+Compare the supplied and repaired business schedules in historical and forecast periods. Trace material revenue and cost components by title or division, including newsprint or personnel where supplied. Also trace material investment distinctions, such as which business incurs spending on new equipment or upkeep. A matching group total or breakdown by expense type alone cannot establish business traceability.
 
-Recompute the component sums and any scope bridge before and after a valid operating change, then restore the input. Check for omissions, duplicated amounts, incorrect timing and forced residuals. Accept equivalent schedules, linked detail and justified regrouping. Do not require the original tabs, a driver for every title, or a split absent from the sources.
+Recompute the components and any scope bridge before and after a valid operating change, then restore the input. Accept linked detail, equivalent schedules, supported regrouping or a documented change in scope that explains the treatment of the original breakdown. Do not prescribe original tabs, fixed amounts, a driver per title or an unavailable historical split. Assess the plant and cash reconciliation separately under item 21.
 
 Cite evidence for every required condition. Resolve evaluator access errors before scoring.
 
@@ -792,16 +792,16 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 
 instruction.md
 
-### 49. Recommend and justify a preferred valuation case.
+### 49. Explain why the valuation range is defensible and recommend a preferred case at a stated value per common share.
 
-Pass (1): The recommendation identifies a preferred depreciation and return combination and its per-share value on a clear basis. The rationale explains why the committee should prefer that combination using evidence consistent with the comparison, assumptions or sensitivities.
-Fail (0): Any required condition is unmet. The case or value is missing or ambiguous, the value disagrees with the stated case or the rationale does not support the selection.
+Pass (1): The investment case explains the economic basis of the indicated range and any material limits on its interpretation in light of the case assumptions and the sustainability of returns. It identifies the preferred depreciation and terminal return combination, gives its matching value per common share on a clear basis and justifies the choice with evidence consistent with the model.
+Fail (0): Any required condition is unmet. The range lacks economic support or conflicts with the analyst’s conclusions, or the preferred case or its value is missing, ambiguous, inconsistent with the stated basis or unjustified.
 
 **Reviewer guidance**
 
-Read the case and value as the committee would. Match them to the six-way comparison on the same date and basis. Check the material reasons against the model, including why the two choices make sense together. Accept a combined argument and clearly dated baseline commentary. Do not require a ranking, a trade call or dynamically rewritten prose.
+Match the preferred combination and per-share value to the six cases on the same date and basis. Check how the analyst interprets the range in light of the assumptions that drive it, especially where a valuation relies on returns the analyst doubts can persist. Accept a supported full range or a reasoned distinction between more and less sustainable outcomes. No narrower interval, probability weights, ranking or trade call is required.
 
-Where live controls and a fixed recommendation coexist, change a supported setting on a copy and identify the case actually recommended. Compare its value with that case on the stated basis. Accept static commentary with an identifiable context and an independently changeable dashboard. Count a problem here only if the recommendation itself is ambiguous, unsupported or inconsistent. Do not prescribe a preferred method.
+Where live controls and a fixed recommendation coexist, change a supported setting on a copy and check the stated case and range on their own basis. Accept clearly dated commentary and an independently changeable dashboard. Evaluate the six-case calculation under item 45. A separate defect there affects this judgment only if it undermines the stated range or recommendation.
 
 Cite evidence for every required condition. Resolve evaluator access errors before scoring.
 
