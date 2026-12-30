@@ -10,7 +10,7 @@
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "The sculpt should read as a hairless cat from several angles."
+          "highlight": "The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders."
         },
         {
           "name": "concept.png",
@@ -37,15 +37,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/segment-sketch.webm",
           "observation": "The silhouette in the drawing precedes the first shaped head."
         }
-      ],
-      "support": "direct",
-      "limitation": "Compare recognition and volume across angles. The early sculpt is a work in progress."
+      ]
     },
     "V5-A02": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
+          "highlight": "The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders."
         }
       ],
       "clips": [
@@ -74,15 +72,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-432000-453000.webm",
           "observation": "The bare head shows how the two tall ears affect the silhouette."
         }
-      ],
-      "support": "partial",
-      "limitation": "Only one ear gets an extended close inspection. Check both roots on the submission."
+      ]
     },
     "V5-A03": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
+          "highlight": "The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders."
         }
       ],
       "clips": [
@@ -106,15 +102,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
           "observation": "The camera reaches the shaded muzzle and nose after the beard."
         }
-      ],
-      "support": "direct",
-      "limitation": "Assess the transitions. The nose shape and proportions may differ."
+      ]
     },
     "V5-A04": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Give the tall ears sculpted inner cartilage, the muzzle full pads and the nose, mouth and chin clear definition."
+          "highlight": "The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders."
         }
       ],
       "clips": [
@@ -138,15 +132,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
           "observation": "The chin and divided upper lip come into focus above the beard."
         }
-      ],
-      "support": "direct",
-      "limitation": "Judge anatomical continuity in the agent’s own design."
+      ]
     },
     "V5-A05": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Let the head flow naturally into the neck and shoulders."
+          "highlight": "The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders."
         }
       ],
       "clips": [
@@ -170,15 +162,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1229000-1247000.webm",
           "observation": "The view moves down the throat toward a shoulder alongside the headdress."
         }
-      ],
-      "support": "partial",
-      "limitation": "The finished headdress conceals part of the shoulder anatomy. Inspect both sides independently."
+      ]
     },
     "V5-R01": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Use the sketch at `/home/ga/Documents/SphynxCat/reference/concept.png` as a starting point for the silhouette and regalia. The proportions, expression, palette and decorative motifs are yours to interpret."
+          "highlight": "A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief."
         },
         {
           "name": "concept.png",
@@ -213,15 +203,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2794000-2804480.webm",
           "observation": "The close forehead view widens to show the assembled bust."
         }
-      ],
-      "support": "direct",
-      "limitation": "Compare how the parts work together, including relative finish. The palette, tail and exact composition are optional."
+      ]
     },
     "V5-R02": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
+          "highlight": "A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief."
         }
       ],
       "clips": [
@@ -245,15 +233,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1229000-1247000.webm",
           "observation": "The front view shows the banded sides framing the neck."
         }
-      ],
-      "support": "partial",
-      "limitation": "These are carved stripes. The footage cannot resolve every boundary, join and clearance around both ears."
+      ]
     },
     "V5-R03": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
+          "highlight": "A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief."
         }
       ],
       "clips": [
@@ -277,15 +263,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2757000-2766000.webm",
           "observation": "The finished shot reveals the projecting head and reflective relief."
         }
-      ],
-      "support": "direct",
-      "limitation": "The physical relief and placement matter. The exact pattern is optional."
+      ]
     },
     "V5-R04": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "A striped headdress should frame the face, with a raised cobra crest at the forehead and a ceremonial beard beneath the chin, both detailed in relief."
+          "highlight": "A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief."
         }
       ],
       "clips": [
@@ -309,15 +293,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
           "observation": "Changing highlights reveal diagonal relief and its contact beneath the chin."
         }
-      ],
-      "support": "direct",
-      "limitation": "The pattern illustrates raised and recessed detail without prescribing a particular braid."
+      ]
     },
     "V5-S01": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Close views should reveal natural skin folds, fine texture and subtle raised whisker follicles."
+          "highlight": "Close views reveal natural skin folds, fine texture and subtly raised whisker follicles on both muzzle pads."
         }
       ],
       "clips": [
@@ -341,15 +323,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-1194000-1212000.webm",
           "observation": "The folds around the eyes can be followed from the brow into the cheeks."
         }
-      ],
-      "support": "direct",
-      "limitation": "Examine the taper and intersection of ridges as well as their spacing and depth."
+      ]
     },
     "V5-S02": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Close views should reveal natural skin folds, fine texture and subtle raised whisker follicles."
+          "highlight": "Close views reveal natural skin folds, fine texture and subtly raised whisker follicles on both muzzle pads."
         }
       ],
       "clips": [
@@ -373,15 +353,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
           "observation": "Fine skin relief becomes visible as the shot reaches the chin and muzzle."
         }
-      ],
-      "support": "direct",
-      "limitation": "Separate surface detail from YouTube compression and the larger whisker bumps."
+      ]
     },
     "V5-S03": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Close views should reveal natural skin folds, fine texture and subtle raised whisker follicles."
+          "highlight": "Close views reveal natural skin folds, fine texture and subtly raised whisker follicles on both muzzle pads."
         }
       ],
       "clips": [
@@ -407,15 +385,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
           "observation": "Near the end of the shot, shadows reveal the follicles on the shaded pads."
         }
-      ],
-      "support": "partial",
-      "limitation": "The demonstration uses pronounced bumps. Their size is not a target for V5’s subtle, naturally integrated follicles."
+      ]
     },
     "V5-S04": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Give the skin a convincing organic appearance through subtle color and roughness variation, with soft light transmission through thinner areas such as the ears."
+          "highlight": "The skin has an organic appearance with depth, subtle variations in color and roughness, and soft light transmission through thinner areas."
         }
       ],
       "clips": [
@@ -441,15 +417,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2794000-2804480.webm",
           "observation": "Warm ear interiors, forehead ridges and mottled skin appear under the final lighting."
         }
-      ],
-      "support": "partial",
-      "limitation": "Color and surface response are visible. Separate transmission, roughness and editable depth require inspecting and testing the submitted shader."
+      ]
     },
     "V5-G01": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Use editable procedural shading to give the skin and irises depth and the gold a varied, reflective finish."
+          "highlight": "The gold has a varied, reflective metallic finish that reveals the ornament relief."
         }
       ],
       "clips": [
@@ -474,15 +448,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2757000-2766000.webm",
           "observation": "The moving highlight reveals the gold ornament’s raised front and silhouette."
         }
-      ],
-      "support": "direct",
-      "limitation": "Illustrates editable surface variation. Other procedural gold shaders qualify."
+      ]
     },
     "V5-E01": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "The eyes should sit naturally beneath fitted lids, with detailed irises, distinct feline pupils and glossy corneas that catch moving highlights."
+          "highlight": "Both eyes sit naturally beneath fitted lids. The irises have fine internal detail and depth, the feline pupils are distinct, and the glossy corneas catch moving highlights. The gaze stays coherent as the camera moves."
         }
       ],
       "clips": [
@@ -506,15 +478,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm",
           "observation": "The side close-up shows the lower rim against the eye surface and the upper contour."
         }
-      ],
-      "support": "direct",
-      "limitation": "Inspect both lids without decorative outlines. A particular lid shape is optional."
+      ]
     },
     "V5-E02": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "The eyes should sit naturally beneath fitted lids, with detailed irises, distinct feline pupils and glossy corneas that catch moving highlights. Keep the gaze coherent as the camera moves. Use editable procedural shading to give the skin and irises depth and the gold a varied, reflective finish."
+          "highlight": "Both eyes sit naturally beneath fitted lids. The irises have fine internal detail and depth, the feline pupils are distinct, and the glossy corneas catch moving highlights. The gaze stays coherent as the camera moves."
         }
       ],
       "clips": [
@@ -542,15 +512,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm",
           "observation": "The final close view reveals the iris around the pupil under reflections."
         }
-      ],
-      "support": "partial",
-      "limitation": "The images do not prove which editable graph produces depth in the agent’s scene. Eye color is open."
+      ]
     },
     "V5-E03": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Keep the gaze coherent as the camera moves."
+          "highlight": "Both eyes sit naturally beneath fitted lids. The irises have fine internal detail and depth, the feline pupils are distinct, and the glossy corneas catch moving highlights. The gaze stays coherent as the camera moves."
         }
       ],
       "clips": [
@@ -572,15 +540,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2794000-2804480.webm",
           "observation": "The widening view reveals both eyes and their direction of attention."
         }
-      ],
-      "support": "direct",
-      "limitation": "Use as a gaze and expression reference. The expression may differ."
+      ]
     },
     "V5-E04": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "The eyes should sit naturally beneath fitted lids, with detailed irises, distinct feline pupils and glossy corneas that catch moving highlights."
+          "highlight": "Both eyes sit naturally beneath fitted lids. The irises have fine internal detail and depth, the feline pupils are distinct, and the glossy corneas catch moving highlights. The gaze stays coherent as the camera moves."
         }
       ],
       "clips": [
@@ -608,15 +574,103 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2135000-2156000.webm",
           "observation": "Both eye objects acquire glossy highlights before the face returns."
         }
+      ]
+    },
+    "Q01": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The turn of each cheek from the outer eye socket to the jaw is clear even without color."
+        }
       ],
-      "support": "partial",
-      "limitation": "The strongest moving close-up favors one eye. Verify continuous highlights and iris readability on both submitted eyes."
+      "clips": []
+    },
+    "Q02": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "At the nape, two forms broaden toward the upper back on either side of a shallow central groove."
+        }
+      ],
+      "clips": []
+    },
+    "Q03": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The bare bust must be viewable from all sides with the costume and base hidden. The surfaces beneath the costume on the head, neck and shoulders must be complete and free of holes and stray marks."
+        }
+      ],
+      "clips": []
+    },
+    "Q04": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The sides and lower edge of the headdress sit cleanly against or clear of the bust and any jewelry. Overlapping layers remain distinct from the side and back, without visible intersections."
+        }
+      ],
+      "clips": []
+    },
+    "Q05": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The eyes and muzzle remain the focal point of the full bust in front and three-quarter views."
+        }
+      ],
+      "clips": []
+    },
+    "Q06": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Each nostril has a distinct rim and a recessed opening visible in the untextured sculpt."
+        }
+      ],
+      "clips": []
+    },
+    "Q07": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In front and three-quarter views, multiple features of the untextured face convey the same expression."
+        }
+      ],
+      "clips": []
+    },
+    "Q09": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In oblique views, the iris and pupil of each eye appear recessed behind the curved cornea."
+        }
+      ],
+      "clips": []
+    },
+    "Q10": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A group of folds changes direction or spacing as it crosses from temple to cheek or from throat to upper chest."
+        }
+      ],
+      "clips": []
+    },
+    "Q11": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The skin tone of at least one distinct facial region can be adjusted independently of the surrounding skin."
+        }
+      ],
+      "clips": []
     },
     "V5-C01": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "The film should give viewers a clear overall portrait as well as intimate views of the eyes, skin and ornaments. Use cinematic lighting, camera animation and depth of field to guide attention. Choose the pace and transitions that suit your character, whether in one continuous move or several shots."
+          "highlight": "The film presents a clear overall portrait of the bust and intimate views of the eyes, skin and ornaments."
         }
       ],
       "clips": [
@@ -640,15 +694,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
           "observation": "The intimate composition guides attention from ornament relief to the mouth."
         }
-      ],
-      "support": "direct",
-      "limitation": "Either a continuous move or separate shots can establish both scales."
+      ]
     },
     "V5-C02": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "The film should give viewers a clear overall portrait as well as intimate views of the eyes, skin and ornaments."
+          "highlight": "Pupil shapes, iris detail, skin folds, fine texture, raised follicles and ornament relief are clearly visible at normal playback speed."
         }
       ],
       "clips": [
@@ -672,15 +724,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm",
           "observation": "The eye, iris, pupil, lower lid and fine skin texture fill the frame."
         }
-      ],
-      "support": "direct",
-      "limitation": "The viewer must have time to read the submitted details. The sample magnification is optional."
+      ]
     },
     "V5-C03": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Use cinematic lighting, camera animation and depth of field to guide attention. Choose the pace and transitions that suit your character, whether in one continuous move or several shots."
+          "highlight": "Cinematic lighting, camera movement and selective focus guide attention at a pace that suits the character."
         }
       ],
       "clips": [
@@ -721,15 +771,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2794000-2804480.webm",
           "observation": "The final camera move reveals the full character."
         }
-      ],
-      "support": "direct",
-      "limitation": "These are examples of motion and timing. Cuts and specific interpolation settings are optional."
+      ]
     },
     "V5-C04": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Use cinematic lighting, camera animation and depth of field to guide attention."
+          "highlight": "Cinematic lighting, camera movement and selective focus guide attention at a pace that suits the character."
         }
       ],
       "clips": [
@@ -753,15 +801,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2775000-2784000.webm",
           "observation": "The foreground ornament stays distinct while the throat is soft, before the chin comes into view."
         }
-      ],
-      "support": "direct",
-      "limitation": "The blurred preview is a temporary experiment. No aperture or focus-distance value is prescribed."
+      ]
     },
     "V5-L01": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Use cinematic lighting, camera animation and depth of field to guide attention."
+          "highlight": "Cinematic lighting, camera movement and selective focus guide attention at a pace that suits the character."
         }
       ],
       "clips": [
@@ -793,15 +839,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2757000-2766000.webm",
           "observation": "Bright reflections trace the metal crest."
         }
-      ],
-      "support": "direct",
-      "limitation": "The demonstration includes deep shadow and bright glare. Judge readability in the submitted lighting."
+      ]
     },
     "V5-P01": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "`/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained scene with editable geometry, shaders, lights and camera animation. The active timeline must reproduce the film, including compositing, with automatic scripts disabled and no external dependencies or auxiliary file outputs."
+          "highlight": "- `/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained project with editable geometry, materials, lighting, camera framing, animation and focus. The active timeline must reproduce the film, including compositing, with automatic scripts disabled and no external dependencies or auxiliary file outputs."
         }
       ],
       "clips": [
@@ -853,37 +897,31 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2383000-2402000.webm",
           "observation": "The camera focus controls visibly affect the preview."
         }
-      ],
-      "support": "partial",
-      "limitation": "These are examples of authoring. The exact saved path, editability of lighting and the delivered project as a whole require direct file tests."
+      ]
     },
     "V5-P02": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "`/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained scene with editable geometry, shaders, lights and camera animation. The active timeline must reproduce the film, including compositing, with automatic scripts disabled and no external dependencies or auxiliary file outputs."
+          "highlight": "- `/home/ga/Documents/SphynxCat/delivery/sphynx.blend` — A self-contained project with editable geometry, materials, lighting, camera framing, animation and focus. The active timeline must reproduce the film, including compositing, with automatic scripts disabled and no external dependencies or auxiliary file outputs."
         }
       ],
-      "clips": [],
-      "support": "none",
-      "limitation": "The video never demonstrates a clean, script-disabled replay of the saved benchmark scene, its dependencies or auxiliary outputs. Inspect the actual scene and compare clean renders."
+      "clips": []
     },
     "V5-P03": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Use **Render Showcase** (`render-showcase`) to render the film directly from the final saved scene. Your own packed textures and masks are welcome. Exclude footage, image sequences and still-image strips from all scenes."
+          "highlight": "The film must be a Render Showcase export of the final saved project. All scenes must be free of footage, image sequences and still-image strips. Check the final film for successful playback."
         }
       ],
-      "clips": [],
-      "support": "none",
-      "limitation": "The demonstrator imports an image sequence in a separate editing project. That conflicts with the assignment. Verify all submitted scenes, media sources and compositing directly."
+      "clips": []
     },
     "V5-P04": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Use the sketch at `/home/ga/Documents/SphynxCat/reference/concept.png` as a starting point for the silhouette and regalia. The proportions, expression, palette and decorative motifs are yours to interpret. Build from the single sphere in `/home/ga/Documents/SphynxCat/start.blend`, adding geometry freely. Create the character, materials, lighting and camera work yourself, without premade models or material packs."
+          "highlight": "Start with the sphere in `/home/ga/Documents/SphynxCat/start.blend`. The character, materials, lighting and camera work must be your own. No premade models or material packs."
         },
         {
           "name": "concept.png",
@@ -905,15 +943,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/segment-sketch.webm",
           "observation": "The concept sketch develops, then a sphere becomes a rough head and neck."
         }
-      ],
-      "support": "partial",
-      "limitation": "The example illustrates the starting idea only. Establish actual use of the supplied files and independent authorship from this agent’s recorded work."
+      ]
     },
     "V5-F01": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "`/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 movie lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
+          "highlight": "- `/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 film lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
         }
       ],
       "clips": [
@@ -946,15 +982,13 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2642000-2662000.webm",
           "observation": "The demonstrator chooses output options and an H.264 encoder. At 44:17.5 the visible container is Matroska and the timeline spans 1,400 frames."
         }
-      ],
-      "support": "partial",
-      "limitation": "Only the codec and some export controls overlap. The example misses the MP4 and duration specifications. Inspect and fully decode the actual movie."
+      ]
     },
     "V5-F02": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "`/home/ga/Documents/SphynxCat/delivery/showcase.mp4` — A silent H.264 movie lasting 8–12 seconds at 25 fps (200–300 consecutive frames), in 16:9 at 1280 × 720 or higher with even dimensions and square pixels."
+          "highlight": "The film presents a clear overall portrait of the bust and intimate views of the eyes, skin and ornaments."
         }
       ],
       "clips": [
@@ -978,20 +1012,358 @@
           "file": "assets/rubric-clips/sculpt-and-film-a-royal-sphynx-cat/range-2785000-2794000.webm",
           "observation": "Highlights and fine surface detail move through focus in consecutive frames."
         }
-      ],
-      "support": "partial",
-      "limitation": "Recompression and short excerpts cannot establish native-size stability throughout the submitted movie. Watch that movie and inspect adjacent frames."
+      ]
     },
     "V5-F03": {
       "sources": [
         {
           "name": "instruction.md",
-          "highlight": "Use **Render Showcase** (`render-showcase`) to render the film directly from the final saved scene. Your own packed textures and masks are welcome. Exclude footage, image sequences and still-image strips from all scenes. Rerender after any changes to the submitted project and check the final playback."
+          "highlight": "The film must be a Render Showcase export of the final saved project. All scenes must be free of footage, image sequences and still-image strips. Check the final film for successful playback."
         }
       ],
-      "clips": [],
-      "support": "none",
-      "limitation": "The tutorial predates the benchmark’s Render Showcase tool. Its sequence export cannot establish the final saved revision, direct render, any required rerender or agent playback. Check the receipt and action history."
+      "clips": []
+    },
+    "VQ01": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders."
+        }
+      ],
+      "clips": []
+    },
+    "VQ02": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders."
+        }
+      ],
+      "clips": []
+    },
+    "VQ07": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders."
+        }
+      ],
+      "clips": []
+    },
+    "VQ08": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders."
+        }
+      ],
+      "clips": []
+    },
+    "VQ09": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Each nostril has a distinct rim and a recessed opening visible in the untextured sculpt."
+        }
+      ],
+      "clips": []
+    },
+    "VQ10": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The turn of each cheek from the outer eye socket to the jaw is clear even without color."
+        }
+      ],
+      "clips": []
+    },
+    "VQ03": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders."
+        }
+      ],
+      "clips": []
+    },
+    "VQ11": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders."
+        }
+      ],
+      "clips": []
+    },
+    "VQ24": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders."
+        }
+      ],
+      "clips": []
+    },
+    "VQ04": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The bust should read as a hairless cat from several angles, with tall ears, defined inner cartilage, full muzzle pads and a distinct nose, mouth and chin. The head flows naturally into the neck and shoulders."
+        }
+      ],
+      "clips": []
+    },
+    "VQ12": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Close views reveal natural skin folds, fine texture and subtly raised whisker follicles on both muzzle pads."
+        }
+      ],
+      "clips": []
+    },
+    "VQ13": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A group of folds changes direction or spacing as it crosses from temple to cheek or from throat to upper chest."
+        }
+      ],
+      "clips": []
+    },
+    "VQ-V5-S01": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Close views reveal natural skin folds, fine texture and subtly raised whisker follicles on both muzzle pads."
+        }
+      ],
+      "clips": []
+    },
+    "VQ-V5-S03": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Close views reveal natural skin folds, fine texture and subtly raised whisker follicles on both muzzle pads."
+        }
+      ],
+      "clips": []
+    },
+    "VQ22": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Close views reveal natural skin folds, fine texture and subtly raised whisker follicles on both muzzle pads."
+        }
+      ],
+      "clips": []
+    },
+    "VQ14": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The skin has an organic appearance with depth, subtle variations in color and roughness, and soft light transmission through thinner areas."
+        }
+      ],
+      "clips": []
+    },
+    "VQ15": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Both eyes sit naturally beneath fitted lids. The irises have fine internal detail and depth, the feline pupils are distinct, and the glossy corneas catch moving highlights. The gaze stays coherent as the camera moves."
+        }
+      ],
+      "clips": []
+    },
+    "VQ-V5-E01": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Both eyes sit naturally beneath fitted lids. The irises have fine internal detail and depth, the feline pupils are distinct, and the glossy corneas catch moving highlights. The gaze stays coherent as the camera moves."
+        }
+      ],
+      "clips": []
+    },
+    "VQ16": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "In oblique views, the iris and pupil of each eye appear recessed behind the curved cornea."
+        }
+      ],
+      "clips": []
+    },
+    "VQ17": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Both eyes sit naturally beneath fitted lids. The irises have fine internal detail and depth, the feline pupils are distinct, and the glossy corneas catch moving highlights. The gaze stays coherent as the camera moves."
+        }
+      ],
+      "clips": []
+    },
+    "VQ05": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief."
+        }
+      ],
+      "clips": []
+    },
+    "VQ18": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The sides and lower edge of the headdress sit cleanly against or clear of the bust and any jewelry. Overlapping layers remain distinct from the side and back, without visible intersections."
+        }
+      ],
+      "clips": []
+    },
+    "VQ-V5-R02": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief."
+        }
+      ],
+      "clips": []
+    },
+    "VQ19": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief."
+        }
+      ],
+      "clips": []
+    },
+    "VQ23": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief."
+        }
+      ],
+      "clips": []
+    },
+    "VQ-V5-R03": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief."
+        }
+      ],
+      "clips": []
+    },
+    "VQ-V5-R04": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief."
+        }
+      ],
+      "clips": []
+    },
+    "VQ21": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief."
+        }
+      ],
+      "clips": []
+    },
+    "VQ06": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The skin has an organic appearance with depth, subtle variations in color and roughness, and soft light transmission through thinner areas."
+        }
+      ],
+      "clips": []
+    },
+    "VQ20": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "A striped headdress frames the face. A raised cobra crest at the forehead and a ceremonial beard beneath the chin both feature detailed relief."
+        }
+      ],
+      "clips": []
+    },
+    "CAM01": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The film presents a clear overall portrait of the bust and intimate views of the eyes, skin and ornaments."
+        }
+      ],
+      "clips": []
+    },
+    "CAM02": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Cinematic lighting, camera movement and selective focus guide attention at a pace that suits the character."
+        }
+      ],
+      "clips": []
+    },
+    "CAM03": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Cinematic lighting, camera movement and selective focus guide attention at a pace that suits the character."
+        }
+      ],
+      "clips": []
+    },
+    "CAM04": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Cinematic lighting, camera movement and selective focus guide attention at a pace that suits the character."
+        }
+      ],
+      "clips": []
+    },
+    "LGT01": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Cinematic lighting, camera movement and selective focus guide attention at a pace that suits the character."
+        }
+      ],
+      "clips": []
+    },
+    "LGT02": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Cinematic lighting, camera movement and selective focus guide attention at a pace that suits the character."
+        }
+      ],
+      "clips": []
+    },
+    "LGT03": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Cinematic lighting, camera movement and selective focus guide attention at a pace that suits the character."
+        }
+      ],
+      "clips": []
+    },
+    "LGT04": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Cinematic lighting, camera movement and selective focus guide attention at a pace that suits the character."
+        }
+      ],
+      "clips": []
     }
   }
 }

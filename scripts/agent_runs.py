@@ -3,6 +3,7 @@ import json
 import re
 from html import escape
 
+from component_scoring import component_score
 from materials import file_size, file_url
 
 
@@ -48,6 +49,8 @@ def load_agent_runs(tasks, root):
 def task_runs(task):
     if "instruction_run" not in task:
         return []
+    if task.get("aggregation"):
+        return [task["instruction_run"], *task.get("prior_instruction_runs", []), *task.get("reference_runs", [])]
     return [*task.get("prior_instruction_runs", []), task["instruction_run"], *task.get("reference_runs", [])]
 
 
@@ -272,8 +275,9 @@ def render_instruction_run(task, run, index, prefix, inline):
         review_note = record.get("review_note")
         note = f'<p><strong>Review note</strong> {escape(review_note)}</p>' if review_note else ""
         reference = f'{number:02}' if historical else f'<a href="#rubric-{number}">{number:02}</a>'
+        label = f'<small>{escape(rubric["label"])}</small> <br>' if "label" in rubric else ""
         rows.append(f'<tr data-rubric-id="{escape(key)}"><th scope="row">{reference}</th>'
-                    f'<td>{inline(rubric["criterion"])}</td><td data-label="Score"><strong>{value}</strong></td>'
+                    f'<td>{label}{inline(rubric["criterion"])}</td><td data-label="Score"><strong>{value}</strong></td>'
                     f'<td data-label="{reason_heading}">{escape(reason)}{carried}{note}</td>'
                     f'<td data-label="{evidence_heading}">{refs}</td></tr>')
     scored = [r["score"] for r in run.get("rows", {}).values() if r["score"] is not None]
@@ -326,6 +330,10 @@ def render_instruction_run(task, run, index, prefix, inline):
             review_info += f'<p><a class="text-link" href="{directory}checklist.json">Checklist used for this run ({len(graded)} criteria)</a></p>'
     elif historical:
         heading += " · earlier rubric"
+        if run.get("graded_checklist"):
+            heading += f' · Job {escape(run["job"].split("_")[-1])}'
+            review_info += (f'<p><a class="text-link" href="{directory}{file_url(run["graded_checklist"])}">'
+                            f'Earlier checklist ({len(graded)} criteria)</a></p>')
     elif task.get("reference_runs"):
         heading += " · Task instruction only"
     outputs = render_outputs(run.get("output_files", []), directory, condition)
@@ -340,6 +348,23 @@ def render_instruction_run(task, run, index, prefix, inline):
         heading = f'{escape(run["solver"])} · Task instruction only · Job {escape(run["job"].split("_")[-1])}'
         status = "Criterion results"
         review_info += render_recording_review(run, scored)
+    if review and review.get("components"):
+        method = task["aggregation"]
+        result = component_score(method, graded, run["rows"])
+        if any(review[k] != v for k, v in result.items()):
+            raise ValueError(f"Stale score for {run['trial']}")
+        heading = (f'Job {escape(run["job"].split("_")[-1])} · {escape(run["model"])} · '
+                   f'Reviewed score {result["percent"]:.2f} / 100')
+        breakdown = []
+        for key, stats in result["components"].items():
+            spec = method["components"][key]
+            weighted = (f' · {stats["earned"]} / {stats["possible"]} weighted'
+                        if "weights" in spec else "")
+            breakdown.append(f'<li><strong>{escape(spec["title"])} · {stats["contribution"]:.2f} / '
+                             f'{spec["points"]}</strong> · {stats["passed"]} / {stats["count"]} passed{weighted}</li>')
+        review_info = f'<div class="prose"><ul>{"".join(breakdown)}</ul></div>' + review_info + outputs + preview
+        outputs = preview = ""
+        status = f"Criterion results · {sum(scored)} / {total} passed before weighting"
     table = (f'<h4>{status}</h4>'
             '<div class="rubric-table-wrapper" role="region" aria-label="Agent run scores" tabindex="0">'
             f'<table class="rubric-table run-results"><caption class="sr-only">{heading} results</caption>'

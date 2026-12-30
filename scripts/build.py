@@ -285,6 +285,9 @@ def catalog_row(task: dict) -> str:
     material_count = len(task["materials"])
     material_meta = (f"<span>{material_count} support {'file' if material_count == 1 else 'files'}</span>"
                      if "checklist_path" not in task or material_count else "")
+    result = task.get("instruction_run", {}).get("reverification", {})
+    if result.get("components"):
+        material_meta += f'<span>Reviewed <strong>{result["percent"]:.2f}</strong> / 100</span>'
     return f'''<li class="task-row" data-task-key="{task['task_key']}" data-search="{esc(' '.join(search.lower().split()))}">
           <a class="task-card" href="./tasks/{task['slug']}/index.html">
             <span class="task-id">{task['task_key']}</span>
@@ -478,6 +481,15 @@ def build_task(task: dict, tasks: list[dict]) -> str:
     detail_heading = '<th scope="col">Video clip</th>' if has_clips else ""
     checklist = task.get("checklist_path")
     sources = {material["name"]: material for material in task["material_files"]}
+    scoring_intro = ""
+    if method := task.get("aggregation"):
+        parts = []
+        for key, spec in method["components"].items():
+            numbers = [r["number"] for r in task["rubrics"] if r["component"] == key]
+            parts.append(f'<a class="text-link" href="#rubric-{numbers[0]}">'
+                         f'{esc(spec["title"])} · {len(numbers)} criteria · {spec["points"]} points</a>')
+        scoring_intro = (f'<div class="prose"><p>{" &nbsp; ".join(parts)}</p>'
+                         f'<p>{esc(method["rule"])}</p><p>{esc(method["note"])}</p></div>')
     for rubric in task["rubrics"]:
         source = inline(rubric["source"])
         if rubric["source"] in sources:
@@ -491,7 +503,13 @@ def build_task(task: dict, tasks: list[dict]) -> str:
                      f'aria-label="Play criterion {number} clip, {esc(c["label"])}">{esc(c["label"])}</a>'
                      for c in rubric["clips"]]
             detail_cell = '<td class="rubric-clips">' + (' '.join(links) or 'No direct clip') + '</td>'
-        rows.append(f'<tr id="rubric-{rubric["number"]}"><th scope="row"><a href="#rubric-{rubric["number"]}" aria-label="Criterion {rubric["number"]} permalink">{rubric["number"]:02d}</a></th><td>{inline(rubric["criterion"])}</td><td class="rubric-source">{source}</td>{detail_cell}</tr>')
+        criterion = inline(rubric["criterion"])
+        if "label" in rubric:
+            details = "".join(f"<p>{inline(line)}</p> " for line in
+                              [*rubric["description"].splitlines(), *rubric["evidence"]] if line)
+            criterion = (f'<small>{esc(rubric["label"])}</small> <div class="outcome-description">{criterion}</div> '
+                         f'<details class="reviewer-guidance"><summary>Scoring guide</summary> {details}</details>')
+        rows.append(f'<tr id="rubric-{rubric["number"]}"><th scope="row"><a href="#rubric-{rubric["number"]}" aria-label="Criterion {rubric["number"]} permalink">{rubric["number"]:02d}</a></th><td>{criterion}</td><td class="rubric-source">{source}</td>{detail_cell}</tr>')
     evidence_ui = "".join(popovers)
     if has_clips:
         evidence_ui += ('<div class="clip-preview" hidden><video muted playsinline preload="none" aria-hidden="true"></video></div>'
@@ -555,7 +573,7 @@ def build_task(task: dict, tasks: list[dict]) -> str:
           </section>{coverage_section}
           <section id="rubrics" class="task-section" aria-labelledby="rubrics-title">
             <div class="section-heading"><h2 id="rubrics-title">Outcome rubric</h2><span class="section-meta">{len(task['rubrics'])} criteria</span></div>
-            <div class="rubric-table-wrapper" role="region" aria-label="Outcome rubric table" tabindex="0"><table class="rubric-table"><caption class="sr-only">Outcome rubric for {esc(task['title'])}</caption><thead><tr><th scope="col">#</th><th scope="col">Outcome criterion</th><th scope="col">Source</th>{detail_heading}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>{evidence_ui}
+            {scoring_intro}<div class="rubric-table-wrapper" role="region" aria-label="Outcome rubric table" tabindex="0"><table class="rubric-table"><caption class="sr-only">Outcome rubric for {esc(task['title'])}</caption><thead><tr><th scope="col">#</th><th scope="col">Outcome criterion</th><th scope="col">Source</th>{detail_heading}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>{evidence_ui}
           </section>
 {materials_section}
 {render_agent_runs(task, prefix, inline)}

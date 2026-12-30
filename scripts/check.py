@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from zipfile import ZipFile
 
+from component_scoring import component_score
 from agent_runs import EVIDENCE_TYPES, evidence_group, load_agent_runs, run_condition, task_runs
 from build import OUTPUT, ROOT, SOURCE, load_tasks, load_tutorials, plain_text
 from materials import file_url, load_materials, sha256
@@ -251,6 +252,9 @@ def check():
             assert checks["instruction_sha256"] == sha256(ROOT / "harbor-tasks" / task["slug"] / "instruction.md")
         has_clips = any(r.get("clips") for r in task["rubrics"])
         for row, rubric in zip(expected, task["rubrics"]):
+            if "label" in rubric:
+                row[1] = compact(plain_text(" ".join([rubric["label"], rubric["criterion"], "Scoring guide",
+                                                      rubric["description"], *rubric["evidence"]])))
             if "sources" in rubric:
                 row[2] = " ".join(src["name"] for src in rubric["sources"])
                 for src in rubric["sources"]:
@@ -301,6 +305,7 @@ def check():
             assert ordered.index("agent-run") == ordered.index(previous) + 1
         for index, (condition, run) in enumerate(zip(conditions, runs, strict=True)):
             namespace = f"run-{index}-" if index else ""
+            graded = run.get("graded_rubrics", task["rubrics"])
             if review := run.get("reverification"):
                 folder = Path("assets/agent-runs") / task["slug"] / run["trial"]
                 with ZipFile(OUTPUT / folder / review["results"]) as bundle:
@@ -334,8 +339,28 @@ def check():
                         assert verification["percent"] == review["percent"] == percent
                         assert json.loads(bundle.read("reward.json"))["score"] == percent
                         assert f'{sum(ratings.values())} / {len(ratings)} ({percent:.2f}%)' in path.read_text(encoding="utf-8")
-                        assert hashlib.sha256(bundle.read("checklist.json")).hexdigest() == sha256(OUTPUT / task["checklist_path"])
+                        checklist_path = (folder / run["graded_checklist"] if run.get("graded_checklist")
+                                          else task["checklist_path"])
+                        assert hashlib.sha256(bundle.read("checklist.json")).hexdigest() == sha256(OUTPUT / checklist_path) == review["checklist_sha256"]
                         assert hashlib.sha256(bundle.read("instruction.md")).hexdigest() == run["instruction_sha256"]
+                    if review.get("components"):
+                        checklist = bundle.read("checklist.json")
+                        assert checklist == (OUTPUT / task["checklist_path"]).read_bytes()
+                        assert hashlib.sha256(checklist).hexdigest() == review["checklist_sha256"]
+                        assert hashlib.sha256(bundle.read("instruction.md")).hexdigest() == run["instruction_sha256"]
+                        result = component_score(task["aggregation"], graded, run["rows"])
+                        assert all(review[k] == verification[k] == val for k, val in result.items())
+                        assert json.loads(bundle.read("reward.json"))["score"] == result["percent"]
+                        assert f'Reviewed score {result["percent"]:.2f} / 100' in path.read_text(encoding="utf-8")
+                        assert json.loads(bundle.read("harbor/reward.json")) == run["harbor"]
+                        original = json.loads(bundle.read("harbor/verification.json"))["criteria"]
+                        initial = json.loads(bundle.read("initial-visual-review.json"))
+                        ratings = {k: v["score"] for k, v in run["rows"].items()}
+                        assert review["passed"] == sum(ratings.values()) and review["count"] == len(ratings)
+                        baseline = {i["id"]: i["score"] for i in original + initial}
+                        assert len(baseline) == len(original) + len(initial) == len(ratings)
+                        assert ratings == {**baseline, **verification["overrides"]}
+                        assert verification["overrides"] == {k: v for k, v in ratings.items() if v != baseline[k]}
                     if diagnostic := review.get("weighted_comparison"):
                         weights = verification["prior_weights"]
                         assert weights.keys() == run["rows"].keys()
@@ -345,10 +370,10 @@ def check():
                         assert diagnostic == {"earned": earned, "possible": total}
                         assert f'{earned} / {total} ({100 * earned / total:.2f}%)' in path.read_text(encoding="utf-8")
                     assert verification["observations"] == run["evidence"]
-                    assert review["changed"] + review["carried"] == len(task["rubrics"])
+                    assert review["changed"] + review["carried"] == len(graded)
                     assert review["carried"] == sum(r["origin"] == "carried_forward" for r in run["rows"].values())
-                    assert len(verification["criteria"]) == len(task["rubrics"])
-                    for item, rubric in zip(verification["criteria"], task["rubrics"]):
+                    assert len(verification["criteria"]) == len(graded)
+                    for item, rubric in zip(verification["criteria"], graded):
                         assert item["criterion"] == plain_text(rubric["criterion"])
                         assert (item["id"], item["number"]) == (rubric["id"], rubric["number"])
                         assert all(item[key] == val for key, val in run["rows"][item["id"]].items())
@@ -391,7 +416,7 @@ def check():
                 rating = item.get("score")
                 assert rating is None or type(rating) is int and rating in (0, 1)
                 assert len(cells) == 6 and cells[:4] == [rubric["id"], f"{rubric['number']:02}",
-                    compact(plain_text(rubric["criterion"])), "null" if rating is None else str(rating)]
+                    compact(plain_text(rubric.get("label", "") + " " + rubric["criterion"])), "null" if rating is None else str(rating)]
                 assert cells[4] and cells[5]
                 expected_groups = {}
                 if recording:
@@ -412,10 +437,10 @@ def check():
                 for kind, refs in expected_groups.items():
                     assert f"{EVIDENCE_TYPES[kind]} ({len(refs)})" in cells[5]
             for item in run.get("output_files", []):
-                path = Path("assets/agent-runs") / task["slug"] / run["trial"] / "outputs" / item["name"]
-                assert f"../../{file_url(path.as_posix())}" in page.links
-                assert (OUTPUT / path).stat().st_size == item["bytes"]
-                assert sha256(OUTPUT / path) == sha256(ROOT / path) == item["sha256"]
+                output_path = Path("assets/agent-runs") / task["slug"] / run["trial"] / "outputs" / item["name"]
+                assert f"../../{file_url(output_path.as_posix())}" in page.links
+                assert (OUTPUT / output_path).stat().st_size == item["bytes"]
+                assert sha256(OUTPUT / output_path) == sha256(ROOT / output_path) == item["sha256"]
     for css in (OUTPUT / "assets").glob("*.css"):
         for ref in re.findall(r"url\(['\"]?([^)'\"]+)", css.read_text(encoding="utf-8")):
             assert (css.parent / ref).is_file(), f"Missing CSS asset {ref}"

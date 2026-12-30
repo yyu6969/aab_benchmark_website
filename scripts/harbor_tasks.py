@@ -30,6 +30,9 @@ def load_harbor_tasks(root, existing):
             raise ValueError(f"Evidence must match the exported criterion IDs for {slug}")
         rubrics = []
         markdown = [f"# {entry['title']}", "## Task instruction", instruction, "## Outcome rubric"]
+        aggregation = checklist.get("aggregation")
+        if aggregation:
+            markdown.extend([aggregation["rule"], aggregation["note"]])
         for index, item in enumerate(items, 1):
             detail = evidence["criteria"][item["id"]]
             sources, clips = detail["sources"], detail["clips"]
@@ -51,6 +54,16 @@ def load_harbor_tasks(root, existing):
             source = ", ".join(names)
             rubrics.append({"number": index, "id": item["id"], "criterion": item["criterion"],
                             "description": item["description"], "source": names[0], "sources": sources, "clips": clips})
+            if aggregation:
+                spec = aggregation["components"][item["component"]]
+                rubric = rubrics[-1]
+                rubric.update({k: item[k] for k in ("component", "group", "weight", "original_id")})
+                if "importance" in item:
+                    rubric["importance"] = item["importance"]
+                level = f'{item["importance"]} · ' if "importance" in item else ""
+                rubric["label"] = (f'{spec["title"]} · {item["id"]} · {item["group"]} · '
+                                   f'{level}Weight {item["weight"]}')
+                markdown.append(f'**{rubric["label"]}**')
             markdown.extend([f"### {index}. {item['criterion']}", item["description"]])
             if checklist["schema_version"] == "binary_outcome_checklist":
                 # The criterion is a title in this schema. Its description defines the outcome.
@@ -64,6 +77,8 @@ def load_harbor_tasks(root, existing):
                       "rubrics": rubrics, "materials": list(evidence["materials"].values()),
                       "recording": {"filename": evidence["recording"], "duration_seconds": evidence["duration_seconds"]}, "markdown": "\n\n".join(markdown) + "\n",
                       "checklist_path": f"data/{slug}/checklist.json"})
+        if aggregation:
+            tasks[-1]["aggregation"] = aggregation
         if "requirements_coverage" in evidence:
             tasks[-1]["requirements_coverage"] = evidence["requirements_coverage"]
         if (directory / slug / "process-checks.json").is_file():
