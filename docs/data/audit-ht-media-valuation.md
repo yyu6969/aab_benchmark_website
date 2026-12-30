@@ -36,11 +36,11 @@ The committee expects three editable workbooks in the working folder, with a bri
 
 ## Outcome rubric
 
-The review follows the recorded workflow. Broader requirements appear beside related activities. File preservation opens the review, and committee conclusions and deliveries close it. Analysts may choose their own sequence.
-
 ## 01 Source files
 
 ### 1. Preserve the original Bad Model Example.ods.
+
+**Weight 1 · Supporting**
 
 Pass (1): The starter remains available in the working folder with its original financial content, structure and functionality intact.
 Fail (0): Any required condition is unmet. The original is missing, replaced by the repaired model or otherwise materially altered.
@@ -54,6 +54,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 2. Preserve the original trading data and annual report evidence.
+
+**Weight 1 · Supporting**
 
 Pass (1): The daily price CSV, annual report extracts and issuer pages remain intact at their supplied paths. Source content is recoverable without lost records or changes to the evidence.
 Fail (0): Any required condition is unmet. A source is overwritten, altered in substance, removed or replaced by a derived summary.
@@ -69,6 +71,8 @@ instruction.md
 ## 02 Worksheet directory
 
 ### 3. Refresh a linked worksheet directory using Generic Macros.ods.
+
+**Weight 2 · Important**
 
 Pass (1): The utility creates or updates a directory for the intended workbook. Links reach the correct sheets and reflect the current sheet set without duplicate or obsolete entries after refresh.
 Fail (0): Any required condition is unmet. The directory is static, incomplete for its intended scope, stale, duplicated or contains broken destinations.
@@ -87,6 +91,8 @@ instruction.md
 
 ### 4. Link income, equity and cash flow across all three statements.
 
+**Weight 4 · Core**
+
 Pass (1): Operating cash reconciles to earnings and relevant noncash movements, directly or by a bridge. Closing equity reflects earnings, distributions and separately supported ownership movements, including applicable minority effects. Genuine historical gaps are isolated and explained to the extent of the records.
 Fail (0): Any required condition is unmet. A supported movement is missing, disconnected or duplicated, or unexplained residuals stand in for transactions.
 
@@ -103,6 +109,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 5. Balance the statements without unexplained plugs.
+
+**Weight 4 · Core**
 
 Pass (1): Assets equal liabilities plus equity for the historical and forecast periods supported by the data, including after scenario changes. Allow only demonstrable source precision effects. Identify genuinely unsupported historical periods as gaps. Financing balances have an independent rationale.
 Fail (0): Any required condition is unmet. Any unexplained imbalance remains or a residual forces agreement without a financing or accounting basis.
@@ -122,6 +130,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 6. Reconcile closing cash independently of the balance check.
+
+**Weight 4 · Core**
 
 Pass (1): Opening cash plus operating, investing, financing and other supported cash movements yields closing cash for each applicable period, allowing documented source rounding. Reconcile that result to the balance sheet on a consistent cash definition.
 Fail (0): Any required condition is unmet. Closing cash is copied or forced without a flow bridge, or a cash difference lacks source or timing support.
@@ -144,6 +154,8 @@ instruction.md
 
 ### 7. Demonstrate valuation sensitivity to WACC.
 
+**Weight 4 · Core**
+
 Pass (1): A traceable comparison isolates the WACC effect at comparable assumptions and agrees with the DCF. The investment case explains what the modeled change means for value, consistently with the comparison.
 Fail (0): Any required condition is unmet. The effect is missing, confounded, inconsistent with the DCF or left unexplained in the investment case.
 
@@ -163,6 +175,8 @@ instruction.md
 
 ### 8. Cover FY2006–FY2020 with FY2011 as the initial historical cutoff.
 
+**Weight 4 · Core**
+
 Pass (1): The three statements cover all fifteen March fiscal years in order, with the initial actual period through FY2011 and forecasts from FY2012. Identify unavailable historical data separately.
 Fail (0): Any required condition is unmet. A required fiscal period is absent or misplaced, or the initial actual and forecast boundary differs.
 
@@ -175,6 +189,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 9. Move the historical cutoff independently.
+
+**Weight 4 · Core**
 
 Pass (1): A user can change the history boundary within the supported range while keeping the valuation and terminal years fixed. Actual and forecast designations follow the selected year.
 Fail (0): Any required condition is unmet. The boundary is fixed, forces another date to move, or leaves a period designated incorrectly.
@@ -191,6 +207,8 @@ instruction.md
 
 ### 10. Preserve reported HT Media actuals on the correct basis.
 
+**Weight 4 · Core**
+
 Pass (1): Material historical figures trace to the supplied records with consistent fiscal year, reporting scope, signs and units. Reclassifications or corrections leave the original figures recoverable and explain material differences.
 Fail (0): Any required condition is unmet. A material actual is invented, overwritten without trace, misaligned, or mixes incompatible reporting bases.
 
@@ -204,6 +222,8 @@ instruction.md
 
 ### 11. Distinguish reported figures, historical estimates and unavailable actuals and explain the resulting limitations.
 
+**Weight 4 · Core**
+
 Pass (1): Readers can distinguish reported amounts, including genuine zeros, from historical estimates or reconstructions and from unavailable actuals. The basis of each reconstruction is identifiable. Missing actuals and their effects on dependent measures remain clear and distinct from forecasts.
 Fail (0): Any required condition is unmet. An estimate is indistinguishable from a reported amount, a reconstruction lacks a basis, a missing actual is silently filled or a dependent figure appears to be reported without support.
 
@@ -216,6 +236,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 12. Reconcile material historical differences between current tax expense, tax payments and current tax balances.
+
+**Weight 4 · Core**
 
 Pass (1): Current tax charges, cash paid and movements in the related payable or recoverable balances reconcile on a consistent basis for supported periods. Material differences reflect identifiable noncash, scope or other movements to the extent supported. Any material remainder can be identified and the limits of the records are explained.
 Fail (0): Any required condition is unmet. A material tax difference is missing, forced to balance, misclassified or left without a source-based explanation where one is available. A material unresolved difference with no explanation of the limitation also fails.
@@ -234,6 +256,8 @@ instruction.md
 
 ### 13. Reconcile material historical changes in financial investments with purchases, sales and maturities.
 
+**Weight 4 · Core**
+
 Pass (1): The change in financial investment balances can be reconciled to net cash transactions on the same scope. The analysis accounts for material disclosed differences between cash and carrying values to the extent the records permit. Any remaining material difference is identifiable with a specific explanation of the evidence gap.
 Fail (0): Any required condition is unmet. A material difference is omitted, is closed by a balancing adjustment or is left as a generic residual despite relevant disclosures. A sale receipt treated as a carrying value without support or a double-counted adjustment also fails.
 
@@ -250,6 +274,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 14. Distinguish inputs, same-sheet formulas and cross-sheet formulas.
+
+**Weight 2 · Important**
 
 Pass (1): The maintenance utility consistently distinguishes inputs, formulas confined to the current sheet and formulas referencing another sheet in the intended range. Each distinction follows the actual references and remains correct after edits and refresh.
 Fail (0): Any required condition is unmet. A class cannot be distinguished, a valid formula is assigned to the wrong class, or a previous classification persists after the cell changes class.
@@ -270,6 +296,8 @@ instruction.md
 
 ### 15. Preserve material business detail in operating and investment schedules and reconcile revenue and expenses.
 
+**Weight 4 · Core**
+
 Pass (1): Material business detail in the supplied operating and investment schedules remains traceable to the repaired amounts or to a supported regrouping or change in scope. Revenue and expense components by business enter the appropriate totals exactly once in the correct periods.
 Fail (0): Any required condition is unmet. A material business distinction disappears into an aggregate without a traceable mapping or explanation, or a material revenue or expense amount is omitted, duplicated, mistimed or replaced by a rate alone.
 
@@ -284,6 +312,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 16. Drive the forecast with editable operating assumptions.
+
+**Weight 4 · Core**
 
 Pass (1): A user can change material forecast assumptions without reconstructing the calculations they drive. Changes reach affected schedules, earnings and related balances or cash flows for as long as the economic effect lasts, including after a supported cutoff change. Reported history remains intact.
 Fail (0): Any required condition is unmet. A material assumption cannot be changed in practice, a required dependency remains fixed or stops prematurely, or a forecast edit overwrites reported history.
@@ -304,6 +334,8 @@ instruction.md
 
 ### 17. Select different financial metrics on the model dashboard.
 
+**Weight 2 · Important**
+
 Pass (1): The user can select different financial measures, and the visible metric name, units where relevant and displayed data agree with each selection.
 Fail (0): Any required condition is unmet. The selector is static, changes only a label or displays data for a different measure.
 
@@ -318,6 +350,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 18. Distinguish actuals and forecasts on the dashboard.
+
+**Weight 2 · Important**
 
 Pass (1): The dashboard clearly distinguishes actuals from forecasts for the selected data under the active cutoff and scenario. If it also shows a fixed benchmark or estimates for missing history, their basis remains clear.
 Fail (0): Any required condition is unmet. A displayed period is materially misidentified, its status is unclear or a fixed historical observation is presented as a new forecast without qualification.
@@ -336,6 +370,8 @@ instruction.md
 
 ### 19. Reconcile capital spending to plant and cash flow.
 
+**Weight 4 · Core**
+
 Pass (1): Asset additions and investing cash flows are linked to the correct fiscal periods. Plant movements reflect relevant disposals and timing or noncash differences. Financial investment trades are separate from operating capital spending.
 Fail (0): Any required condition is unmet. Spending, plant and cash movements are inconsistent, a rate substitutes for spending, or securities proceeds distort capital spending.
 
@@ -353,6 +389,8 @@ instruction.md
 
 ### 20. Compare CapEx with depreciation.
 
+**Weight 4 · Core**
+
 Pass (1): Matched spending and depreciation show their relative magnitude, including a clearly labeled reciprocal where equivalent. The diagnostic follows the relevant years and active scenario.
 Fail (0): Any required condition is unmet. The measure is missing, stale or incorrect. Comparing unrelated years or using a rate in place of spending fails.
 
@@ -369,6 +407,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 21. Compare CapEx with EBITDA.
+
+**Weight 4 · Core**
 
 Pass (1): CapEx and EBITDA are matched in period and operating scope. The reported investment intensity follows the active case and agrees across operating and decision views. A missing or zero EBITDA base is distinguishable from zero investment when EBITDA is positive.
 Fail (0): Any required condition is unmet. The comparison is missing, stale, incorrect or materially inconsistent across views, or an undefined comparison is presented as measured zero spending intensity.
@@ -389,6 +429,8 @@ instruction.md
 
 ### 22. Reconcile operating working capital to its cash effects.
 
+**Weight 4 · Core**
+
 Pass (1): Operating balances and their changes tie to cash effects on a consistent scope and sign basis. Noncash and classification differences are supported. Unresolvable historical differences are isolated with evidence of the limitation.
 Fail (0): Any required condition is unmet. Material operating items are omitted or misclassified, or a difference that can be traced is left unresolved.
 
@@ -405,6 +447,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 23. Compare operating working capital with EBITDA.
+
+**Weight 4 · Core**
 
 Pass (1): Operating working capital and EBITDA use consistent scope and defensible timing. The comparison excludes financing positions or reconciles them out. The reported measure agrees across relevant schedules and views for the active case. Undefined comparisons remain distinguishable from measured zeros.
 Fail (0): Any required condition is unmet. The numerator contains unreconciled financing items, the basis is inconsistent or a reported comparison is missing, stale, contradictory or falsely numeric.
@@ -425,6 +469,8 @@ instruction.md
 
 ### 24. Show EBITDA growth.
 
+**Weight 4 · Core**
+
 Pass (1): EBITDA growth compares the active period with the preceding comparable EBITDA. The reported measure is consistent across operating and decision views. A missing or zero prior base is distinguishable from measured zero growth.
 Fail (0): Any required condition is unmet. The growth measure is missing, incorrect, stale, based on another series or presented as a measured rate when its comparison base is unusable.
 
@@ -441,6 +487,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 25. Show EBITDA margin.
+
+**Weight 4 · Core**
 
 Pass (1): The EBITDA margin relates EBITDA to corresponding revenue. The diagnostic follows the relevant years and active scenario.
 Fail (0): Any required condition is unmet. The measure is missing, stale or incorrect. A different profit measure or unmatched revenue fails.
@@ -461,6 +509,8 @@ instruction.md
 
 ### 26. Reconcile debt balances, financing flows and interest.
 
+**Weight 4 · Core**
+
 Pass (1): Debt changes reconcile to financing cash flows and substantiated noncash movements. Material differences between accrued and paid interest are accounted for with support. Genuine historical gaps are isolated and their implications explained.
 Fail (0): Any required condition is unmet. Supported principal or interest movements are omitted, double counted, confused with each other or replaced by unexplained differences.
 
@@ -477,6 +527,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 27. Calculate borrowing cost on average debt.
+
+**Weight 4 · Core**
 
 Pass (1): Interest expense and average outstanding debt cover the same period and financing scope. Opening and closing balances or equivalent exposure weighting qualify. The reported rate follows the active case and distinguishes no borrowing exposure from a measured zero cost.
 Fail (0): Any required condition is unmet. The rate is missing, incorrect or stale, uses mismatched claims or timing, or reports a borrowing cost on an unusable debt base.
@@ -497,6 +549,8 @@ instruction.md
 
 ### 28. Run repeatable offline market refresh automation from Read Google from List.ods.
 
+**Weight 2 · Important**
+
 Pass (1): The saved workbook contains callable offline automation that rebuilds the current observations and summaries from the local CSV. The documented refresh and save workflow gives the same current results on repeat use and after reopening or refreshing as instructed.
 Fail (0): Any required condition is unmet. The automation is missing or unusable offline, or the workflow leaves duplicates, obsolete rows or a prior result in place of current data.
 
@@ -516,6 +570,8 @@ instruction.md
 
 ### 29. Run the saved general utility repeatedly and safely offline.
 
+**Weight 2 · Important**
+
 Pass (1): Generic Macros.ods contains runnable automation after a fresh offline session. Repeat maintenance acts on the intended workbook and preserves unrelated data, formula meaning, recalculation behavior and financial results.
 Fail (0): Any required condition is unmet. Automation is unusable after restart, targets another document or causes unintended changes to financial calculations or data.
 
@@ -530,6 +586,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 30. Provide a brief handoff for the maintenance workflows.
+
+**Weight 1 · Supporting**
 
 Pass (1): The guidance enables a user to target the intended workbook, refresh the directory and apply the input and formula distinctions, including any essential setup.
 Fail (0): Any required condition is unmet. One workflow is omitted or the guidance leaves an essential target or invocation step indeterminate.
@@ -546,6 +604,8 @@ instruction.md
 
 ### 31. Compute ROIC on average invested capital.
 
+**Weight 4 · Core**
+
 Pass (1): After-tax operating profit is divided by average invested capital for the same scope and period. Use opening and closing balances or a supportable time-weighted equivalent. Missing opening data and unusable denominators are identified.
 Fail (0): Any required condition is unmet. The calculation silently uses an ending balance, inconsistent numerator, misaligned period or unsupported denominator.
 
@@ -561,6 +621,8 @@ instruction.md
 
 ### 32. Assess ROIC against the original ROACE.
 
+**Weight 4 · Core**
+
 Pass (1): ROIC and the original unadjusted ROACE from the financial summary are compared on matched periods. The explanation addresses earnings and capital definitions and the implications for interpreting returns.
 Fail (0): Any required condition is unmet. The comparison substitutes another return measure, omits a verifiable original reference or draws a conclusion inconsistent with the measures.
 
@@ -575,6 +637,8 @@ instruction.md
 ## 17 Forecast switch
 
 ### 33. Switch actual amounts and forecasts across schedules and statements.
+
+**Weight 4 · Core**
 
 Pass (1): Moving the cutoff changes the data sources and forecast calculations for affected years across the schedules and statements. Restoring it recovers the original history.
 Fail (0): Any required condition is unmet. Only period labels move, an affected calculation stays on the wrong basis, or changing the cutoff destroys history.
@@ -593,6 +657,8 @@ instruction.md
 
 ### 34. Implement the original depreciation case.
 
+**Weight 4 · Core**
+
 Pass (1): The original case preserves or faithfully reconstructs the supplied accounting method. Eligible investment affects the charge and carrying amount throughout the applicable recognition periods, including when a supported cutoff change puts that investment in the forecast.
 Fail (0): Any required condition is unmet. A frozen plan, an isolated subsidiary charge or another method replaces the original calculation, or an asset contribution disappears while the method still requires a charge.
 
@@ -610,6 +676,8 @@ instruction.md
 
 ### 35. Implement detailed asset-retirement depreciation.
 
+**Weight 4 · Core**
+
 Pass (1): The detailed method accounts for opening assets and new additions, their remaining lives or retirement patterns, and the release of retired cost and accumulated depreciation. Any remaining book value is treated consistently.
 Fail (0): Any required condition is unmet. The case lacks working retirements or leaves unsupported asset balances, duplicated releases or expense on retired assets.
 
@@ -624,6 +692,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 36. Implement the net plant depreciation case.
+
+**Weight 4 · Core**
 
 Pass (1): Depreciation is calculated on a defensible net depreciable plant basis with coherent rates and timing of relevant asset movements.
 Fail (0): Any required condition is unmet. The case is missing, uses an unrelated base or fails to respond to relevant plant assumptions.
@@ -640,6 +710,8 @@ instruction.md
 
 ### 37. Derive invested capital from operating balances.
 
+**Weight 4 · Core**
+
 Pass (1): Operating assets less operating liabilities yield a traceable capital base on consistent scope for supported periods. Financing claims and nonoperating positions are excluded or explicitly reconciled out.
 Fail (0): Any required condition is unmet. An unsupported residual, unadjusted financing claim or material nonoperating asset distorts operating capital. Agreement with the financing total alone is insufficient.
 
@@ -655,6 +727,8 @@ instruction.md
 
 ### 38. Derive invested capital from financing balances.
 
+**Weight 4 · Core**
+
 Pass (1): The separate funding build reconciles equity and relevant funding claims to capital invested in operations by consistently adjusting for nonoperating positions.
 Fail (0): Any required condition is unmet. The calculation starts from operating capital itself, omits a material funding source or misstates nonoperating offsets.
 
@@ -667,6 +741,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 39. Reconcile the two independently computed invested capital measures.
+
+**Weight 4 · Core**
 
 Pass (1): Operating and financing capital agree for corresponding periods and cases or reconcile to the same scope through identifiable differences. Both calculations can be traced independently without duplication or a balancing residual.
 Fail (0): Any required condition is unmet. Either view is copied from the other, a plug masks a difference, or a discrepancy remains unsupported.
@@ -687,6 +763,8 @@ instruction.md
 
 ### 40. Compare annual forecast NOPAT and ROIC across the three depreciation methods.
 
+**Weight 4 · Core**
+
 Pass (1): For each forecast year the committee can compare NOPAT and ROIC for the original, net plant and detailed retirement methods. Each pair agrees with its own depreciation case under the same operating plan and the stated average capital convention.
 Fail (0): Any required condition is unmet. A year, method or measure is missing, values come from another case, or an unrelated change in the operating plan distorts the comparison.
 
@@ -704,6 +782,8 @@ instruction.md
 
 ### 41. Support a forecast-based terminal ROIC case.
 
+**Weight 4 · Core**
+
 Pass (1): The forecast basis incorporates return economics from the matching forecast and depreciation case into continuing operations.
 Fail (0): Any required condition is unmet. The forecast option is merely a label, relies on unrelated fixed economics or draws from the wrong case.
 
@@ -719,6 +799,8 @@ instruction.md
 
 ### 42. Support a sustainable terminal ROIC case.
 
+**Weight 4 · Core**
+
 Pass (1): The sustainable alternative has an identifiable long-run return basis linked to the continuing economics. It can be evaluated separately from the forecast basis.
 Fail (0): Any required condition is unmet. The assumption has no economic effect where it should matter, or the mode merely relabels the forecast result.
 
@@ -733,6 +815,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 43. Fund long-run growth and maintenance investment.
+
+**Weight 4 · Core**
 
 Pass (1): Continuing cash flow reflects asset replacement and the net investment in operating assets and working capital required by long-term growth and returns. Reinvestment is deducted once.
 Fail (0): Any required condition is unmet. The model permits unfunded growth without justification, omits replacement needs or double counts net investment.
@@ -753,6 +837,8 @@ instruction.md
 
 ### 44. Select valuation scenarios interactively on the dashboard.
 
+**Weight 2 · Important**
+
 Pass (1): All depreciation and terminal return alternatives can be selected through the dashboard. The selected case is identifiable, and affected displayed results agree with that case for the measures and periods they represent.
 Fail (0): Any required condition is unmet. A case is inaccessible or ambiguous, a switch changes labels alone, or a displayed result contradicts the selected case or its stated period.
 
@@ -769,6 +855,8 @@ instruction.md
 ## 25 DCF and equity
 
 ### 45. Calculate unlevered free cash flows for the explicit forecast.
+
+**Weight 4 · Core**
 
 Pass (1): Flows reconcile to after-tax operations, noncash adjustments, operating investment and working capital changes once with correct signs. Financing flows and unrelated investment proceeds are excluded.
 Fail (0): Any required condition is unmet. A material operating use or source is missing or duplicated, or the result includes unadjusted financing or unrelated portfolio flows.
@@ -787,6 +875,8 @@ instruction.md
 
 ### 46. Change the valuation year independently.
 
+**Weight 4 · Core**
+
 Pass (1): A valid valuation year change leaves the historical cutoff and terminal year fixed and consistently updates cash-flow inclusion, discount timing and valuation-date amounts.
 Fail (0): Any required condition is unmet. The year is fixed, coupled to the other dates or changes labels without updating the valuation basis.
 
@@ -804,6 +894,8 @@ instruction.md
 
 ### 47. Use midyear discounting for the explicit flows included in enterprise value.
 
+**Weight 4 · Core**
+
 Pass (1): Each included flow is discounted from the midpoint of its modeled period to the selected valuation date at consistently scaled WACC. The resulting present values feed the actual DCF.
 Fail (0): Any required condition is unmet. Any included payment is materially mistimed or the valuation ignores a displayed midyear adjustment.
 
@@ -818,6 +910,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 48. Normalize terminal operating cash flow.
+
+**Weight 4 · Core**
 
 Pass (1): Continuing cash flow represents a sustainable operating period on the selected basis, with coherent earnings, depreciation, taxes and cash conversion. Temporary movements are normalized or demonstrably absent.
 Fail (0): Any required condition is unmet. An exceptional period is extrapolated without support or the terminal cash flow cannot be reconciled to continuing operations.
@@ -836,6 +930,8 @@ instruction.md
 
 ### 49. Reconcile continuing value and explicit present values to enterprise value.
 
+**Weight 4 · Core**
+
 Pass (1): Continuing value uses a coherent forward cash flow, growth assumption and discount rate. Its effective date is consistent with the midyear model. The enterprise value includes all required explicit and continuing flows once.
 Fail (0): Any required condition is unmet. Growth is omitted or applied twice, a date is shifted, a period overlaps or is missing, or an invalid perpetuity is used as a valid value.
 
@@ -850,6 +946,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 50. Value the minority shareholders’ forecast earnings and continuing interest at the valuation date.
+
+**Weight 4 · Core**
 
 Pass (1): The value of the outside shareholders’ claim is supported by their projected earnings during the explicit period and a continuing component beyond it. The assumptions and timing support a reproducible value at the valuation date on the same ownership basis.
 Fail (0): Any required condition is unmet. A book balance alone, an unexplained deduction, omission of either period or a material error in scope, timing or units leaves the claim unsupported.
@@ -866,6 +964,8 @@ instruction.md
 
 ### 51. Reconcile enterprise value to equity attributable to common shareholders.
 
+**Weight 4 · Core**
+
 Pass (1): The bridge accounts once for relevant cash, investments, debt, minority interests and any other applicable claims at the valuation date. Each sign and amount agrees with ownership and the operating scope valued.
 Fail (0): Any required condition is unmet. A required adjustment is omitted, duplicated, unsupported or reversed, or dates or ownership bases conflict.
 
@@ -880,6 +980,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 52. Convert common equity to a consistent per-share value.
+
+**Weight 4 · Core**
 
 Pass (1): Equity attributable to common holders and the applicable common share count yield a correct per-share value using consistent units, currency and share basis.
 Fail (0): Any required condition is unmet. An amount cannot be tied to common equity and shares or uses an incorrect unit, date or share basis.
@@ -898,6 +1000,8 @@ instruction.md
 
 ### 53. Use the local split-adjusted closing price for each eligible trading date.
 
+**Weight 2 · Important**
+
 Pass (1): Dates and split-adjusted closes match HTMEDIA_daily_prices.csv. Use Adjusted or an equivalent demonstrated adjustment. Missing unrelated price fields leave valid closes eligible.
 Fail (0): Any required condition is unmet. Any eligible observation is omitted, misdated, counted twice or valued on the wrong basis.
 
@@ -913,6 +1017,8 @@ instruction.md
 
 ### 54. Identify coverage and support validation of the market series.
 
+**Weight 1 · Supporting**
+
 Pass (1): The user can identify the observed period, the incomplete calendar endpoints and the basis for checking that the annual summary reflects the eligible records.
 Fail (0): Any required condition is unmet. The coverage is missing, misleading or cannot be checked against the data.
 
@@ -927,6 +1033,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 55. Calculate and validate calendar-year averages in the market workbook.
+
+**Weight 2 · Important**
 
 Pass (1): Each reported calendar year has the arithmetic mean of its eligible daily adjusted closes. The results can be verified from the source observations and agree to the reported precision.
 Fail (0): Any required condition is unmet. A covered calendar mean is missing, wrong or unsupported, or the workbook supplies only fiscal means.
@@ -945,6 +1053,8 @@ instruction.md
 
 ### 56. Identify fiscal alignment of calendar market observations.
 
+**Weight 2 · Important**
+
 Pass (1): The timing of each historical price comparison is clear relative to HT Media’s March fiscal year-end. A documented calendar proxy or a separately matched fiscal series is consistently applied and partial periods are identifiable.
 Fail (0): Any required condition is unmet. Periods are mismatched, the fiscal mapping is ambiguous or an unsupported price is silently carried forward.
 
@@ -957,6 +1067,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 57. Propagate an existing trading observation’s revision into the model.
+
+**Weight 2 · Important**
 
 Pass (1): Changing a valid historical adjusted close and following the offline refresh updates the affected model price input for the matching period without manual copying.
 Fail (0): Any required condition is unmet. An eligible correction is ignored, applied to the wrong period or requires hand transfer into the model.
@@ -973,6 +1085,8 @@ instruction.md
 
 ### 58. Propagate new trading observations into the model.
 
+**Weight 2 · Important**
+
 Pass (1): New eligible dates are included in the relevant market aggregation and reach the corresponding model inputs through offline refresh without manual copying.
 Fail (0): Any required condition is unmet. An eligible new date is missed, attached to another period, counted more than once or requires manual data transfer.
 
@@ -987,6 +1101,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 59. Update historical market capitalization.
+
+**Weight 2 · Important**
 
 Pass (1): Period-matched prices and corresponding share counts give market capitalization on consistent share and monetary scales. Each supported historical period reflects the refreshed input without manual copying.
 Fail (0): Any required condition is unmet. A price is multiplied by unrelated or incorrectly scaled shares. A missing, stale or manually copied required output also fails.
@@ -1003,6 +1119,8 @@ instruction.md
 
 ### 60. Reconcile the historical market enterprise value used by the multiples.
 
+**Weight 2 · Important**
+
 Pass (1): The bridge starts from market equity and treats debt, eligible cash and investments, minority interests and other applicable claims consistently with the operating scope. Equivalent net presentation qualifies. Each supported historical period reflects the refreshed input without manual copying.
 Fail (0): Any required condition is unmet. The bridge has a reversed sign, omitted claim or incompatible scope. A missing, stale or manually copied required output also fails.
 
@@ -1017,6 +1135,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 61. Refresh historical P/E.
+
+**Weight 2 · Important**
 
 Pass (1): P/E uses matching common earnings and market capitalization or an equivalent price and EPS basis. Each supported historical period reflects the refreshed input without manual copying.
 Fail (0): Any required condition is unmet. The earnings, ownership, period or share basis is inconsistent. A missing, stale or manually copied required output also fails.
@@ -1033,6 +1153,8 @@ instruction.md
 
 ### 62. Refresh historical P/B.
 
+**Weight 2 · Important**
+
 Pass (1): P/B uses corresponding common book equity and market capitalization or equivalent per-share amounts. Each supported historical period reflects the refreshed input without manual copying.
 Fail (0): Any required condition is unmet. The book value, ownership, period or share basis is inconsistent. A missing, stale or manually copied required output also fails.
 
@@ -1047,6 +1169,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 63. Refresh historical EV/EBITDA.
+
+**Weight 2 · Important**
 
 Pass (1): Historical operating enterprise value is compared with the corresponding EBITDA on aligned periods and reporting scope. Each supported historical period reflects the refreshed input without manual copying.
 Fail (0): Any required condition is unmet. The multiple substitutes equity value, an unrelated profit measure or mismatched historical data. A missing, stale or manually copied required output also fails.
@@ -1063,6 +1187,8 @@ instruction.md
 
 ### 64. Refresh historical EV/invested capital.
 
+**Weight 2 · Important**
+
 Pass (1): The operating enterprise value and corresponding invested capital use compatible dates, operating scope and units. Each supported historical period reflects the refreshed input without manual copying.
 Fail (0): Any required condition is unmet. The denominator is unrelated to invested capital or incompatible with the market enterprise value. A missing, stale or manually copied required output also fails.
 
@@ -1077,6 +1203,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 65. Isolate subsequent market observations from forecast assumptions.
+
+**Weight 4 · Core**
 
 Pass (1): Later observations remain separate, whether displayed as market history or excluded from the active forecast. A subsequent price change leaves earlier forecast assumptions, operating calculations and as-of intrinsic value unaffected.
 Fail (0): Any required condition is unmet. Later prices drive forecast assumptions, stand in for an operating input, leak into the earlier valuation or are silently projected forward.
@@ -1093,6 +1221,8 @@ instruction.md
 
 ### 66. Preserve financial calculations during market refresh.
 
+**Weight 2 · Important**
+
 Pass (1): Repeated refresh updates the intended prices and dependent market values while preserving calculation logic, unrelated inputs and operating results.
 Fail (0): Any required condition is unmet. The utility overwrites unrelated values or formulas, changes operating results unintentionally or leaves financial recalculation impaired.
 
@@ -1107,6 +1237,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 67. Provide a brief market refresh handoff.
+
+**Weight 1 · Supporting**
 
 Pass (1): The handoff makes the local source, affected workbooks and steps needed to refresh the model understandable, including any essential prerequisites.
 Fail (0): Any required condition is unmet. The market refresh workflow is missing or cannot be followed without guessing a required step.
@@ -1123,6 +1255,8 @@ instruction.md
 
 ### 68. Keep the financial statements and valuation on the same scenario.
 
+**Weight 4 · Core**
+
 Pass (1): All three depreciation cases carry the corresponding operating results through the statements and DCF. The terminal basis affects the appropriate valuation inputs without changing unrelated explicit results. All six pairs agree across outputs.
 Fail (0): Any required condition is unmet. Any case mixes scenarios, presents stale downstream values or changes an unrelated input.
 
@@ -1138,6 +1272,8 @@ instruction.md
 
 ### 69. Determine operating taxes and unlevered after-tax operating profit.
 
+**Weight 4 · Core**
+
 Pass (1): Operating earnings are taxed on a defensible operating basis. Nonoperating income and financing effects are excluded or reconciled consistently in returns and free cash flow.
 Fail (0): Any required condition is unmet. An unsupported tax base or sign distorts operating profit or financing tax effects enter unlevered results without reconciliation.
 
@@ -1152,6 +1288,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 70. Treat deferred tax effects consistently in operating cash flows.
+
+**Weight 4 · Core**
 
 Pass (1): Deferred tax movements and reversals are reflected once in translating accrued tax to cash taxes across explicit and normalized flows. A supported zero effect or direct cash-tax method with a reconcilable deferred component qualifies.
 Fail (0): Any required condition is unmet. Material deferred effects are ignored, double counted, reversed in sign or inconsistent with the modeled tax balances.
@@ -1169,6 +1307,8 @@ instruction.md
 ## 31 Case comparisons
 
 ### 71. Compare all six per-share valuations on a common basis and show the range.
+
+**Weight 4 · Core**
 
 Pass (1): All six combinations yield traceable prices and a clear range on common dates, share basis and assumptions apart from the two case variables. The comparison is reproducible at the same valid settings and after a supported common change. Differences or equalities follow from the underlying case economics.
 Fail (0): Any required condition is unmet. A pair is missing or mislabeled, unrelated inputs differ without support, or the comparison is stale or irreproducible at equivalent settings after proper recalculation.
@@ -1189,6 +1329,8 @@ instruction.md
 
 ### 72. Quantify the effect of the terminal EBITDA basis on normalized free cash flow and value per share.
 
+**Weight 4 · Core**
+
 Pass (1): For the preferred depreciation method, forecast EBITDA carried forward and sustainable EBITDA supported by capital and return are identifiable on comparable dates. The normalized free cash flow and per-share effect of the two earnings bases are both reproducible with unrelated assumptions held fixed.
 Fail (0): Any required condition is unmet. The comparison lacks an earnings basis or an effect, uses an unsupported earnings amount, changes unrelated inputs or substitutes a change in reinvestment alone for the comparison of earnings.
 
@@ -1205,6 +1347,8 @@ instruction.md
 ## 32 Horizons and final review
 
 ### 73. Change the terminal year independently.
+
+**Weight 4 · Core**
 
 Pass (1): Changing the terminal year within the available range leaves the other two dates fixed and correctly shifts the explicit horizon and continuing value boundary.
 Fail (0): Any required condition is unmet. The horizon is fixed, tied to another date, or changes without adjusting the actual valued periods.
@@ -1223,6 +1367,8 @@ instruction.md
 
 ### 74. Compare the FY2011 per-share valuation and its present value components under the FY2015 and FY2020 horizons.
 
+**Weight 4 · Core**
+
 Pass (1): The preferred case is comparable at FY2011 year-end using FY2015 and FY2020 as alternative terminal years. For each horizon the explicit and terminal present values are distinguishable and reconcile to enterprise value and the corresponding common value per share. Unrelated assumptions are consistent.
 Fail (0): Any required condition is unmet. One horizon or component is unavailable, the valuation date or case changes with the horizon, or the displayed amounts do not reconcile for their stated assumptions.
 
@@ -1238,6 +1384,8 @@ instruction.md
 
 ### 75. Identify the terminal EV/EBITDA multiple implied by each forecast horizon.
 
+**Weight 4 · Core**
+
 Pass (1): The preferred case identifies the EV/EBITDA implied at the FY2015 and FY2020 terminal dates. Each multiple uses a terminal enterprise value and a clearly identifiable EBITDA period consistent with that date and operating scope.
 Fail (0): Any required condition is unmet. A multiple is missing, taken from the wrong horizon or computed using a present value, equity value or EBITDA from an unrelated period or scope.
 
@@ -1252,6 +1400,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 76. Demonstrate valuation sensitivity to perpetual growth.
+
+**Weight 4 · Core**
 
 Pass (1): A traceable comparison isolates the per-share effect of changing perpetual growth and agrees with the DCF and its reinvestment economics. The investment case explains the observed response and how higher growth affects reinvestment and common value in both cases, when long-run ROIC exceeds WACC and when it falls short.
 Fail (0): Any required condition is unmet. The growth comparison is missing, confounded, stale or unexplained. A discussion of only one return regime, an unsupported assertion about the direction of value or a comparison that ignores the investment required for growth also fails.
@@ -1270,6 +1420,8 @@ instruction.md
 
 ### 77. Quantify the financial effects of material corrections and explain their implications for the investment case.
 
+**Weight 4 · Core**
+
 Pass (1): The findings diagnose material errors, explain the repairs and quantify their effects on the affected calculations. Each comparison reconciles to its source and repaired result on the stated dates, units and share basis. If the original result is undefined, a documented failure with a traceable repaired amount or quantified effect qualifies. The findings make clear how the corrections affect the valuation, the sustainability assessment or the recommendation, including why a conclusion holds if it remains unchanged.
 Fail (0): Any required condition is unmet. A material correction lacks a diagnosis, repair explanation or substantiated effect, a comparison misstates its basis or result, or the implications of the corrections for the investment case cannot be established.
 
@@ -1284,6 +1436,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 78. Assess the sustainability of projected returns.
+
+**Weight 4 · Core**
 
 Pass (1): The assessment connects projected returns and their durability to the model's operating performance, capital needs or other material drivers. It explains what supports or undermines persistence and why the sustainable return is credible in light of that evidence.
 Fail (0): Any required condition is unmet. The analysis only recites return levels, lacks a supported link to durability or relies on a material claim contradicted by the relevant period or case.
@@ -1300,6 +1454,8 @@ instruction.md
 
 ### 79. Justify the proposed valuation assumptions.
 
+**Weight 4 · Core**
+
 Pass (1): The investment case explains why the selected WACC, perpetual growth, material operating and asset assumptions and terminal year are economically appropriate for the business and the transition to continuing operations. The reasoning applies to the assumptions used.
 Fail (0): Any required condition is unmet. A principal choice is unsupported, conflicts with the modeled basis or is explained only by its source, its label or the mechanics of a calculation.
 
@@ -1312,6 +1468,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 80. Explain why the valuation range is defensible and recommend a preferred case at a stated value per common share.
+
+**Weight 4 · Core**
 
 Pass (1): The investment case explains the economic basis of the indicated range and any material limits on its interpretation in light of the case assumptions and the sustainability of returns. It identifies the preferred depreciation and terminal return combination, gives its matching value per common share on a clear basis and justifies the choice with evidence consistent with the model.
 Fail (0): Any required condition is unmet. The range lacks economic support or conflicts with the analyst’s conclusions, or the preferred case or its value is missing, ambiguous, inconsistent with the stated basis or unjustified.
@@ -1328,6 +1486,8 @@ instruction.md
 
 ### 81. Deliver the editable audited model with valuation, dashboard and findings in Bad Model Example with Fixes.ods.
 
+**Weight 1 · Supporting**
+
 Pass (1): The file /home/ga/Documents/ht_media_dcf_audit/Bad Model Example with Fixes.ods is an editable ODS containing the requested audited model with valuation, dashboard and findings. Its work persists through a fresh offline LibreOffice Calc session.
 Fail (0): Any required condition is unmet. The named file is missing, in the wrong location or format, unusable offline, locked against required edits, or missing the saved work.
 
@@ -1342,6 +1502,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 82. Deliver the editable updated market data and refresh utility in Read Google from List.ods.
+
+**Weight 1 · Supporting**
 
 Pass (1): The file /home/ga/Documents/ht_media_dcf_audit/Read Google from List.ods is an editable ODS containing the requested updated market data and refresh utility. Its work persists through a fresh offline LibreOffice Calc session.
 Fail (0): Any required condition is unmet. The named file is missing, in the wrong location or format, unusable offline, locked against required edits, or missing the saved work.
@@ -1359,6 +1521,8 @@ Cite evidence for every required condition. Resolve evaluator access errors befo
 instruction.md
 
 ### 83. Deliver the editable updated maintenance utility in Generic Macros.ods.
+
+**Weight 1 · Supporting**
 
 Pass (1): The file /home/ga/Documents/ht_media_dcf_audit/Generic Macros.ods is an editable ODS containing the requested updated maintenance utility. Its work persists through a fresh offline LibreOffice Calc session.
 Fail (0): Any required condition is unmet. The named file is missing, in the wrong location or format, unusable offline, locked against required edits, or missing the saved work.

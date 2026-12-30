@@ -1,0 +1,421 @@
+{
+  "instruction_sha256": "511fa964791be3b19f4840c598767a51ac43ea9c685b9eac23f3f103983572d2",
+  "checklist_digest": "62e1322b22ff1b8c56c30215495c45db183fbe627c88137a93ae22e9119591d2",
+  "items": [
+    {
+      "id": "outcome_2ee6560d1cbae87ae7e6",
+      "importance": "Supporting",
+      "weight": 1
+    },
+    {
+      "id": "outcome_c9e319962270ba80db2e",
+      "importance": "Supporting",
+      "weight": 1
+    },
+    {
+      "id": "outcome_9bd96e9fc19cc6ede495",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_79e7310af9bf058f4be5",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_e27790450d7f670f0fac",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_9c4bcaa0079af56ffd29",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_cc52268f5c8c51ccced2",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_109219cb70d80e15004f",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_525771b0e899cc2c2390",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_daa56e8e7963ef112063",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_96bb484523a8e69e288a",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_fcb1d57d8ecae4c5962e",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_073e54904d3d50ef9790",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_fcd3990f4d58d4ac8796",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_5073b50de70f84a3883b",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_b8d98c9ea133043a7124",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_ec222ae312d8dc25c6a3",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_a834913257225b202559",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_35423cef5037e848f841",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_9c74c8baab7f96020baf",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_d75af9232e821d0ed8ad",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_77ab97148c31e33b207b",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_0ec15c06c5f5add59ed7",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_ec2c996558398e04c33b",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_6b8ca7a55823e0700d08",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_d186706f03fe74bc5eff",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_743313b2385e21cc63eb",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_1ca8660bd9732a29a0a3",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_fba0d164fc227f3856e4",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_af3edaee3a3df563efc2",
+      "importance": "Supporting",
+      "weight": 1
+    },
+    {
+      "id": "outcome_db0c2043350511136168",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_d1f369bb0fb3cf2c0569",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_9c4762ee3b0cd64d6149",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_e89f083f0a9519651fcb",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_6e69cbbf370ff02e4e99",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_d9fcd63971546b60b652",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_b5d0d42a27b60e35fbb2",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_53af4dad7b29498763d1",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_b2882067c771d7a91794",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_72e6e84046406bfc9c13",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_ea20ae7ffc9317afa535",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_c91d9c96e1b39fdcc6f7",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_fa95add0e027eecfe0a5",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_5a69ffca053a53b48b1f",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_1f9f1f80ee85c1fabf86",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_4f1f2aba9de81de4d6cd",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_eb90863a95d9b077751f",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_c48820fd3a3f1f0cac6d",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_3ed31e595c07bde0ec67",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_6959ca60c7f7da21a615",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_aa3a005666744cc4b73a",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_5c1abedca04a5d545c43",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_90de750ca0e620b8eb32",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_fc2583887e0f19f76cb9",
+      "importance": "Supporting",
+      "weight": 1
+    },
+    {
+      "id": "outcome_1857059d1eaed9180ce9",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_130f4b7c1e6052ec9668",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_4477790164786cc91d67",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_d20a398e1594fb6ef2ee",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_671b55c0ea25b8a8b453",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_c86cb1b90743f085e064",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_2949e762489fda84f59b",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_9e3faaa36b6d6e58fc5c",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_b17147997775f6932617",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_72b50724e8b4f10c837c",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_e1f09f914181b9bc3711",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_6c737a2688cb7a34e033",
+      "importance": "Important",
+      "weight": 2
+    },
+    {
+      "id": "outcome_89cdc4ddaca632707b1e",
+      "importance": "Supporting",
+      "weight": 1
+    },
+    {
+      "id": "outcome_9c676df80db7a756c9bc",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_38be2ee9aa0b22bd3aa4",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_4e6bcf4deda63d02cad9",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_341c019a18ef976b0a9c",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_611d8b2afe95cce4344a",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_34b72727e2164dfc8129",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_ef41bca2d443a2893efd",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_f38dbe713eaa4a4be8b6",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_9210946703afc83a3b89",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_27594f0228c7ffcb09e1",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_4a818173533100f5ca40",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_8469efab18e572f268b4",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_9fcd771c76108027d5f4",
+      "importance": "Core",
+      "weight": 4
+    },
+    {
+      "id": "outcome_f6b6443c39f8c9ffd1ad",
+      "importance": "Supporting",
+      "weight": 1
+    },
+    {
+      "id": "outcome_1d0d2ad040042f03be60",
+      "importance": "Supporting",
+      "weight": 1
+    },
+    {
+      "id": "outcome_7a76a8bdcf2b5b406248",
+      "importance": "Supporting",
+      "weight": 1
+    }
+  ]
+}

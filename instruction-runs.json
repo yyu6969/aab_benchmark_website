@@ -16233,13 +16233,13 @@
       "passed": 55,
       "count": 83,
       "percent": 66.26506024096386,
-      "label": "Offline review",
-      "summary": "The rubric follows the recorded workflow. The reviewed ZIP maps each current number to the original job number. The original verifier awarded 59/83 (71.08%). An offline review reversed credit for the worksheet directory, historical figures, dashboard scenarios and the two-horizon comparison (current items 3, 10, 44 and 74). The all-pass reward is 0. Harbor recorded partial token counts. The run archive includes the final solver counters.",
-      "weighted_comparison": {
+      "workflow_order": "workflow-order.csv",
+      "weighted_score": {
         "earned": 170,
-        "possible": 270
+        "possible": 270,
+        "score": 62.96296296296296
       },
-      "workflow_order": "workflow-order.csv"
+      "label": ""
     }
   }
 }

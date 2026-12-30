@@ -1,10 +1,27 @@
 """Read the instruction and outcome checklist supplied by each Harbor export."""
 
+import hashlib
 import json
 import re
 
 from rubric_clips import clip_file, playback_interval
 from workflow_order import workflow_items
+
+
+def load_rubric_weights(path, instruction, checklist):
+    """Verify the standalone binary weight map against the assignment and workflow order."""
+    data = json.loads(path.read_bytes())
+    canonical = json.dumps(checklist, ensure_ascii=False, sort_keys=True, separators=(",", ":"), allow_nan=False)
+    if (data["instruction_sha256"] != hashlib.sha256(instruction.strip().encode()).hexdigest()
+            or data["checklist_digest"] != hashlib.sha256(canonical.encode()).hexdigest()):
+        raise ValueError(f"Weight file belongs to another assignment: {path}")
+    if [r["id"] for r in data["items"]] != [r["id"] for r in checklist["items"]]:
+        raise ValueError(f"Weight IDs must match the entire ordered checklist: {path}")
+    levels = {"Core": 4, "Important": 2, "Supporting": 1}
+    for row in data["items"]:
+        if type(row["weight"]) is not int or levels.get(row["importance"]) != row["weight"]:
+            raise ValueError(f"Invalid weight for {row['id']}")
+    return {row["id"]: row for row in data["items"]}
 
 
 def load_harbor_tasks(root, existing):
@@ -38,9 +55,13 @@ def load_harbor_tasks(root, existing):
         rubrics = []
         markdown = [f"# {entry['title']}", "## Task instruction", instruction, "## Outcome rubric"]
         aggregation = checklist.get("aggregation")
+        weight_file = directory / slug / "rubric_weights.json"
+        weights = load_rubric_weights(weight_file, instruction, checklist) if weight_file.is_file() else {}
+        if weights and (aggregation or checklist.get("scoring") != "binary"):
+            raise ValueError(f"Expected a binary task with a separate weight map for {slug}")
         if aggregation:
             markdown.extend([aggregation["rule"], aggregation["note"]])
-        if workflow:
+        if workflow and entry.get("show_workflow_navigation", True):
             markdown.append(workflow["order"])
         for index, item in enumerate(items, 1):
             detail = evidence["criteria"][item["id"]]
@@ -83,7 +104,12 @@ def load_harbor_tasks(root, existing):
                 if aggregation.get("method") != "pass_rate":
                     rubric["label"] += f' · {level}Weight {item["weight"]}'
                 markdown.append(f'**{rubric["label"]}**')
-            markdown.extend([f"### {index}. {item['criterion']}", item["description"]])
+            markdown.append(f"### {index}. {item['criterion']}")
+            if weights:
+                weight = weights[item["id"]]
+                rubric.update(weight=weight["weight"], importance=weight["importance"])
+                markdown.append(f'**Weight {weight["weight"]} · {weight["importance"]}**')
+            markdown.append(item["description"])
             if checklist["schema_version"] == "binary_outcome_checklist":
                 # The criterion is a title in this schema. Its description defines the outcome.
                 rubrics[-1].update(scoring=item["scoring"], evidence=item["evidence"])
@@ -96,6 +122,8 @@ def load_harbor_tasks(root, existing):
                       "rubrics": rubrics, "materials": list(evidence["materials"].values()),
                       "recording": {"filename": evidence["recording"], "duration_seconds": evidence["duration_seconds"]}, "markdown": "\n\n".join(markdown) + "\n",
                       "checklist_path": f"data/{slug}/checklist.json"})
+        if weights:
+            tasks[-1]["weights_path"] = f"data/{slug}/{weight_file.name}"
         if aggregation:
             tasks[-1]["aggregation"] = aggregation
         if workflow:

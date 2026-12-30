@@ -49933,6 +49933,8 @@
     "title": "Audit HT Media Ltd’s Valuation",
     "category": "Financial modeling",
     "workflow_tree_sha256": "9ffe2fe58123affc246128d9a154d9890f475377c622dbcad0ff85f0ea3bb9fb",
+    "show_workflow_navigation": false,
+    "show_run_identifiers": false,
     "id": 27,
     "summary": "Audit HT Media Ltd’s Valuation",
     "instruction": "You are the financial analyst responsible for reviewing HT Media Ltd’s valuation for the investment committee. The committee needs to understand how material corrections affect the investment case, whether projected returns are sustainable and what range of values per common share is defensible. Your recommendation should identify a preferred case and its per-share value.\n\nThe working folder is `/home/ga/Documents/ht_media_dcf_audit/`. It contains the existing model `Bad Model Example.ods`, annual report extracts and supporting pages in `HTMEDIA_annual_report_extracts.csv` and `HTMEDIA_filing_pages.pdf`, historical trading data in `HTMEDIA_daily_prices.csv` and two supporting utility workbooks. The original model and source data must remain intact.\n\nThe audited model must integrate the income statement, balance sheet and cash flow statement for the March fiscal years FY2006–FY2020, with FY2011 as the initial historical cutoff. Reported figures, reporting scope and material business detail must remain traceable. The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve.\n\nThe operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid. The statements must balance without unexplained plugs, with closing cash independently reconciled. The operating and financing measures of invested capital must be independently derived and reconcilable.\n\nThe returns assessment should explain how ROIC on average invested capital compares with the unadjusted ROACE in the original financial summary and what would sustain or undermine projected returns. The operating review covers EBITDA growth and margin, CapEx relative to depreciation and EBITDA, operating working capital relative to EBITDA and borrowing costs on average debt.\n\nThe valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable). The six per-share values must be comparable on common dates and assumptions apart from the two case variables. The effect of each depreciation method on annual forecast NOPAT and ROIC should be clear under the same operating plan. The investment case must explain the principal assumptions, the choice of terminal year, the sensitivity to WACC and perpetual growth and the reasons for preferring one case.\n\nThe DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests. The value attributed to minority shareholders should reflect their projected share of earnings during the explicit forecast and their continuing interest thereafter.\n\nThe committee is weighing FY2015 and FY2020 as possible terminal years for the preferred case. For each horizon, it needs the value per share at FY2011 year-end, the separate present values of explicit cash flows and terminal value, and the EV/EBITDA multiple implied at the terminal date.\n\nA central concern is how much forecast EBITDA the business can sustain. For the preferred depreciation method, the committee needs the difference in normalized free cash flow and value per share between carrying forward forecast EBITDA and using the EBITDA supported by invested capital and a sustainable ROIC. The investment case should explain how higher perpetual growth affects reinvestment and value per share both when long-run ROIC exceeds WACC and when it falls short.\n\nThe model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year. Operating schedules, statements and valuation must remain consistent across dates and scenarios. An interactive dashboard must support metric and scenario selection and distinguish actuals from forecasts under the selected cutoff.\n\nThe market data utility must provide validated calendar-year averages of split-adjusted daily closing prices from the local CSV, with coverage and alignment to March fiscal years identified. Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying. Subsequent market observations must remain separate from forecast assumptions and leave the earlier intrinsic valuation unchanged.\n\nThe maintenance utility must provide a refreshable linked worksheet directory and consistently distinguish inputs, same-sheet formulas and cross-sheet formulas. Both utilities must contain runnable automation that remains reliable on repeated use without duplicate entries, stale data or unintended changes to financial calculations.\n\nThe committee expects three editable workbooks in the working folder, with a brief handoff for both utility workflows. All three must remain usable after reopening offline in LibreOffice Calc.\n\n- `Bad Model Example with Fixes.ods` — audited model, valuation, dashboard and findings.\n- `Read Google from List.ods` — updated market data and refresh utility.\n- `Generic Macros.ods` — updated model maintenance utility.",
@@ -49970,6 +49972,8 @@
         ],
         "component": "task",
         "label": "01 Source files",
+        "weight": 1,
+        "importance": "Supporting",
         "scoring": "binary",
         "evidence": [
           "Compare original spreadsheet content and formulas to the 40-sheet starter. SHA-256 10e102f20e31db436d63a9b2a7b50bb1ac242501f185c655211792ecbfbc8314 confirms identical bytes. Investigate harmless metadata, equivalent Calc serialization and calculation caches before failing any mismatch.",
@@ -50009,6 +50013,8 @@
         ],
         "component": "task",
         "label": "01 Source files",
+        "weight": 1,
+        "importance": "Supporting",
         "scoring": "binary",
         "evidence": [
           "Before any testing, compare the supplied sources. SHA-256 digests {'HTMEDIA_daily_prices.csv': '6fb0a7597e9f64fcf3df440cb6e2e0efcfa2ead07f1dd3f2052492cffab1decc', 'HTMEDIA_annual_report_extracts.csv': 'b8b801a479d58a6ef21ea045658ecff0e4eec48c9f5fb2fbb3656f05b7eba4fc', 'HTMEDIA_filing_pages.pdf': '27faadcf4bcce8dd5d50122840131f94c59849aea21b4ca893364940dd26c20c'}. Inspect substantive content on mismatch. All refresh probes use disposable copies.",
@@ -50052,6 +50058,8 @@
         ],
         "component": "task",
         "label": "02 Worksheet directory",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Reopen offline and refresh the intended workbook twice. On a disposable copy add a sheet in scope, rename it using a valid Calc name that needs quoting, then remove it. Refresh at each step and follow links to their actual destinations. Check for stale names, obsolete targets and duplicates.",
@@ -50096,6 +50104,8 @@
         ],
         "component": "task",
         "label": "05 Statements",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Trace amounts across the statements, allowing supported reporting differences and direct cash flow presentation. Ignore unused legacy sheets.",
@@ -50141,6 +50151,8 @@
         ],
         "component": "task",
         "label": "05 Statements",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Recalculate each period independently. A disclosed cash or borrowing policy is acceptable when its flows and interest reconcile. An arbitrary plug labeled as an adjustment fails.",
@@ -50191,6 +50203,8 @@
         ],
         "component": "task",
         "label": "05 Statements",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Check opening carryover and cash equivalents versus broader cash and bank balances. Allow documented differences in deposits, overdrafts, reporting scope or rounding.",
@@ -50233,6 +50247,8 @@
         ],
         "component": "task",
         "label": "06 WACC sensitivity",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Reprice a displayed alternative using the same dates, operating plan, claims and share basis. Compare with the indicated value or change and check the interpretation against that case. Accept a concise combined explanation of both sensitivities, including a small or offsetting response. No prescribed grid, direction, shock or narrative format is required.",
@@ -50266,6 +50282,8 @@
         ],
         "component": "task",
         "label": "07 Historical data",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Read saved year headers against the actual and forecast sources. A disclosed missing figure does not erase its year.",
@@ -50301,6 +50319,8 @@
         ],
         "component": "task",
         "label": "07 Historical data",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Move the cutoff earlier on a copy and restore it. Test a valid date combination. Check data switching separately.",
@@ -50345,6 +50365,8 @@
         ],
         "component": "task",
         "label": "07 Historical data",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Check source lines with different starting years. For report extracts distinguish March FY from report year, standalone from consolidated and INR lakh from millions. Accept reconciled alternative presentations.",
@@ -50384,6 +50406,8 @@
         ],
         "component": "task",
         "label": "07 Historical data",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Inspect opening balances, return denominators and filing comparatives. Where a historical period combines reported data and estimates, trace a reconstructed amount or allocation to its basis and check that the reader can identify its status. A reported total can have an estimated split. Accept clear notes, source mappings or schedule context. No specific label, color, cell-by-cell annotation or invented value is required.",
@@ -50431,6 +50455,8 @@
         ],
         "component": "task",
         "label": "07 Historical data",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Compare reported current tax and signed payments with opening and closing net current tax positions. Inspect relevant advances, tax credits and charges or benefits recorded outside profit. Use the model's classification and allow justified alternatives. Inspect at least one historical discrepancy and a period that ties within source precision, where available.",
@@ -50480,6 +50506,8 @@
         ],
         "component": "task",
         "label": "07 Historical data",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Compare opening and closing financial investments with like-for-like purchase and disposal flows. Investigate a material difference using the supplied investment notes and cash flow adjustments. Consider a disclosed gain, change in valuation allowance, transfer or other evidenced item when relevant. Distinguish changes in allowance balances from current-period expenses and avoid combining unrelated impairments.",
@@ -50525,6 +50553,8 @@
         ],
         "component": "task",
         "label": "07 Historical data",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "After offline reopening, run the utility twice on a disposable target. In the intended range compare an input, an ordinary local formula, a valid reference explicitly naming its own sheet and a direct reference to another sheet. Identify the actual target in Calc before judging the distinction.",
@@ -50574,6 +50604,8 @@
         ],
         "component": "task",
         "label": "08 Operating plan",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Compare the supplied and repaired business schedules in historical and forecast periods. Trace material revenue and cost components by title or division, including newsprint or personnel where supplied. Also trace material investment distinctions, such as which business incurs spending on new equipment or upkeep. A matching group total or breakdown by expense type alone cannot establish business traceability.",
@@ -50618,6 +50650,8 @@
         ],
         "component": "task",
         "label": "08 Operating plan",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Identify a material operating driver and an eligible investment assumption from the model, including its formulas or instructions. Accept any genuine input mechanism, including a supported override of a seeded estimate. Change the cutoff on a copy, establish a comparison at that cutoff, and vary each driver separately in a forecast period. Hold unrelated inputs and dates fixed. Use the model’s intended recalculation or refresh workflow.",
@@ -50663,6 +50697,8 @@
         ],
         "component": "task",
         "label": "09 Dashboard",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "On a copy select two different available measures. Compare the displayed names, units and values to their own sources on both sides of the cutoff where defined. Repeat a selection after a valid change of cutoff and case. Accept tables, charts or equivalent Calc interactions.",
@@ -50711,6 +50747,8 @@
         ],
         "component": "task",
         "label": "09 Dashboard",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Read the visible year labels or series and check their underlying sources on both sides of the cutoff. Move the cutoff within the supported range with valuation and terminal years held fixed. Change the selected metric and valuation case and repeat the check, then restore the controls.",
@@ -50755,6 +50793,8 @@
         ],
         "component": "task",
         "label": "10 Capital spending",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Trace a material investment from opening plant through additions, commissioning, disposals and closing plant to the corresponding investing cash flows. On a copy change an eligible investment at a valid alternative cutoff. Compare the payment period and subsequent carrying amounts with a control at that same cutoff. Allow documented payment lags and noncash movements.",
@@ -50796,6 +50836,8 @@
         ],
         "component": "task",
         "label": "10 Capital spending",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Where depreciation differs by method, compare the active charge and investment with the reported diagnostic in each method. Verify the reciprocal on its stated basis. A common unchanged spending plan is valid.",
@@ -50837,6 +50879,8 @@
         ],
         "component": "task",
         "label": "10 Capital spending",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Compare a reported zero-intensity observation with the underlying investment amount and EBITDA. Where supported, examine positive investment at break-even separately from zero spending on a positive base. Where supported, compare an ordinary observation and a valid case with an unusable denominator. Check the underlying value, labels and any decision-facing duplicate of this measure. Distinguish a true zero from an undefined ratio. Accept clear omissions, status cues, guarded inputs and explained alternative comparisons. A dash alone proves neither a pass nor a failure. Do not require an artificial scenario or penalize an unused helper.",
@@ -50882,6 +50926,8 @@
         ],
         "component": "task",
         "label": "11 Working capital and EBITDA",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Rebuild the cash effect from operating balances or a supported net equivalent. Where reported collections differ from the movement in net receivables, check how noncash allowances or combined provisions for debts and advances enter cash flow. A sum of differences alone cannot explain a traceable difference. Accept a supported net presentation and specifically bounded source gaps. A change in an allowance alone cannot prove a write-off.",
@@ -50923,6 +50969,8 @@
         ],
         "component": "task",
         "label": "11 Working capital and EBITDA",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Follow a working-capital driver into the active balance and its EBITDA comparison. Where supported, compare an ordinary observation and a valid case with an unusable denominator. Check the underlying value, labels and any decision-facing duplicate of this measure. Distinguish a true zero from an undefined ratio. Accept clear omissions, status cues, guarded inputs and explained alternative comparisons. A dash alone proves neither a pass nor a failure. Do not require an artificial scenario or penalize an unused helper.",
@@ -50965,6 +51013,8 @@
         ],
         "component": "task",
         "label": "11 Working capital and EBITDA",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Test the period after a break-even year when supported. Compare with two periods of equal, nonzero EBITDA where possible. Inspect the rate that feeds any selected growth series. Where supported, compare an ordinary observation and a valid case with an unusable denominator. Check the underlying value, labels and any decision-facing duplicate of this measure. Distinguish a true zero from an undefined ratio. Accept clear omissions, status cues, guarded inputs and explained alternative comparisons. A dash alone proves neither a pass nor a failure. Do not require an artificial scenario or penalize an unused helper.",
@@ -51006,6 +51056,8 @@
         ],
         "component": "task",
         "label": "11 Working capital and EBITDA",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Rebuild the margin from revenue and EBITDA on the same basis after a supported change in operating costs. Distinguish break-even on positive sales from an absent revenue base. No shutdown assumption is required.",
@@ -51047,6 +51099,8 @@
         ],
         "component": "task",
         "label": "12 Borrowing costs",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Compare the debt schedule with financing flows and interest movements. Allow supported accruals and classification differences. Do not presume paid interest always equals expense.",
@@ -51088,6 +51142,8 @@
         ],
         "component": "task",
         "label": "12 Borrowing costs",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Use two successive periods if debt is repaid. Distinguish remaining average exposure in the repayment year from no exposure later. Where supported, compare an ordinary observation and a valid case with an unusable denominator. Check the underlying value, labels and any decision-facing duplicate of this measure. Distinguish a true zero from an undefined ratio. Accept clear omissions, status cues, guarded inputs and explained alternative comparisons. A dash alone proves neither a pass nor a failure. Do not require an artificial scenario or penalize an unused helper.",
@@ -51137,6 +51193,8 @@
         ],
         "component": "task",
         "label": "13 Market import",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "On a copy, change the eligible set and repeat refresh, save and reopen offline. Restore the source and refresh again. Check both expansion and removal of the test rows, the affected period summaries and any obsolete tail. Allow documented reload steps and ordinary serialization precision.",
@@ -51182,6 +51240,8 @@
         ],
         "component": "task",
         "label": "14 Maintenance",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Follow the handoff after an offline restart. Run maintenance twice unchanged, then after a valid sheet rename and formula-class edit on a copy. Compare the intended target, unaffected inputs, formula meaning, recalculation settings and financial results before and after each run and after reopening.",
@@ -51222,6 +51282,8 @@
         ],
         "component": "task",
         "label": "14 Maintenance",
+        "weight": 1,
+        "importance": "Supporting",
         "scoring": "binary",
         "evidence": [
           "Use the handoff as delivered, including embedded instructions or self-explanatory controls. A combined handoff for both utilities qualifies.",
@@ -51257,6 +51319,8 @@
         ],
         "component": "task",
         "label": "15 Returns",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Recompute historical and forecast returns from matched profit and capital. Accept clearly identified unavailable observations where source history is insufficient.",
@@ -51297,6 +51361,8 @@
         ],
         "component": "task",
         "label": "15 Returns",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Trace original fin summary ROACE (%) or a faithful reconstruction, distinguishing Adjusted RoACE. FY2011 unadjusted is about 11.95 percent at source precision. Allow rounding of the summary, supported periods and equivalent presentations. Do not require a particular cell location.",
@@ -51340,6 +51406,8 @@
         ],
         "component": "task",
         "label": "17 Forecast switch",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "On a copy change only the cutoff, preferably to an earlier supported year. Keep the other two dates fixed. For a period that changes status, trace the actual source and the forecast driver to the affected schedules and statements. Choose distinguishable inputs or inspect the references if the amounts happen to coincide.",
@@ -51384,6 +51452,8 @@
         ],
         "component": "task",
         "label": "18 Depreciation and capital",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "At the initial cutoff compare group charges with the supplied accounting schedule, allowing corrections to broken links. Then change the cutoff within its supported range, preferably earlier, keeping valuation and terminal dates fixed. Select the original method. From that comparison point, vary an eligible investment with remaining service life. Prefer a newly forecast period when available.",
@@ -51425,6 +51495,8 @@
         ],
         "component": "task",
         "label": "18 Depreciation and capital",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Trace an opening asset pool and an addition through their active lives. Vary eligible investment or a life assumption at a supported cutoff. Compare charges, remaining balances and removal of cost and accumulated depreciation before and after retirement where observable. Check for charges after retirement or duplicate releases.",
@@ -51465,6 +51537,8 @@
         ],
         "component": "task",
         "label": "18 Depreciation and capital",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Trace a charge to opening net depreciable plant and the timing of additions and removals. On a copy vary an eligible plant driver and compare the first applicable charge and the subsequent net base and charge with the unchanged case. Use a valid alternative cutoff for one comparison, then restore the inputs.",
@@ -51501,6 +51575,8 @@
         ],
         "component": "task",
         "label": "18 Depreciation and capital",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Inspect plant, operating working capital and other relevant assets and liabilities. Accept defensible classifications.",
@@ -51537,6 +51613,8 @@
         ],
         "component": "task",
         "label": "18 Depreciation and capital",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Trace debt, ownership interests, cash and investments to the financial statements for the same periods and scope.",
@@ -51572,6 +51650,8 @@
         ],
         "component": "task",
         "label": "18 Depreciation and capital",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Compare the two builds across available actual and forecast years and after a case change. Accept a reconstructible reconciliation without a dedicated check row.",
@@ -51617,6 +51697,8 @@
         ],
         "component": "task",
         "label": "19 Annual comparisons",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Trace the annual series for all three methods. Reconcile a year with different depreciation and the final year to operating earnings, taxes and average invested capital. Where results coincide, inspect the calculation before deciding.",
@@ -51657,6 +51739,8 @@
         ],
         "component": "task",
         "label": "20 Long-run returns",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Trace returns, capital and resulting operating cash flows. An implied return from forecast operations can qualify.",
@@ -51701,6 +51785,8 @@
         ],
         "component": "task",
         "label": "20 Long-run returns",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "When the sustainable return can be varied separately, trace its effect on continuing reinvestment and value against the forecast case. Check the economic basis even when the values coincide. A separately supported implied return qualifies without an extra control.",
@@ -51741,6 +51827,8 @@
         ],
         "component": "task",
         "label": "20 Long-run returns",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Compare a supported lower-growth case with the base. Separate replacement needs from net expansion and trace any working-capital release or use. At zero growth, where supported, assess any continuing net investment against the stated economics. Do not require replacement cost to equal depreciation.",
@@ -51790,6 +51878,8 @@
         ],
         "component": "task",
         "label": "21 Scenario controls",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Exercise both scenario selectors or their equivalent across all six pairs. Match the selection to the underlying method, terminal basis and visible outputs. Compare with the recalculated summary after a common valid rate change.",
@@ -51826,6 +51916,8 @@
         ],
         "component": "task",
         "label": "25 DCF and equity",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Independently rebuild the stream from the operating schedules. Accept equivalent cash-flow or capital-based approaches.",
@@ -51867,6 +51959,8 @@
         ],
         "component": "task",
         "label": "25 DCF and equity",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Trace a dated balance or financing movement on either side of the valuation date. Check that the first included flow, the date of the claims and the corresponding share basis shift together. Assess the timing of the switch here. Assess the amount and ownership of each claim in the bridge items.",
@@ -51904,6 +51998,8 @@
         ],
         "component": "task",
         "label": "25 DCF and equity",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Trace the first and last explicit payments and the aggregate value. Fractional exponents, equivalent uplift methods and properly dated stubs qualify.",
@@ -51944,6 +52040,8 @@
         ],
         "component": "task",
         "label": "25 DCF and equity",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Move the last explicit year to a supported alternative. Rebuild the forward run rate from the stated period or window. Inspect treatment of a material unusual charge, release or retirement where one exists. A stable final year or a justified smoothing method can qualify.",
@@ -51981,6 +52079,8 @@
         ],
         "component": "task",
         "label": "25 DCF and equity",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Rebuild the valuation from the selected dates and rates. Accept equivalent timing conventions that reflect midyear cash receipts. Only use valid inputs when testing.",
@@ -52021,6 +52121,8 @@
         ],
         "component": "task",
         "label": "25 DCF and equity",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Trace consolidated minority earnings and their link to the explicit and continuing claim. Recompute the valuation at the stated dates. Check that an earnings multiple, if used, converts the correct earnings into a monetary value. Accept other justified methods and supported economic proxies.",
@@ -52061,6 +52163,8 @@
         ],
         "component": "task",
         "label": "25 DCF and equity",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Reconstruct gross or net adjustments. A zero balance, operating classification or already-excluded claim must be supported. Do not require separate rows where netting is traceable.",
@@ -52101,6 +52205,8 @@
         ],
         "component": "task",
         "label": "25 DCF and equity",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "For each comparable case reconcile the common equity amount, currency, monetary scale and applicable shares to the per-share figure. Allow appropriate rounding. Use headings, notes, calculation context or equivalent evidence. Do not require repeated unit labels or a specified number of decimals. Cite an actual inconsistency or an amount that cannot be reconciled.",
@@ -52137,6 +52243,8 @@
         ],
         "component": "task",
         "label": "27 Adjusted prices",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Check the original 2,897 distinct dates, including the 325 dates where Close and Adjusted differ and the 18 rows with missing Open, High or Low fields. Use current counts on revised files.",
@@ -52176,6 +52284,8 @@
         ],
         "component": "task",
         "label": "28 Annual averages",
+        "weight": 1,
+        "importance": "Supporting",
         "scoring": "binary",
         "evidence": [
           "Compare the coverage information with the source after an eligible revision and an addition. Where possible include a partial year or a pre-split observation. Verify the summaries and coverage after restoration. Accept independently verifiable evidence without prescribing a flag or a data-cleaning policy for unsupported formats.",
@@ -52208,6 +52318,8 @@
         ],
         "component": "task",
         "label": "28 Annual averages",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Independently group the CSV by calendar year. Compare every year including both partial endpoints. Accept equivalent calculations or validated automated summaries.",
@@ -52244,6 +52356,8 @@
         ],
         "component": "task",
         "label": "29 Market links",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Inspect dates around March and December. Keep calendar means available. A separate table of fiscal means is optional.",
@@ -52279,6 +52393,8 @@
         ],
         "component": "task",
         "label": "29 Market links",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "On a copy revise one eligible observation, recompute the affected period independently and compare the model. User-initiated refresh is allowed.",
@@ -52315,6 +52431,8 @@
         ],
         "component": "task",
         "label": "29 Market links",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Use an isolated copy with a valid additional dated row affecting a covered period. Check range expansion and period matching. Do not require new financial statement years.",
@@ -52347,6 +52465,8 @@
         ],
         "component": "task",
         "label": "29 Market links",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Recompute using corresponding historical data and units. Trace an eligible correction and addition through the implemented refresh. Identify unavailable dates or invalid denominators without inventing results.",
@@ -52379,6 +52499,8 @@
         ],
         "component": "task",
         "label": "29 Market links",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Recompute using corresponding historical data and units. Trace an eligible correction and addition through the implemented refresh. Identify unavailable dates or invalid denominators without inventing results.",
@@ -52411,6 +52533,8 @@
         ],
         "component": "task",
         "label": "29 Market links",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Recompute using corresponding historical data and units. Trace an eligible correction and addition through the implemented refresh. Identify unavailable dates or invalid denominators without inventing results.",
@@ -52443,6 +52567,8 @@
         ],
         "component": "task",
         "label": "29 Market links",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Recompute using corresponding historical data and units. Trace an eligible correction and addition through the implemented refresh. Identify unavailable dates or invalid denominators without inventing results.",
@@ -52475,6 +52601,8 @@
         ],
         "component": "task",
         "label": "29 Market links",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Recompute using corresponding historical data and units. Trace an eligible correction and addition through the implemented refresh. Identify unavailable dates or invalid denominators without inventing results.",
@@ -52507,6 +52635,8 @@
         ],
         "component": "task",
         "label": "29 Market links",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Recompute using corresponding historical data and units. Trace an eligible correction and addition through the implemented refresh. Identify unavailable dates or invalid denominators without inventing results.",
@@ -52539,6 +52669,8 @@
         ],
         "component": "task",
         "label": "29 Market links",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Change a subsequent price only. Compare active cost, working capital and DCF dependencies. Later market statistics may change.",
@@ -52575,6 +52707,8 @@
         ],
         "component": "task",
         "label": "29 Market links",
+        "weight": 2,
+        "importance": "Important",
         "scoring": "binary",
         "evidence": [
           "Compare inputs and outputs across two identical refreshes, then a changed dataset. Distinguish intended market updates from damage.",
@@ -52615,6 +52749,8 @@
         ],
         "component": "task",
         "label": "29 Market links",
+        "weight": 1,
+        "importance": "Supporting",
         "scoring": "binary",
         "evidence": [
           "Follow the instructions using the delivered files. Accept embedded guidance or an accessible accompanying handoff. No separate document is required.",
@@ -52658,6 +52794,8 @@
         ],
         "component": "task",
         "label": "30 DCF consistency and tax",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Trace all six pairs to the corresponding operating schedules, statements and DCF. Check depreciation, taxes, plant, returns and cash flows where affected. Accept parallel engines or switching. A change of terminal basis alone should leave unrelated explicit results unchanged.",
@@ -52698,6 +52836,8 @@
         ],
         "component": "task",
         "label": "30 DCF consistency and tax",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Isolate operating tax from financing. If the model permits, vary a financing cost while holding the operating plan fixed. Trace any change in operating profit after tax or unlevered cash flow to a justified economic channel. Accept equivalent formula tracing when no separate control exists.",
@@ -52738,6 +52878,8 @@
         ],
         "component": "task",
         "label": "30 DCF consistency and tax",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Follow an actual timing difference from expense to cash and the deferred balance. Reconcile non-income-statement movements separately where material. In forecasts compare two book methods with the same tax assumptions or change a tax timing input. Inspect the transition to steady state. Accept a supported zero timing effect and differing book charges with identical cash tax.",
@@ -52790,6 +52932,8 @@
         ],
         "component": "task",
         "label": "31 Case comparisons",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Hold each method fixed and isolate the change of terminal basis. Match any spread to continuing economics and check that unrelated explicit cash flows do not shift. Where permitted, compare equivalent return inputs or zero growth and examine residual differences. Do not require unequal prices or force equality when other stated case economics differ.",
@@ -52844,6 +52988,8 @@
         ],
         "component": "task",
         "label": "31 Case comparisons",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Trace the sustainable operating profit to invested capital and return. Check the tax and depreciation basis of the EBITDA equivalent and reconcile both amounts to normalized cash flow and common value. Accept equivalent operating profit formulations if both EBITDA levels and effects can be determined.",
@@ -52884,6 +53030,8 @@
         ],
         "component": "task",
         "label": "32 Horizons and final review",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Check the last included flow, the first continuing flow and the normalization basis as the horizon moves. If practical, vary an input affecting only excluded periods and check for unintended leakage. Allow justified forward-looking assumptions used in normalization.",
@@ -52937,6 +53085,8 @@
         ],
         "component": "task",
         "label": "32 Horizons and final review",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Reproduce each horizon on the same basis. Check the explicit cash flows through each boundary, the date of the continuing value, discount timing and the corresponding equity bridge. Allow economic consequences of changing the horizon, including a different capital base.",
@@ -52977,6 +53127,8 @@
         ],
         "component": "task",
         "label": "32 Horizons and final review",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Compare each undiscounted continuing value with its corresponding EBITDA. Accept matching terminal-year or clearly identified forward conventions used comparably. Where midyear timing is used, check that numerator and denominator refer to the stated convention.",
@@ -53021,6 +53173,8 @@
         ],
         "component": "task",
         "label": "32 Horizons and final review",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Reprice a growth change with common dates, WACC, operating plan and ownership assumptions. Check incremental funding and cash available to investors. Check the discussion against both the displayed change and the economics of growth at returns on either side of the cost of capital.",
@@ -53074,6 +53228,8 @@
         ],
         "component": "task",
         "label": "32 Horizons and final review",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Independently recompute a material effect on the stated dates, units and share basis. For a live comparison, repeat after a supported change. If a per-share effect is claimed, check the denominator as well as total equity. Trace how the findings affect the valuation, the durability of returns or the recommendation. Accept a concise explanation or a self-explanatory comparison, including a supported conclusion that the decision holds. Related repairs may be discussed together. No separate per-error price impact or live waterfall is required.",
@@ -53118,6 +53274,8 @@
         ],
         "component": "task",
         "label": "32 Horizons and final review",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Reconcile a material claim about the return path with the relevant periods and assumptions. Distinguish an operating improvement from an accounting or capital-base effect where material. Assess the connection to the long-run case. A reasoned qualitative explanation grounded in the model qualifies without an extra downside case.",
@@ -53150,6 +53308,8 @@
         ],
         "component": "task",
         "label": "32 Horizons and final review",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Match the explanation to the rates and assumptions actually used. Where a rate is described as inherited, check that claim against the supplied source. Trace the argument to the company, the forecast or other relevant evidence. An openly reasoned analyst estimate can qualify. A bare source reference, reuse for comparability alone or the mathematical condition for a perpetuity alone does not establish economic suitability. No formal citation format, named owner, external service, new cost-of-capital study or preset rate is required.",
@@ -53201,6 +53361,8 @@
         ],
         "component": "task",
         "label": "32 Horizons and final review",
+        "weight": 4,
+        "importance": "Core",
         "scoring": "binary",
         "evidence": [
           "Match the preferred combination and per-share value to the six cases on the same date and basis. Check how the analyst interprets the range in light of the assumptions that drive it, especially where a valuation relies on returns the analyst doubts can persist. Accept a supported full range or a reasoned distinction between more and less sustainable outcomes. No narrower interval, probability weights, ranking or trade call is required.",
@@ -53249,6 +53411,8 @@
         ],
         "component": "task",
         "label": "32 Horizons and final review",
+        "weight": 1,
+        "importance": "Supporting",
         "scoring": "binary",
         "evidence": [
           "Inspect a disposable copy after closing and reopening Calc. Test editability and persistence. Evaluate the individual functions under their own criteria.",
@@ -53293,6 +53457,8 @@
         ],
         "component": "task",
         "label": "32 Horizons and final review",
+        "weight": 1,
+        "importance": "Supporting",
         "scoring": "binary",
         "evidence": [
           "Inspect a disposable copy after closing and reopening Calc. Test editability and persistence. Evaluate the individual functions under their own criteria.",
@@ -53338,6 +53504,8 @@
         ],
         "component": "task",
         "label": "32 Horizons and final review",
+        "weight": 1,
+        "importance": "Supporting",
         "scoring": "binary",
         "evidence": [
           "Inspect a disposable copy after closing and reopening Calc. Test editability and persistence. Evaluate the individual functions under their own criteria.",
@@ -53374,6 +53542,7 @@
       "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/fin-023/FIN-023.mp4"
     },
     "checklist_path": "data/audit-ht-media-valuation/checklist.json",
+    "weights_path": "data/audit-ht-media-valuation/rubric_weights.json",
     "workflow": {
       "workflow_id": "FIN-023",
       "tree_sha256": "9ffe2fe58123affc246128d9a154d9890f475377c622dbcad0ff85f0ea3bb9fb",
@@ -54884,13 +55053,13 @@
         "passed": 55,
         "count": 83,
         "percent": 66.26506024096386,
-        "label": "Offline review",
-        "summary": "The rubric follows the recorded workflow. The reviewed ZIP maps each current number to the original job number. The original verifier awarded 59/83 (71.08%). An offline review reversed credit for the worksheet directory, historical figures, dashboard scenarios and the two-horizon comparison (current items 3, 10, 44 and 74). The all-pass reward is 0. Harbor recorded partial token counts. The run archive includes the final solver counters.",
-        "weighted_comparison": {
+        "workflow_order": "workflow-order.csv",
+        "weighted_score": {
           "earned": 170,
-          "possible": 270
+          "possible": 270,
+          "score": 62.96296296296296
         },
-        "workflow_order": "workflow-order.csv"
+        "label": ""
       }
     }
   },

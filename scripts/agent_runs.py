@@ -252,6 +252,8 @@ def render_instruction_run(task, run, index, prefix, inline):
     reason_heading = "Harbor assessment" if recording else "Reason"
     graded = run.get("graded_rubrics", task["rubrics"]) if "rows" in run else []
     workflow = task.get("workflow") if not historical and graded else None
+    show_weights = bool(task.get("weights_path")) and not historical
+    weight_heading = '<th scope="col" class="weight-column">Weight</th>' if show_weights else ""
     result_prefix = f"{condition}-result-"
     for rubric in graded:
         key, number = rubric["id"], rubric["number"]
@@ -279,9 +281,11 @@ def render_instruction_run(task, run, index, prefix, inline):
         note = f'<p><strong>Review note</strong> {escape(review_note)}</p>' if review_note else ""
         reference = f'{number:02}' if historical else f'<a href="#rubric-{number}">{number:02}</a>'
         label = f'<small>{escape(rubric["label"])}</small> <br>' if "label" in rubric else ""
+        weight_cell = (f'<td data-label="Weight" class="weight-column" title="{escape(rubric["importance"])}">'
+                       f'{rubric["weight"]}</td>') if show_weights else ""
         anchor = f' id="{result_prefix}{number}"' if workflow else ""
         rows.append(f'<tr{anchor} data-rubric-id="{escape(key)}"><th scope="row">{reference}</th>'
-                    f'<td>{label}{inline(rubric["criterion"])}</td><td data-label="Score"><strong>{value}</strong></td>'
+                    f'<td>{label}{inline(rubric["criterion"])}</td>{weight_cell}<td data-label="Score"><strong>{value}</strong></td>'
                     f'<td data-label="{reason_heading}">{escape(reason)}{carried}{note}</td>'
                     f'<td data-label="{evidence_heading}">{refs}</td></tr>')
     scored = [r["score"] for r in run.get("rows", {}).values() if r["score"] is not None]
@@ -300,15 +304,12 @@ def render_instruction_run(task, run, index, prefix, inline):
         if len(scored) < total:
             status += f" · {total - len(scored)} unresolved"
         elif review.get("manual_audit"):
-            label = review.get("label", "After manual review")
-            status += f" ({100 * sum(scored) / total:.2f}%) · {escape(label)}"
+            status += f" ({100 * sum(scored) / total:.2f}%)"
+            if label := review.get("label", "After manual review"):
+                status += f" · {escape(label)}"
         review_info = f'<p><a class="text-link" href="{directory}{file_url(review["results"])}" download>Download revised verification (ZIP)</a></p>'
         if review.get("summary"):
             review_info += f'<p>{escape(review["summary"])}</p>'
-        if diagnostic := review.get("weighted_comparison"):
-            points, possible = diagnostic["earned"], diagnostic["possible"]
-            review_info += (f'<p>Comparison using the prior weights · {points} / {possible} '
-                            f'({100 * points / possible:.2f}%)</p>')
         if review.get("preview"):
             review_info += (f'<p><a class="text-link" href="{directory}{file_url(review["preview"])}">'
                             'Watch the review render of the saved project</a></p>')
@@ -324,7 +325,7 @@ def render_instruction_run(task, run, index, prefix, inline):
         review_info += (f'<p><a class="text-link" href="{directory}{file_url(run["run_instruction"])}">'
                         'Read the task instruction used for this run</a></p>')
     heading = f"Run-{index} ({escape(run['model'])} w {escape(run['thinking'])})"
-    if run.get("attempt"):
+    if run.get("attempt") and task.get("show_run_identifiers", True):
         heading += f' · Attempt {escape(run["attempt"])} · Job {escape(run["job"].split("_")[-1])}'
     if run.get("condition"):
         heading = f"{CONDITIONS[condition]} ({escape(run['model'])} w {escape(run['thinking'])})"
@@ -374,11 +375,11 @@ def render_instruction_run(task, run, index, prefix, inline):
         review_info = f'<div class="prose"><ul>{"".join(breakdown)}</ul></div>' + review_info + outputs + preview
         outputs = preview = ""
         status = f"Criterion results · {sum(scored)} / {total} passed"
-    links = workflow_links(workflow, result_prefix) if workflow else ""
+    links = workflow_links(workflow, result_prefix) if workflow and task.get("show_workflow_navigation", True) else ""
     table = (f'<h4>{status}</h4>{links}'
             '<div class="rubric-table-wrapper" role="region" aria-label="Agent run scores" tabindex="0">'
             f'<table class="rubric-table run-results"><caption class="sr-only">{heading} results</caption>'
-            '<thead><tr><th scope="col">#</th><th scope="col">Outcome criterion</th><th scope="col">Score</th>'
+            f'<thead><tr><th scope="col">#</th><th scope="col">Outcome criterion</th>{weight_heading}<th scope="col">Score</th>'
             f'<th scope="col">{reason_heading}</th><th scope="col">{evidence_heading}</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div>') if rows else ""
     return (f'<article class="agent-run instruction-run" id="run-{condition}"><details><summary>{heading}</summary>'

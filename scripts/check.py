@@ -54,6 +54,7 @@ class Page(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.path = path
         self.links = []
+        self.stage_links = []
         self.mp4_sources = []
         self.catalog_order = []
         self.domain = None
@@ -87,6 +88,8 @@ class Page(HTMLParser):
         if tag == "source" and attrs.get("type") == "video/mp4":
             self.mp4_sources.append(attrs["src"])
         classes = attrs.get("class", "").split()
+        if tag == "a" and "text-link" in classes and attrs.get("href", "").startswith(("#rubric-", "#instruction-only-result-")):
+            self.stage_links.append(attrs["href"])
         if "domain-group" in classes:
             self.domain = attrs["data-domain"]
         if "task-row" in classes:
@@ -260,16 +263,24 @@ def check():
             assert mapping == [(r["workflow_node"], r["component"], r["id"]) for r in task["rubrics"]]
             assert [key for _, _, key in mapping] == list(task["instruction_run"]["rows"])
             assert [int(n) for n in re.findall(r"^### ([0-9]+)\. ", task["markdown"], re.M)] == list(range(1, len(mapping)+1))
+            expected_links = []
+            navigation = task.get("show_workflow_navigation", True)
+            if not navigation:
+                assert workflow["order"] not in path.read_text(encoding="utf-8")
             for stage in workflow["stages"]:
                 ids = stage["task"] + stage["visual"]
                 if ids:
                     start = next(r["number"] for r in task["rubrics"] if r["id"] == ids[0])
-                    assert f"#rubric-{start}" in page.links
-                    assert f"#instruction-only-result-{start}" in page.links
+                    if navigation:
+                        expected_links.extend([f"#rubric-{start}", f"#instruction-only-result-{start}"])
+            assert sorted(expected_links) == sorted(page.stage_links)
         if "checklist_path" in task:
             raw = ROOT / "harbor-tasks" / task["slug"] / "checklist.json"
             assert (OUTPUT / task["checklist_path"]).read_bytes() == raw.read_bytes()
             assert "../../" + task["checklist_path"] in page.links
+            if weights_path := task.get("weights_path"):
+                assert "../../" + weights_path in page.links
+                assert (OUTPUT / weights_path).read_bytes() == raw.with_name("rubric_weights.json").read_bytes()
             checklist = json.loads(raw.read_bytes())
             if checklist["schema_version"] == "binary_outcome_checklist":
                 files = {"instruction.md"} | {file["name"] for file in task["material_files"]}
@@ -308,6 +319,9 @@ def check():
                         assert compact("".join(excerpt["marked"])) == compact(quote)
                         if src["highlight"] != task["instruction"]:
                             assert compact("".join(excerpt["context"])).strip("… ")
+            if task.get("weights_path"):
+                row.insert(2, str(rubric["weight"]))
+                assert f'**Weight {rubric["weight"]} · {rubric["importance"]}**' in task["markdown"]
             if has_clips:
                 row.append(" ".join(c["label"] for c in rubric["clips"]) or "No direct clip")
                 for clip in rubric["clips"]:
@@ -411,14 +425,21 @@ def check():
                         assert len(baseline) == len(original) + len(initial) == len(ratings)
                         assert ratings == {**baseline, **verification["overrides"]}
                         assert verification["overrides"] == {k: v for k, v in ratings.items() if v != baseline[k]}
-                    if diagnostic := review.get("weighted_comparison"):
-                        weights = verification["prior_weights"]
+                    if "weighted_score" in review:
+                        assert task.get("weights_path") and "graded_rubrics" not in run
+                    if task.get("weights_path") and "graded_rubrics" not in run:
+                        data = bundle.read("rubric_weights.json")
+                        assert data == (OUTPUT / task["weights_path"]).read_bytes()
+                        assert hashlib.sha256(data).hexdigest() == json.loads(bundle.read("manifest.json"))["rubric_weights_sha256"]
+                        weights = {item["id"]: item["weight"] for item in graded}
                         assert weights.keys() == run["rows"].keys()
-                        assert all(type(w) is int and w > 0 for w in weights.values())
                         earned = sum(weights[k] * row["score"] for k, row in run["rows"].items())
                         total = sum(weights.values())
-                        assert diagnostic == {"earned": earned, "possible": total}
-                        assert f'{earned} / {total} ({100 * earned / total:.2f}%)' in path.read_text(encoding="utf-8")
+                        assert review["weighted_score"] == verification["weighted_score"] == {
+                            "earned": earned, "possible": total, "score": 100 * earned / total}
+                        for item, rubric in zip(verification["criteria"], graded, strict=True):
+                            assert all(item[k] == rubric[k] for k in ("weight", "importance"))
+                            assert item["earned"] == item["weight"] * item["score"]
                     assert verification["observations"] == run["evidence"]
                     assert review["changed"] + review["carried"] == len(graded)
                     assert review["carried"] == sum(r["origin"] == "carried_forward" for r in run["rows"].values())
@@ -467,6 +488,9 @@ def check():
                 item = run["rows"].get(rubric["id"], {})
                 rating = item.get("score")
                 assert rating is None or type(rating) is int and rating in (0, 1)
+                if task.get("weights_path") and "graded_rubrics" not in run:
+                    assert len(cells) == 7 and cells[3] == str(rubric["weight"])
+                    cells = cells[:3] + cells[4:]
                 assert len(cells) == 6 and cells[:4] == [rubric["id"], f"{rubric['number']:02}",
                     compact(plain_text(rubric.get("label", "") + " " + rubric["criterion"])), "null" if rating is None else str(rating)]
                 assert cells[4] and cells[5]
