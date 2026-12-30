@@ -338,6 +338,11 @@ def load_tutorials(tasks: list[dict]) -> None:
 
 def tutorial_section(task: dict) -> str:
     video = task.get("tutorial") or task["recording"]
+    if "sources" in video:
+        links = " · ".join(f'<a class="text-link" href="{esc(source["url"])}">{esc(source["title"])}</a>'
+                           for source in video["sources"])
+        return (f'<p>{esc(video["original_software"])} · {esc(video["open_source_software"])}</p>'
+                f'<p>Original tutorials on YouTube · {links}</p>')
     facts = f'''<div><dt>Original software</dt><dd>{esc(video['original_software'])}</dd></div>
             <div><dt>Open-source software</dt><dd>{esc(video['open_source_software'])}</dd></div>
             <div><dt>Original video</dt><dd><a href="{esc(video['source_url'])}">Watch on YouTube</a></dd></div>'''

@@ -102,5 +102,9 @@
   "sculpt-and-film-a-royal-sphynx-cat": {
     "task_key": "ART-026",
     "occupational_domain": "Arts, Design & Media"
+  },
+  "audit-ht-media-valuation": {
+    "task_key": "FIN-023",
+    "occupational_domain": "Finance & Accounting"
   }
 }

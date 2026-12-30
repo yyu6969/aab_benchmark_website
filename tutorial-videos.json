@@ -175,5 +175,23 @@
     "open_source_software": "Blender 2.80",
     "source_url": "https://www.youtube.com/watch?v=1o0ni0IbnRI",
     "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/art-026/ART-026.mp4"
+  },
+  "audit-ht-media-valuation": {
+    "original_software": "Microsoft Excel",
+    "open_source_software": "LibreOffice Calc",
+    "sources": [
+      {
+        "title": "Financial models",
+        "url": "https://www.youtube.com/watch?v=CLnsjatsnLc"
+      },
+      {
+        "title": "Return on invested capital",
+        "url": "https://www.youtube.com/watch?v=J1SxL8a9Vvk"
+      },
+      {
+        "title": "Discounted cash flow",
+        "url": "https://www.youtube.com/watch?v=Dk-N_I5BVeA"
+      }
+    ]
   }
 }

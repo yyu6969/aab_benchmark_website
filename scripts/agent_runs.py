@@ -292,8 +292,15 @@ def render_instruction_run(task, run, index, prefix, inline):
         if len(scored) < total:
             status += f" · {total - len(scored)} unresolved"
         elif review.get("manual_audit"):
-            status += f" ({100 * sum(scored) / total:.2f}%) · After manual review"
+            label = review.get("label", "After manual review")
+            status += f" ({100 * sum(scored) / total:.2f}%) · {escape(label)}"
         review_info = f'<p><a class="text-link" href="{directory}{file_url(review["results"])}" download>Download revised verification (ZIP)</a></p>'
+        if review.get("summary"):
+            review_info += f'<p>{escape(review["summary"])}</p>'
+        if diagnostic := review.get("weighted_comparison"):
+            points, possible = diagnostic["earned"], diagnostic["possible"]
+            review_info += (f'<p>Comparison using the prior weights · {points} / {possible} '
+                            f'({100 * points / possible:.2f}%)</p>')
         if review.get("preview"):
             review_info += (f'<p><a class="text-link" href="{directory}{file_url(review["preview"])}">'
                             'Watch the review render of the saved project</a></p>')
@@ -309,6 +316,8 @@ def render_instruction_run(task, run, index, prefix, inline):
         review_info += (f'<p><a class="text-link" href="{directory}{file_url(run["run_instruction"])}">'
                         'Read the task instruction used for this run</a></p>')
     heading = f"Run-{index} ({escape(run['model'])} w {escape(run['thinking'])})"
+    if run.get("attempt"):
+        heading += f' · Attempt {escape(run["attempt"])} · Job {escape(run["job"].split("_")[-1])}'
     if run.get("condition"):
         heading = f"{CONDITIONS[condition]} ({escape(run['model'])} w {escape(run['thinking'])})"
         if run["status"] == "Setup failed":

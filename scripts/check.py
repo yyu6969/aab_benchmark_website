@@ -210,10 +210,18 @@ def check():
         download = OUTPUT / "data" / (task["slug"] + ".md")
         assert download.read_text(encoding="utf-8").startswith(f"# {task['task_key']} · ")
         video = task.get("tutorial") or task["recording"]
-        assert video["url"] in page.mp4_sources and page.links.count(video["url"]) == 2, f"Missing tutorial player or download in {path}"
-        assert f"../../assets/tutorial-posters/{task['slug']}.jpg" in page.links
-        assert re.fullmatch(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}", video["source_url"])
-        assert page.links.count(video["source_url"]) == 1, f"Missing or repeated original video link in {path}"
+        if "sources" in video:
+            sources = video["sources"]
+            assert sources and all(s["title"].strip() for s in sources)
+            urls = [s["url"] for s in sources]
+            assert len(set(urls)) == len(urls)
+        else:
+            assert video["url"] in page.mp4_sources and page.links.count(video["url"]) == 2, f"Missing tutorial player or download in {path}"
+            assert f"../../assets/tutorial-posters/{task['slug']}.jpg" in page.links
+            urls = [video["source_url"]]
+        for url in urls:
+            assert re.fullmatch(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}", url)
+            assert page.links.count(url) == 1, f"Missing or repeated original video link in {path}"
         expected = [[f"{r['number']:02d}", compact(plain_text(r["criterion"])), compact(plain_text(r["source"]))] for r in task["rubrics"]]
         if "checklist_path" in task:
             raw = ROOT / "harbor-tasks" / task["slug"] / "checklist.json"
@@ -328,6 +336,14 @@ def check():
                         assert f'{sum(ratings.values())} / {len(ratings)} ({percent:.2f}%)' in path.read_text(encoding="utf-8")
                         assert hashlib.sha256(bundle.read("checklist.json")).hexdigest() == sha256(OUTPUT / task["checklist_path"])
                         assert hashlib.sha256(bundle.read("instruction.md")).hexdigest() == run["instruction_sha256"]
+                    if diagnostic := review.get("weighted_comparison"):
+                        weights = verification["prior_weights"]
+                        assert weights.keys() == run["rows"].keys()
+                        assert all(type(w) is int and w > 0 for w in weights.values())
+                        earned = sum(weights[k] * row["score"] for k, row in run["rows"].items())
+                        total = sum(weights.values())
+                        assert diagnostic == {"earned": earned, "possible": total}
+                        assert f'{earned} / {total} ({100 * earned / total:.2f}%)' in path.read_text(encoding="utf-8")
                     assert verification["observations"] == run["evidence"]
                     assert review["changed"] + review["carried"] == len(task["rubrics"])
                     assert review["carried"] == sum(r["origin"] == "carried_forward" for r in run["rows"].values())
@@ -343,6 +359,15 @@ def check():
                 assert archive["url"].endswith("/" + archive_name + ".zip")
                 assert archive["bytes"] > 0 and re.fullmatch(r"[0-9a-f]{64}", archive["sha256"])
                 assert page.links.count(archive["url"]) == 1
+                if not urlsplit(archive["url"]).scheme:
+                    package = (path.parent / archive["url"]).resolve()
+                    assert package.stat().st_size == archive["bytes"] and sha256(package) == archive["sha256"]
+                    if archive.get("manifest"):
+                        with ZipFile(package) as bundle:
+                            assert json.loads(bundle.read(archive["manifest"]))["trial"] == run["trial"]
+                            assert hashlib.sha256(bundle.read("instruction.md")).hexdigest() == run["instruction_sha256"]
+                            for item in run["output_files"]:
+                                assert hashlib.sha256(bundle.read("outputs/" + item["name"])).hexdigest() == item["sha256"]
             actual = page.scores[condition]
             if movie := run.get("showcase"):
                 folder = Path("assets/agent-runs") / task["slug"] / run["trial"]

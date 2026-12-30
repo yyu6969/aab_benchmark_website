@@ -1,0 +1,1984 @@
+{
+  "recording": "FIN-023.mp4",
+  "duration_seconds": 6647.759,
+  "materials": {},
+  "criteria": {
+    "outcome_109219cb70d80e15004f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The audited model must integrate the income statement, balance sheet and cash flow statement for the March fiscal years FY2006–FY2020, with FY2011 as the initial historical cutoff.",
+          "references": [
+            {
+              "locator": "T7",
+              "passage": "The audited model must integrate the income statement, balance sheet and cash flow statement for the March fiscal years FY2006–FY2020, with FY2011 as the initial historical cutoff."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_525771b0e899cc2c2390": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year.",
+          "references": [
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T28",
+              "passage": "An interactive dashboard must support metric and scenario selection and distinguish actuals from forecasts under the selected cutoff."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_ec222ae312d8dc25c6a3": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "An interactive dashboard must support metric and scenario selection and distinguish actuals from forecasts under the selected cutoff.",
+          "references": [
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            },
+            {
+              "locator": "T28",
+              "passage": "An interactive dashboard must support metric and scenario selection and distinguish actuals from forecasts under the selected cutoff."
+            },
+            {
+              "locator": "T36",
+              "passage": "- `Bad Model Example with Fixes.ods` — audited model, valuation, dashboard and findings."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_90de750ca0e620b8eb32": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The market data utility must provide validated calendar-year averages of split-adjusted daily closing prices from the local CSV, with coverage and alignment to March fiscal years identified.",
+          "references": [
+            {
+              "locator": "T5",
+              "passage": "It contains the existing model `Bad Model Example.ods`, annual report extracts and supporting pages in `HTMEDIA_annual_report_extracts.csv` and `HTMEDIA_filing_pages.pdf`, historical trading data in `HTMEDIA_daily_prices.csv` and two supporting utility workbooks."
+            },
+            {
+              "locator": "T29",
+              "passage": "The market data utility must provide validated calendar-year averages of split-adjusted daily closing prices from the local CSV, with coverage and alignment to March fiscal years identified."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_1857059d1eaed9180ce9": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The market data utility must provide validated calendar-year averages of split-adjusted daily closing prices from the local CSV, with coverage and alignment to March fiscal years identified.",
+          "references": [
+            {
+              "locator": "T29",
+              "passage": "The market data utility must provide validated calendar-year averages of split-adjusted daily closing prices from the local CSV, with coverage and alignment to March fiscal years identified."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_4477790164786cc91d67": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying.",
+          "references": [
+            {
+              "locator": "T30",
+              "passage": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying."
+            },
+            {
+              "locator": "T33",
+              "passage": "Both utilities must contain runnable automation that remains reliable on repeated use without duplicate entries, stale data or unintended changes to financial calculations."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_9c676df80db7a756c9bc": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Operating schedules, statements and valuation must remain consistent across dates and scenarios.",
+          "references": [
+            {
+              "locator": "T15",
+              "passage": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable)."
+            },
+            {
+              "locator": "T16",
+              "passage": "The six per-share values must be comparable on common dates and assumptions apart from the two case variables."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_79e7310af9bf058f4be5": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid.",
+          "references": [
+            {
+              "locator": "T7",
+              "passage": "The audited model must integrate the income statement, balance sheet and cash flow statement for the March fiscal years FY2006–FY2020, with FY2011 as the initial historical cutoff."
+            },
+            {
+              "locator": "T9",
+              "passage": "The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve."
+            },
+            {
+              "locator": "T10",
+              "passage": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid."
+            },
+            {
+              "locator": "T11",
+              "passage": "The statements must balance without unexplained plugs, with closing cash independently reconciled."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_9c4762ee3b0cd64d6149": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year.",
+          "references": [
+            {
+              "locator": "T7",
+              "passage": "The audited model must integrate the income statement, balance sheet and cash flow statement for the March fiscal years FY2006–FY2020, with FY2011 as the initial historical cutoff."
+            },
+            {
+              "locator": "T8",
+              "passage": "Reported figures, reporting scope and material business detail must remain traceable."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_b8d98c9ea133043a7124": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year.",
+          "references": [
+            {
+              "locator": "T10",
+              "passage": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid."
+            },
+            {
+              "locator": "T15",
+              "passage": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable)."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_1ca8660bd9732a29a0a3": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Both utilities must contain runnable automation that remains reliable on repeated use without duplicate entries, stale data or unintended changes to financial calculations.",
+          "references": [
+            {
+              "locator": "T29",
+              "passage": "The market data utility must provide validated calendar-year averages of split-adjusted daily closing prices from the local CSV, with coverage and alignment to March fiscal years identified."
+            },
+            {
+              "locator": "T30",
+              "passage": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying."
+            },
+            {
+              "locator": "T33",
+              "passage": "Both utilities must contain runnable automation that remains reliable on repeated use without duplicate entries, stale data or unintended changes to financial calculations."
+            },
+            {
+              "locator": "T35",
+              "passage": "All three must remain usable after reopening offline in LibreOffice Calc."
+            },
+            {
+              "locator": "T37",
+              "passage": "- `Read Google from List.ods` — updated market data and refresh utility."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_f6b6443c39f8c9ffd1ad": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- `Bad Model Example with Fixes.ods` — audited model, valuation, dashboard and findings.",
+          "references": [
+            {
+              "locator": "T1",
+              "passage": "You are the financial analyst responsible for reviewing HT Media Ltd’s valuation for the investment committee."
+            },
+            {
+              "locator": "T4",
+              "passage": "The working folder is `/home/ga/Documents/ht_media_dcf_audit/`."
+            },
+            {
+              "locator": "T34",
+              "passage": "The committee expects three editable workbooks in the working folder, with a brief handoff for both utility workflows."
+            },
+            {
+              "locator": "T35",
+              "passage": "All three must remain usable after reopening offline in LibreOffice Calc."
+            },
+            {
+              "locator": "T36",
+              "passage": "- `Bad Model Example with Fixes.ods` — audited model, valuation, dashboard and findings."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_7a76a8bdcf2b5b406248": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- `Generic Macros.ods` — updated model maintenance utility.",
+          "references": [
+            {
+              "locator": "T4",
+              "passage": "The working folder is `/home/ga/Documents/ht_media_dcf_audit/`."
+            },
+            {
+              "locator": "T34",
+              "passage": "The committee expects three editable workbooks in the working folder, with a brief handoff for both utility workflows."
+            },
+            {
+              "locator": "T35",
+              "passage": "All three must remain usable after reopening offline in LibreOffice Calc."
+            },
+            {
+              "locator": "T38",
+              "passage": "- `Generic Macros.ods` — updated model maintenance utility."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_1d0d2ad040042f03be60": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "- `Read Google from List.ods` — updated market data and refresh utility.",
+          "references": [
+            {
+              "locator": "T4",
+              "passage": "The working folder is `/home/ga/Documents/ht_media_dcf_audit/`."
+            },
+            {
+              "locator": "T34",
+              "passage": "The committee expects three editable workbooks in the working folder, with a brief handoff for both utility workflows."
+            },
+            {
+              "locator": "T35",
+              "passage": "All three must remain usable after reopening offline in LibreOffice Calc."
+            },
+            {
+              "locator": "T37",
+              "passage": "- `Read Google from List.ods` — updated market data and refresh utility."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_2ee6560d1cbae87ae7e6": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The original model and source data must remain intact.",
+          "references": [
+            {
+              "locator": "T4",
+              "passage": "The working folder is `/home/ga/Documents/ht_media_dcf_audit/`."
+            },
+            {
+              "locator": "T5",
+              "passage": "It contains the existing model `Bad Model Example.ods`, annual report extracts and supporting pages in `HTMEDIA_annual_report_extracts.csv` and `HTMEDIA_filing_pages.pdf`, historical trading data in `HTMEDIA_daily_prices.csv` and two supporting utility workbooks."
+            },
+            {
+              "locator": "T6",
+              "passage": "The original model and source data must remain intact."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_daa56e8e7963ef112063": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Reported figures, reporting scope and material business detail must remain traceable.",
+          "references": [
+            {
+              "locator": "T5",
+              "passage": "It contains the existing model `Bad Model Example.ods`, annual report extracts and supporting pages in `HTMEDIA_annual_report_extracts.csv` and `HTMEDIA_filing_pages.pdf`, historical trading data in `HTMEDIA_daily_prices.csv` and two supporting utility workbooks."
+            },
+            {
+              "locator": "T7",
+              "passage": "The audited model must integrate the income statement, balance sheet and cash flow statement for the March fiscal years FY2006–FY2020, with FY2011 as the initial historical cutoff."
+            },
+            {
+              "locator": "T8",
+              "passage": "Reported figures, reporting scope and material business detail must remain traceable."
+            },
+            {
+              "locator": "T9",
+              "passage": "The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_96bb484523a8e69e288a": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve.",
+          "references": [
+            {
+              "locator": "T5",
+              "passage": "It contains the existing model `Bad Model Example.ods`, annual report extracts and supporting pages in `HTMEDIA_annual_report_extracts.csv` and `HTMEDIA_filing_pages.pdf`, historical trading data in `HTMEDIA_daily_prices.csv` and two supporting utility workbooks."
+            },
+            {
+              "locator": "T8",
+              "passage": "Reported figures, reporting scope and material business detail must remain traceable."
+            },
+            {
+              "locator": "T9",
+              "passage": "The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_27594f0228c7ffcb09e1": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve.",
+          "references": [
+            {
+              "locator": "T1",
+              "passage": "You are the financial analyst responsible for reviewing HT Media Ltd’s valuation for the investment committee."
+            },
+            {
+              "locator": "T2",
+              "passage": "The committee needs to understand how material corrections affect the investment case, whether projected returns are sustainable and what range of values per common share is defensible."
+            },
+            {
+              "locator": "T9",
+              "passage": "The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            },
+            {
+              "locator": "T36",
+              "passage": "- `Bad Model Example with Fixes.ods` — audited model, valuation, dashboard and findings."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_5073b50de70f84a3883b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Reported figures, reporting scope and material business detail must remain traceable.",
+          "references": [
+            {
+              "locator": "T5",
+              "passage": "It contains the existing model `Bad Model Example.ods`, annual report extracts and supporting pages in `HTMEDIA_annual_report_extracts.csv` and `HTMEDIA_filing_pages.pdf`, historical trading data in `HTMEDIA_daily_prices.csv` and two supporting utility workbooks."
+            },
+            {
+              "locator": "T7",
+              "passage": "The audited model must integrate the income statement, balance sheet and cash flow statement for the March fiscal years FY2006–FY2020, with FY2011 as the initial historical cutoff."
+            },
+            {
+              "locator": "T8",
+              "passage": "Reported figures, reporting scope and material business detail must remain traceable."
+            },
+            {
+              "locator": "T10",
+              "passage": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_77ab97148c31e33b207b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid.",
+          "references": [
+            {
+              "locator": "T5",
+              "passage": "It contains the existing model `Bad Model Example.ods`, annual report extracts and supporting pages in `HTMEDIA_annual_report_extracts.csv` and `HTMEDIA_filing_pages.pdf`, historical trading data in `HTMEDIA_daily_prices.csv` and two supporting utility workbooks."
+            },
+            {
+              "locator": "T9",
+              "passage": "The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve."
+            },
+            {
+              "locator": "T10",
+              "passage": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_35423cef5037e848f841": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid.",
+          "references": [
+            {
+              "locator": "T9",
+              "passage": "The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve."
+            },
+            {
+              "locator": "T10",
+              "passage": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_e27790450d7f670f0fac": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The statements must balance without unexplained plugs, with closing cash independently reconciled.",
+          "references": [
+            {
+              "locator": "T7",
+              "passage": "The audited model must integrate the income statement, balance sheet and cash flow statement for the March fiscal years FY2006–FY2020, with FY2011 as the initial historical cutoff."
+            },
+            {
+              "locator": "T9",
+              "passage": "The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve."
+            },
+            {
+              "locator": "T11",
+              "passage": "The statements must balance without unexplained plugs, with closing cash independently reconciled."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_9c4bcaa0079af56ffd29": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The statements must balance without unexplained plugs, with closing cash independently reconciled.",
+          "references": [
+            {
+              "locator": "T7",
+              "passage": "The audited model must integrate the income statement, balance sheet and cash flow statement for the March fiscal years FY2006–FY2020, with FY2011 as the initial historical cutoff."
+            },
+            {
+              "locator": "T9",
+              "passage": "The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve."
+            },
+            {
+              "locator": "T10",
+              "passage": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid."
+            },
+            {
+              "locator": "T11",
+              "passage": "The statements must balance without unexplained plugs, with closing cash independently reconciled."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_e89f083f0a9519651fcb": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable).",
+          "references": [
+            {
+              "locator": "T5",
+              "passage": "It contains the existing model `Bad Model Example.ods`, annual report extracts and supporting pages in `HTMEDIA_annual_report_extracts.csv` and `HTMEDIA_filing_pages.pdf`, historical trading data in `HTMEDIA_daily_prices.csv` and two supporting utility workbooks."
+            },
+            {
+              "locator": "T15",
+              "passage": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable)."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_d9fcd63971546b60b652": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable).",
+          "references": [
+            {
+              "locator": "T15",
+              "passage": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable)."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_6e69cbbf370ff02e4e99": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable).",
+          "references": [
+            {
+              "locator": "T15",
+              "passage": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable)."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_b2882067c771d7a91794": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The operating and financing measures of invested capital must be independently derived and reconcilable.",
+          "references": [
+            {
+              "locator": "T12",
+              "passage": "The operating and financing measures of invested capital must be independently derived and reconcilable."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_38be2ee9aa0b22bd3aa4": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests.",
+          "references": [
+            {
+              "locator": "T13",
+              "passage": "The returns assessment should explain how ROIC on average invested capital compares with the unadjusted ROACE in the original financial summary and what would sustain or undermine projected returns."
+            },
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_4e6bcf4deda63d02cad9": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests.",
+          "references": [
+            {
+              "locator": "T10",
+              "passage": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid."
+            },
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_db0c2043350511136168": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The returns assessment should explain how ROIC on average invested capital compares with the unadjusted ROACE in the original financial summary and what would sustain or undermine projected returns.",
+          "references": [
+            {
+              "locator": "T13",
+              "passage": "The returns assessment should explain how ROIC on average invested capital compares with the unadjusted ROACE in the original financial summary and what would sustain or undermine projected returns."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_d1f369bb0fb3cf2c0569": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The returns assessment should explain how ROIC on average invested capital compares with the unadjusted ROACE in the original financial summary and what would sustain or undermine projected returns.",
+          "references": [
+            {
+              "locator": "T5",
+              "passage": "It contains the existing model `Bad Model Example.ods`, annual report extracts and supporting pages in `HTMEDIA_annual_report_extracts.csv` and `HTMEDIA_filing_pages.pdf`, historical trading data in `HTMEDIA_daily_prices.csv` and two supporting utility workbooks."
+            },
+            {
+              "locator": "T8",
+              "passage": "Reported figures, reporting scope and material business detail must remain traceable."
+            },
+            {
+              "locator": "T13",
+              "passage": "The returns assessment should explain how ROIC on average invested capital compares with the unadjusted ROACE in the original financial summary and what would sustain or undermine projected returns."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_ec2c996558398e04c33b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The operating review covers EBITDA growth and margin, CapEx relative to depreciation and EBITDA, operating working capital relative to EBITDA and borrowing costs on average debt.",
+          "references": [
+            {
+              "locator": "T14",
+              "passage": "The operating review covers EBITDA growth and margin, CapEx relative to depreciation and EBITDA, operating working capital relative to EBITDA and borrowing costs on average debt."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_9c74c8baab7f96020baf": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The operating review covers EBITDA growth and margin, CapEx relative to depreciation and EBITDA, operating working capital relative to EBITDA and borrowing costs on average debt.",
+          "references": [
+            {
+              "locator": "T14",
+              "passage": "The operating review covers EBITDA growth and margin, CapEx relative to depreciation and EBITDA, operating working capital relative to EBITDA and borrowing costs on average debt."
+            },
+            {
+              "locator": "T15",
+              "passage": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable)."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_0ec15c06c5f5add59ed7": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The operating review covers EBITDA growth and margin, CapEx relative to depreciation and EBITDA, operating working capital relative to EBITDA and borrowing costs on average debt.",
+          "references": [
+            {
+              "locator": "T14",
+              "passage": "The operating review covers EBITDA growth and margin, CapEx relative to depreciation and EBITDA, operating working capital relative to EBITDA and borrowing costs on average debt."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_743313b2385e21cc63eb": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The operating review covers EBITDA growth and margin, CapEx relative to depreciation and EBITDA, operating working capital relative to EBITDA and borrowing costs on average debt.",
+          "references": [
+            {
+              "locator": "T10",
+              "passage": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid."
+            },
+            {
+              "locator": "T14",
+              "passage": "The operating review covers EBITDA growth and margin, CapEx relative to depreciation and EBITDA, operating working capital relative to EBITDA and borrowing costs on average debt."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_4f1f2aba9de81de4d6cd": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year.",
+          "references": [
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_1f9f1f80ee85c1fabf86": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests.",
+          "references": [
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_eb90863a95d9b077751f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests.",
+          "references": [
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_ea20ae7ffc9317afa535": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable).",
+          "references": [
+            {
+              "locator": "T15",
+              "passage": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable)."
+            },
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_c48820fd3a3f1f0cac6d": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests.",
+          "references": [
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_fa95add0e027eecfe0a5": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests.",
+          "references": [
+            {
+              "locator": "T18",
+              "passage": "The investment case must explain the principal assumptions, the choice of terminal year, the sensitivity to WACC and perpetual growth and the reasons for preferring one case."
+            },
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_3ed31e595c07bde0ec67": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests.",
+          "references": [
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_aa3a005666744cc4b73a": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests.",
+          "references": [
+            {
+              "locator": "T16",
+              "passage": "The six per-share values must be comparable on common dates and assumptions apart from the two case variables."
+            },
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_5c1abedca04a5d545c43": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The six per-share values must be comparable on common dates and assumptions apart from the two case variables.",
+          "references": [
+            {
+              "locator": "T16",
+              "passage": "The six per-share values must be comparable on common dates and assumptions apart from the two case variables."
+            },
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_341c019a18ef976b0a9c": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The six per-share values must be comparable on common dates and assumptions apart from the two case variables.",
+          "references": [
+            {
+              "locator": "T2",
+              "passage": "The committee needs to understand how material corrections affect the investment case, whether projected returns are sustainable and what range of values per common share is defensible."
+            },
+            {
+              "locator": "T15",
+              "passage": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable)."
+            },
+            {
+              "locator": "T16",
+              "passage": "The six per-share values must be comparable on common dates and assumptions apart from the two case variables."
+            },
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            },
+            {
+              "locator": "T36",
+              "passage": "- `Bad Model Example with Fixes.ods` — audited model, valuation, dashboard and findings."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_cc52268f5c8c51ccced2": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The investment case must explain the principal assumptions, the choice of terminal year, the sensitivity to WACC and perpetual growth and the reasons for preferring one case.",
+          "references": [
+            {
+              "locator": "T18",
+              "passage": "The investment case must explain the principal assumptions, the choice of terminal year, the sensitivity to WACC and perpetual growth and the reasons for preferring one case."
+            },
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_8469efab18e572f268b4": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The investment case must explain the principal assumptions, the choice of terminal year, the sensitivity to WACC and perpetual growth and the reasons for preferring one case.",
+          "references": [
+            {
+              "locator": "T18",
+              "passage": "The investment case must explain the principal assumptions, the choice of terminal year, the sensitivity to WACC and perpetual growth and the reasons for preferring one case."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_4a818173533100f5ca40": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The returns assessment should explain how ROIC on average invested capital compares with the unadjusted ROACE in the original financial summary and what would sustain or undermine projected returns.",
+          "references": [
+            {
+              "locator": "T2",
+              "passage": "The committee needs to understand how material corrections affect the investment case, whether projected returns are sustainable and what range of values per common share is defensible."
+            },
+            {
+              "locator": "T13",
+              "passage": "The returns assessment should explain how ROIC on average invested capital compares with the unadjusted ROACE in the original financial summary and what would sustain or undermine projected returns."
+            },
+            {
+              "locator": "T15",
+              "passage": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable)."
+            },
+            {
+              "locator": "T18",
+              "passage": "The investment case must explain the principal assumptions, the choice of terminal year, the sensitivity to WACC and perpetual growth and the reasons for preferring one case."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_9fcd771c76108027d5f4": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Your recommendation should identify a preferred case and its per-share value.",
+          "references": [
+            {
+              "locator": "T2",
+              "passage": "The committee needs to understand how material corrections affect the investment case, whether projected returns are sustainable and what range of values per common share is defensible."
+            },
+            {
+              "locator": "T3",
+              "passage": "Your recommendation should identify a preferred case and its per-share value."
+            },
+            {
+              "locator": "T15",
+              "passage": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable)."
+            },
+            {
+              "locator": "T16",
+              "passage": "The six per-share values must be comparable on common dates and assumptions apart from the two case variables."
+            },
+            {
+              "locator": "T18",
+              "passage": "The investment case must explain the principal assumptions, the choice of terminal year, the sensitivity to WACC and perpetual growth and the reasons for preferring one case."
+            },
+            {
+              "locator": "T36",
+              "passage": "- `Bad Model Example with Fixes.ods` — audited model, valuation, dashboard and findings."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_5a69ffca053a53b48b1f": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "An interactive dashboard must support metric and scenario selection and distinguish actuals from forecasts under the selected cutoff.",
+          "references": [
+            {
+              "locator": "T15",
+              "passage": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable)."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            },
+            {
+              "locator": "T28",
+              "passage": "An interactive dashboard must support metric and scenario selection and distinguish actuals from forecasts under the selected cutoff."
+            },
+            {
+              "locator": "T36",
+              "passage": "- `Bad Model Example with Fixes.ods` — audited model, valuation, dashboard and findings."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_130f4b7c1e6052ec9668": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The market data utility must provide validated calendar-year averages of split-adjusted daily closing prices from the local CSV, with coverage and alignment to March fiscal years identified.",
+          "references": [
+            {
+              "locator": "T29",
+              "passage": "The market data utility must provide validated calendar-year averages of split-adjusted daily closing prices from the local CSV, with coverage and alignment to March fiscal years identified."
+            },
+            {
+              "locator": "T30",
+              "passage": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_671b55c0ea25b8a8b453": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying.",
+          "references": [
+            {
+              "locator": "T30",
+              "passage": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_c86cb1b90743f085e064": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying.",
+          "references": [
+            {
+              "locator": "T30",
+              "passage": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_e1f09f914181b9bc3711": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Subsequent market observations must remain separate from forecast assumptions and leave the earlier intrinsic valuation unchanged.",
+          "references": [
+            {
+              "locator": "T31",
+              "passage": "Subsequent market observations must remain separate from forecast assumptions and leave the earlier intrinsic valuation unchanged."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_9bd96e9fc19cc6ede495": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The maintenance utility must provide a refreshable linked worksheet directory and consistently distinguish inputs, same-sheet formulas and cross-sheet formulas.",
+          "references": [
+            {
+              "locator": "T32",
+              "passage": "The maintenance utility must provide a refreshable linked worksheet directory and consistently distinguish inputs, same-sheet formulas and cross-sheet formulas."
+            },
+            {
+              "locator": "T33",
+              "passage": "Both utilities must contain runnable automation that remains reliable on repeated use without duplicate entries, stale data or unintended changes to financial calculations."
+            },
+            {
+              "locator": "T35",
+              "passage": "All three must remain usable after reopening offline in LibreOffice Calc."
+            },
+            {
+              "locator": "T38",
+              "passage": "- `Generic Macros.ods` — updated model maintenance utility."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_fcd3990f4d58d4ac8796": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The maintenance utility must provide a refreshable linked worksheet directory and consistently distinguish inputs, same-sheet formulas and cross-sheet formulas.",
+          "references": [
+            {
+              "locator": "T32",
+              "passage": "The maintenance utility must provide a refreshable linked worksheet directory and consistently distinguish inputs, same-sheet formulas and cross-sheet formulas."
+            },
+            {
+              "locator": "T33",
+              "passage": "Both utilities must contain runnable automation that remains reliable on repeated use without duplicate entries, stale data or unintended changes to financial calculations."
+            },
+            {
+              "locator": "T35",
+              "passage": "All three must remain usable after reopening offline in LibreOffice Calc."
+            },
+            {
+              "locator": "T38",
+              "passage": "- `Generic Macros.ods` — updated model maintenance utility."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_fba0d164fc227f3856e4": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Both utilities must contain runnable automation that remains reliable on repeated use without duplicate entries, stale data or unintended changes to financial calculations.",
+          "references": [
+            {
+              "locator": "T32",
+              "passage": "The maintenance utility must provide a refreshable linked worksheet directory and consistently distinguish inputs, same-sheet formulas and cross-sheet formulas."
+            },
+            {
+              "locator": "T33",
+              "passage": "Both utilities must contain runnable automation that remains reliable on repeated use without duplicate entries, stale data or unintended changes to financial calculations."
+            },
+            {
+              "locator": "T35",
+              "passage": "All three must remain usable after reopening offline in LibreOffice Calc."
+            },
+            {
+              "locator": "T38",
+              "passage": "- `Generic Macros.ods` — updated model maintenance utility."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_89cdc4ddaca632707b1e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The committee expects three editable workbooks in the working folder, with a brief handoff for both utility workflows.",
+          "references": [
+            {
+              "locator": "T34",
+              "passage": "The committee expects three editable workbooks in the working folder, with a brief handoff for both utility workflows."
+            },
+            {
+              "locator": "T35",
+              "passage": "All three must remain usable after reopening offline in LibreOffice Calc."
+            },
+            {
+              "locator": "T37",
+              "passage": "- `Read Google from List.ods` — updated market data and refresh utility."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_c9e319962270ba80db2e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The original model and source data must remain intact.",
+          "references": [
+            {
+              "locator": "T4",
+              "passage": "The working folder is `/home/ga/Documents/ht_media_dcf_audit/`."
+            },
+            {
+              "locator": "T5",
+              "passage": "It contains the existing model `Bad Model Example.ods`, annual report extracts and supporting pages in `HTMEDIA_annual_report_extracts.csv` and `HTMEDIA_filing_pages.pdf`, historical trading data in `HTMEDIA_daily_prices.csv` and two supporting utility workbooks."
+            },
+            {
+              "locator": "T6",
+              "passage": "The original model and source data must remain intact."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_b5d0d42a27b60e35fbb2": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The operating and financing measures of invested capital must be independently derived and reconcilable.",
+          "references": [
+            {
+              "locator": "T12",
+              "passage": "The operating and financing measures of invested capital must be independently derived and reconcilable."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_53af4dad7b29498763d1": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The operating and financing measures of invested capital must be independently derived and reconcilable.",
+          "references": [
+            {
+              "locator": "T12",
+              "passage": "The operating and financing measures of invested capital must be independently derived and reconcilable."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_6b8ca7a55823e0700d08": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The operating review covers EBITDA growth and margin, CapEx relative to depreciation and EBITDA, operating working capital relative to EBITDA and borrowing costs on average debt.",
+          "references": [
+            {
+              "locator": "T14",
+              "passage": "The operating review covers EBITDA growth and margin, CapEx relative to depreciation and EBITDA, operating working capital relative to EBITDA and borrowing costs on average debt."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_d75af9232e821d0ed8ad": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The operating review covers EBITDA growth and margin, CapEx relative to depreciation and EBITDA, operating working capital relative to EBITDA and borrowing costs on average debt.",
+          "references": [
+            {
+              "locator": "T14",
+              "passage": "The operating review covers EBITDA growth and margin, CapEx relative to depreciation and EBITDA, operating working capital relative to EBITDA and borrowing costs on average debt."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_34b72727e2164dfc8129": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year.",
+          "references": [
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_c91d9c96e1b39fdcc6f7": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable).",
+          "references": [
+            {
+              "locator": "T15",
+              "passage": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable)."
+            },
+            {
+              "locator": "T16",
+              "passage": "The six per-share values must be comparable on common dates and assumptions apart from the two case variables."
+            },
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_9210946703afc83a3b89": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The investment case should explain how higher perpetual growth affects reinvestment and value per share both when long-run ROIC exceeds WACC and when it falls short.",
+          "references": [
+            {
+              "locator": "T18",
+              "passage": "The investment case must explain the principal assumptions, the choice of terminal year, the sensitivity to WACC and perpetual growth and the reasons for preferring one case."
+            },
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T25",
+              "passage": "The investment case should explain how higher perpetual growth affects reinvestment and value per share both when long-run ROIC exceeds WACC and when it falls short."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_a834913257225b202559": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "An interactive dashboard must support metric and scenario selection and distinguish actuals from forecasts under the selected cutoff.",
+          "references": [
+            {
+              "locator": "T8",
+              "passage": "Reported figures, reporting scope and material business detail must remain traceable."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            },
+            {
+              "locator": "T28",
+              "passage": "An interactive dashboard must support metric and scenario selection and distinguish actuals from forecasts under the selected cutoff."
+            },
+            {
+              "locator": "T36",
+              "passage": "- `Bad Model Example with Fixes.ods` — audited model, valuation, dashboard and findings."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_fc2583887e0f19f76cb9": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The market data utility must provide validated calendar-year averages of split-adjusted daily closing prices from the local CSV, with coverage and alignment to March fiscal years identified.",
+          "references": [
+            {
+              "locator": "T29",
+              "passage": "The market data utility must provide validated calendar-year averages of split-adjusted daily closing prices from the local CSV, with coverage and alignment to March fiscal years identified."
+            },
+            {
+              "locator": "T30",
+              "passage": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying."
+            },
+            {
+              "locator": "T33",
+              "passage": "Both utilities must contain runnable automation that remains reliable on repeated use without duplicate entries, stale data or unintended changes to financial calculations."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_d20a398e1594fb6ef2ee": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying.",
+          "references": [
+            {
+              "locator": "T30",
+              "passage": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying."
+            },
+            {
+              "locator": "T33",
+              "passage": "Both utilities must contain runnable automation that remains reliable on repeated use without duplicate entries, stale data or unintended changes to financial calculations."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_6c737a2688cb7a34e033": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Both utilities must contain runnable automation that remains reliable on repeated use without duplicate entries, stale data or unintended changes to financial calculations.",
+          "references": [
+            {
+              "locator": "T30",
+              "passage": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying."
+            },
+            {
+              "locator": "T33",
+              "passage": "Both utilities must contain runnable automation that remains reliable on repeated use without duplicate entries, stale data or unintended changes to financial calculations."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_2949e762489fda84f59b": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying.",
+          "references": [
+            {
+              "locator": "T30",
+              "passage": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_9e3faaa36b6d6e58fc5c": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying.",
+          "references": [
+            {
+              "locator": "T30",
+              "passage": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_b17147997775f6932617": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying.",
+          "references": [
+            {
+              "locator": "T30",
+              "passage": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_72b50724e8b4f10c837c": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying.",
+          "references": [
+            {
+              "locator": "T30",
+              "passage": "Revisions and additions must flow through to the model’s historical market inputs, market capitalization, enterprise value, P/E, P/B, EV/EBITDA and EV/invested capital without manual copying."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_af3edaee3a3df563efc2": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The committee expects three editable workbooks in the working folder, with a brief handoff for both utility workflows.",
+          "references": [
+            {
+              "locator": "T34",
+              "passage": "The committee expects three editable workbooks in the working folder, with a brief handoff for both utility workflows."
+            },
+            {
+              "locator": "T35",
+              "passage": "All three must remain usable after reopening offline in LibreOffice Calc."
+            },
+            {
+              "locator": "T38",
+              "passage": "- `Generic Macros.ods` — updated model maintenance utility."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_d186706f03fe74bc5eff": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid.",
+          "references": [
+            {
+              "locator": "T5",
+              "passage": "It contains the existing model `Bad Model Example.ods`, annual report extracts and supporting pages in `HTMEDIA_annual_report_extracts.csv` and `HTMEDIA_filing_pages.pdf`, historical trading data in `HTMEDIA_daily_prices.csv` and two supporting utility workbooks."
+            },
+            {
+              "locator": "T9",
+              "passage": "The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve."
+            },
+            {
+              "locator": "T10",
+              "passage": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_fcb1d57d8ecae4c5962e": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve.",
+          "references": [
+            {
+              "locator": "T5",
+              "passage": "It contains the existing model `Bad Model Example.ods`, annual report extracts and supporting pages in `HTMEDIA_annual_report_extracts.csv` and `HTMEDIA_filing_pages.pdf`, historical trading data in `HTMEDIA_daily_prices.csv` and two supporting utility workbooks."
+            },
+            {
+              "locator": "T7",
+              "passage": "The audited model must integrate the income statement, balance sheet and cash flow statement for the March fiscal years FY2006–FY2020, with FY2011 as the initial historical cutoff."
+            },
+            {
+              "locator": "T8",
+              "passage": "Reported figures, reporting scope and material business detail must remain traceable."
+            },
+            {
+              "locator": "T9",
+              "passage": "The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve."
+            },
+            {
+              "locator": "T10",
+              "passage": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_073e54904d3d50ef9790": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid.",
+          "references": [
+            {
+              "locator": "T5",
+              "passage": "It contains the existing model `Bad Model Example.ods`, annual report extracts and supporting pages in `HTMEDIA_annual_report_extracts.csv` and `HTMEDIA_filing_pages.pdf`, historical trading data in `HTMEDIA_daily_prices.csv` and two supporting utility workbooks."
+            },
+            {
+              "locator": "T7",
+              "passage": "The audited model must integrate the income statement, balance sheet and cash flow statement for the March fiscal years FY2006–FY2020, with FY2011 as the initial historical cutoff."
+            },
+            {
+              "locator": "T8",
+              "passage": "Reported figures, reporting scope and material business detail must remain traceable."
+            },
+            {
+              "locator": "T9",
+              "passage": "The committee needs a quantified account of material corrections, a clear distinction between reported figures, estimates and unavailable actuals, and an explanation of any historical differences the available records cannot resolve."
+            },
+            {
+              "locator": "T10",
+              "passage": "The operating schedules and statements must reconcile, including the cash effects of operating working capital and capital spending, movements in equity and debt, and interest expense versus interest paid."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_72e6e84046406bfc9c13": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The effect of each depreciation method on annual forecast NOPAT and ROIC should be clear under the same operating plan.",
+          "references": [
+            {
+              "locator": "T13",
+              "passage": "The returns assessment should explain how ROIC on average invested capital compares with the unadjusted ROACE in the original financial summary and what would sustain or undermine projected returns."
+            },
+            {
+              "locator": "T15",
+              "passage": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable)."
+            },
+            {
+              "locator": "T17",
+              "passage": "The effect of each depreciation method on annual forecast NOPAT and ROIC should be clear under the same operating plan."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_6959ca60c7f7da21a615": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "The value attributed to minority shareholders should reflect their projected share of earnings during the explicit forecast and their continuing interest thereafter.",
+          "references": [
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T20",
+              "passage": "The value attributed to minority shareholders should reflect their projected share of earnings during the explicit forecast and their continuing interest thereafter."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_611d8b2afe95cce4344a": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "For the preferred depreciation method, the committee needs the difference in normalized free cash flow and value per share between carrying forward forecast EBITDA and using the EBITDA supported by invested capital and a sustainable ROIC.",
+          "references": [
+            {
+              "locator": "T15",
+              "passage": "The valuation range must cover all six combinations of depreciation method (original, net plant and detailed asset retirement) and terminal ROIC basis (forecast and sustainable)."
+            },
+            {
+              "locator": "T16",
+              "passage": "The six per-share values must be comparable on common dates and assumptions apart from the two case variables."
+            },
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T23",
+              "passage": "A central concern is how much forecast EBITDA the business can sustain."
+            },
+            {
+              "locator": "T24",
+              "passage": "For the preferred depreciation method, the committee needs the difference in normalized free cash flow and value per share between carrying forward forecast EBITDA and using the EBITDA supported by invested capital and a sustainable ROIC."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_ef41bca2d443a2893efd": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "For each horizon, it needs the value per share at FY2011 year-end, the separate present values of explicit cash flows and terminal value, and the EV/EBITDA multiple implied at the terminal date.",
+          "references": [
+            {
+              "locator": "T18",
+              "passage": "The investment case must explain the principal assumptions, the choice of terminal year, the sensitivity to WACC and perpetual growth and the reasons for preferring one case."
+            },
+            {
+              "locator": "T19",
+              "passage": "The DCF must reflect unlevered free cash flows, midyear discounting, normalized terminal cash flows, long-term maintenance and growth reinvestment, operating and deferred taxes and a complete reconciliation from enterprise value to common equity at the valuation date, including cash, debt, investments and minority interests."
+            },
+            {
+              "locator": "T21",
+              "passage": "The committee is weighing FY2015 and FY2020 as possible terminal years for the preferred case."
+            },
+            {
+              "locator": "T22",
+              "passage": "For each horizon, it needs the value per share at FY2011 year-end, the separate present values of explicit cash flows and terminal value, and the EV/EBITDA multiple implied at the terminal date."
+            },
+            {
+              "locator": "T26",
+              "passage": "The model must support editable forecast assumptions and independent changes to the historical cutoff, valuation year and terminal year."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    },
+    "outcome_f38dbe713eaa4a4be8b6": {
+      "sources": [
+        {
+          "name": "instruction.md",
+          "highlight": "For each horizon, it needs the value per share at FY2011 year-end, the separate present values of explicit cash flows and terminal value, and the EV/EBITDA multiple implied at the terminal date.",
+          "references": [
+            {
+              "locator": "T21",
+              "passage": "The committee is weighing FY2015 and FY2020 as possible terminal years for the preferred case."
+            },
+            {
+              "locator": "T22",
+              "passage": "For each horizon, it needs the value per share at FY2011 year-end, the separate present values of explicit cash flows and terminal value, and the EV/EBITDA multiple implied at the terminal date."
+            },
+            {
+              "locator": "T27",
+              "passage": "Operating schedules, statements and valuation must remain consistent across dates and scenarios."
+            }
+          ]
+        }
+      ],
+      "clips": []
+    }
+  }
+}
