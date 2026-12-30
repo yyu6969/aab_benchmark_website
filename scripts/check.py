@@ -241,14 +241,14 @@ def check():
         download = OUTPUT / "data" / (task["slug"] + ".md")
         assert download.read_text(encoding="utf-8").startswith(f"# {task['task_key']} · ")
         video = task.get("tutorial") or task["recording"]
+        assert video["url"] in page.mp4_sources and page.links.count(video["url"]) == 2, f"Missing tutorial player or download in {path}"
+        assert f"../../assets/tutorial-posters/{task['slug']}.jpg" in page.links
         if "sources" in video:
             sources = video["sources"]
-            assert sources and all(s["title"].strip() for s in sources)
+            assert sources and all(s["title"].strip() and s["label"].strip() for s in sources)
             urls = [s["url"] for s in sources]
             assert len(set(urls)) == len(urls)
         else:
-            assert video["url"] in page.mp4_sources and page.links.count(video["url"]) == 2, f"Missing tutorial player or download in {path}"
-            assert f"../../assets/tutorial-posters/{task['slug']}.jpg" in page.links
             urls = [video["source_url"]]
         for url in urls:
             assert re.fullmatch(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}", url)

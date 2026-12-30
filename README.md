@@ -12,7 +12,7 @@ Small originals and full-length 540p MP4 and WebM video previews are included in
 
 ## Publish on GitHub Pages
 
-FIN-023 links directly to the three original YouTube tutorials on modeling, returns and valuation. Each other task page includes an inline player for the full tutorial, its measured duration, an MP4 download, and a link to the original YouTube video below the open-source software name. The `source_url` in `tutorial-videos.json` comes from the “Video URL” column of the benchmark video workbook. The player streams the MP4 at `url` from the repository’s `tutorial-videos-v1` or `tutorial-videos-v2` release.
+Every task page includes an inline player for the full tutorial, its measured duration, an MP4 download and links to the original YouTube videos. In `tutorial-videos.json`, `url` points to the MP4 in a GitHub release. Single tutorials use `source_url` for the original video. FIN-023 plays the combined recording from the `fin-023` release and lists the three originals in `sources` in playback order. Each source has a short link label and a descriptive title.
 
 The public copies of the ten `reference_guidance.md` files are in `assets/tutorial-guidance/`, named by task slug. The Salesforce guide redacts the account-recovery answer.
 

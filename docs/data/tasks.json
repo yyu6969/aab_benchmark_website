@@ -53351,22 +53351,27 @@
     "recording": {
       "filename": "FIN-023.mp4",
       "duration_seconds": 6647.759,
+      "title": "Corporate model review, ROIC and depreciation, and DCF analysis",
       "original_software": "Microsoft Excel",
       "open_source_software": "LibreOffice Calc",
       "sources": [
         {
           "title": "Financial models",
-          "url": "https://www.youtube.com/watch?v=CLnsjatsnLc"
+          "url": "https://www.youtube.com/watch?v=CLnsjatsnLc",
+          "label": "Models"
         },
         {
           "title": "Return on invested capital",
-          "url": "https://www.youtube.com/watch?v=J1SxL8a9Vvk"
+          "url": "https://www.youtube.com/watch?v=J1SxL8a9Vvk",
+          "label": "ROIC"
         },
         {
           "title": "Discounted cash flow",
-          "url": "https://www.youtube.com/watch?v=Dk-N_I5BVeA"
+          "url": "https://www.youtube.com/watch?v=Dk-N_I5BVeA",
+          "label": "DCF"
         }
-      ]
+      ],
+      "url": "https://github.com/yyu6969/aab_benchmark_website/releases/download/fin-023/FIN-023.mp4"
     },
     "checklist_path": "data/audit-ht-media-valuation/checklist.json",
     "workflow": {

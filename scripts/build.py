@@ -343,13 +343,16 @@ def load_tutorials(tasks: list[dict]) -> None:
 def tutorial_section(task: dict) -> str:
     video = task.get("tutorial") or task["recording"]
     if "sources" in video:
-        links = " · ".join(f'<a class="text-link" href="{esc(source["url"])}">{esc(source["title"])}</a>'
-                           for source in video["sources"])
-        return (f'<p>{esc(video["original_software"])} · {esc(video["open_source_software"])}</p>'
-                f'<p>Original tutorials on YouTube · {links}</p>')
+        links = " · ".join(
+            f'<a href="{esc(source["url"])}" title="{esc(source["title"])}">{esc(source["label"])}</a>'
+            for source in video["sources"]
+        )
+        originals = f'<div><dt>Original videos on YouTube</dt><dd>{links}</dd></div>'
+    else:
+        originals = f'<div><dt>Original video</dt><dd><a href="{esc(video["source_url"])}">Watch on YouTube</a></dd></div>'
     facts = f'''<div><dt>Original software</dt><dd>{esc(video['original_software'])}</dd></div>
             <div><dt>Open-source software</dt><dd>{esc(video['open_source_software'])}</dd></div>
-            <div><dt>Original video</dt><dd><a href="{esc(video['source_url'])}">Watch on YouTube</a></dd></div>'''
+            {originals}'''
     minutes, seconds = divmod(int(video["duration_seconds"]), 60)
     hours, minutes = divmod(minutes, 60)
     duration = f"{hours}:{minutes:02}:{seconds:02}" if hours else f"{minutes}:{seconds:02}"
