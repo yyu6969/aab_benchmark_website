@@ -278,7 +278,8 @@ def check():
             mapping = [(s["node_id"], kind, key) for s in workflow["stages"]
                        for kind in ("task", "visual") for key in s[kind]]
             assert mapping == [(r["workflow_node"], r["component"], r["id"]) for r in task["rubrics"]]
-            assert [key for _, _, key in mapping] == list(task["instruction_run"]["rows"])
+            run = task["instruction_run"]
+            assert [r["id"] for r in run.get("graded_rubrics", task["rubrics"])] == list(run["rows"])
             assert [int(n) for n in re.findall(r"^### ([0-9]+)\. ", task["markdown"], re.M)] == list(range(1, len(mapping)+1))
             expected_links = []
             navigation = task.get("show_workflow_navigation", True)
@@ -459,11 +460,23 @@ def check():
                         assert ratings == {**baseline, **verification["overrides"]}
                         assert verification["overrides"] == {k: v for k, v in ratings.items() if v != baseline[k]}
                     if "weighted_score" in review:
-                        assert task.get("weights_path") and "graded_rubrics" not in run
-                    if task.get("weights_path") and "graded_rubrics" not in run:
+                        assert task.get("weights_path")
+                    if task.get("weights_path") and ("graded_rubrics" not in run or "weighted_score" in review):
                         data = bundle.read("rubric_weights.json")
                         published = (OUTPUT / task["weights_path"]).read_bytes()
-                        if reworded:
+                        if "graded_rubrics" in run:
+                            source = json.loads(bundle.read("checklist.json"))
+                            weights_file = json.loads(data)
+                            canonical = json.dumps(source, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+                            assert hashlib.sha256(canonical.encode()).hexdigest() == weights_file["checklist_digest"]
+                            assert hashlib.sha256(bundle.read("instruction.md").strip()).hexdigest() == weights_file["instruction_sha256"]
+                            for old, weight, item in zip(source["items"], weights_file["items"], graded, strict=True):
+                                assert old["id"] == item["id"] == weight["id"]
+                                assert old["criterion"] == item["criterion"]
+                                assert old["workflow_node"] == item["workflow_node"]
+                                assert all(weight[k] == item[k] for k in ("weight", "importance"))
+                            assert review["summary"] in path.read_text(encoding="utf-8")
+                        elif reworded:
                             # The weight map is identical except for the digest of the wording it accompanies.
                             original_map, current_map = json.loads(data), json.loads(published)
                             assert current_map == {**original_map, "checklist_digest": current_map["checklist_digest"]}
@@ -527,7 +540,7 @@ def check():
                 item = run["rows"].get(rubric["id"], {})
                 rating = item.get("score")
                 assert rating is None or type(rating) is int and rating in (0, 1)
-                if task.get("weights_path") and "graded_rubrics" not in run:
+                if task.get("weights_path") and ("graded_rubrics" not in run or run.get("reverification", {}).get("weighted_score")):
                     assert len(cells) == 7 and cells[3] == str(rubric["weight"])
                     cells = cells[:3] + cells[4:]
                 assert len(cells) == 6 and cells[:4] == [rubric["id"], f"{rubric['number']:02}",

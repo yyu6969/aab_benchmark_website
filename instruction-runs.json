@@ -16240,8 +16240,923 @@
         "score": 62.96296296296296
       },
       "label": "",
-      "display_checklist_sha256": "d39e49abf9d31b8d3e614a44a2ae33e84593b2f75e157e5cb2373b39015072aa",
-      "summary": "This run was scored with the earlier checklist in the ZIP. The table matches those scores to the revised criteria by ID. The run has not been rescored."
-    }
+      "summary": "This run used an earlier assignment and 83 criteria. The scores below apply only to that version. The archived verification includes its instruction, checklist and weights."
+    },
+    "graded_checklist": "checklist.json",
+    "graded_rubrics": [
+      {
+        "number": 1,
+        "id": "outcome_2ee6560d1cbae87ae7e6",
+        "criterion": "Preserve the original Bad Model Example.ods.",
+        "workflow_node": "node_0",
+        "node_path": [
+          0
+        ],
+        "weight": 1,
+        "importance": "Supporting"
+      },
+      {
+        "number": 2,
+        "id": "outcome_c9e319962270ba80db2e",
+        "criterion": "Preserve the original trading data and annual report evidence.",
+        "workflow_node": "node_0",
+        "node_path": [
+          0
+        ],
+        "weight": 1,
+        "importance": "Supporting"
+      },
+      {
+        "number": 3,
+        "id": "outcome_9bd96e9fc19cc6ede495",
+        "criterion": "Refresh a linked worksheet directory using Generic Macros.ods.",
+        "workflow_node": "node_1",
+        "node_path": [
+          1
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 4,
+        "id": "outcome_79e7310af9bf058f4be5",
+        "criterion": "Link income, equity and cash flow across all three statements.",
+        "workflow_node": "node_4",
+        "node_path": [
+          4
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 5,
+        "id": "outcome_e27790450d7f670f0fac",
+        "criterion": "Balance the statements without unexplained plugs.",
+        "workflow_node": "node_4",
+        "node_path": [
+          4
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 6,
+        "id": "outcome_9c4bcaa0079af56ffd29",
+        "criterion": "Reconcile closing cash independently of the balance check.",
+        "workflow_node": "node_4",
+        "node_path": [
+          4
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 7,
+        "id": "outcome_cc52268f5c8c51ccced2",
+        "criterion": "Demonstrate valuation sensitivity to WACC.",
+        "workflow_node": "node_5",
+        "node_path": [
+          5
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 8,
+        "id": "outcome_109219cb70d80e15004f",
+        "criterion": "Cover FY2006–FY2020 with FY2011 as the initial historical cutoff.",
+        "workflow_node": "node_6",
+        "node_path": [
+          6
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 9,
+        "id": "outcome_525771b0e899cc2c2390",
+        "criterion": "Move the historical cutoff independently.",
+        "workflow_node": "node_6",
+        "node_path": [
+          6
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 10,
+        "id": "outcome_daa56e8e7963ef112063",
+        "criterion": "Preserve reported HT Media actuals on the correct basis.",
+        "workflow_node": "node_6",
+        "node_path": [
+          6
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 11,
+        "id": "outcome_96bb484523a8e69e288a",
+        "criterion": "Distinguish reported figures, historical estimates and unavailable actuals and explain the resulting limitations.",
+        "workflow_node": "node_6",
+        "node_path": [
+          6
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 12,
+        "id": "outcome_fcb1d57d8ecae4c5962e",
+        "criterion": "Reconcile material historical differences between current tax expense, tax payments and current tax balances.",
+        "workflow_node": "node_6",
+        "node_path": [
+          6
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 13,
+        "id": "outcome_073e54904d3d50ef9790",
+        "criterion": "Reconcile material historical changes in financial investments with purchases, sales and maturities.",
+        "workflow_node": "node_6",
+        "node_path": [
+          6
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 14,
+        "id": "outcome_fcd3990f4d58d4ac8796",
+        "criterion": "Distinguish inputs, same-sheet formulas and cross-sheet formulas.",
+        "workflow_node": "node_6",
+        "node_path": [
+          6
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 15,
+        "id": "outcome_5073b50de70f84a3883b",
+        "criterion": "Preserve material business detail in operating and investment schedules and reconcile revenue and expenses.",
+        "workflow_node": "node_7",
+        "node_path": [
+          7
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 16,
+        "id": "outcome_b8d98c9ea133043a7124",
+        "criterion": "Drive the forecast with editable operating assumptions.",
+        "workflow_node": "node_7",
+        "node_path": [
+          7
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 17,
+        "id": "outcome_ec222ae312d8dc25c6a3",
+        "criterion": "Select different financial metrics on the model dashboard.",
+        "workflow_node": "node_8",
+        "node_path": [
+          8
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 18,
+        "id": "outcome_a834913257225b202559",
+        "criterion": "Distinguish actuals and forecasts on the dashboard.",
+        "workflow_node": "node_8",
+        "node_path": [
+          8
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 19,
+        "id": "outcome_35423cef5037e848f841",
+        "criterion": "Reconcile capital spending to plant and cash flow.",
+        "workflow_node": "node_9",
+        "node_path": [
+          9
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 20,
+        "id": "outcome_9c74c8baab7f96020baf",
+        "criterion": "Compare CapEx with depreciation.",
+        "workflow_node": "node_9",
+        "node_path": [
+          9
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 21,
+        "id": "outcome_d75af9232e821d0ed8ad",
+        "criterion": "Compare CapEx with EBITDA.",
+        "workflow_node": "node_9",
+        "node_path": [
+          9
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 22,
+        "id": "outcome_77ab97148c31e33b207b",
+        "criterion": "Reconcile operating working capital to its cash effects.",
+        "workflow_node": "node_10",
+        "node_path": [
+          10
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 23,
+        "id": "outcome_0ec15c06c5f5add59ed7",
+        "criterion": "Compare operating working capital with EBITDA.",
+        "workflow_node": "node_10",
+        "node_path": [
+          10
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 24,
+        "id": "outcome_ec2c996558398e04c33b",
+        "criterion": "Show EBITDA growth.",
+        "workflow_node": "node_10",
+        "node_path": [
+          10
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 25,
+        "id": "outcome_6b8ca7a55823e0700d08",
+        "criterion": "Show EBITDA margin.",
+        "workflow_node": "node_10",
+        "node_path": [
+          10
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 26,
+        "id": "outcome_d186706f03fe74bc5eff",
+        "criterion": "Reconcile debt balances, financing flows and interest.",
+        "workflow_node": "node_11",
+        "node_path": [
+          11
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 27,
+        "id": "outcome_743313b2385e21cc63eb",
+        "criterion": "Calculate borrowing cost on average debt.",
+        "workflow_node": "node_11",
+        "node_path": [
+          11
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 28,
+        "id": "outcome_1ca8660bd9732a29a0a3",
+        "criterion": "Run repeatable offline market refresh automation from Read Google from List.ods.",
+        "workflow_node": "node_12",
+        "node_path": [
+          12
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 29,
+        "id": "outcome_fba0d164fc227f3856e4",
+        "criterion": "Run the saved general utility repeatedly and safely offline.",
+        "workflow_node": "node_13",
+        "node_path": [
+          13
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 30,
+        "id": "outcome_af3edaee3a3df563efc2",
+        "criterion": "Provide a brief handoff for the maintenance workflows.",
+        "workflow_node": "node_13",
+        "node_path": [
+          13
+        ],
+        "weight": 1,
+        "importance": "Supporting"
+      },
+      {
+        "number": 31,
+        "id": "outcome_db0c2043350511136168",
+        "criterion": "Compute ROIC on average invested capital.",
+        "workflow_node": "node_14",
+        "node_path": [
+          14
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 32,
+        "id": "outcome_d1f369bb0fb3cf2c0569",
+        "criterion": "Assess ROIC against the original ROACE.",
+        "workflow_node": "node_14",
+        "node_path": [
+          14
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 33,
+        "id": "outcome_9c4762ee3b0cd64d6149",
+        "criterion": "Switch actual amounts and forecasts across schedules and statements.",
+        "workflow_node": "node_16",
+        "node_path": [
+          16
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 34,
+        "id": "outcome_e89f083f0a9519651fcb",
+        "criterion": "Implement the original depreciation case.",
+        "workflow_node": "node_17",
+        "node_path": [
+          17
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 35,
+        "id": "outcome_6e69cbbf370ff02e4e99",
+        "criterion": "Implement detailed asset-retirement depreciation.",
+        "workflow_node": "node_17",
+        "node_path": [
+          17
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 36,
+        "id": "outcome_d9fcd63971546b60b652",
+        "criterion": "Implement the net plant depreciation case.",
+        "workflow_node": "node_17",
+        "node_path": [
+          17
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 37,
+        "id": "outcome_b5d0d42a27b60e35fbb2",
+        "criterion": "Derive invested capital from operating balances.",
+        "workflow_node": "node_17",
+        "node_path": [
+          17
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 38,
+        "id": "outcome_53af4dad7b29498763d1",
+        "criterion": "Derive invested capital from financing balances.",
+        "workflow_node": "node_17",
+        "node_path": [
+          17
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 39,
+        "id": "outcome_b2882067c771d7a91794",
+        "criterion": "Reconcile the two independently computed invested capital measures.",
+        "workflow_node": "node_17",
+        "node_path": [
+          17
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 40,
+        "id": "outcome_72e6e84046406bfc9c13",
+        "criterion": "Compare annual forecast NOPAT and ROIC across the three depreciation methods.",
+        "workflow_node": "node_18",
+        "node_path": [
+          18
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 41,
+        "id": "outcome_ea20ae7ffc9317afa535",
+        "criterion": "Support a forecast-based terminal ROIC case.",
+        "workflow_node": "node_19",
+        "node_path": [
+          19
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 42,
+        "id": "outcome_c91d9c96e1b39fdcc6f7",
+        "criterion": "Support a sustainable terminal ROIC case.",
+        "workflow_node": "node_19",
+        "node_path": [
+          19
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 43,
+        "id": "outcome_fa95add0e027eecfe0a5",
+        "criterion": "Fund long-run growth and maintenance investment.",
+        "workflow_node": "node_19",
+        "node_path": [
+          19
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 44,
+        "id": "outcome_5a69ffca053a53b48b1f",
+        "criterion": "Select valuation scenarios interactively on the dashboard.",
+        "workflow_node": "node_20",
+        "node_path": [
+          20
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 45,
+        "id": "outcome_1f9f1f80ee85c1fabf86",
+        "criterion": "Calculate unlevered free cash flows for the explicit forecast.",
+        "workflow_node": "node_24",
+        "node_path": [
+          24
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 46,
+        "id": "outcome_4f1f2aba9de81de4d6cd",
+        "criterion": "Change the valuation year independently.",
+        "workflow_node": "node_24",
+        "node_path": [
+          24
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 47,
+        "id": "outcome_eb90863a95d9b077751f",
+        "criterion": "Use midyear discounting for the explicit flows included in enterprise value.",
+        "workflow_node": "node_24",
+        "node_path": [
+          24
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 48,
+        "id": "outcome_c48820fd3a3f1f0cac6d",
+        "criterion": "Normalize terminal operating cash flow.",
+        "workflow_node": "node_24",
+        "node_path": [
+          24
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 49,
+        "id": "outcome_3ed31e595c07bde0ec67",
+        "criterion": "Reconcile continuing value and explicit present values to enterprise value.",
+        "workflow_node": "node_24",
+        "node_path": [
+          24
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 50,
+        "id": "outcome_6959ca60c7f7da21a615",
+        "criterion": "Value the minority shareholders’ forecast earnings and continuing interest at the valuation date.",
+        "workflow_node": "node_24",
+        "node_path": [
+          24
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 51,
+        "id": "outcome_aa3a005666744cc4b73a",
+        "criterion": "Reconcile enterprise value to equity attributable to common shareholders.",
+        "workflow_node": "node_24",
+        "node_path": [
+          24
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 52,
+        "id": "outcome_5c1abedca04a5d545c43",
+        "criterion": "Convert common equity to a consistent per-share value.",
+        "workflow_node": "node_24",
+        "node_path": [
+          24
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 53,
+        "id": "outcome_90de750ca0e620b8eb32",
+        "criterion": "Use the local split-adjusted closing price for each eligible trading date.",
+        "workflow_node": "node_26",
+        "node_path": [
+          26
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 54,
+        "id": "outcome_fc2583887e0f19f76cb9",
+        "criterion": "Identify coverage and support validation of the market series.",
+        "workflow_node": "node_27",
+        "node_path": [
+          27
+        ],
+        "weight": 1,
+        "importance": "Supporting"
+      },
+      {
+        "number": 55,
+        "id": "outcome_1857059d1eaed9180ce9",
+        "criterion": "Calculate and validate calendar-year averages in the market workbook.",
+        "workflow_node": "node_27",
+        "node_path": [
+          27
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 56,
+        "id": "outcome_130f4b7c1e6052ec9668",
+        "criterion": "Identify fiscal alignment of calendar market observations.",
+        "workflow_node": "node_28",
+        "node_path": [
+          28
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 57,
+        "id": "outcome_4477790164786cc91d67",
+        "criterion": "Propagate an existing trading observation’s revision into the model.",
+        "workflow_node": "node_28",
+        "node_path": [
+          28
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 58,
+        "id": "outcome_d20a398e1594fb6ef2ee",
+        "criterion": "Propagate new trading observations into the model.",
+        "workflow_node": "node_28",
+        "node_path": [
+          28
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 59,
+        "id": "outcome_671b55c0ea25b8a8b453",
+        "criterion": "Update historical market capitalization.",
+        "workflow_node": "node_28",
+        "node_path": [
+          28
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 60,
+        "id": "outcome_c86cb1b90743f085e064",
+        "criterion": "Reconcile the historical market enterprise value used by the multiples.",
+        "workflow_node": "node_28",
+        "node_path": [
+          28
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 61,
+        "id": "outcome_2949e762489fda84f59b",
+        "criterion": "Refresh historical P/E.",
+        "workflow_node": "node_28",
+        "node_path": [
+          28
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 62,
+        "id": "outcome_9e3faaa36b6d6e58fc5c",
+        "criterion": "Refresh historical P/B.",
+        "workflow_node": "node_28",
+        "node_path": [
+          28
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 63,
+        "id": "outcome_b17147997775f6932617",
+        "criterion": "Refresh historical EV/EBITDA.",
+        "workflow_node": "node_28",
+        "node_path": [
+          28
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 64,
+        "id": "outcome_72b50724e8b4f10c837c",
+        "criterion": "Refresh historical EV/invested capital.",
+        "workflow_node": "node_28",
+        "node_path": [
+          28
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 65,
+        "id": "outcome_e1f09f914181b9bc3711",
+        "criterion": "Isolate subsequent market observations from forecast assumptions.",
+        "workflow_node": "node_28",
+        "node_path": [
+          28
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 66,
+        "id": "outcome_6c737a2688cb7a34e033",
+        "criterion": "Preserve financial calculations during market refresh.",
+        "workflow_node": "node_28",
+        "node_path": [
+          28
+        ],
+        "weight": 2,
+        "importance": "Important"
+      },
+      {
+        "number": 67,
+        "id": "outcome_89cdc4ddaca632707b1e",
+        "criterion": "Provide a brief market refresh handoff.",
+        "workflow_node": "node_28",
+        "node_path": [
+          28
+        ],
+        "weight": 1,
+        "importance": "Supporting"
+      },
+      {
+        "number": 68,
+        "id": "outcome_9c676df80db7a756c9bc",
+        "criterion": "Keep the financial statements and valuation on the same scenario.",
+        "workflow_node": "node_29",
+        "node_path": [
+          29
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 69,
+        "id": "outcome_38be2ee9aa0b22bd3aa4",
+        "criterion": "Determine operating taxes and unlevered after-tax operating profit.",
+        "workflow_node": "node_29",
+        "node_path": [
+          29
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 70,
+        "id": "outcome_4e6bcf4deda63d02cad9",
+        "criterion": "Treat deferred tax effects consistently in operating cash flows.",
+        "workflow_node": "node_29",
+        "node_path": [
+          29
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 71,
+        "id": "outcome_341c019a18ef976b0a9c",
+        "criterion": "Compare all six per-share valuations on a common basis and show the range.",
+        "workflow_node": "node_30",
+        "node_path": [
+          30
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 72,
+        "id": "outcome_611d8b2afe95cce4344a",
+        "criterion": "Quantify the effect of the terminal EBITDA basis on normalized free cash flow and value per share.",
+        "workflow_node": "node_30",
+        "node_path": [
+          30
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 73,
+        "id": "outcome_34b72727e2164dfc8129",
+        "criterion": "Change the terminal year independently.",
+        "workflow_node": "node_31",
+        "node_path": [
+          31
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 74,
+        "id": "outcome_ef41bca2d443a2893efd",
+        "criterion": "Compare the FY2011 per-share valuation and its present value components under the FY2015 and FY2020 horizons.",
+        "workflow_node": "node_31",
+        "node_path": [
+          31
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 75,
+        "id": "outcome_f38dbe713eaa4a4be8b6",
+        "criterion": "Identify the terminal EV/EBITDA multiple implied by each forecast horizon.",
+        "workflow_node": "node_31",
+        "node_path": [
+          31
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 76,
+        "id": "outcome_9210946703afc83a3b89",
+        "criterion": "Demonstrate valuation sensitivity to perpetual growth.",
+        "workflow_node": "node_31",
+        "node_path": [
+          31
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 77,
+        "id": "outcome_27594f0228c7ffcb09e1",
+        "criterion": "Quantify the financial effects of material corrections and explain their implications for the investment case.",
+        "workflow_node": "node_31",
+        "node_path": [
+          31
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 78,
+        "id": "outcome_4a818173533100f5ca40",
+        "criterion": "Assess the sustainability of projected returns.",
+        "workflow_node": "node_31",
+        "node_path": [
+          31
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 79,
+        "id": "outcome_8469efab18e572f268b4",
+        "criterion": "Justify the proposed valuation assumptions.",
+        "workflow_node": "node_31",
+        "node_path": [
+          31
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 80,
+        "id": "outcome_9fcd771c76108027d5f4",
+        "criterion": "Explain why the valuation range is defensible and recommend a preferred case at a stated value per common share.",
+        "workflow_node": "node_31",
+        "node_path": [
+          31
+        ],
+        "weight": 4,
+        "importance": "Core"
+      },
+      {
+        "number": 81,
+        "id": "outcome_f6b6443c39f8c9ffd1ad",
+        "criterion": "Deliver the editable audited model with valuation, dashboard and findings in Bad Model Example with Fixes.ods.",
+        "workflow_node": "node_31",
+        "node_path": [
+          31
+        ],
+        "weight": 1,
+        "importance": "Supporting"
+      },
+      {
+        "number": 82,
+        "id": "outcome_1d0d2ad040042f03be60",
+        "criterion": "Deliver the editable updated market data and refresh utility in Read Google from List.ods.",
+        "workflow_node": "node_31",
+        "node_path": [
+          31
+        ],
+        "weight": 1,
+        "importance": "Supporting"
+      },
+      {
+        "number": 83,
+        "id": "outcome_7a76a8bdcf2b5b406248",
+        "criterion": "Deliver the editable updated maintenance utility in Generic Macros.ods.",
+        "workflow_node": "node_31",
+        "node_path": [
+          31
+        ],
+        "weight": 1,
+        "importance": "Supporting"
+      }
+    ]
   }
 }

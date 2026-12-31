@@ -43,9 +43,9 @@ The original ten tasks have reviewed rubrics. The seventeen additional Harbor ta
 
 ## Agent runs
 
-FIN-023 uses the catalog setting `criterion_only`. Each of its 83 binary criteria states the full requirement in `criterion`. The page and the current Markdown and JSON downloads omit separate descriptions and reviewer guidance. Both tables show the same criteria and weights in workflow order. The catalog hides workflow navigation, stage labels and run identifiers. The setting `show_workflow_labels` also controls stage headings in the Markdown download.
+FIN-023 uses the investment committee brief and 84 binary criteria. Each `criterion` contains the full scoring requirement. The [weight file](harbor-tasks/audit-ht-media-valuation/rubric_weights.json) assigns 4 points to each of 57 Core criteria, 2 to each of 19 Important criteria and 1 to each of 8 Supporting criteria, for a total of 274. The assignment, scoring text and weights are bound by digest.
 
-Only Attempt A from job 11715446 is published. The score of 55/83 (66.27%) comes from the earlier checklist. The page matches the original verdicts to the revised criteria by ID. The [weight file](harbor-tasks/audit-ht-media-valuation/rubric_weights.json) assigns 4 points to each of 56 Core items, 2 to each of 19 Important items and 1 to each of 8 Supporting items. The archived verification ZIP retains the earlier checklist, weight map, weighted result of 170/270 (62.96%) and evidence. The site checks both checklist hashes and rejects changes in ID, order, workflow placement or weight. No run was rescored.
+The published trial from job 11715446 used an earlier instruction and 83 criteria. Its table shows the criteria used for that assessment and the original reviewed results. The ZIP preserves the earlier files and the weighted result of 170/270. The site validates the archived criteria and weights against their own checklist independently of the current assignment.
 
 ART-026 displays job 11717261 first. Its catalog setting `show_scoring_guide: false` removes the expandable scoring guides from the page while preserving them in the downloads. Every criterion counts once. The submission passed 39 of 40 task requirements and 22 of 38 visual quality criteria. Its reviewed score is 100 × (39 + 22) / (40 + 38) = 78.21 out of 100.
 

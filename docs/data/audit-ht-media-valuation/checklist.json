@@ -1,13 +1,12 @@
 {
-  "instruction_sha256": "8e45db20a6c40acb9d6eb4bff660d682303c0298b5f74e6f8c9f1cdb782d9471",
+  "instruction_sha256": "193c4b11372462014ebcfecbe8f99002c5a57aeb45053edc21de6bf05af3a18b",
   "items": [
     {
       "id": "outcome_2ee6560d1cbae87ae7e6",
       "scoring": "binary",
       "instruction_anchors": [
         "T4",
-        "T5",
-        "T6"
+        "T5"
       ],
       "workflow_node": "node_0",
       "evidence_codes": [
@@ -21,19 +20,17 @@
       "placement": "Boundary"
     },
     {
-      "id": "outcome_c9e319962270ba80db2e",
+      "id": "outcome_0600dac246798625a05e",
       "scoring": "binary",
       "instruction_anchors": [
-        "T4",
-        "T5",
-        "T6"
+        "T5"
       ],
       "workflow_node": "node_0",
       "evidence_codes": [
         "D",
         "S"
       ],
-      "criterion": "The supplied daily price CSV, annual report extracts and issuer pages remain at their original paths with all source records and substantive content intact.",
+      "criterion": "Both supplied CSVs and the filing PDF remain at their original paths with the source records intact.",
       "component": "task",
       "group": "Delivery",
       "workflow_leaf": "root",
@@ -43,10 +40,8 @@
       "id": "outcome_9bd96e9fc19cc6ede495",
       "scoring": "binary",
       "instruction_anchors": [
-        "T32",
-        "T33",
-        "T35",
-        "T38"
+        "T29",
+        "T31"
       ],
       "workflow_node": "node_1",
       "evidence_codes": [
@@ -60,79 +55,88 @@
       "placement": "Direct"
     },
     {
-      "id": "outcome_79e7310af9bf058f4be5",
+      "id": "outcome_b0d34fcab8c9fa29a3cb",
       "scoring": "binary",
       "instruction_anchors": [
-        "T7",
-        "T9",
-        "T10",
-        "T11"
+        "T6",
+        "T10"
       ],
       "workflow_node": "node_4",
       "evidence_codes": [
         "F"
       ],
-      "criterion": "Operating cash reconciles to earnings and relevant noncash movements, directly or through a bridge. Closing equity includes earnings, distributions and supported ownership changes, including minority effects, exactly once. The model isolates and explains any gaps in the historical records.",
+      "criterion": "Operating cash flow is consistent with earnings after material noncash items, accruals and other supported differences. Direct receipts and payments or an earnings-based reconciliation may establish the link. Any material historical difference the records cannot resolve is identified and explained.",
       "component": "task",
       "group": "Statements",
       "workflow_leaf": "node_4_0",
       "placement": "Related"
     },
     {
-      "id": "outcome_e27790450d7f670f0fac",
+      "id": "outcome_70f2581fa01706b6654c",
       "scoring": "binary",
       "instruction_anchors": [
-        "T7",
-        "T9",
-        "T11",
-        "T27"
+        "T6",
+        "T10"
+      ],
+      "workflow_node": "node_4",
+      "evidence_codes": [
+        "F"
+      ],
+      "criterion": "Changes in equity reflect earnings, distributions and other material movements once on the stated ownership basis. Parent and minority amounts reconcile where applicable. Historical movements that cannot be attributed from the records are distinguished from supported changes and explained.",
+      "component": "task",
+      "group": "Statements",
+      "workflow_leaf": "node_4_0",
+      "placement": "Related"
+    },
+    {
+      "id": "outcome_5eaf0c49a8263902395e",
+      "scoring": "binary",
+      "instruction_anchors": [
+        "T6",
+        "T10",
+        "T24"
       ],
       "workflow_node": "node_4",
       "evidence_codes": [
         "F",
         "R"
       ],
-      "criterion": "Assets equal liabilities plus equity in every supported historical and forecast period, including after scenario changes. Financing balances have an independent basis. Only demonstrable source rounding may explain residuals, and gaps in the underlying historical records are identified.",
+      "criterion": "Assets equal independently supported liabilities plus equity in each supported historical and forecast period, including after relevant input changes. Any residual is traceable to rounding or a specific gap in the supplied records. A balancing entry without an economic basis cannot establish reconciliation.",
       "component": "task",
       "group": "Statements",
       "workflow_leaf": "node_4_0",
       "placement": "Related"
     },
     {
-      "id": "outcome_9c4bcaa0079af56ffd29",
+      "id": "outcome_9e5fbe40e12e714dfae3",
       "scoring": "binary",
       "instruction_anchors": [
-        "T7",
-        "T9",
-        "T10",
-        "T11",
-        "T27"
+        "T6",
+        "T8",
+        "T10"
       ],
       "workflow_node": "node_4",
       "evidence_codes": [
-        "S",
-        "F"
+        "F",
+        "S"
       ],
-      "criterion": "Opening cash plus operating, investing, financing and other supported cash movements independently yields closing cash for each applicable period. The result reconciles to balance-sheet cash on the same basis, allowing documented rounding and supported timing differences.",
+      "criterion": "For supported periods, opening cash and net movements independently explain closing cash on a consistent basis. The FY2011 consolidated figures reconcile INR 989.581 million of cash equivalents with INR 1,152.375 million on the bank schedule, allowing equivalent units, supported scope adjustments and rounding.",
       "component": "task",
       "group": "Statements",
       "workflow_leaf": "node_4_0",
       "placement": "Related"
     },
     {
-      "id": "outcome_cc52268f5c8c51ccced2",
+      "id": "outcome_5c45be557756313e6030",
       "scoring": "binary",
       "instruction_anchors": [
-        "T18",
-        "T19",
-        "T27"
+        "T19"
       ],
       "workflow_node": "node_5",
       "evidence_codes": [
-        "F",
-        "R"
+        "F"
       ],
-      "criterion": "The investment case isolates the effect of changing WACC on value under otherwise comparable assumptions and explains the result using a traceable comparison that agrees with the DCF.",
+      "criterion": "The analysis shows the change in value per common share when WACC changes, isolating its effect on a comparable basis. The values agree with the DCF at the stated settings.",
       "component": "task",
       "group": "Valuation",
       "workflow_leaf": "node_5_0",
@@ -142,7 +146,8 @@
       "id": "outcome_109219cb70d80e15004f",
       "scoring": "binary",
       "instruction_anchors": [
-        "T7"
+        "T7",
+        "T9"
       ],
       "workflow_node": "node_6",
       "evidence_codes": [
@@ -158,8 +163,7 @@
       "id": "outcome_525771b0e899cc2c2390",
       "scoring": "binary",
       "instruction_anchors": [
-        "T26",
-        "T28"
+        "T24"
       ],
       "workflow_node": "node_6",
       "evidence_codes": [
@@ -176,15 +180,14 @@
       "id": "outcome_daa56e8e7963ef112063",
       "scoring": "binary",
       "instruction_anchors": [
-        "T5",
-        "T7",
+        "T6",
         "T8",
-        "T9"
+        "T10"
       ],
       "workflow_node": "node_6",
       "evidence_codes": [
-        "S",
-        "F"
+        "F",
+        "S"
       ],
       "criterion": "Material HT Media actuals trace to the supplied records by fiscal year, reporting scope, sign and unit. Corrections and reclassifications preserve the original figures and explain material differences.",
       "component": "task",
@@ -196,14 +199,14 @@
       "id": "outcome_96bb484523a8e69e288a",
       "scoring": "binary",
       "instruction_anchors": [
-        "T5",
-        "T8",
-        "T9"
+        "T7",
+        "T9",
+        "T10"
       ],
       "workflow_node": "node_6",
       "evidence_codes": [
-        "S",
-        "F"
+        "F",
+        "S"
       ],
       "criterion": "Readers can distinguish reported figures, including true zeros, from historical estimates, missing actuals and forecasts. The model identifies the basis of historical reconstructions and explains how missing records limit dependent measures.",
       "component": "task",
@@ -215,16 +218,14 @@
       "id": "outcome_fcb1d57d8ecae4c5962e",
       "scoring": "binary",
       "instruction_anchors": [
-        "T5",
-        "T7",
+        "T6",
         "T8",
-        "T9",
         "T10"
       ],
       "workflow_node": "node_6",
       "evidence_codes": [
-        "S",
-        "F"
+        "F",
+        "S"
       ],
       "criterion": "For supported historical periods, current tax expense reconciles to cash tax paid and changes in tax payable or recoverable on a common basis. The analysis identifies supported noncash, scope and other material differences and explains which records are missing for any unresolved amount.",
       "component": "task",
@@ -236,16 +237,14 @@
       "id": "outcome_073e54904d3d50ef9790",
       "scoring": "binary",
       "instruction_anchors": [
-        "T5",
-        "T7",
+        "T6",
         "T8",
-        "T9",
         "T10"
       ],
       "workflow_node": "node_6",
       "evidence_codes": [
-        "S",
-        "F"
+        "F",
+        "S"
       ],
       "criterion": "Historical investment balances reconcile to cash purchases, sales and maturities on a consistent scope. The bridge accounts once for each material disclosed difference between cash and carrying values, identifies any unresolved amount and explains the specific gap in the records.",
       "component": "task",
@@ -254,61 +253,55 @@
       "placement": "Related"
     },
     {
-      "id": "outcome_fcd3990f4d58d4ac8796",
+      "id": "outcome_f1823bccec20a44d562c",
       "scoring": "binary",
       "instruction_anchors": [
-        "T32",
-        "T33",
-        "T35",
-        "T38"
+        "T29",
+        "T31"
       ],
       "workflow_node": "node_6",
       "evidence_codes": [
         "A",
         "R"
       ],
-      "criterion": "After edits and refresh, the maintenance utility consistently distinguishes inputs, same-sheet formulas and cross-sheet formulas across the intended range according to the sheets actually referenced.",
+      "criterion": "After edits and refresh, the maintenance utility visually distinguishes inputs, same-sheet formulas and cross-sheet formulas across the intended range according to the sheets actually referenced.",
       "component": "task",
       "group": "Maintenance",
       "workflow_leaf": "node_6_1",
       "placement": "Related"
     },
     {
-      "id": "outcome_5073b50de70f84a3883b",
+      "id": "outcome_84b15d4c172d6e501c8e",
       "scoring": "binary",
       "instruction_anchors": [
-        "T5",
-        "T7",
+        "T6",
         "T8",
-        "T10",
-        "T27"
+        "T10"
       ],
       "workflow_node": "node_7",
       "evidence_codes": [
-        "S",
-        "F"
+        "F",
+        "S"
       ],
-      "criterion": "Material operating and investment detail by business remains traceable to the revised schedules, including the basis for any regrouping or scope change. Each business’s revenue and expense components enter the appropriate totals once in the correct periods.",
+      "criterion": "Material business detail from the filings remains traceable to the revised schedules. Any regrouping or change in scope is clear, and the relevant amounts enter the corresponding totals once in the correct periods.",
       "component": "task",
       "group": "Statements",
       "workflow_leaf": "node_7_0",
       "placement": "Related"
     },
     {
-      "id": "outcome_b8d98c9ea133043a7124",
+      "id": "outcome_2fffbf14ef57c2582bc0",
       "scoring": "binary",
       "instruction_anchors": [
-        "T10",
-        "T15",
-        "T26",
-        "T27"
+        "T6",
+        "T24"
       ],
       "workflow_node": "node_7",
       "evidence_codes": [
         "F",
         "R"
       ],
-      "criterion": "Users can edit material forecast assumptions without rebuilding calculations or changing reported history. The changes reach affected schedules, earnings, balances and cash flows for the full duration of their economic effect, including after a supported cutoff change.",
+      "criterion": "Users can change material forecast assumptions independently of the date controls. The changes reach the affected schedules, statements and valuation for the duration of their economic effect while leaving reported history intact.",
       "component": "task",
       "group": "Statements",
       "workflow_leaf": "node_7_0",
@@ -318,10 +311,7 @@
       "id": "outcome_ec222ae312d8dc25c6a3",
       "scoring": "binary",
       "instruction_anchors": [
-        "T26",
-        "T27",
-        "T28",
-        "T36"
+        "T25"
       ],
       "workflow_node": "node_8",
       "evidence_codes": [
@@ -338,11 +328,8 @@
       "id": "outcome_a834913257225b202559",
       "scoring": "binary",
       "instruction_anchors": [
-        "T8",
-        "T26",
-        "T27",
-        "T28",
-        "T36"
+        "T9",
+        "T25"
       ],
       "workflow_node": "node_8",
       "evidence_codes": [
@@ -356,185 +343,140 @@
       "placement": "Direct"
     },
     {
-      "id": "outcome_35423cef5037e848f841",
+      "id": "outcome_8085685cfb486b75e0c5",
       "scoring": "binary",
       "instruction_anchors": [
-        "T9",
+        "T6",
         "T10",
-        "T26",
-        "T27"
+        "T11"
       ],
       "workflow_node": "node_9",
       "evidence_codes": [
         "F"
       ],
-      "criterion": "Capital spending reconciles to plant additions and investing cash flows in the correct fiscal periods, accounting for disposals, timing and noncash differences. Financial investment trades remain separate from operating capital spending.",
+      "criterion": "Operating capital spending is consistent with changes in productive assets and investing cash flows after supported timing, disposal and noncash differences. Financial investment trades are distinguishable from operating investment. Any material historical gap is explained and its size is shown to the extent the records allow.",
       "component": "task",
       "group": "Statements",
       "workflow_leaf": "node_9_2",
       "placement": "Related"
     },
     {
-      "id": "outcome_9c74c8baab7f96020baf",
+      "id": "outcome_2bbb71530e7895cd08f6",
       "scoring": "binary",
       "instruction_anchors": [
-        "T14",
-        "T15",
-        "T27"
+        "T14"
       ],
       "workflow_node": "node_9",
       "evidence_codes": [
+        "D",
         "F"
       ],
-      "criterion": "The active scenario compares actual or forecast CapEx amounts with the corresponding depreciation expense for the same years. A clearly labeled reciprocal ratio also qualifies.",
+      "criterion": "The assessment uses model figures to relate investment needs to the activity, asset base or earnings they support and explains the implications for projected returns. The comparison uses consistent periods and operating scope.",
       "component": "task",
       "group": "Operating diagnostics",
       "workflow_leaf": "node_9_3",
       "placement": "Direct"
     },
     {
-      "id": "outcome_d75af9232e821d0ed8ad",
+      "id": "outcome_d80ebd01bf422ad86d68",
       "scoring": "binary",
       "instruction_anchors": [
-        "T14",
-        "T26",
-        "T27"
-      ],
-      "workflow_node": "node_9",
-      "evidence_codes": [
-        "F"
-      ],
-      "criterion": "CapEx and EBITDA use the same periods and operating scope. Investment intensity agrees across operating and decision views for the active case and distinguishes zero spending with positive EBITDA from an undefined ratio when EBITDA is zero or unavailable.",
-      "component": "task",
-      "group": "Operating diagnostics",
-      "workflow_leaf": "node_9_4",
-      "placement": "Direct"
-    },
-    {
-      "id": "outcome_77ab97148c31e33b207b",
-      "scoring": "binary",
-      "instruction_anchors": [
-        "T5",
-        "T9",
+        "T6",
         "T10",
-        "T27"
+        "T14"
       ],
       "workflow_node": "node_10",
       "evidence_codes": [
         "F"
       ],
-      "criterion": "Changes in operating working capital reconcile to their cash effects on a consistent scope and sign basis, accounting for material operating balances and supported noncash or classification differences. The analysis isolates any unresolved historical difference and explains the limits of the records.",
+      "criterion": "Changes in operating working capital reconcile to cash effects with the correct signs, excluding or reconciling financing positions and supported noncash changes. The analysis identifies and explains any unresolved historical gap.",
       "component": "task",
       "group": "Statements",
       "workflow_leaf": "node_10_0",
       "placement": "Related"
     },
     {
-      "id": "outcome_0ec15c06c5f5add59ed7",
+      "id": "outcome_ff264f23ef54069b3899",
       "scoring": "binary",
       "instruction_anchors": [
-        "T14",
-        "T26",
-        "T27"
+        "T14"
       ],
       "workflow_node": "node_10",
       "evidence_codes": [
+        "D",
         "F"
       ],
-      "criterion": "The active case compares operating working capital with EBITDA on a consistent scope and defensible timing basis across schedules and views. The comparison excludes or reconciles out financing positions and distinguishes undefined ratios from measured zeros.",
-      "component": "task",
-      "group": "Operating diagnostics",
-      "workflow_leaf": "node_10_1",
-      "placement": "Direct"
-    },
-    {
-      "id": "outcome_ec2c996558398e04c33b",
-      "scoring": "binary",
-      "instruction_anchors": [
-        "T14",
-        "T26",
-        "T27"
-      ],
-      "workflow_node": "node_10",
-      "evidence_codes": [
-        "F"
-      ],
-      "criterion": "EBITDA growth uses the preceding comparable period’s EBITDA as its base and agrees across operating and decision views for the active case. A missing or zero base is distinguishable from measured zero growth.",
+      "criterion": "The assessment uses comparable operating results or drivers from the model to explain what supports or challenges projected profitability. The direction and magnitude of the cited change or comparison agree with the underlying figures.",
       "component": "task",
       "group": "Operating diagnostics",
       "workflow_leaf": "node_10_3",
       "placement": "Direct"
     },
     {
-      "id": "outcome_6b8ca7a55823e0700d08",
+      "id": "outcome_a174c5ffb8b2d06dfa3f",
       "scoring": "binary",
       "instruction_anchors": [
-        "T14",
-        "T26",
-        "T27"
-      ],
-      "workflow_node": "node_10",
-      "evidence_codes": [
-        "F"
-      ],
-      "criterion": "EBITDA margin equals EBITDA divided by the corresponding revenue for each relevant year in the active scenario.",
-      "component": "task",
-      "group": "Operating diagnostics",
-      "workflow_leaf": "node_10_3",
-      "placement": "Related"
-    },
-    {
-      "id": "outcome_d186706f03fe74bc5eff",
-      "scoring": "binary",
-      "instruction_anchors": [
-        "T5",
-        "T9",
+        "T6",
         "T10"
       ],
       "workflow_node": "node_11",
       "evidence_codes": [
         "F"
       ],
-      "criterion": "Changes in debt reconcile to financing cash flows and substantiated noncash movements, with principal and interest accounted for separately and once each. The analysis reconciles material differences between interest expense and cash paid and explains the implications of any gaps in the historical records.",
+      "criterion": "The model reconciles changes in borrowing principal to net borrowing cash flows, keeping interest separate. It shows that FY2011 consolidated borrowings fell by INR 17.184 million more than net cash repayments, allowing for rounding. For each material historical difference, it explains the adjustments supported by the records, quantifies any unresolved amount and states why the records cannot fully explain it.",
       "component": "task",
       "group": "Statements",
       "workflow_leaf": "node_11_0",
       "placement": "Related"
     },
     {
-      "id": "outcome_743313b2385e21cc63eb",
+      "id": "outcome_6e3f9eb0d341090d3924",
       "scoring": "binary",
       "instruction_anchors": [
-        "T10",
-        "T14",
-        "T27"
+        "T6",
+        "T10"
       ],
       "workflow_node": "node_11",
       "evidence_codes": [
         "F"
       ],
-      "criterion": "The active case calculates borrowing cost as interest expense divided by average debt for the same period and financing scope, using opening and closing balances or equivalent exposure weighting. The rate distinguishes a measured zero cost from an unusable debt base.",
+      "criterion": "Forecast interest is supported by the modeled borrowing exposure and terms. The original FY2012 excess of INR 50 million over scheduled interest cannot remain in earnings without support. Expense, finance charges and cash paid reconcile on comparable bases, with material unexplained historical differences identified and the limits of the records explained.",
+      "component": "task",
+      "group": "Statements",
+      "workflow_leaf": "node_11_0",
+      "placement": "Related"
+    },
+    {
+      "id": "outcome_e6dd7c2bae393114d11d",
+      "scoring": "binary",
+      "instruction_anchors": [
+        "T14"
+      ],
+      "workflow_node": "node_11",
+      "evidence_codes": [
+        "D",
+        "F"
+      ],
+      "criterion": "The assessment uses modeled borrowing terms or comparable financing amounts to explain what financing costs imply for the sustainability of returns to shareholders. It keeps financing costs distinct from unlevered operating profit.",
       "component": "task",
       "group": "Operating diagnostics",
       "workflow_leaf": "node_11_2",
       "placement": "Direct"
     },
     {
-      "id": "outcome_1ca8660bd9732a29a0a3",
+      "id": "outcome_607fb5b2838b294949c3",
       "scoring": "binary",
       "instruction_anchors": [
-        "T29",
-        "T30",
-        "T33",
-        "T35",
-        "T37"
+        "T26",
+        "T31",
+        "T33"
       ],
       "workflow_node": "node_12",
       "evidence_codes": [
         "A",
         "R"
       ],
-      "criterion": "Read Google from List.ods contains runnable offline automation that rebuilds observations and summaries from the local CSV. Repeating the documented refresh and save procedure, including after reopening, produces current results without duplicates or obsolete rows.",
+      "criterion": "The documented automation in Read Google from List.ods runs offline after reopening and rebuilds the relevant price summaries from HTMEDIA_daily_prices.csv without manually re-entering observations.",
       "component": "task",
       "group": "Market data",
       "workflow_leaf": "node_12_1",
@@ -544,10 +486,9 @@
       "id": "outcome_fba0d164fc227f3856e4",
       "scoring": "binary",
       "instruction_anchors": [
-        "T32",
-        "T33",
-        "T35",
-        "T38"
+        "T29",
+        "T31",
+        "T33"
       ],
       "workflow_node": "node_13",
       "evidence_codes": [
@@ -564,9 +505,8 @@
       "id": "outcome_af3edaee3a3df563efc2",
       "scoring": "binary",
       "instruction_anchors": [
-        "T34",
-        "T35",
-        "T38"
+        "T29",
+        "T32"
       ],
       "workflow_node": "node_13",
       "evidence_codes": [
@@ -579,186 +519,141 @@
       "placement": "Related"
     },
     {
-      "id": "outcome_db0c2043350511136168",
+      "id": "outcome_64049720f4b96deb1bf6",
       "scoring": "binary",
       "instruction_anchors": [
-        "T13",
-        "T27"
+        "T12",
+        "T14"
       ],
       "workflow_node": "node_14",
       "evidence_codes": [
         "F"
       ],
-      "criterion": "ROIC divides after-tax operating profit by average invested capital for the same period and scope, using opening and closing balances or a supported time-weighted equivalent. Missing opening data and unusable denominators are identified.",
+      "criterion": "ROIC reconciles to after-tax operating profit and the capital employed to generate it on a consistent scope. The timing of the capital base is identifiable and defensible for the investment pattern. Missing or unusable capital bases remain distinguishable from measured zero returns.",
       "component": "task",
       "group": "Capital and returns",
       "workflow_leaf": "node_14_0",
       "placement": "Related"
     },
     {
-      "id": "outcome_d1f369bb0fb3cf2c0569",
+      "id": "outcome_88e1e4e4378c2b405fe0",
       "scoring": "binary",
       "instruction_anchors": [
-        "T5",
-        "T8",
         "T13"
       ],
       "workflow_node": "node_14",
       "evidence_codes": [
-        "S",
-        "F"
+        "F",
+        "S"
       ],
-      "criterion": "The assessment compares ROIC with the original financial summary’s unadjusted ROACE for matching periods and explains how the earnings and capital definitions affect the interpretation of returns.",
+      "criterion": "The comparison uses the original financial summary’s unadjusted ROACE and the revised ROIC for matching periods. It makes the material differences in their earnings and capital bases clear enough to interpret the comparison.",
       "component": "task",
       "group": "Capital and returns",
       "workflow_leaf": "node_14_0",
       "placement": "Related"
     },
     {
-      "id": "outcome_9c4762ee3b0cd64d6149",
+      "id": "outcome_8e2f68ec5be2d194dff5",
       "scoring": "binary",
       "instruction_anchors": [
         "T7",
-        "T8",
-        "T26",
-        "T27"
+        "T9",
+        "T24"
       ],
       "workflow_node": "node_16",
       "evidence_codes": [
         "F",
         "R"
       ],
-      "criterion": "Changing the cutoff switches affected years between actual sources and forecast calculations throughout the schedules and statements. Restoring the cutoff recovers the original history.",
+      "criterion": "For a supported change in cutoff, affected calculations use the appropriate historical or forecast basis. Missing actuals remain identifiable. Restoring the cutoff with other inputs unchanged recovers the same reported figures and their historical treatment.",
       "component": "task",
       "group": "Statements",
       "workflow_leaf": "node_16_1",
       "placement": "Direct"
     },
     {
-      "id": "outcome_e89f083f0a9519651fcb",
+      "id": "outcome_9d787c270f3ace126fa0",
       "scoring": "binary",
       "instruction_anchors": [
-        "T5",
-        "T15",
-        "T26",
-        "T27"
+        "T11"
       ],
       "workflow_node": "node_17",
       "evidence_codes": [
-        "S",
-        "F"
+        "F",
+        "S"
       ],
-      "criterion": "The original depreciation case preserves or faithfully reconstructs the supplied method. Eligible investment affects depreciation and carrying amounts throughout its recognition period, including when a cutoff change moves that investment into the forecast.",
+      "criterion": "The original depreciation case preserves or faithfully reconstructs the supplied depreciation rule on the common operating plan. Its expense and carrying amounts follow that rule for the applicable investments and periods.",
       "component": "task",
       "group": "Depreciation",
       "workflow_leaf": "node_17_0",
       "placement": "Related"
     },
     {
-      "id": "outcome_6e69cbbf370ff02e4e99",
+      "id": "outcome_1428701301faa2dd97b9",
       "scoring": "binary",
       "instruction_anchors": [
-        "T15",
-        "T26",
-        "T27"
+        "T11",
+        "T24"
       ],
       "workflow_node": "node_17",
       "evidence_codes": [
         "F",
         "R"
       ],
-      "criterion": "Detailed retirement depreciation reflects remaining lives or retirement patterns for opening assets and additions. Retirement removes cost and accumulated depreciation once, stops further depreciation and accounts consistently for any remaining book value.",
+      "criterion": "The detailed asset retirement case distinguishes the remaining service or retirement patterns of existing assets and additions. Retirements end further depreciation and remove the corresponding carrying amounts once, including when relevant investment assumptions change.",
       "component": "task",
       "group": "Depreciation",
       "workflow_leaf": "node_17_0",
       "placement": "Direct"
     },
     {
-      "id": "outcome_d9fcd63971546b60b652",
+      "id": "outcome_314975b55f648d370af4",
       "scoring": "binary",
       "instruction_anchors": [
-        "T15",
-        "T26",
-        "T27"
+        "T11",
+        "T24"
       ],
       "workflow_node": "node_17",
       "evidence_codes": [
         "F",
         "R"
       ],
-      "criterion": "The net plant case calculates depreciation on a supportable net depreciable plant balance and responds to changes in the applicable rates and timing of plant movements.",
+      "criterion": "The net plant case applies the assumed depreciation rate to a supportable net depreciable plant balance. The expense reflects the timing of relevant changes in the asset base.",
       "component": "task",
       "group": "Depreciation",
       "workflow_leaf": "node_17_1",
       "placement": "Direct"
     },
     {
-      "id": "outcome_b5d0d42a27b60e35fbb2",
+      "id": "outcome_d5532f4abd9790220181",
       "scoring": "binary",
       "instruction_anchors": [
+        "T6",
         "T12",
-        "T27"
+        "T14"
       ],
       "workflow_node": "node_17",
       "evidence_codes": [
         "F"
       ],
-      "criterion": "For each supported period, invested capital is traceable to operating assets less operating liabilities on a common scope, excluding or explicitly reconciling out financing claims and nonoperating positions.",
+      "criterion": "The invested capital used for returns reconciles to the statements on the same operating scope as NOPAT. The calculation accounts for material operating balances once and excludes or explicitly reconciles financing and nonoperating positions.",
       "component": "task",
       "group": "Capital and returns",
       "workflow_leaf": "node_17_1",
       "placement": "Related"
     },
     {
-      "id": "outcome_53af4dad7b29498763d1",
+      "id": "outcome_6f5534b1b475d569ee26",
       "scoring": "binary",
       "instruction_anchors": [
-        "T12",
-        "T27"
-      ],
-      "workflow_node": "node_17",
-      "evidence_codes": [
-        "F"
-      ],
-      "criterion": "The financing calculation independently derives capital invested in operations from equity and all material funding claims, adjusting consistently for nonoperating positions.",
-      "component": "task",
-      "group": "Capital and returns",
-      "workflow_leaf": "node_17_1",
-      "placement": "Related"
-    },
-    {
-      "id": "outcome_b2882067c771d7a91794",
-      "scoring": "binary",
-      "instruction_anchors": [
-        "T12",
-        "T27"
-      ],
-      "workflow_node": "node_17",
-      "evidence_codes": [
-        "F",
-        "R"
-      ],
-      "criterion": "The operating and financing measures of invested capital can each be traced independently and agree for matching periods and scenarios after identifiable scope adjustments, without double counting or unexplained balancing amounts.",
-      "component": "task",
-      "group": "Capital and returns",
-      "workflow_leaf": "node_17_1",
-      "placement": "Related"
-    },
-    {
-      "id": "outcome_72e6e84046406bfc9c13",
-      "scoring": "binary",
-      "instruction_anchors": [
-        "T13",
-        "T15",
-        "T17",
-        "T27"
+        "T11",
+        "T12"
       ],
       "workflow_node": "node_18",
       "evidence_codes": [
-        "F",
-        "R"
+        "F"
       ],
-      "criterion": "For every forecast year, NOPAT and ROIC for the original, net plant and detailed retirement methods are comparable under one operating plan. Each pair reconciles to its own depreciation case using the stated average capital convention.",
+      "criterion": "Annual forecast NOPAT and ROIC are identifiable for each of the three depreciation methods on the same operating plan. Each annual pair reconciles to the corresponding method’s profit and capital figures.",
       "component": "task",
       "group": "Capital and returns",
       "workflow_leaf": "node_18_1",
@@ -768,14 +663,11 @@
       "id": "outcome_ea20ae7ffc9317afa535",
       "scoring": "binary",
       "instruction_anchors": [
-        "T15",
-        "T19",
-        "T27"
+        "T16"
       ],
       "workflow_node": "node_19",
       "evidence_codes": [
-        "F",
-        "R"
+        "F"
       ],
       "criterion": "The forecast-based terminal ROIC case carries the return economics of the matching forecast and depreciation method into continuing operations.",
       "component": "task",
@@ -787,15 +679,12 @@
       "id": "outcome_c91d9c96e1b39fdcc6f7",
       "scoring": "binary",
       "instruction_anchors": [
-        "T15",
         "T16",
-        "T19",
-        "T27"
+        "T18"
       ],
       "workflow_node": "node_19",
       "evidence_codes": [
-        "F",
-        "R"
+        "F"
       ],
       "criterion": "The sustainable terminal ROIC case uses an identifiable long-run return assumption that drives the relevant continuing calculations and can be evaluated separately from the forecast return.",
       "component": "task",
@@ -804,40 +693,35 @@
       "placement": "Related"
     },
     {
-      "id": "outcome_fa95add0e027eecfe0a5",
+      "id": "outcome_4ec659084beedd0903f2",
       "scoring": "binary",
       "instruction_anchors": [
-        "T18",
-        "T19",
-        "T27"
+        "T15",
+        "T16",
+        "T20"
       ],
       "workflow_node": "node_19",
       "evidence_codes": [
-        "F",
-        "R"
+        "F"
       ],
-      "criterion": "Continuing cash flow funds asset replacement and deducts once the net investment in operating assets and working capital needed to sustain the modeled long-term growth and returns.",
+      "criterion": "Continuing cash flow reflects the investment needed to sustain the assumed operations, growth and return, including material working capital needs. Replacement and growth investment may be modeled in aggregate or separately, with each economic effect counted once.",
       "component": "task",
       "group": "Valuation",
       "workflow_leaf": "node_19_0",
       "placement": "Related"
     },
     {
-      "id": "outcome_5a69ffca053a53b48b1f",
+      "id": "outcome_f59217319b1d7da2c93b",
       "scoring": "binary",
       "instruction_anchors": [
-        "T15",
-        "T26",
-        "T27",
-        "T28",
-        "T36"
+        "T25"
       ],
       "workflow_node": "node_20",
       "evidence_codes": [
         "F",
         "R"
       ],
-      "criterion": "The dashboard lets users select and identify every combination of depreciation method and terminal return basis. Each affected result matches the selected case, the displayed measure and its stated period.",
+      "criterion": "The dashboard lets users switch and identify scenarios. For each available selection, the displayed results agree with the underlying case for the metric and period shown.",
       "component": "task",
       "group": "Dashboard",
       "workflow_leaf": "node_20_0",
@@ -847,8 +731,7 @@
       "id": "outcome_1f9f1f80ee85c1fabf86",
       "scoring": "binary",
       "instruction_anchors": [
-        "T19",
-        "T27"
+        "T15"
       ],
       "workflow_node": "node_24",
       "evidence_codes": [
@@ -864,9 +747,7 @@
       "id": "outcome_4f1f2aba9de81de4d6cd",
       "scoring": "binary",
       "instruction_anchors": [
-        "T19",
-        "T26",
-        "T27"
+        "T24"
       ],
       "workflow_node": "node_24",
       "evidence_codes": [
@@ -883,8 +764,7 @@
       "id": "outcome_eb90863a95d9b077751f",
       "scoring": "binary",
       "instruction_anchors": [
-        "T19",
-        "T27"
+        "T15"
       ],
       "workflow_node": "node_24",
       "evidence_codes": [
@@ -897,54 +777,54 @@
       "placement": "Related"
     },
     {
-      "id": "outcome_c48820fd3a3f1f0cac6d",
+      "id": "outcome_958ee298de1250da88cc",
       "scoring": "binary",
       "instruction_anchors": [
-        "T19",
-        "T26",
-        "T27"
+        "T15",
+        "T16",
+        "T23"
       ],
       "workflow_node": "node_24",
       "evidence_codes": [
         "F"
       ],
-      "criterion": "Normalized terminal cash flow reconciles to sustainable operating earnings, depreciation, taxes and cash conversion under the selected assumptions. Temporary operating effects are removed or shown to be absent.",
+      "criterion": "Normalized continuing cash flow reconciles to the selected case’s recurring earnings, depreciation, taxes and cash conversion. The treatment of material temporary effects is consistent with that case’s long-run assumptions.",
       "component": "task",
       "group": "Valuation",
       "workflow_leaf": "node_24_2",
       "placement": "Related"
     },
     {
-      "id": "outcome_3ed31e595c07bde0ec67",
+      "id": "outcome_ce1982b705cff0039f07",
       "scoring": "binary",
       "instruction_anchors": [
-        "T19",
-        "T27"
+        "T15",
+        "T16",
+        "T21"
       ],
       "workflow_node": "node_24",
       "evidence_codes": [
         "F"
       ],
-      "criterion": "Enterprise value includes the present values of explicit flows and continuing value once each, with no period gaps or overlap. Continuing value uses a valid forward cash flow, growth applied once and a compatible discount rate at a date consistent with midyear discounting.",
+      "criterion": "Enterprise value includes the present values of explicit cash flows and continuing value once each, without gaps or overlap. The terminal calculation uses consistent cash-flow timing, growth and discounting on an economically valid basis.",
       "component": "task",
       "group": "Valuation",
       "workflow_leaf": "node_24_2",
       "placement": "Related"
     },
     {
-      "id": "outcome_6959ca60c7f7da21a615",
+      "id": "outcome_34101021cc4185044b11",
       "scoring": "binary",
       "instruction_anchors": [
-        "T19",
-        "T20",
-        "T27"
+        "T17",
+        "T18"
       ],
       "workflow_node": "node_24",
       "evidence_codes": [
         "D",
         "F"
       ],
-      "criterion": "The valuation-date minority claim can be reproduced from outside shareholders’ projected share of explicit-period earnings and their continuing interest thereafter, using consistent ownership, units, timing and supported assumptions.",
+      "criterion": "The analysis justifies the treatment of minority interests in light of the ownership and cash flows being valued. Any amount attributed to outside owners, or the basis for no separate adjustment, can be traced to those facts and the stated valuation assumptions.",
       "component": "task",
       "group": "Valuation",
       "workflow_leaf": "node_24_2",
@@ -954,9 +834,7 @@
       "id": "outcome_aa3a005666744cc4b73a",
       "scoring": "binary",
       "instruction_anchors": [
-        "T16",
-        "T19",
-        "T27"
+        "T17"
       ],
       "workflow_node": "node_24",
       "evidence_codes": [
@@ -972,9 +850,9 @@
       "id": "outcome_5c1abedca04a5d545c43",
       "scoring": "binary",
       "instruction_anchors": [
-        "T16",
-        "T19",
-        "T27"
+        "T3",
+        "T15",
+        "T17"
       ],
       "workflow_node": "node_24",
       "evidence_codes": [
@@ -987,18 +865,18 @@
       "placement": "Related"
     },
     {
-      "id": "outcome_90de750ca0e620b8eb32",
+      "id": "outcome_ae5b08c071aef07b4939",
       "scoring": "binary",
       "instruction_anchors": [
-        "T5",
-        "T29"
+        "T26",
+        "T27"
       ],
       "workflow_node": "node_26",
       "evidence_codes": [
-        "S",
-        "F"
+        "F",
+        "S"
       ],
-      "criterion": "Every eligible trading date in HTMEDIA_daily_prices.csv appears once at its split-adjusted closing price, using Adjusted or a demonstrably equivalent adjustment. Missing unrelated fields do not exclude a valid close.",
+      "criterion": "The sample of split-adjusted closes is traceable to the CSV. Each eligible date contributes once, using Adjusted or an equivalent adjustment. Any exclusions follow a consistent, evidence-based coverage rule. Missing unrelated fields alone do not invalidate a close.",
       "component": "task",
       "group": "Market data",
       "workflow_leaf": "node_26_0",
@@ -1008,14 +886,12 @@
       "id": "outcome_fc2583887e0f19f76cb9",
       "scoring": "binary",
       "instruction_anchors": [
-        "T29",
-        "T30",
-        "T33"
+        "T27"
       ],
       "workflow_node": "node_27",
       "evidence_codes": [
-        "S",
-        "F"
+        "F",
+        "S"
       ],
       "criterion": "The market series identifies the observed date range and incomplete calendar years at its endpoints and lets the reader check the annual summary against eligible observations.",
       "component": "task",
@@ -1024,35 +900,34 @@
       "placement": "Related"
     },
     {
-      "id": "outcome_1857059d1eaed9180ce9",
+      "id": "outcome_7b9f7e6bc9841d37d546",
       "scoring": "binary",
       "instruction_anchors": [
-        "T29"
+        "T27"
       ],
       "workflow_node": "node_27",
       "evidence_codes": [
-        "S",
-        "F"
+        "F",
+        "S"
       ],
-      "criterion": "In the market workbook, each covered calendar year’s average equals the arithmetic mean of its eligible daily adjusted closes, verifiable from source observations at the reported precision.",
+      "criterion": "Calendar-year averages equal the arithmetic means of eligible daily split-adjusted closes at the reported precision. The validation is checkable against the CSV. For example, the supplied 247 observations for calendar 2011 average approximately 145.69636 before revisions.",
       "component": "task",
       "group": "Market data",
       "workflow_leaf": "node_27_2",
       "placement": "Direct"
     },
     {
-      "id": "outcome_130f4b7c1e6052ec9668",
+      "id": "outcome_0ab07756e354d9272eca",
       "scoring": "binary",
       "instruction_anchors": [
-        "T29",
-        "T30"
+        "T27"
       ],
       "workflow_node": "node_28",
       "evidence_codes": [
-        "S",
-        "F"
+        "F",
+        "S"
       ],
-      "criterion": "Each historical price comparison clearly and consistently maps calendar observations to HT Media’s March fiscal year-end using a documented calendar proxy or a matched fiscal series. Partial periods are identifiable and any carried price has support.",
+      "criterion": "The analysis explains how calendar observations map to March fiscal periods. The model applies that mapping consistently, identifies partial coverage and makes the basis of any proxy or carried price clear.",
       "component": "task",
       "group": "Market data",
       "workflow_leaf": "node_28_0",
@@ -1062,13 +937,13 @@
       "id": "outcome_4477790164786cc91d67",
       "scoring": "binary",
       "instruction_anchors": [
-        "T30",
-        "T33"
+        "T26",
+        "T28"
       ],
       "workflow_node": "node_28",
       "evidence_codes": [
-        "S",
-        "R"
+        "R",
+        "S"
       ],
       "criterion": "After a valid revision to an existing adjusted close in the local CSV, offline refresh updates the matching period’s model price input without manual copying.",
       "component": "task",
@@ -1080,13 +955,13 @@
       "id": "outcome_d20a398e1594fb6ef2ee",
       "scoring": "binary",
       "instruction_anchors": [
-        "T30",
-        "T33"
+        "T26",
+        "T28"
       ],
       "workflow_node": "node_28",
       "evidence_codes": [
-        "S",
-        "R"
+        "R",
+        "S"
       ],
       "criterion": "Offline refresh includes each eligible new trading date once in the appropriate aggregation and updates the matching model price inputs without manual copying.",
       "component": "task",
@@ -1098,13 +973,13 @@
       "id": "outcome_671b55c0ea25b8a8b453",
       "scoring": "binary",
       "instruction_anchors": [
-        "T30"
+        "T28"
       ],
       "workflow_node": "node_28",
       "evidence_codes": [
-        "S",
         "F",
-        "R"
+        "R",
+        "S"
       ],
       "criterion": "For every supported historical period, market capitalization updates without manual copying and equals the refreshed price times the corresponding share count on consistent monetary and share scales.",
       "component": "task",
@@ -1116,13 +991,13 @@
       "id": "outcome_c86cb1b90743f085e064",
       "scoring": "binary",
       "instruction_anchors": [
-        "T30"
+        "T28"
       ],
       "workflow_node": "node_28",
       "evidence_codes": [
-        "S",
         "F",
-        "R"
+        "R",
+        "S"
       ],
       "criterion": "For each supported historical period, the enterprise value used in market multiples updates without manual copying and reconciles market equity to the operations valued, with correct signs for debt, eligible cash and investments, minority interests and other applicable claims. Equivalent net presentation qualifies.",
       "component": "task",
@@ -1134,13 +1009,13 @@
       "id": "outcome_2949e762489fda84f59b",
       "scoring": "binary",
       "instruction_anchors": [
-        "T30"
+        "T28"
       ],
       "workflow_node": "node_28",
       "evidence_codes": [
-        "S",
         "F",
-        "R"
+        "R",
+        "S"
       ],
       "criterion": "For each supported historical period, refreshed P/E uses market capitalization and corresponding common earnings or equivalent price and EPS on the same ownership and share basis, without manual copying.",
       "component": "task",
@@ -1152,13 +1027,13 @@
       "id": "outcome_9e3faaa36b6d6e58fc5c",
       "scoring": "binary",
       "instruction_anchors": [
-        "T30"
+        "T28"
       ],
       "workflow_node": "node_28",
       "evidence_codes": [
-        "S",
         "F",
-        "R"
+        "R",
+        "S"
       ],
       "criterion": "For each supported historical period, refreshed P/B uses market capitalization and corresponding common book equity or equivalent per-share amounts on the same ownership and share basis, without manual copying.",
       "component": "task",
@@ -1170,13 +1045,13 @@
       "id": "outcome_b17147997775f6932617",
       "scoring": "binary",
       "instruction_anchors": [
-        "T30"
+        "T28"
       ],
       "workflow_node": "node_28",
       "evidence_codes": [
-        "S",
         "F",
-        "R"
+        "R",
+        "S"
       ],
       "criterion": "For every supported historical period, EV/EBITDA updates without manual copying and divides refreshed market enterprise value by EBITDA for the same period and operating scope.",
       "component": "task",
@@ -1188,13 +1063,13 @@
       "id": "outcome_72b50724e8b4f10c837c",
       "scoring": "binary",
       "instruction_anchors": [
-        "T30"
+        "T28"
       ],
       "workflow_node": "node_28",
       "evidence_codes": [
-        "S",
         "F",
-        "R"
+        "R",
+        "S"
       ],
       "criterion": "For every supported historical period, EV/invested capital updates without manual copying and divides refreshed market enterprise value by invested capital on compatible dates, operating scope and units.",
       "component": "task",
@@ -1206,13 +1081,13 @@
       "id": "outcome_e1f09f914181b9bc3711",
       "scoring": "binary",
       "instruction_anchors": [
-        "T31"
+        "T28"
       ],
       "workflow_node": "node_28",
       "evidence_codes": [
-        "S",
         "F",
-        "R"
+        "R",
+        "S"
       ],
       "criterion": "Later market observations remain separate from forecasts. Changing a later price leaves earlier forecast assumptions, operating calculations and intrinsic value at the earlier valuation date unchanged.",
       "component": "task",
@@ -1221,18 +1096,18 @@
       "placement": "Related"
     },
     {
-      "id": "outcome_6c737a2688cb7a34e033",
+      "id": "outcome_d35ebbba179de76af0f7",
       "scoring": "binary",
       "instruction_anchors": [
-        "T30",
-        "T33"
+        "T26",
+        "T28"
       ],
       "workflow_node": "node_28",
       "evidence_codes": [
         "A",
         "R"
       ],
-      "criterion": "Repeated market refreshes update the intended prices and dependent market values while preserving calculation logic, recalculation behavior, unrelated inputs and operating results.",
+      "criterion": "With the source data and other inputs unchanged, repeating the documented refresh leaves the effective price sample and dependent market figures unchanged at the reported precision. No stale or duplicate observation affects the results.",
       "component": "task",
       "group": "Market data",
       "workflow_leaf": "node_28_0",
@@ -1242,9 +1117,8 @@
       "id": "outcome_89cdc4ddaca632707b1e",
       "scoring": "binary",
       "instruction_anchors": [
-        "T34",
-        "T35",
-        "T37"
+        "T26",
+        "T32"
       ],
       "workflow_node": "node_28",
       "evidence_codes": [
@@ -1257,100 +1131,106 @@
       "placement": "Related"
     },
     {
-      "id": "outcome_9c676df80db7a756c9bc",
+      "id": "outcome_29411a0c81971e98e392",
       "scoring": "binary",
       "instruction_anchors": [
-        "T15",
+        "T11",
         "T16",
-        "T26",
-        "T27"
+        "T24"
       ],
       "workflow_node": "node_29",
       "evidence_codes": [
         "F",
         "R"
       ],
-      "criterion": "For all six scenarios, the schedules, financial statements and DCF reflect the same depreciation case. The selected terminal return basis changes the appropriate valuation inputs while leaving unrelated explicit-period results intact.",
+      "criterion": "Each of the six valuations uses operating figures, depreciation and cash flows consistent with its case, whether through shared schedules with traceable adjustments or separate calculations. Changing only terminal ROIC leaves unrelated explicit-period amounts unchanged.",
       "component": "task",
       "group": "Valuation",
       "workflow_leaf": "node_29_0",
       "placement": "Related"
     },
     {
-      "id": "outcome_38be2ee9aa0b22bd3aa4",
+      "id": "outcome_9e01872a95625c174163",
       "scoring": "binary",
       "instruction_anchors": [
-        "T13",
-        "T19",
-        "T27"
+        "T12",
+        "T15"
       ],
       "workflow_node": "node_29",
       "evidence_codes": [
         "F"
       ],
-      "criterion": "Operating taxes and unlevered after-tax operating profit use a supported operating tax base and correct signs. Returns and free cash flow consistently exclude or reconcile out nonoperating income and financing effects.",
+      "criterion": "NOPAT reconciles to operating profit after a supported operating tax charge. The calculation removes or reconciles financing and nonoperating effects, including any material associated tax effects.",
       "component": "task",
       "group": "Capital and returns",
       "workflow_leaf": "node_29_2",
       "placement": "Direct"
     },
     {
-      "id": "outcome_4e6bcf4deda63d02cad9",
+      "id": "outcome_3eb9cc07bb6df0041050",
       "scoring": "binary",
       "instruction_anchors": [
-        "T10",
-        "T19",
-        "T27"
+        "T6",
+        "T15",
+        "T23"
       ],
       "workflow_node": "node_29",
       "evidence_codes": [
         "F"
       ],
-      "criterion": "Explicit and normalized operating cash flows reflect deferred tax movements and reversals once with signs consistent with the tax balances. A supported zero effect or a direct cash-tax method with a reconcilable deferred component qualifies.",
+      "criterion": "Operating free cash flow reflects material differences between tax expense and cash taxes once, in the periods supported by the model. A cash-tax calculation or a supported assumption of no material timing difference qualifies. No specific reversal date is presumed for uncertain deferred tax balances.",
       "component": "task",
       "group": "Capital and returns",
       "workflow_leaf": "node_29_2",
       "placement": "Related"
     },
     {
-      "id": "outcome_341c019a18ef976b0a9c",
+      "id": "outcome_b0bc889d2ea1d3c61083",
       "scoring": "binary",
       "instruction_anchors": [
-        "T2",
-        "T15",
-        "T16",
-        "T19",
-        "T27",
-        "T36"
+        "T11",
+        "T16"
       ],
       "workflow_node": "node_30",
       "evidence_codes": [
-        "F",
-        "R"
+        "F"
       ],
-      "criterion": "The six combinations of depreciation method and terminal ROIC yield identifiable per-share values and a clear range on common dates, share basis and other assumptions. Each value follows its case economics and is reproducible at equivalent settings and after a supported common change.",
+      "criterion": "The three depreciation methods crossed with the two terminal ROIC bases yield six identifiable per-share values using comparable dates, shares and unrelated assumptions. Each value is reproducible for its stated case, even when two cases give the same result.",
       "component": "task",
       "group": "Valuation",
       "workflow_leaf": "node_30_1",
       "placement": "Related"
     },
     {
-      "id": "outcome_611d8b2afe95cce4344a",
+      "id": "outcome_3307b523c7e8a2d37223",
       "scoring": "binary",
       "instruction_anchors": [
-        "T15",
-        "T16",
-        "T19",
-        "T23",
-        "T24",
-        "T27"
+        "T18",
+        "T22"
       ],
       "workflow_node": "node_30",
       "evidence_codes": [
-        "F",
-        "R"
+        "D",
+        "F"
       ],
-      "criterion": "For the preferred depreciation method, the model compares carried-forward forecast EBITDA with EBITDA supported by invested capital and sustainable ROIC. It quantifies reproducible differences in both normalized free cash flow and value per share at comparable dates with unrelated assumptions fixed.",
+      "criterion": "For the preferred depreciation method, the analysis compares forecast EBITDA with a sustainable EBITDA for a comparable period and scope. The sustainable level is supported by identifiable operating or capital assumptions consistent with the long-run case.",
+      "component": "task",
+      "group": "Valuation",
+      "workflow_leaf": "node_30_1",
+      "placement": "Related"
+    },
+    {
+      "id": "outcome_5866e8f7827b1df5fdde",
+      "scoring": "binary",
+      "instruction_anchors": [
+        "T22",
+        "T23"
+      ],
+      "workflow_node": "node_30",
+      "evidence_codes": [
+        "F"
+      ],
+      "criterion": "For the preferred depreciation method, the changes in normalized free cash flow and value per common share from substituting sustainable EBITDA for forecast EBITDA can both be reproduced with unrelated assumptions held fixed.",
       "component": "task",
       "group": "Valuation",
       "workflow_leaf": "node_30_1",
@@ -1360,9 +1240,7 @@
       "id": "outcome_34b72727e2164dfc8129",
       "scoring": "binary",
       "instruction_anchors": [
-        "T19",
-        "T26",
-        "T27"
+        "T24"
       ],
       "workflow_node": "node_31",
       "evidence_codes": [
@@ -1379,17 +1257,11 @@
       "id": "outcome_ef41bca2d443a2893efd",
       "scoring": "binary",
       "instruction_anchors": [
-        "T18",
-        "T19",
-        "T21",
-        "T22",
-        "T26",
-        "T27"
+        "T21"
       ],
       "workflow_node": "node_31",
       "evidence_codes": [
-        "F",
-        "R"
+        "F"
       ],
       "criterion": "At FY2011 year-end, the preferred case compares FY2015 and FY2020 terminal years with unrelated assumptions held constant. For each horizon, separate present values of explicit cash flows and terminal value reconcile to enterprise value and the corresponding value per common share.",
       "component": "task",
@@ -1401,14 +1273,11 @@
       "id": "outcome_f38dbe713eaa4a4be8b6",
       "scoring": "binary",
       "instruction_anchors": [
-        "T21",
-        "T22",
-        "T27"
+        "T21"
       ],
       "workflow_node": "node_31",
       "evidence_codes": [
-        "F",
-        "R"
+        "F"
       ],
       "criterion": "The preferred case gives the implied EV/EBITDA multiple at each of the FY2015 and FY2020 terminal dates using enterprise value at that date and an identifiable EBITDA period consistent with the horizon and operating scope.",
       "component": "task",
@@ -1417,13 +1286,68 @@
       "placement": "Related"
     },
     {
-      "id": "outcome_9210946703afc83a3b89",
+      "id": "outcome_b2bcfcbd93fdde8e8a75",
       "scoring": "binary",
       "instruction_anchors": [
-        "T18",
-        "T19",
-        "T25",
-        "T27"
+        "T19"
+      ],
+      "workflow_node": "node_31",
+      "evidence_codes": [
+        "D",
+        "F"
+      ],
+      "criterion": "The analysis isolates the effect of changing perpetual growth on value per common share. The compared values reconcile to the DCF at the stated assumptions, including the investment required to support that growth.",
+      "component": "task",
+      "group": "Valuation",
+      "workflow_leaf": "node_31_1",
+      "placement": "Direct"
+    },
+    {
+      "id": "outcome_118e4affd63b77934027",
+      "scoring": "binary",
+      "instruction_anchors": [
+        "T20"
+      ],
+      "workflow_node": "node_31",
+      "evidence_codes": [
+        "D",
+        "F"
+      ],
+      "criterion": "The assessment explains when faster growth helps and when it hurts common shareholders by relating the return on incremental investment to its cost and the cash that must be reinvested. The reasoning is consistent with the model’s economics.",
+      "component": "task",
+      "group": "Valuation",
+      "workflow_leaf": "node_31_1",
+      "placement": "Direct"
+    },
+    {
+      "id": "outcome_3d32efd6c1d19371f8f7",
+      "scoring": "binary",
+      "instruction_anchors": [
+        "T3",
+        "T6",
+        "T10"
+      ],
+      "workflow_node": "node_31",
+      "evidence_codes": [
+        "D",
+        "F",
+        "S"
+      ],
+      "criterion": "The findings identify material defects, explain the repairs and quantify their effects using comparable original and corrected results. Changes in assumptions are distinguishable from corrections. For an undefined original result, a documented failure and a traceable repaired amount or quantified effect suffice.",
+      "component": "task",
+      "group": "History and audit",
+      "workflow_leaf": "root",
+      "placement": "Boundary"
+    },
+    {
+      "id": "outcome_ad6dc573fd299a05e6a5",
+      "scoring": "binary",
+      "instruction_anchors": [
+        "T2",
+        "T3",
+        "T6",
+        "T10",
+        "T30"
       ],
       "workflow_node": "node_31",
       "evidence_codes": [
@@ -1431,109 +1355,103 @@
         "F",
         "R"
       ],
-      "criterion": "A traceable comparison isolates the per-share effect of changing perpetual growth and reconciles it to the DCF and required reinvestment. The investment case explains the observed response and how higher growth affects reinvestment and common value both when long-run ROIC exceeds WACC and when it falls short.",
-      "component": "task",
-      "group": "Valuation",
-      "workflow_leaf": "node_31_1",
-      "placement": "Direct"
-    },
-    {
-      "id": "outcome_27594f0228c7ffcb09e1",
-      "scoring": "binary",
-      "instruction_anchors": [
-        "T1",
-        "T2",
-        "T9",
-        "T26",
-        "T27",
-        "T36"
-      ],
-      "workflow_node": "node_31",
-      "evidence_codes": [
-        "S",
-        "F"
-      ],
-      "criterion": "The findings diagnose material errors, explain the repairs and quantify their effects against original and corrected results on the stated dates, units and share basis. For an undefined original result, a documented failure with a traceable repaired amount or quantified effect suffices. The findings explain what changes for valuation, return sustainability or the recommendation, or why the conclusion holds.",
+      "criterion": "Figures and conclusions presented as current agree with the corrected model for their stated date and case. Superseded figures or conclusions retained for comparison remain distinguishable from current results after relevant control changes. Clearly dated fixed comparisons may remain fixed.",
       "component": "task",
       "group": "History and audit",
       "workflow_leaf": "root",
       "placement": "Boundary"
     },
     {
-      "id": "outcome_4a818173533100f5ca40",
-      "scoring": "binary",
-      "instruction_anchors": [
-        "T2",
-        "T13",
-        "T15",
-        "T18"
-      ],
-      "workflow_node": "node_31",
-      "evidence_codes": [
-        "D",
-        "F"
-      ],
-      "criterion": "The assessment explains what sustains or undermines projected returns and why the sustainable return is credible, using the relevant model periods and scenarios to connect the conclusion to operating performance, capital needs or other material drivers.",
-      "component": "task",
-      "group": "Committee assessment",
-      "workflow_leaf": "root",
-      "placement": "Boundary"
-    },
-    {
-      "id": "outcome_8469efab18e572f268b4",
-      "scoring": "binary",
-      "instruction_anchors": [
-        "T18"
-      ],
-      "workflow_node": "node_31",
-      "evidence_codes": [
-        "D",
-        "F"
-      ],
-      "criterion": "The investment case explains why the WACC, perpetual growth, material operating and asset assumptions and terminal year actually used suit the business and its transition to continuing operations. A source citation or calculation mechanics alone cannot establish economic suitability.",
-      "component": "task",
-      "group": "Committee assessment",
-      "workflow_leaf": "root",
-      "placement": "Boundary"
-    },
-    {
-      "id": "outcome_9fcd771c76108027d5f4",
-      "scoring": "binary",
-      "instruction_anchors": [
-        "T2",
-        "T3",
-        "T15",
-        "T16",
-        "T18",
-        "T36"
-      ],
-      "workflow_node": "node_31",
-      "evidence_codes": [
-        "D",
-        "F"
-      ],
-      "criterion": "The recommendation explains the economic basis and material limits of the valuation range in light of the assumptions and sustainability of returns. It identifies the preferred depreciation method and terminal ROIC basis, gives the matching value per common share on a clear basis and justifies the choice with model evidence.",
-      "component": "task",
-      "group": "Committee assessment",
-      "workflow_leaf": "root",
-      "placement": "Boundary"
-    },
-    {
-      "id": "outcome_f6b6443c39f8c9ffd1ad",
+      "id": "outcome_30884ea9ee2dac4e9835",
       "scoring": "binary",
       "instruction_anchors": [
         "T1",
+        "T2",
+        "T3",
+        "T10"
+      ],
+      "workflow_node": "node_31",
+      "evidence_codes": [
+        "D",
+        "F",
+        "S"
+      ],
+      "criterion": "The committee receives a clear judgment on whether it can rely on the original valuation. The judgment connects the material corrections and any unresolved limitations to what changes in the investment case or why the conclusion holds.",
+      "component": "task",
+      "group": "Committee assessment",
+      "workflow_leaf": "root",
+      "placement": "Boundary"
+    },
+    {
+      "id": "outcome_021a1169e688321e6751",
+      "scoring": "binary",
+      "instruction_anchors": [
+        "T3",
+        "T14"
+      ],
+      "workflow_node": "node_31",
+      "evidence_codes": [
+        "D",
+        "F"
+      ],
+      "criterion": "The assessment identifies which projected returns can last and explains how the model evidence supports the selected long-run return. It resolves or acknowledges material tensions between the drivers of returns and the chosen case.",
+      "component": "task",
+      "group": "Committee assessment",
+      "workflow_leaf": "root",
+      "placement": "Boundary"
+    },
+    {
+      "id": "outcome_935daa7c39353f6e8d73",
+      "scoring": "binary",
+      "instruction_anchors": [
+        "T15",
+        "T18"
+      ],
+      "workflow_node": "node_31",
+      "evidence_codes": [
+        "D",
+        "F"
+      ],
+      "criterion": "The analysis explains why the WACC, growth, material operating and asset assumptions and terminal year used in the valuation suit HT Media and its transition to continuing operations. The explanations are consistent with the actual model settings.",
+      "component": "task",
+      "group": "Committee assessment",
+      "workflow_leaf": "root",
+      "placement": "Boundary"
+    },
+    {
+      "id": "outcome_2b3578abdcf6d4591e68",
+      "scoring": "binary",
+      "instruction_anchors": [
+        "T1",
+        "T3",
+        "T15",
+        "T18"
+      ],
+      "workflow_node": "node_31",
+      "evidence_codes": [
+        "D",
+        "F"
+      ],
+      "criterion": "The committee receives a recommended value per common share within an economically supported range. The selected depreciation method and terminal ROIC basis are clear. The recommendation reconciles to that case and explains why it is preferred and what limits the range.",
+      "component": "task",
+      "group": "Committee assessment",
+      "workflow_leaf": "root",
+      "placement": "Boundary"
+    },
+    {
+      "id": "outcome_e77fb0590a9fe56d504c",
+      "scoring": "binary",
+      "instruction_anchors": [
         "T4",
-        "T34",
-        "T35",
-        "T36"
+        "T30",
+        "T33"
       ],
       "workflow_node": "node_31",
       "evidence_codes": [
         "D",
         "R"
       ],
-      "criterion": "The editable ODS at /home/ga/Documents/ht_media_dcf_audit/Bad Model Example with Fixes.ods retains the audited model, valuation, dashboard and findings and remains usable after reopening in a fresh offline LibreOffice Calc session.",
+      "criterion": "The editable copy at /home/ga/Documents/ht_media_dcf_audit/Bad Model Example with Fixes.ods retains the audited model, valuation, dashboard and findings. It remains usable after reopening in a fresh offline LibreOffice Calc session.",
       "component": "task",
       "group": "Delivery",
       "workflow_leaf": "root",
@@ -1544,9 +1462,8 @@
       "scoring": "binary",
       "instruction_anchors": [
         "T4",
-        "T34",
-        "T35",
-        "T37"
+        "T31",
+        "T33"
       ],
       "workflow_node": "node_31",
       "evidence_codes": [
@@ -1564,9 +1481,8 @@
       "scoring": "binary",
       "instruction_anchors": [
         "T4",
-        "T34",
-        "T35",
-        "T38"
+        "T31",
+        "T33"
       ],
       "workflow_node": "node_31",
       "evidence_codes": [
@@ -1599,7 +1515,7 @@
         "end_step": 3,
         "task": [
           "outcome_2ee6560d1cbae87ae7e6",
-          "outcome_c9e319962270ba80db2e"
+          "outcome_0600dac246798625a05e"
         ],
         "visual": []
       },
@@ -1647,9 +1563,10 @@
         "start_step": 18,
         "end_step": 25,
         "task": [
-          "outcome_79e7310af9bf058f4be5",
-          "outcome_e27790450d7f670f0fac",
-          "outcome_9c4bcaa0079af56ffd29"
+          "outcome_b0d34fcab8c9fa29a3cb",
+          "outcome_70f2581fa01706b6654c",
+          "outcome_5eaf0c49a8263902395e",
+          "outcome_9e5fbe40e12e714dfae3"
         ],
         "visual": []
       },
@@ -1662,7 +1579,7 @@
         "start_step": 26,
         "end_step": 28,
         "task": [
-          "outcome_cc52268f5c8c51ccced2"
+          "outcome_5c45be557756313e6030"
         ],
         "visual": []
       },
@@ -1681,7 +1598,7 @@
           "outcome_96bb484523a8e69e288a",
           "outcome_fcb1d57d8ecae4c5962e",
           "outcome_073e54904d3d50ef9790",
-          "outcome_fcd3990f4d58d4ac8796"
+          "outcome_f1823bccec20a44d562c"
         ],
         "visual": []
       },
@@ -1694,8 +1611,8 @@
         "start_step": 50,
         "end_step": 56,
         "task": [
-          "outcome_5073b50de70f84a3883b",
-          "outcome_b8d98c9ea133043a7124"
+          "outcome_84b15d4c172d6e501c8e",
+          "outcome_2fffbf14ef57c2582bc0"
         ],
         "visual": []
       },
@@ -1722,9 +1639,8 @@
         "start_step": 89,
         "end_step": 115,
         "task": [
-          "outcome_35423cef5037e848f841",
-          "outcome_9c74c8baab7f96020baf",
-          "outcome_d75af9232e821d0ed8ad"
+          "outcome_8085685cfb486b75e0c5",
+          "outcome_2bbb71530e7895cd08f6"
         ],
         "visual": []
       },
@@ -1737,10 +1653,8 @@
         "start_step": 116,
         "end_step": 128,
         "task": [
-          "outcome_77ab97148c31e33b207b",
-          "outcome_0ec15c06c5f5add59ed7",
-          "outcome_ec2c996558398e04c33b",
-          "outcome_6b8ca7a55823e0700d08"
+          "outcome_d80ebd01bf422ad86d68",
+          "outcome_ff264f23ef54069b3899"
         ],
         "visual": []
       },
@@ -1753,8 +1667,9 @@
         "start_step": 129,
         "end_step": 143,
         "task": [
-          "outcome_d186706f03fe74bc5eff",
-          "outcome_743313b2385e21cc63eb"
+          "outcome_a174c5ffb8b2d06dfa3f",
+          "outcome_6e3f9eb0d341090d3924",
+          "outcome_e6dd7c2bae393114d11d"
         ],
         "visual": []
       },
@@ -1767,7 +1682,7 @@
         "start_step": 144,
         "end_step": 168,
         "task": [
-          "outcome_1ca8660bd9732a29a0a3"
+          "outcome_607fb5b2838b294949c3"
         ],
         "visual": []
       },
@@ -1794,8 +1709,8 @@
         "start_step": 190,
         "end_step": 200,
         "task": [
-          "outcome_db0c2043350511136168",
-          "outcome_d1f369bb0fb3cf2c0569"
+          "outcome_64049720f4b96deb1bf6",
+          "outcome_88e1e4e4378c2b405fe0"
         ],
         "visual": []
       },
@@ -1819,7 +1734,7 @@
         "start_step": 213,
         "end_step": 236,
         "task": [
-          "outcome_9c4762ee3b0cd64d6149"
+          "outcome_8e2f68ec5be2d194dff5"
         ],
         "visual": []
       },
@@ -1832,12 +1747,10 @@
         "start_step": 237,
         "end_step": 255,
         "task": [
-          "outcome_e89f083f0a9519651fcb",
-          "outcome_6e69cbbf370ff02e4e99",
-          "outcome_d9fcd63971546b60b652",
-          "outcome_b5d0d42a27b60e35fbb2",
-          "outcome_53af4dad7b29498763d1",
-          "outcome_b2882067c771d7a91794"
+          "outcome_9d787c270f3ace126fa0",
+          "outcome_1428701301faa2dd97b9",
+          "outcome_314975b55f648d370af4",
+          "outcome_d5532f4abd9790220181"
         ],
         "visual": []
       },
@@ -1850,7 +1763,7 @@
         "start_step": 256,
         "end_step": 265,
         "task": [
-          "outcome_72e6e84046406bfc9c13"
+          "outcome_6f5534b1b475d569ee26"
         ],
         "visual": []
       },
@@ -1865,7 +1778,7 @@
         "task": [
           "outcome_ea20ae7ffc9317afa535",
           "outcome_c91d9c96e1b39fdcc6f7",
-          "outcome_fa95add0e027eecfe0a5"
+          "outcome_4ec659084beedd0903f2"
         ],
         "visual": []
       },
@@ -1878,7 +1791,7 @@
         "start_step": 269,
         "end_step": 280,
         "task": [
-          "outcome_5a69ffca053a53b48b1f"
+          "outcome_f59217319b1d7da2c93b"
         ],
         "visual": []
       },
@@ -1927,9 +1840,9 @@
           "outcome_1f9f1f80ee85c1fabf86",
           "outcome_4f1f2aba9de81de4d6cd",
           "outcome_eb90863a95d9b077751f",
-          "outcome_c48820fd3a3f1f0cac6d",
-          "outcome_3ed31e595c07bde0ec67",
-          "outcome_6959ca60c7f7da21a615",
+          "outcome_958ee298de1250da88cc",
+          "outcome_ce1982b705cff0039f07",
+          "outcome_34101021cc4185044b11",
           "outcome_aa3a005666744cc4b73a",
           "outcome_5c1abedca04a5d545c43"
         ],
@@ -1955,7 +1868,7 @@
         "start_step": 338,
         "end_step": 363,
         "task": [
-          "outcome_90de750ca0e620b8eb32"
+          "outcome_ae5b08c071aef07b4939"
         ],
         "visual": []
       },
@@ -1969,7 +1882,7 @@
         "end_step": 381,
         "task": [
           "outcome_fc2583887e0f19f76cb9",
-          "outcome_1857059d1eaed9180ce9"
+          "outcome_7b9f7e6bc9841d37d546"
         ],
         "visual": []
       },
@@ -1982,7 +1895,7 @@
         "start_step": 382,
         "end_step": 387,
         "task": [
-          "outcome_130f4b7c1e6052ec9668",
+          "outcome_0ab07756e354d9272eca",
           "outcome_4477790164786cc91d67",
           "outcome_d20a398e1594fb6ef2ee",
           "outcome_671b55c0ea25b8a8b453",
@@ -1992,7 +1905,7 @@
           "outcome_b17147997775f6932617",
           "outcome_72b50724e8b4f10c837c",
           "outcome_e1f09f914181b9bc3711",
-          "outcome_6c737a2688cb7a34e033",
+          "outcome_d35ebbba179de76af0f7",
           "outcome_89cdc4ddaca632707b1e"
         ],
         "visual": []
@@ -2006,9 +1919,9 @@
         "start_step": 388,
         "end_step": 425,
         "task": [
-          "outcome_9c676df80db7a756c9bc",
-          "outcome_38be2ee9aa0b22bd3aa4",
-          "outcome_4e6bcf4deda63d02cad9"
+          "outcome_29411a0c81971e98e392",
+          "outcome_9e01872a95625c174163",
+          "outcome_3eb9cc07bb6df0041050"
         ],
         "visual": []
       },
@@ -2021,8 +1934,9 @@
         "start_step": 426,
         "end_step": 449,
         "task": [
-          "outcome_341c019a18ef976b0a9c",
-          "outcome_611d8b2afe95cce4344a"
+          "outcome_b0bc889d2ea1d3c61083",
+          "outcome_3307b523c7e8a2d37223",
+          "outcome_5866e8f7827b1df5fdde"
         ],
         "visual": []
       },
@@ -2038,12 +1952,15 @@
           "outcome_34b72727e2164dfc8129",
           "outcome_ef41bca2d443a2893efd",
           "outcome_f38dbe713eaa4a4be8b6",
-          "outcome_9210946703afc83a3b89",
-          "outcome_27594f0228c7ffcb09e1",
-          "outcome_4a818173533100f5ca40",
-          "outcome_8469efab18e572f268b4",
-          "outcome_9fcd771c76108027d5f4",
-          "outcome_f6b6443c39f8c9ffd1ad",
+          "outcome_b2bcfcbd93fdde8e8a75",
+          "outcome_118e4affd63b77934027",
+          "outcome_3d32efd6c1d19371f8f7",
+          "outcome_ad6dc573fd299a05e6a5",
+          "outcome_30884ea9ee2dac4e9835",
+          "outcome_021a1169e688321e6751",
+          "outcome_935daa7c39353f6e8d73",
+          "outcome_2b3578abdcf6d4591e68",
+          "outcome_e77fb0590a9fe56d504c",
           "outcome_1d0d2ad040042f03be60",
           "outcome_7a76a8bdcf2b5b406248"
         ],

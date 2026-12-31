@@ -252,7 +252,7 @@ def render_instruction_run(task, run, index, prefix, inline):
     reason_heading = "Harbor assessment" if recording else "Reason"
     graded = run.get("graded_rubrics", task["rubrics"]) if "rows" in run else []
     workflow = task.get("workflow") if not historical and graded else None
-    show_weights = bool(task.get("weights_path")) and not historical
+    show_weights = bool(task.get("weights_path")) and (not historical or bool(run.get("reverification", {}).get("weighted_score")))
     weight_heading = '<th scope="col" class="weight-column">Weight</th>' if show_weights else ""
     result_prefix = f"{condition}-result-"
     for rubric in graded:
@@ -307,7 +307,7 @@ def render_instruction_run(task, run, index, prefix, inline):
             status += f" ({100 * sum(scored) / total:.2f}%)"
             if label := review.get("label", "After manual review"):
                 status += f" · {escape(label)}"
-        label = "archived verification" if review.get("display_checklist_sha256") else "revised verification"
+        label = "archived verification" if (historical and review.get("weighted_score")) or review.get("display_checklist_sha256") else "revised verification"
         review_info = f'<p><a class="text-link" href="{directory}{file_url(review["results"])}" download>Download {label} (ZIP)</a></p>'
         if review.get("summary"):
             review_info += f'<p>{escape(review["summary"])}</p>'
@@ -337,7 +337,8 @@ def render_instruction_run(task, run, index, prefix, inline):
     elif historical:
         heading += " · earlier rubric"
         if run.get("graded_checklist"):
-            heading += f' · Job {escape(run["job"].split("_")[-1])}'
+            if task.get("show_run_identifiers", True):
+                heading += f' · Job {escape(run["job"].split("_")[-1])}'
             review_info += (f'<p><a class="text-link" href="{directory}{file_url(run["graded_checklist"])}">'
                             f'Earlier checklist ({len(graded)} criteria)</a></p>')
     elif task.get("reference_runs"):
