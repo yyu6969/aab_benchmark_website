@@ -307,7 +307,8 @@ def render_instruction_run(task, run, index, prefix, inline):
             status += f" ({100 * sum(scored) / total:.2f}%)"
             if label := review.get("label", "After manual review"):
                 status += f" · {escape(label)}"
-        review_info = f'<p><a class="text-link" href="{directory}{file_url(review["results"])}" download>Download revised verification (ZIP)</a></p>'
+        label = "archived verification" if review.get("display_checklist_sha256") else "revised verification"
+        review_info = f'<p><a class="text-link" href="{directory}{file_url(review["results"])}" download>Download {label} (ZIP)</a></p>'
         if review.get("summary"):
             review_info += f'<p>{escape(review["summary"])}</p>'
         if review.get("preview"):

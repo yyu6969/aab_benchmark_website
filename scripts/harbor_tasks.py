@@ -43,6 +43,10 @@ def load_harbor_tasks(root, existing):
         items = checklist["items"]
         if not instruction or not items or len({item["id"] for item in items}) != len(items):
             raise ValueError(f"Missing instruction or missing or duplicate criteria in {slug}")
+        criterion_only = entry.get("criterion_only", False)
+        if criterion_only and any(not item["criterion"].strip() or
+                                  {"subject", "description", "evidence"} & item.keys() for item in items):
+            raise ValueError(f"Expected a single self-contained criterion per item in {slug}")
         workflow = checklist.get("workflow")
         if workflow or "workflow_tree_sha256" in entry:
             ordered = workflow_items(checklist, entry["workflow_tree_sha256"])
@@ -83,9 +87,11 @@ def load_harbor_tasks(root, existing):
                 clip["playback_start_sec"], clip["playback_end_sec"] = playback_interval(
                     clip, evidence["duration_seconds"])
             source = ", ".join(names)
-            rubrics.append({"number": index, "id": item["id"], "criterion": item["criterion"],
-                            "description": item["description"], "source": names[0], "sources": sources, "clips": clips})
-            rubric = rubrics[-1]
+            rubric = {"number": index, "id": item["id"], "criterion": item["criterion"]}
+            if not criterion_only:
+                rubric["description"] = item["description"]
+            rubric.update(source=names[0], sources=sources, clips=clips)
+            rubrics.append(rubric)
             if workflow:
                 node = stages[item["workflow_node"]]
                 rubric.update(workflow_node=node["node_id"], node_path=node["node_path"],
@@ -111,12 +117,14 @@ def load_harbor_tasks(root, existing):
                 weight = weights[item["id"]]
                 rubric.update(weight=weight["weight"], importance=weight["importance"])
                 markdown.append(f'**Weight {weight["weight"]} · {weight["importance"]}**')
-            markdown.append(item["description"])
+            if not criterion_only:
+                markdown.append(item["description"])
             if checklist["schema_version"] == "binary_outcome_checklist":
-                # The criterion is a title in this schema. Its description defines the outcome.
-                rubrics[-1].update(scoring=item["scoring"], evidence=item["evidence"])
-                if item["evidence"]:
-                    markdown.extend(["**Reviewer guidance**", *item["evidence"]])
+                rubric["scoring"] = item["scoring"]
+                if not criterion_only:
+                    rubric["evidence"] = item["evidence"]
+                    if item["evidence"]:
+                        markdown.extend(["**Reviewer guidance**", *item["evidence"]])
             markdown.append(source)
             for clip in clips:
                 markdown.append(f'[{clip["label"]}](https://yyu6969.github.io/aab_benchmark_website/{clip["file"]}?context=2)')

@@ -518,8 +518,10 @@ def build_task(task: dict, tasks: list[dict]) -> str:
         criterion = inline(rubric["criterion"])
         if "label" in rubric or "workflow_node" in rubric:
             label = f'<small>{esc(rubric["label"])}</small> ' if "label" in rubric else ""
-            criterion = f'{label}<div class="outcome-description">{criterion}</div>'
-            if task.get("show_scoring_guide", True):
+            # Standalone criteria can include full paths that need to wrap on narrow screens.
+            prose_class = " prose" if task.get("criterion_only") else ""
+            criterion = f'{label}<div class="outcome-description{prose_class}">{criterion}</div>'
+            if "description" in rubric and task.get("show_scoring_guide", True):
                 details = "".join(f"<p>{inline(line)}</p> " for line in
                                   [*rubric["description"].splitlines(), *rubric["evidence"]] if line)
                 criterion += f' <details class="reviewer-guidance"><summary>Scoring guide</summary> {details}</details>'

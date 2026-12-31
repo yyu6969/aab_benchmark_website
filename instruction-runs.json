@@ -16239,7 +16239,9 @@
         "possible": 270,
         "score": 62.96296296296296
       },
-      "label": ""
+      "label": "",
+      "display_checklist_sha256": "d39e49abf9d31b8d3e614a44a2ae33e84593b2f75e157e5cb2373b39015072aa",
+      "summary": "This run was scored with the earlier checklist in the ZIP. The table matches those scores to the revised criteria by ID. The run has not been rescored."
     }
   }
 }

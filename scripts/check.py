@@ -17,6 +17,23 @@ from build import OUTPUT, ROOT, SOURCE, load_tasks, load_tutorials, plain_text
 from materials import file_url, load_materials, sha256
 
 
+def check_reworded_rubrics(bundle, task, review):
+    """Verify the ID mapping and restore the archived wording for the review checks."""
+    current = OUTPUT / task["checklist_path"]
+    assert sha256(current) == review["display_checklist_sha256"]
+    archived = bundle.read("checklist.json")
+    assert hashlib.sha256(archived).hexdigest() == review["checklist_sha256"]
+    before, after = json.loads(archived), json.loads(current.read_bytes())
+    old_items, new_items = before.pop("items"), after.pop("items")
+    assert before == after
+    graded = []
+    for old, new, rubric in zip(old_items, new_items, task["rubrics"], strict=True):
+        metadata = {key: val for key, val in old.items() if key not in ("criterion", "subject", "description", "evidence")}
+        assert new == {**metadata, "criterion": rubric["criterion"]}
+        graded.append({**rubric, "criterion": old["criterion"]})
+    return graded
+
+
 def check_workflow_order(bundle, filename, graded, rows):
     """Bind displayed numbers to the archived IDs and ordered recording steps."""
     mapping = list(csv.DictReader(StringIO(bundle.read(filename).decode("utf-8"))))
@@ -289,9 +306,15 @@ def check():
             if checklist["schema_version"] == "binary_outcome_checklist":
                 files = {"instruction.md"} | {file["name"] for file in task["material_files"]}
                 for item, rubric in zip(checklist["items"], task["rubrics"], strict=True):
-                    assert all(rubric[k] == item[k] for k in ("id", "criterion", "description", "scoring", "evidence"))
-                    assert item["description"] in task["markdown"]
-                    assert all(note in task["markdown"] for note in item["evidence"])
+                    assert all(rubric[k] == item[k] for k in ("id", "criterion", "scoring"))
+                    assert f'### {rubric["number"]}. {item["criterion"]}\n' in task["markdown"]
+                    if task.get("criterion_only"):
+                        assert not {"subject", "description", "evidence"} & (item.keys() | rubric.keys())
+                        assert "**Reviewer guidance**" not in task["markdown"]
+                    else:
+                        assert all(rubric[k] == item[k] for k in ("description", "evidence"))
+                        assert item["description"] in task["markdown"]
+                        assert all(note in task["markdown"] for note in item["evidence"])
                     assert all(source["name"] in files for source in rubric["sources"])
         boxes = []
         for r in task["rubrics"]:
@@ -311,7 +334,7 @@ def check():
         for row, rubric in zip(expected, task["rubrics"]):
             if "label" in rubric or "workflow_node" in rubric:
                 content = [rubric.get("label", ""), rubric["criterion"]]
-                if task.get("show_scoring_guide", True):
+                if "description" in rubric and task.get("show_scoring_guide", True):
                     content.extend(["Scoring guide", rubric["description"], *rubric["evidence"]])
                 row[1] = compact(plain_text(" ".join(content)))
             if "sources" in rubric:
@@ -374,6 +397,11 @@ def check():
                     verification = json.loads(bundle.read("verification.json"))
                     assert verification["original_trial"] == run["trial"]
                     assert verification["checklist_sha256"] == review["checklist_sha256"]
+                    reworded = "display_checklist_sha256" in review
+                    if reworded:
+                        assert task.get("criterion_only") and "graded_rubrics" not in run
+                        assert review["summary"] and review["summary"] in path.read_text(encoding="utf-8")
+                        graded = check_reworded_rubrics(bundle, task, review)
                     if order := review.get("workflow_order"):
                         check_workflow_order(bundle, order, graded, run["rows"])
                     if original := review.get("original_review_checklist_sha256"):
@@ -405,7 +433,8 @@ def check():
                         assert f'{sum(ratings.values())} / {len(ratings)} ({percent:.2f}%)' in path.read_text(encoding="utf-8")
                         checklist_path = (folder / run["graded_checklist"] if run.get("graded_checklist")
                                           else task["checklist_path"])
-                        assert hashlib.sha256(bundle.read("checklist.json")).hexdigest() == sha256(OUTPUT / checklist_path) == review["checklist_sha256"]
+                        assert hashlib.sha256(bundle.read("checklist.json")).hexdigest() == review["checklist_sha256"]
+                        assert sha256(OUTPUT / checklist_path) == review.get("display_checklist_sha256", review["checklist_sha256"])
                         assert hashlib.sha256(bundle.read("instruction.md")).hexdigest() == run["instruction_sha256"]
                     if review.get("components"):
                         checklist = bundle.read("checklist.json")
@@ -433,7 +462,13 @@ def check():
                         assert task.get("weights_path") and "graded_rubrics" not in run
                     if task.get("weights_path") and "graded_rubrics" not in run:
                         data = bundle.read("rubric_weights.json")
-                        assert data == (OUTPUT / task["weights_path"]).read_bytes()
+                        published = (OUTPUT / task["weights_path"]).read_bytes()
+                        if reworded:
+                            # The weight map is identical except for the digest of the wording it accompanies.
+                            original_map, current_map = json.loads(data), json.loads(published)
+                            assert current_map == {**original_map, "checklist_digest": current_map["checklist_digest"]}
+                        else:
+                            assert data == published
                         assert hashlib.sha256(data).hexdigest() == json.loads(bundle.read("manifest.json"))["rubric_weights_sha256"]
                         weights = {item["id"]: item["weight"] for item in graded}
                         assert weights.keys() == run["rows"].keys()
